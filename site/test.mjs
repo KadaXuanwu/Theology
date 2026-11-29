@@ -2936,6 +2936,11 @@ console.log("the lint reads the rules the templates promise")
   check("and passes on one", fails(make(S.arg, "argument", argBody("x").replace("- w", ""), { fm: { status: "stub" } })).length === 0)
   const thin = lint(make(S.arg, "argument", argBody("Short.")))
   check("length is a warning, not a failure", thin.fails.length === 0 && thin.warns.some((w) => /under 500/.test(w)), thin.warns.join("; "))
+  // One inscription or one paper is short, and padding it to a floor would
+  // put words in the vault that carry nothing. The ceiling still holds.
+  const evidence = (desc) => make(sec("evidence", "Evidence"), "evidence", `# Description\n${desc}\n# Shows\nx\n# Limits\nx\n# Source\nx\n`)
+  check("a short evidence note is not thin", !lint(evidence("Short.")).warns.some((w) => /under 500/.test(w)), lint(evidence("Short.")).warns.join("; "))
+  check("a long one is still long", lint(evidence(Array(2100).fill("word").join(". "))).warns.some((w) => /over 2000/.test(w)))
   check("a long sentence is a warning", lint(make(S.arg, "argument", argBody(Array(40).fill("word").join(" ") + "."))).warns.some((w) => /over 30 words/.test(w)))
   check("and neither is read on a draft", lint(make(S.arg, "argument", argBody("Short."), { fm: { status: "drafted" } })).warns.length === 0)
   check("the lint knows every kind the site has", Object.keys(HEADINGS).length === 5 && Object.keys(MAY_LINK).length === 5)

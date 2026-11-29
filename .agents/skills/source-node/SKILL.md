@@ -15,7 +15,7 @@ Read every file in `references/` before running the pipeline. They are short.
 
 1. Every factual sentence carries a source. A load bearing sentence carries one the verifier opened in full. A sentence resting on a source nobody could open keeps its citation, says nothing about access, and gets one entry in the node's file under `Verification/`.
 2. Every sentence carries a fact, a source or a limit. A sentence that carries none of the three gets cut however well it reads, and the Description opens on the claim itself with no setup in front of it. This is the rule a finished node fails most often. See the density section in `references/style.md`.
-3. Length is set in `references/style.md`. It is a real gate on a `sourced` node, not a style note. At equal content, shorter is better. At equal length, more good sourced facts and arguments is better.
+3. Length is set in `references/style.md`. It is a real gate on a `sourced` node, not a style note. An evidence note has the upper bound only. At equal content, shorter is better. At equal length, more good sourced facts and arguments is better.
 4. A stub or a draft is inspiration and nothing more. Its sentences are not protected, its leads are not sources and its outline is not the node's shape. The node is researched from the evidence up. Protection covers text that was already in a `sourced` or `sourced-stale` node when the run started, and nothing else.
 5. The author's `points` are binding. Every one is carried into the body with a source, or reported as not carried with the reason. The list itself is never edited by the pipeline.
 6. At least half the sources in a node are academic register. Advocacy publishing never carries a fact on its own. See `references/balance.md`.
@@ -78,7 +78,7 @@ Its output feeds every later agent so they link instead of re-proving.
 
 ### Phase 1: Researchers (4 agents plus one per field, in parallel)
 
-Split by domain, not by position. Their outputs should barely overlap.
+Split by domain, not by position. Their outputs should barely overlap. An Evidence target takes two researchers instead; see the end of this phase.
 
 - `agents/researcher-text.md` primary text, passages, manuscripts, translation and original language
 - `agents/researcher-material.md` artefacts, excavations, inscriptions, dated finds, named excavators
@@ -93,6 +93,35 @@ Each returns a numbered claim list. Every claim has a source with a URL or full 
 Each researcher ends with a `FIELDS TOUCHED` line. Compare those against the librarian's list, and for every field named that nobody was sent to, spawn one more domain researcher before the debate. The librarian judged from titles; the researchers have read the sources.
 
 Before the debate, prefix the entries so the debaters can cite them: `T` for text, `M` for material, `S` for scholarship, `C` for the steelman, `D-<field>` for a domain list. `[S3]` is the third scholarship claim.
+
+#### Evidence nodes: two researchers
+
+An evidence note describes one thing, so most of it comes from the publication of that thing and from what has been said against it in print. The four way split returns overlap there. Phase 1 on an Evidence target is two researchers in parallel, each with an addendum pasted under its file:
+
+1. **The primary researcher**, the one whose scope owns the thing itself. Pick by what the thing is, with `kind` as the guide:
+
+| The note is about | Primary researcher |
+| --- | --- |
+| a find, an inscription or an excavated site (`artefact`, `site`) | `agents/researcher-material.md` |
+| a work, a manuscript or a count of manuscripts (`text`, and the `artefact` and `record` notes that are manuscripts) | `agents/researcher-text.md` |
+| a paper or a dataset (`study`) | `agents/researcher-domain.md` for the study's own field |
+| a documented practice, rite or institutional act (`record`) | `agents/researcher-domain.md` for the field that holds the record, most often a history field |
+
+```
+## Evidence addendum
+The target is an evidence note about one thing, and you are the only researcher on the thing itself. Return what the note's Description and Source sections need, each from the primary publication or the holding institution. For a find or a site: the date, the find spot, the excavator, where it is held, the catalogue number, and what it literally says in a published translation. For a manuscript or a text: the date, the contents, where it is held, its shelf mark, and the edition that published it. For a study: the sample, the method, the result as the paper states it, and where it was published. For a record: what is documented, by whom, when, and in which edition. Then what the primary publication itself says the thing shows. What others have made of it since is not yours.
+```
+
+2. **The reception researcher**: `agents/researcher-scholarship.md`, which here takes the steelman's scope as well.
+
+```
+## Evidence addendum
+The target is an evidence note, and you are the only researcher on its reception, so your scope takes in the steelman's. Besides where the field stands on what the thing shows, return the strongest published case that it shows less than it appears to: disputed readings and reconstructions, challenges to the dating or the authenticity, a replication that failed or was never tried, a sample that does not carry the result. Each with the scholar and the publication. Write those entries as OBJECTION, with HELD BY and STRENGTH lines, and close with `BEST COUNTER SOURCE: <tier>, <register>, <reference>`. Where nobody has disputed it in print, say so. Do not build a dispute.
+```
+
+A thing that sits in two scopes gets both as primaries: a scroll whose readings matter gets text and material. The librarian's field list picks the primary and commissions nobody else. A field comes in afterwards, through `FIELDS TOUCHED`, only where a sentence in the note would rest on that field's own literature, radiocarbon dating on a scroll for one. Every other rule of this phase holds: the `points`, the notes as leads, the entry form.
+
+The user may ask for the full team on an evidence note. Then Phase 1 runs as it does for an argument.
 
 ### Phase 2: Debate (2 agents, twice, then 1)
 
@@ -142,7 +171,7 @@ Apply the verifier's report:
 - `unopened` on a load bearing sentence: cut it, or list it for the user if it is protected
 - `unopened` on any other sentence: keep it, leave the footnote silent on access, add one entry to `Verification/<Node Title>.md`
 - Density `cut` on session-written text: remove it. Do not rewrite it shorter, remove it
-- Re-check the word count after edits. Under 500 means the node is thin, say so rather than padding it.
+- Re-check the word count after edits. Under 500 means the node is thin, say so rather than padding it. An evidence note has no floor: what it owes instead is every item the template lists for its Description, each with a source or named in the delivery as not found.
 
 Then handle the balance audit. Failing rules are reported to the user, not silently patched. Never pad a section, invent a counter position or hedge a well supported finding to make the numbers balance. If the academic share is under half, say which points could only be reached through advocacy sources and what was tried. An honest gap beats a manufactured debate.
 
@@ -162,7 +191,7 @@ Then link the first prose mention of each person and each term in the target nod
 
 ## Step 4: Deliver
 
-Set the status. `sourced` when every factual sentence passed or was fixed, the body is at least 500 words, and every heading is filled. Otherwise the node keeps `drafted`, and the delivery says what stands between it and `sourced`. The rest of the frontmatter is written back as it was, `points` included. On `sourced`, write `sourced-with` as references/templates.md gives it, on the node and on every person and term node the run sourced.
+Set the status. `sourced` when every factual sentence passed or was fixed, the body is at least 500 words, and every heading is filled. On an evidence note the 500 words give way to the Description items the template lists for its kind, each carried with a source. Otherwise the node keeps `drafted`, and the delivery says what stands between it and `sourced`. The rest of the frontmatter is written back as it was, `points` included. On `sourced`, write `sourced-with` as references/templates.md gives it, on the node and on every person and term node the run sourced.
 
 Write the finished node to `Theology/<Folder>/<Exact Title>.md`. Write the run record at the top of `Verification/<Node Title>.md`, with its entries under it. Run `.agents/skills/clear-queue/SKILL.md` on that file, with the node as named and this run's own attempts as the first Tried line of each entry. Run `npm run check`. Then commit and push.
 

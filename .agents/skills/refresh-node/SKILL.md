@@ -14,7 +14,7 @@ The vault is the `Theology` folder at the repo root. This skill owns no agents a
 ## What lite means
 
 - The node's footnoted sentences become claim list `E`. Researchers do not return what `E` already carries. They return what the node lacks, what it gets wrong and what has been published since, so their lists are short and the writer edits rather than composes.
-- The steelman, the scholarship researcher and one domain researcher per field always run. The text and material researchers run when the node leans on passages or artefacts. A whole field the node never heard from, medicine on a crucifixion node, cognitive science on a belief formation node, is the gap this skill exists to close.
+- The steelman, the scholarship researcher and one domain researcher per field always run. The text and material researchers run when the node leans on passages or artefacts. A whole field the node never heard from, medicine on a crucifixion node, cognitive science on a belief formation node, is the gap this skill exists to close. An evidence note takes the two researchers `source-node` gives it and no more.
 - The debate runs when a finding bears on the thesis, when the node has no crux, or when the counter is under sourced. It is skipped when the researchers return only corrections, since a date or a page needs no ruling.
 - The writer copies every section the ruling marks `KEEP` verbatim and changes only what the ruling, a correction or the template requires.
 - The verifier is not lite. It reads every sentence of the finished node against its source, cold, exactly as in a full run.
@@ -93,6 +93,8 @@ Its output feeds every later agent.
 ### Phase 1: Researchers (in parallel)
 
 Always: `agents/researcher-steelman.md`, `agents/researcher-scholarship.md`, and `agents/researcher-domain.md` once per field the librarian named, with its `FIELD:` line and the field's paragraph from `references/disciplines.md`. When the gap map lists passages: `agents/researcher-text.md`. When it lists artefacts or finds: `agents/researcher-material.md`.
+
+On an Evidence target: the primary researcher and the reception researcher, picked as `source-node` Phase 1 picks them, each with its evidence addendum from there pasted above the refresh addendum below. A field comes in through `FIELDS TOUCHED` only where a sentence in the note would rest on that field's own literature.
 
 Every researcher gets the node body, claim list `E`, the `points`, `notes.md`, the open `Verification/` entries in its scope, and this addendum:
 
@@ -187,7 +189,8 @@ Then Phase 5. No debate, no delta lists, no writer: the arbiter edits the node d
 The node goes to `sourced` when all of these hold:
 
 - every factual sentence passed, was fixed from its source, or was re-sourced and passed the re-check, and nothing is left under Phase 5 item 4
-- on an argument, a claim or an evidence note, the body runs 500 to 2000 words of prose; on an argument the verifier's `CRUX` line reads `first bullet`
+- on an argument or a claim, the body runs 500 to 2000 words of prose; on an argument the verifier's `CRUX` line reads `first bullet`
+- on an evidence note, the body runs no more than 2000 words, and the Description carries every item the template lists for its kind, each with a source
 - the balance rules hold or the shortfall is disclosed in the run record, and where the effort verdict is `less effort on the counter` the steelman's list held nothing better
 - every heading is filled, the frontmatter matches the template, the `points` list is unchanged
 - the lint passes, and every warning on the node is fixed or answered in the delivery
@@ -213,4 +216,4 @@ Keep it short. The node is the deliverable.
 
 ## Batching
 
-Most stale nodes are people, each a few hundred words. Up to five person targets may share one verifier call, each with its own verdict block, and their person agents run in parallel. Arguments, claims and evidence get the full pipeline each. For more than three nodes in one go, use your agent's workflow or orchestration tool with the same phases, one commit per batch, and report each node in one line with the items above folded under it only where something changed or stayed open.
+Most stale nodes are people, each a few hundred words. Up to five person targets may share one verifier call, each with its own verdict block, and their person agents run in parallel. Arguments and claims get the full pipeline each, and an evidence note its two researchers and its own verifier call. For more than three nodes in one go, use your agent's workflow or orchestration tool with the same phases, one commit per batch, and report each node in one line with the items above folded under it only where something changed or stayed open.

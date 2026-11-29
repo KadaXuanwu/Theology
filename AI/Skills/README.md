@@ -30,6 +30,8 @@ Step 3b sits alongside this: for every person the node names in its prose who ha
 
 Evidence and People nodes skip the debate. Neither has a thesis to argue.
 
+An evidence note also takes a smaller Phase 1, since it describes one thing: two researchers in place of four plus the fields. The primary researcher is the one whose scope owns the thing, material for a find or a site, text for a manuscript, the domain researcher for a study or a record. The reception researcher is the scholarship researcher with the steelman's scope added: where the field stands, and the strongest published case that the thing shows less than it appears to. The writer, the cold verifier and the queue run as on any node. A person or a term takes one agent and the verifier.
+
 ## refresh-node
 
 The full pipeline's standard with less of its work, because the node has already done part of it. Each agent is the `source-node` prompt plus a short addendum from the refresh skill.
@@ -37,7 +39,7 @@ The full pipeline's standard with less of its work, because the node has already
 | Phase | Agent | Job |
 | --- | --- | --- |
 | 0 | Librarian | As in `source-node`, plus claim list `E`, the node's footnoted sentences with tier and register, and a gap map: fields touched against fields heard from, passages and finds without a primary source, best source each side, vintage, whether Limits names a crux |
-| 1 | Researchers, in parallel | Steelman, scholarship and one domain researcher per field always; text and material when the node leans on passages or finds. Each returns only the delta: `ADDS` what the node lacks, `CORRECTS` an entry, `CHALLENGES` an entry, plus the newest work in scope |
+| 1 | Researchers, in parallel | Steelman, scholarship and one domain researcher per field always; text and material when the node leans on passages or finds; on an evidence note the same two as in `source-node`. Each returns only the delta: `ADDS` what the node lacks, `CORRECTS` an entry, `CHALLENGES` an entry, plus the newest work in scope |
 | 2 | Debate | Runs when a finding bears on the thesis, the node has no crux, or the counter is under sourced. Whole when it runs: two rounds, the philosopher twice, and a `DELTA` block ruling `KEEP`, `CHANGE`, `ADD` or `DROP` per section. Skipped when the lists hold only corrections |
 | 3 | Writer | Copies every `KEEP` section verbatim, changes only what the ruling, a correction or the template requires, and lists every protected sentence it changed, before and after |
 | 4 | Verifier, cold | Not lite. Every sentence against its source, the whole old body protected, plus the density, inference and effort checks the old pipeline lacked, and a `CRUX` line |
@@ -64,7 +66,7 @@ Every entry in `Verification/` gets a full attempt before anyone is asked to loo
 - The author's `points`, a list in the frontmatter, are binding. Every one is carried into the body with a source or reported as not carried with the reason. No skill edits the list.
 - A sourcing run writes `sourced-with`, the models it ran on, and the site prints them very small at the foot of the note. Drafting never writes it.
 - The debate is internal. Nothing from it is quoted as a debate in the node.
-- A `sourced` node's body runs 500 to 2000 words, and most sit around 1000. A stub, a draft or a person node can be any length.
+- A `sourced` node's body runs 500 to 2000 words, and most sit around 1000. A stub, a draft or a person node can be any length. An evidence note has no lower bound: its Description carries every item the template lists for its kind instead.
 - At least half the sources are academic register. Advocacy publishing never carries a fact on its own.
 - Gaps are stated plainly instead of padded. A missing counter position is reported, not manufactured.
 - A node never says whether a source was checked. What the pipeline could not confirm goes to `Verification/<Node Title>.md` at the repo root, one entry per open question. `clear-queue` makes a full attempt on each, and what it cannot close stays listed in `Verification/_Gaps.md`. The same file opens with the run record: fields, ledger, the verifier's counts, whether the two rulings agreed, the crux and the strong counter. Short and complete; the cards and claim lists are not kept.

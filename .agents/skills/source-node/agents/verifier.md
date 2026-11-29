@@ -72,7 +72,7 @@ This pass is the one most likely to be skipped because the prose reads well. Rea
 - The frontmatter `points` list is identical to the one in the node's file on disk. The pipeline never edits it. Any change is `fail`
 - No heading left empty
 - On an argument node, the first bullet under Limits names the crux: one premise the argument stands or falls on, and what would settle it
-- On evidence nodes, Description carries no interpretation
+- On evidence nodes, Description carries no interpretation, and it carries every item `references/templates.md` lists for the note's kind, each with a source. Name any that is missing. An evidence note has no lower word bound, so a short one is not thin for being short
 - No dashes used as punctuation, en dash in passage references excepted
 - Sentences over 30 words, each with its count. `fix` on the ones carrying two claims, a note on the rest
 - Every term of art links its entry in `Glossary/` on first use, and no term is explained in the prose

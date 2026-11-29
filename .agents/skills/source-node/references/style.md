@@ -28,6 +28,8 @@ No section has a share to fill, but a Description that outweighs the rest of the
 
 Word counts are of prose: frontmatter and the footnote definitions at the foot of the note are excluded. `site/lint.mjs` counts the same way and warns outside the range.
 
+An evidence note has no lower bound. One inscription or one paper runs as long as what is known about it, and 300 words that carry every item the template lists for its Description is a finished note. The upper bound holds, and so does the split past 1500.
+
 Any other status has no limit, and neither does a person node. A person node runs as short as the facts about them do.
 
 ## Names
@@ -74,7 +76,7 @@ Run every item before delivering.
 4. Every factual sentence has a source at the required tier
 5. Every `[[link]]` matches an exact existing node title from the librarian list
 6. Bible links use the biblegateway NIV format
-7. On evidence nodes, Description contains zero interpretation
+7. On evidence nodes, Description contains zero interpretation, and carries every item the template lists for its kind with a source, or the delivery names the one not found
 8. Counter positions are sourced to the same tier **and register** as the main position
 9. Academic register is at least half the distinct sources, or the shortfall is disclosed
 10. No factual claim rests on an advocacy source alone, and advocacy is attributed by name in the prose
