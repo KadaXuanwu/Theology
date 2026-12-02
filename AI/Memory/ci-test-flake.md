@@ -11,4 +11,10 @@ On 2026-11-07 it failed again (commit 7700e81) on a push that changed two footno
 
 On 2026-11-07 the author raised that limit to 250 ms.
 
+On 2026-12-01 the same check failed on this PC for the first time, in the source run on Mesha Stele, which added eight person nodes (395 to 403 notes, 844 to 865 links). Inside `site/test.mjs` the layout took 150 ms on the clean tree and 357 to 377 ms with the new notes, at the same 288 steps. The same 403 node layout in a fresh Node process took 187 ms. So the extra time is the test process and not the layout: by the time this check runs, earlier checks have driven `stepForces` hundreds of times, and what they leave behind differs with the graph (my reading; the cause inside V8 was not found). Node objects all have one shape and no value went denormal, so neither of those is it.
+
+On 2026-12-02 the author approved timing it in a fresh process. `node site/test.mjs --time-settle` settles the layout five times and prints the fastest, and the check runs that as a child process against the same 250 ms bound. One run alone swung between 96 and 246 ms on this PC within a few minutes, with the machine busy or not; the fastest of five stayed between 82 and 161 ms.
+
+**What follows:** a failure of this check now means the layout itself got slower, or the runner was slow for all five runs. Run `node site/test.mjs --time-settle` a few times before reading anything into one number.
+
 **How to apply:** when the Test step fails on GitHub and passes locally, read the public annotations (`/check-runs/<job id>/annotations`) and ask the author to look at the log or re-run the job before touching any test. Changing a test or its limit is a site change for the author to approve, see [[site-build]]. A deploy also fails at the lint step on any source URL that answers 404, including a Wayback capture the archive stops serving.
