@@ -12,7 +12,7 @@ A granite victory stele of Pharaoh Merneptah, c. 1208 BCE, found at Thebes in 18
 
 # Shows
 - The line is false as a report. Israel is still there afterwards, for centuries.
-- Total-annihilation wording was in use as victory language in Egypt in this period. The same formula turns up later in Moab on the [[Mesha Stele]].
+- Total-annihilation wording was in use as victory language in Egypt in this period. The [[Mesha Stele]] has a comparable line about Israel.
 - A people called Israel was in Canaan by around 1208 BCE.
 
 # Limits

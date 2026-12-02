@@ -14,7 +14,7 @@ tags:
 
 # Based On
 - [[Merneptah Stele]] Egypt, c. 1208 BCE. "Israel is laid waste, its seed is no more." Israel is still there afterwards.
-- [[Mesha Stele]] Moab, c. 840 BCE. "Israel has perished forever", about 120 years before the northern kingdom actually fell.
+- [[Mesha Stele]], Moab, second half of the ninth century BC. Line 7 has "Israel has gone to ruin, yes, it has gone to ruin forever". The northern kingdom lasted until the Assyrian conquest of Samaria in 722/20 BC (Christian Frevel, *History of Ancient Israel*, SBL Press, 2023, 262).
 - The Bible does the same thing internally. [Joshua 10:40](https://www.biblegateway.com/passage/?search=Joshua%2010:40&version=NIV) says nobody was left, [Joshua 13:1](https://www.biblegateway.com/passage/?search=Joshua%2013:1&version=NIV) says much land is untaken, [Judges 1:27–33](https://www.biblegateway.com/passage/?search=Judges%201:27-33&version=NIV) names Canaanites still living there. Amalek is destroyed in [1 Samuel 15:7–8](https://www.biblegateway.com/passage/?search=1%20Samuel%2015:7-8&version=NIV) and raiding again in [1 Samuel 30:1](https://www.biblegateway.com/passage/?search=1%20Samuel%2030:1&version=NIV).
 
 # Carries
