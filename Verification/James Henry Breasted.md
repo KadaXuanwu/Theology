@@ -19,7 +19,7 @@ Lint: 0 failures | 1 warning: the National Academy of Sciences file answers 403 
 **What would settle it:** John A. Wilson's memoir of Breasted for the National Academy of Sciences, or a newspaper obituary of 3 December 1935.
 **Tried:** 2026-12-03, source-node: the biography read in full at p. 413; the memoir's PDF at nasonline.org answered 403.
 2026-12-03, clear-queue: nasonline.org answered a plain curl request with 403 and a browser check page, which was dropped; the web fetch tool, tried once, was served the PDF of the memoir with no check in front of it, and the checker read p. 96 in its text layer and on the page image.
-**Verdict:** John A. Wilson's memoir for the National Academy of Sciences, *Biographical Memoirs* 18, fifth memoir, p. 96, has "His death in New York City on December 2, 1935". The node's `died` field now reads 2 December 1935, New York City, with the memoir as footnote `wilson-1936`. The memoir was presented to the Academy in 1936; the year the volume was printed was not checked.
+**Verdict:** John A. Wilson's memoir for the National Academy of Sciences, *Biographical Memoirs* 18, fifth memoir, p. 96, has "His death in New York City on December 2, 1935". The node's `died` field now reads 2 December 1935, New York City, with the memoir as footnote `wilson-1936`. The memoir was presented to the Academy in 1936; the year the volume was printed was not checked. The author decided on 2026-12-04 to keep the place on this file.
 **Checked by:** clear-queue run, 2026-12-03 (pipeline, not a human)
 
 ---
