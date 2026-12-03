@@ -25,3 +25,4 @@ Index of things to remember across sessions. One line per memory file.
 - [Quotes from raw text](quotes-from-raw-text.md) — fetch tools summarise and reference works misframe; check quotes against the raw page and the author
 - [Open Library dead route](open-library-dead-route.md) — its records answer scripts with a bot check; person and term nodes cite publisher or catalogue pages instead
 - [Bash heredoc apostrophes](bash-heredoc-apostrophes.md) — a heredoc with an odd number of apostrophes fails in the desktop Bash tool; write the file and run it
+- [Verifiers and uploaded scans](verifiers-and-uploaded-scans.md) — a verifier told to try any free route downloads user uploaded scans; point every verifier brief at access-routes.md
