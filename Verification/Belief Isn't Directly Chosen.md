@@ -21,18 +21,17 @@ Failing balance rules: none after the effort fix
 ---
 
 ### V1. Alston 1988 read in a third-party scan
-**Status:** partial
+**Status:** confirmed
 **Kind:** copy
 **Node:** `Claims/Belief Isn't Directly Chosen`
 **Source:** William P. Alston, "The Deontological Conception of Epistemic Justification", *Philosophical Perspectives* 2 (1988), 257–299
 **What the node says:** every Alston quotation and page in the node: the light and "uninterrupted intentional act" definition, the $500,000,000 case, the leafy tree, theism at will, long range control and its methods, the cholesterol case, "no statistics on this".
-**What is open:** the 1988 journal text in a copy other than the course-site scan. Every Alston phrase in the node stands in the 1989 reprint, in snippets with no page. The reprint differs from the scan in three spots where the node follows the scan: "the United States" for "the U. S.", "communism" in lower case, and "long-range" hyphenated.
+**What is open:** nothing
 **What would settle it:** the JSTOR copy of the journal, or the 1989 reprint, against the scan.
-**Needs:** Alston 1988, The Deontological Conception of Epistemic Justification
 **Tried:** 2026-12-05, source-node: the course-site scan, read in full; Internet Archive full-text search of *Epistemic Justification* (1989), snippets; Crossref (volume 2, first page 257, no end page); the reference list ending on p. 299 in the scan.
 2026-12-05, clear-queue: Internet Archive full-text search of both 1989 reprint scans (twenty of the node's phrases found, snippets, no page); OpenAlex (no open copy of the 1988 paper); JSTOR not tried, paywalled.
-**Verdict:** The wording the node quotes is Alston's: the 1989 reprint carries every phrase, in snippets of two Internet Archive scans. Where the reprint and the 1988 journal scan differ ("U. S.", "Communism", "long range"), the node follows the journal scan, which is the printing it cites. Pages rest on the scan's running heads alone.
-**Checked by:** clear-queue run, 2026-12-05 (pipeline, not a human)
+**Verdict:** The wording the node quotes is Alston's: the 1989 reprint carries every phrase, in snippets of two Internet Archive scans. Where the reprint and the 1988 journal scan differ ("U. S.", "Communism", "long range"), the node follows the journal scan, which is the printing it cites. Pages rest on the scan's running heads, which is the journal's own pagination. On 2026-12-05 the author ruled that this scan of a journal article on a course site counts as read in full.
+**Checked by:** clear-queue run, 2026-12-05 (pipeline, not a human); access ruling by the author, 2026-12-05
 
 ### V2. Ginet 2001 at abstract
 **Status:** partial
