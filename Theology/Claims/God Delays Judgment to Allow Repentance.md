@@ -23,7 +23,7 @@ The pattern is read straight off the passages below. Needs sources. A study of d
 # Carries
 - It answers the timing of the harsh episodes, not their content. Where an objection says God acts on impulse or without warning, the pattern says otherwise. Where it says the act itself was wrong, the delay changes nothing.
 - [[The Covenant Changed with Christ]] makes the parallel move across time rather than within a single episode.
-- [[Conquest Texts Use Ancient War Hyperbole]] works on the same episodes from the side of the wording.
+- [[Joshua's Conquest Summaries Use Ancient War Hyperbole]] works on the same episodes from the side of the wording.
 
 # Disputed By
 - Needs sources. The counter is that delay is not mercy when the eventual act falls on people who had no part in the warning. The cases are under Limits; a named author pressing the point belongs here.

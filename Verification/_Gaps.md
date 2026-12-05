@@ -90,11 +90,6 @@ What the pipeline could not confirm in full, across 58 nodes: 0 pending, 167 par
 - [V7](Condemned%20for%20One%20Honest%20Mistake.md#v7-modern-reading-of-just-cause-in-dei-filius) partial, content. Modern reading of "just cause" in Dei Filius
 - [V5](Condemned%20for%20One%20Honest%20Mistake.md#v5-no-test-of-an-accountability-motive-for-unbelief) open, lead. No test of an accountability motive for unbelief
 
-### [Conquest Texts Use Ancient War Hyperbole](Conquest%20Texts%20Use%20Ancient%20War%20Hyperbole.md)
-
-- [V1](Conquest%20Texts%20Use%20Ancient%20War%20Hyperbole.md#v1-youngers-statement-of-the-hyperbole-reading) partial, content. Younger's statement of the hyperbole reading
-- [V2](Conquest%20Texts%20Use%20Ancient%20War%20Hyperbole.md#v2-hoffmeier-on-hyperbole-in-near-eastern-military-reporting) open, content. Hoffmeier on hyperbole in Near Eastern military reporting
-
 ### [Creation Alone Doesn't Point to God](Creation%20Alone%20Doesn't%20Point%20to%20God.md)
 
 - [V3](Creation%20Alone%20Doesn't%20Point%20to%20God.md#v3-fitzmyers-note-on-romans-120-not-opened) partial, page. Fitzmyer's note on Romans 1:20, not opened
@@ -223,6 +218,11 @@ What the pipeline could not confirm in full, across 58 nodes: 0 pending, 167 par
 - [V10](Joshua's%20Conquest%20Lacks%20Archaeological%20Evidence.md#v10-the-date-of-hazors-late-bronze-i-fire) open, lead. The date of Hazor's Late Bronze I fire
 - [V11](Joshua's%20Conquest%20Lacks%20Archaeological%20Evidence.md#v11-mullins-2015-on-the-khirbet-el-maqatir-pottery) open, content. Mullins 2015 on the Khirbet el-Maqatir pottery
 - [V12](Joshua's%20Conquest%20Lacks%20Archaeological%20Evidence.md#v12-bechar-2022-on-the-end-of-middle-bronze-hazor) open, content. Bechar 2022 on the end of Middle Bronze Hazor
+
+### [Joshua's Conquest Summaries Use Ancient War Hyperbole](Joshua's%20Conquest%20Summaries%20Use%20Ancient%20War%20Hyperbole.md)
+
+- [V1](Joshua's%20Conquest%20Summaries%20Use%20Ancient%20War%20Hyperbole.md#v1-youngers-statement-of-the-hyperbole-reading) partial, content. Younger's statement of the hyperbole reading
+- [V2](Joshua's%20Conquest%20Summaries%20Use%20Ancient%20War%20Hyperbole.md#v2-hoffmeier-on-hyperbole-in-near-eastern-military-reporting) open, content. Hoffmeier on hyperbole in Near Eastern military reporting
 
 ### [Keith W. Whitelam](Keith%20W.%20Whitelam.md)
 
@@ -406,8 +406,8 @@ What the pipeline could not confirm in full, across 58 nodes: 0 pending, 167 par
 
 Grouped by the entry's **Needs**. One copy of a work closes every gap under it.
 
-- **Hoffmeier 1997, Israel in Egypt** closes 3: [Archaeology Confirms People and Places in the Bible V6](Archaeology%20Confirms%20People%20and%20Places%20in%20the%20Bible.md#v6-the-best-academic-defence-of-the-exodus-tradition), [Conquest Texts Use Ancient War Hyperbole V2](Conquest%20Texts%20Use%20Ancient%20War%20Hyperbole.md#v2-hoffmeier-on-hyperbole-in-near-eastern-military-reporting), [Merneptah Stele V2](Merneptah%20Stele.md#v2-hoffmeier-on-the-boast-and-on-hyperbole)
-- **Younger 1990, Ancient Conquest Accounts** closes 3: [Conquest Texts Use Ancient War Hyperbole V1](Conquest%20Texts%20Use%20Ancient%20War%20Hyperbole.md#v1-youngers-statement-of-the-hyperbole-reading), [Merneptah Stele V1](Merneptah%20Stele.md#v1-youngers-list-and-his-words-on-the-stele), [Mesha Stele V3](Mesha%20Stele.md#v3-youngers-list-with-the-merneptah-and-mesha-lines)
+- **Hoffmeier 1997, Israel in Egypt** closes 3: [Archaeology Confirms People and Places in the Bible V6](Archaeology%20Confirms%20People%20and%20Places%20in%20the%20Bible.md#v6-the-best-academic-defence-of-the-exodus-tradition), [Joshua's Conquest Summaries Use Ancient War Hyperbole V2](Joshua's%20Conquest%20Summaries%20Use%20Ancient%20War%20Hyperbole.md#v2-hoffmeier-on-hyperbole-in-near-eastern-military-reporting), [Merneptah Stele V2](Merneptah%20Stele.md#v2-hoffmeier-on-the-boast-and-on-hyperbole)
+- **Younger 1990, Ancient Conquest Accounts** closes 3: [Joshua's Conquest Summaries Use Ancient War Hyperbole V1](Joshua's%20Conquest%20Summaries%20Use%20Ancient%20War%20Hyperbole.md#v1-youngers-statement-of-the-hyperbole-reading), [Merneptah Stele V1](Merneptah%20Stele.md#v1-youngers-list-and-his-words-on-the-stele), [Mesha Stele V3](Mesha%20Stele.md#v3-youngers-list-with-the-merneptah-and-mesha-lines)
 - **Braddock 2022, Natural Nonbelief in God** closes 2: [Creation Alone Doesn't Point to God V5](Creation%20Alone%20Doesn't%20Point%20to%20God.md#v5-braddocks-chapter-the-verifier-reached-only-the-abstract), [Some Unbelief Isn't Resistance V4](Some%20Unbelief%20Isn't%20Resistance.md#v4-braddock-on-prehistoric-belief)
 - **Bradley 2018, Reasons of Atheists and Agnostics for Nonbelief Scale** closes 2: [Condemned for One Honest Mistake V4](Condemned%20for%20One%20Honest%20Mistake.md#v4-bradley-et-al-read-in-the-revision-manuscript), [Some Unbelief Isn't Resistance V3](Some%20Unbelief%20Isn't%20Resistance.md#v3-bradley-et-al-2018-copy-of-record)
 - **Brown 1970, The Gospel According to John XIII–XXI** closes 2: [Condemned for One Honest Mistake V1](Condemned%20for%20One%20Honest%20Mistake.md#v1-brown-on-john-not-judging-individual-guilt-snippet-only), [Demanding Belief Without the Proof V9](Demanding%20Belief%20Without%20the%20Proof.md#v9-brown-on-john-20-not-reopened)

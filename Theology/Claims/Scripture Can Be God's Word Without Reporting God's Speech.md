@@ -34,7 +34,7 @@ Needs sources. Gregory A. Boyd's *The Crucifixion of the Warrior God* (Fortress 
 
 # Carries
 - If it holds, a text in which God orders a killing counts against [[The Bible Only Speaks Truth]] on that point, not against God's goodness. Morriston presents the conquest commands as exactly that challenge to the biblical inerrantist.[^morriston-2009]
-- It reaches what [[Conquest Texts Use Ancient War Hyperbole]] cannot. That claim's Limits put the commands of [Deuteronomy 20:16–18](https://www.biblegateway.com/passage/?search=Deuteronomy%2020:16-18&version=NIV) and [1 Samuel 15:2–3](https://www.biblegateway.com/passage/?search=1%20Samuel%2015:2-3&version=NIV) beyond it, since an overstated report does not soften an order. This claim questions the order itself.
+- It reaches what [[Joshua's Conquest Summaries Use Ancient War Hyperbole]] cannot. That claim's Limits put the commands of [Deuteronomy 20:16–18](https://www.biblegateway.com/passage/?search=Deuteronomy%2020:16-18&version=NIV) and [1 Samuel 15:2–3](https://www.biblegateway.com/passage/?search=1%20Samuel%2015:2-3&version=NIV) beyond it, since an overstated report does not soften an order. This claim questions the order itself.
 - It stands against the claims that keep the commands as God's. [[The Covenant Changed with Christ]] answers only whether they still bind. [[God Delays Judgment to Allow Repentance]] answers only why judgment came when it did.
 - It licenses a negative step only: the report alone does not establish the command. It does not say which reported commands are God's own.
 

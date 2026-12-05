@@ -49,7 +49,7 @@ Texts written outside the Bible name people, peoples and places the Bible names,
 
 # Related
 - [[The New Testament Has More Manuscript Support Than Other Ancient Works]] argues from copies of the text, not finds.
-- [[Conquest Texts Use Ancient War Hyperbole]] reads the lines of total destruction on the Merneptah and Mesha [[Stele|steles]] as convention.
+- [[Joshua's Conquest Summaries Use Ancient War Hyperbole]] reads the lines of total destruction on the Merneptah and Mesha [[Stele|steles]] as convention.
 - [[Jesus Existed]] uses Tacitus and Josephus, who also name Pilate.
 - [[The Bible Only Speaks Truth]] claims far more than names and public acts.
 

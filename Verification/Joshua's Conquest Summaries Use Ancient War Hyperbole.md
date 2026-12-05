@@ -1,6 +1,6 @@
-# Conquest Texts Use Ancient War Hyperbole
+# Joshua's Conquest Summaries Use Ancient War Hyperbole
 
-Open source checks for `Theology/Claims/Conquest Texts Use Ancient War Hyperbole.md`. Format is in [README.md](README.md).
+Open source checks for `Theology/Claims/Joshua's Conquest Summaries Use Ancient War Hyperbole.md`. Format is in [README.md](README.md).
 
 ## Run record
 Built: 2026-12-05, source-node, Source mode, drafted to sourced. People created: S. R. Driver, Philip D. Stern, Douglas S. Earl, Thomas Römer, Charlie Trimm.
@@ -24,7 +24,7 @@ Process notes: the draft's Merneptah and Mesha bullets were left to their eviden
 ### V1. Younger's statement of the hyperbole reading
 **Status:** partial
 **Kind:** content
-**Node:** `Claims/Conquest Texts Use Ancient War Hyperbole`
+**Node:** `Claims/Joshua's Conquest Summaries Use Ancient War Hyperbole`
 **Source:** K. Lawson Younger Jr, *Ancient Conquest Accounts: A Study in Ancient Near Eastern and Biblical History Writing*, JSOT Supplement Series 98 (JSOT Press, 1990)
 **What the node says:** Origins: that Younger compared Joshua 9–12 with ancient Near Eastern conquest accounts (carried by Earl 2008, read in full), and Hagan's quotation of his conclusion on hyperbole. Limits: that the book length statements of the reading, by Younger and by Hoffmeier, were not reachable in full.
 **What is open:** Younger's own words and pages on the hyperbole reading. The genre comparison now has two independent reports read in full (Earl 2008, Hagan 2021). The hyperbole conclusion has one, Hagan's quotation at his n. 5, which gives Younger p. 243; a second report read in full, or the book, is still needed. Internet Archive full-text search of a lending scan shows "'he left no survivors'), etc. are to be understood as hyperbole. Just like other ancient Near East-" and "hyperbolic stereotyped syntagms", with no page. *Divine Evil?* (OUP, 2011) cites the second as p. 228.
@@ -38,7 +38,7 @@ Process notes: the draft's Merneptah and Mesha bullets were left to their eviden
 ### V2. Hoffmeier on hyperbole in Near Eastern military reporting
 **Status:** open
 **Kind:** content
-**Node:** `Claims/Conquest Texts Use Ancient War Hyperbole`
+**Node:** `Claims/Joshua's Conquest Summaries Use Ancient War Hyperbole`
 **Source:** James K. Hoffmeier, *Israel in Egypt: The Evidence for the Authenticity of the Exodus Tradition* (Oxford University Press, 1997), 42
 **What the node says:** Limits: that Hoffmeier's book is one of the book length statements of the reading, not reachable in full.
 **What is open:** Hoffmeier's own text on hyperbole and Joshua. A snippet shows "since hyperbole, as Younger has shown, was a regular feature of Near Eastern" military reporting; the same snippet carries `Evidence/Merneptah Stele` V2.

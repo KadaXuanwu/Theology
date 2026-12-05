@@ -21,7 +21,7 @@ Needs writing. The modern formulation runs through the Chicago Statement on Bibl
 
 # Disputed By
 - The archaeology of the conquest narratives is a direct empirical challenge to passages this claim covers.
-- [[Conquest Texts Use Ancient War Hyperbole]] complicates it in a different way. The genre reading rescues the texts from being false, but only by saying they do not mean what they appear to say, which the symbolic-reading escape clause in the Description already concedes.
+- [[Joshua's Conquest Summaries Use Ancient War Hyperbole]] complicates it in a different way. The genre reading rescues the texts from being false, but only by saying they do not mean what they appear to say, which the symbolic-reading escape clause in the Description already concedes.
 
 # Limits
 - The escape clause is the weak point. If any passage that fails can be reclassified as symbolic, nothing can count against the claim. This node needs a rule stated in advance for when a passage is symbolic, otherwise it is unfalsifiable. [[No Outcome Counts Against It]] is the general form of the problem.
