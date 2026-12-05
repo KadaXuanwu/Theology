@@ -17,6 +17,7 @@ Strong counter: Ginet 2001 and Roeber 2019: where a person's evidence is inconcl
 Points: none in the frontmatter
 Lint: 0 failures | 0 warnings on the node, after one long sentence was split. About 1,650 words of prose, past the 1,500 where a split is proposed. On the new people, the URL check cannot verify two publisher DOIs (403) and one Philosophy Now page (timeout).
 Failing balance rules: none after the effort fix
+Split: 2026-12-05, at the author's request, the Aquinas bullet in Disputed By moved to `Claims/Aquinas Put Assent Under the Will Where Nothing Compels It`. Dishaw 2016 and Murphy 2000 are no longer cited here.
 
 ---
 
@@ -117,18 +118,18 @@ Failing balance rules: none after the effort fix
 **Checked by:** clear-queue run, 2026-12-05 (pipeline, not a human)
 
 ### V8. Murphy 2000 known only through two readers
-**Status:** open
+**Status:** corrected
 **Kind:** content
 **Node:** `Claims/Belief Isn't Directly Chosen`
 **Source:** Claudia Eisen Murphy, "Aquinas on Voluntary Beliefs", *American Catholic Philosophical Quarterly* 74/4 (2000), 569–597
 **What the node says:** that Dishaw 2016 counts her study among indirect readings of Aquinas, while Boespflug 2021 lists it among direct voluntarist readings.
-**What is open:** which reading Murphy holds. The node reports only how the two later papers classify her, and they disagree.
+**What is open:** nothing in this node. Which reading Murphy holds is tracked on the node the Aquinas material moved to.
 **What would settle it:** the article.
 **Needs:** Murphy 2000, Aquinas on Voluntary Beliefs
 **Tried:** 2026-12-05, source-node: Crossref (record); Dishaw 2016 and Boespflug 2021, both read in full.
 2026-12-05, clear-queue: Crossref (record confirmed); PDC (paywall); OpenAlex (no open copy, a French abstract); West 2003, *Aporia* 13/1, read in full (quotes Murphy at pp. 585 and 589 but does not say which reading she holds).
-**Verdict:**
-**Checked by:**
+**Verdict:** On 2026-12-05, at the author's request, the Aquinas bullet moved to its own node, `Claims/Aquinas Put Assent Under the Will Where Nothing Compels It`. This node now only links it and cites ST II-II q.1 a.4. Nothing here rests on Murphy 2000 any longer.
+**Checked by:** source-node run on the split, 2026-12-05 (pipeline, not a human)
 
 ### V9. Williams 1973 through Bennett
 **Status:** partial
