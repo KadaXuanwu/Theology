@@ -69,17 +69,16 @@ Process notes: the stub cited Wikipedia and gave the healing to "his messiah"; b
 ---
 
 ### V4. Collins's own words on the prophetic messiah
-**Status:** partial
+**Status:** corrected
 **Kind:** page
 **Node:** `Evidence/4Q521 Messianic Apocalypse`
 **Source:** John J. Collins, *The Scepter and the Star: The Messiahs of the Dead Sea Scrolls and Other Ancient Literature*, Anchor Bible Reference Library (Doubleday, 1995)
 **What the node says:** That Collins takes the messiah for "an anointed eschatological prophet", Elijah or a prophet like him; his reasons are given as Geddis 2020 reports them.
-**What is open:** The page of the quoted phrase in Collins 1995, Collins's reasons in his own words, and the 2010 revised edition.
+**What is open:** nothing in this node. The Collins sentence left it on 2026-12-05.
 **What would settle it:** Collins 1995, pp. 116–122, or the 2010 edition's chapter on 4Q521.
-**Needs:** Collins 1995, The Scepter and the Star
 **Tried:** 2026-12-05, source-node: Internet Archive full-text search of the 1995 printing (scepterstarmessi0000coll) returns "whom heaven and earth will obey, is an anointed eschatological prophet, either Elijah or a prophet like" without a page; Collins, "The Works of the Messiah", DSD 1 (1994), 98–112, has no open copy in OpenAlex or on the author's pages.
 2026-12-05, clear-queue: Internet Archive full-text search of the 1995 printing (scepterstarmessi0000coll, snippet); James Darlack, MA thesis, Gordon-Conwell, 2007 (2007DarlackJames, open, read in the 4Q521 section).
-**Verdict:** The 1995 printing contains "whom heaven and earth will obey, is an anointed eschatological prophet, either Elijah or a prophet like Eli-". Darlack quotes the same sentence from Collins, "The Works of the Messiah", *Dead Sea Discoveries* 1 (1994), 102, and reports that Collins keeps the anointed one of line 1 as the agent through column ii. With Geddis, two independent reports agree on what Collins argues. No change.
+**Verdict:** The 1995 printing contains "whom heaven and earth will obey, is an anointed eschatological prophet, either Elijah or a prophet like Eli-". Darlack quotes the same sentence from Collins, "The Works of the Messiah", *Dead Sea Discoveries* 1 (1994), 102, and reports that Collins keeps the anointed one of line 1 as the agent through column ii. With Geddis, two independent reports agree on what Collins argues. No change. Later on 2026-12-05 the line 12 dispute was split out to the claim The Messiah of 4Q521 Heals and Raises the Dead, and this node no longer cites Collins.
 **Checked by:** clear-queue run, 2026-12-05 (pipeline, not a human)
 
 ---
