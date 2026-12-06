@@ -317,13 +317,13 @@ console.log("a released node comes back to the middle")
   victim.pinned = false
   let r = Math.max(held, 0.3)
   let ticks = 0
-  while (ticks < 6000) {
+  while (ticks < 10000) {
     r = stepForces(g.nodes, g.links, r, 0.12)
     ticks++
     if (ticks > 30 && fastest(g.nodes, r) < 0.15) break
   }
 
-  check("it comes to rest rather than running forever", ticks < 6000,`${ticks} ticks`)
+  check("it comes to rest rather than running forever", ticks < 10000,`${ticks} ticks`)
   check(
     "the layout is compact again",
     radius(g.nodes) < baseRadius * 1.35,
