@@ -15,6 +15,7 @@ Rulings: not run, evidence note
 Points: 3 carried | 0 not carried. Point 1: "earliest complete copy" in the Project's words, mid fourth century by the Project and 325 to 374 by the BL, with Nongbri's 300 to 425 as the limit; the BL holds 347 of just over 400 surviving leaves. Point 2: the Old Testament contents, the lost books, and the Project's "one of the most important witnesses". Point 3 in the form the sources carry: the books are there and their status was disputed in the fourth century (Eusebius, Athanasius, the Project, Watson); what the codex itself shows is given only as named readings, since no source read says inclusion alone shows an unsettled canon.
 Lint: 0 failures | 0 warnings on the note after two sentences over 30 words were split. No length warning; the body runs about 1770 words, past the 1500 where a split is proposed. No warnings on the nine person nodes beyond source links the checker could not reach.
 Failing balance rules: rule 9 in part, as under Effort.
+Split: 2026-12-06, at the author's request, the readings of Barnabas and the Shepherd (Ehrman, Elliott, Andrist, Dormandy, Hahneman, Parker, Batovici, Watson on the Maccabees) moved to `Claims/Codex Sinaiticus Treats Barnabas and the Shepherd as Scripture`. This node keeps the facts and one Limits bullet that names the dispute. Batovici's thesis and Hahneman 1992 are no longer cited here. Body after the split: about 1300 words.
 People and terms: Constantin von Tischendorf, Athanasius, Constantine Simonides, Brent Nongbri, Dan Batovici, J. K. Elliott, Patrick Andrist, Michael Dormandy and Geoffrey Mark Hahneman written as person nodes. No term entries: "gathering" stands for quire. Andrist's and Dormandy's birth years and places come from the GND and their own staff pages.
 Process notes: every codexsinaiticus.org page was read from Wayback captures (2024 to 2026) because the live host timed out; the footnotes give the live addresses, as the linked argument does. Nongbri was read in the publisher's open access advance PDF, paginated 1 to 19; the node names no page. The 23,000 corrections figure was cut: the handbook that gives it repeats Wasserman and Gurry 2017, which was not opened. The BL dates the transfer of the leaves to 1859 to 1869; the Project's agreed text has a loan in 1859 and the handover in 1862, and the node follows the agreed text. Skeat's Constantine hypothesis, the corrector's note on Pamphilus, Tischendorf's removal of the leaves and the Muratorian fragment were left out for length.
 
@@ -25,7 +26,7 @@ Process notes: every codexsinaiticus.org page was read from Wayback captures (20
 **Kind:** content
 **Node:** `Evidence/Codex Sinaiticus`
 **Source:** J. K. Elliott, "Manuscripts, the Codex and the Canon", *Journal for the Study of the New Testament* 19/63 (1997), 105–123, at 111.
-**What the node says:** That Elliott, writing of Barnabas and the Shepherd in Sinaiticus and of 1 and 2 Clement in Alexandrinus, wrote: "We must assume that the authorities behind Codex Sinaiticus and Codex Alexandrinus considered these works canonical and wished to promote them as such".
+**What the node says:** That Elliott reads Barnabas and the Shepherd as canonical for those behind the codex. Since the split of 2026-12-06 the quotation itself stands in `Claims/Codex Sinaiticus Treats Barnabas and the Shepherd as Scripture`, where the same check is open as its V1.
 **What is open:** the article itself. The sentence is read in full as Batovici quotes it (2016, ch. 1, 14 n. 54), and Dormandy 2018, n. 77, read in full, cites the same page for the same point; Internet Archive snippets from other printings quote the same words. Elliott's own page is unread.
 **What would settle it:** the article, p. 111.
 **Needs:** Elliott 1997, Manuscripts, the Codex and the Canon
@@ -35,60 +36,56 @@ Process notes: every codexsinaiticus.org page was read from Wayback captures (20
 **Checked by:**
 
 ### V2. Hahneman on the gap before the Shepherd
-**Status:** open
+**Status:** corrected
 **Kind:** content
 **Node:** `Evidence/Codex Sinaiticus`
 **Source:** G. M. Hahneman, *The Muratorian Fragment and the Development of the Canon* (Clarendon, 1992), 67.
 **What the node says:** That Hahneman wrote that the gap of over a column and a half before the Shepherd "may suggest a secondary class" for it.
-**What is open:** the book. The words are read only as Batovici quotes them (2016, ch. 1, 14).
+**What is open:** nothing in this node. The check is tracked on the node the readings moved to.
 **What would settle it:** the book, p. 67.
-**Needs:** Hahneman 1992, The Muratorian Fragment
 **Tried:** 2026-12-06, source-node: OUP Academic answered 403; the OUP catalogue page returned an empty body; Project MUSE review behind a verification challenge, dropped.
 2026-12-06, clear-queue: a Google Books feed record of the Clarendon printing gave a snippet with the phrase at p. 67, but the cold checker found p. 67 restricted, the in-volume search behind a reCAPTCHA (dropped) and the API over quota; Internet Archive full-text search, no hits. Nothing opened.
-**Verdict:**
-**Checked by:**
+**Verdict:** On 2026-12-06, at the author's request, the readings of Barnabas and the Shepherd moved to `Claims/Codex Sinaiticus Treats Barnabas and the Shepherd as Scripture`. Nothing here rests on Hahneman 1992 any longer.
+**Checked by:** source-node run on the split, 2026-12-06 (pipeline, not a human)
 
 ### V3. Parker on Athanasius's list
-**Status:** open
+**Status:** corrected
 **Kind:** content
 **Node:** `Evidence/Codex Sinaiticus`
 **Source:** D. C. Parker, *Codex Sinaiticus: The Story of the World's Oldest Bible* (British Library, 2010), 31.
 **What the node says:** That Parker suggests Barnabas and the Shepherd reflect Athanasius's list of books useful for new converts.
-**What is open:** Parker's own words. The node has the view only as Watson reports it (NTS 70/1, 2024, n. 51), read in full.
+**What is open:** nothing in this node. The check is tracked on the node the readings moved to.
 **What would settle it:** Parker 2010, p. 31.
-**Needs:** Parker 2010, Codex Sinaiticus
 **Tried:** 2026-12-06, source-node: no open copy found; the book was not opened.
 2026-12-06, clear-queue: Google Books and Internet Archive snippets of Parker 2010 place Barnabas and the Shepherd beside Athanasius's Festal Letter 39, with no page and no sentence on new converts.
-**Verdict:**
-**Checked by:**
+**Verdict:** On 2026-12-06, at the author's request, the readings of Barnabas and the Shepherd moved to `Claims/Codex Sinaiticus Treats Barnabas and the Shepherd as Scripture`. This node still cites Watson 2024, but no longer Parker's suggestion.
+**Checked by:** source-node run on the split, 2026-12-06 (pipeline, not a human)
 
 ### V4. Ehrman and Tuckett on "canonical standing"
-**Status:** open
+**Status:** corrected
 **Kind:** content
 **Node:** `Evidence/Codex Sinaiticus`
 **Source:** Bart D. Ehrman, *The Apostolic Fathers*, vol. 2 (Harvard University Press, 2003), 169; Ehrman, *Lost Christianities* (Oxford University Press, 2003), 245; Christopher M. Tuckett, "What is 'New Testament Study'? The New Testament and Early Christianity", *New Testament Studies* 60/2 (2014), 157–184, at 172 n. 51.
 **What the node says:** That Batovici counts Ehrman and Elliott among those who say the codex gives the two books "canonical standing".
-**What is open:** Ehrman's and Tuckett's own wording. The node attributes the grouping to Batovici, read in full, and does not quote them.
+**What is open:** nothing in this node. The check is tracked on the node the readings moved to.
 **What would settle it:** the three passages named.
-**Needs:** Ehrman 2003, The Apostolic Fathers
 **Tried:** 2026-12-06, source-node: not opened.
 2026-12-06, clear-queue: Google Books, *Lost Christianities* p. 149 of the 2005 printing, restricted when the checker opened it; an unpaged Internet Archive snippet says Barnabas "was included as one of the books of the New Testament in the fourth-century Codex Sinaiticus"; Tuckett's Cambridge page dead, OpenAlex no open copy; Ehrman 2003 vol. 2 not found.
-**Verdict:**
-**Checked by:**
+**Verdict:** On 2026-12-06, at the author's request, the readings of Barnabas and the Shepherd moved to `Claims/Codex Sinaiticus Treats Barnabas and the Shepherd as Scripture`. Nothing here rests on Ehrman or Tuckett any longer.
+**Checked by:** source-node run on the split, 2026-12-06 (pipeline, not a human)
 
 ### V5. A peer reviewed source for Batovici's survey
-**Status:** open
+**Status:** corrected
 **Kind:** lead
 **Node:** `Evidence/Codex Sinaiticus`
 **Source:** Dan Batovici, "The Less-expected Books in Codex Sinaiticus and Alexandrinus: Codicological and Palaeographical Considerations", in *Comment le livre s'est fait livre*, ed. Chiara Ruzzier and Xavier Hermand (Brepols, 2015), 39–50; and Batovici, "The Appearance of Hermas' Text in Codex Sinaiticus", in *Codex Sinaiticus: New Perspectives on the Ancient Manuscript and its Context*, ed. Scot McKendrick et al. (British Library, 2015), 149–159.
 **What the node says:** Four sentences rest on Batovici's 2016 MPhil thesis, an examined thesis rather than a peer reviewed publication: the two readings of the codex, the gap before the Shepherd, the lack of any mark that sets the two books apart, and "it virtually points in both directions".
-**What is open:** whether his peer reviewed chapters carry the same points, so the node can cite them instead.
+**What is open:** nothing in this node. The check is tracked on the node the readings moved to.
 **What would settle it:** either chapter.
-**Needs:** Batovici 2015, The Less-expected Books
 **Tried:** 2026-12-06, source-node: named in Batovici 2016, n. 58; not opened.
 2026-12-06, clear-queue: Crossref confirms the Brepols chapter as given in Source, pp. 39–50; Brepols page behind a Cloudflare challenge, dropped; KU Leuven Lirias JavaScript only; OpenAlex no open copy; the British Library chapter not found. A third peer reviewed piece, Batovici in *Biblica* 97/4 (2016), was found and is now cited in the node (V8).
-**Verdict:**
-**Checked by:**
+**Verdict:** On 2026-12-06, at the author's request, the readings of Barnabas and the Shepherd moved to `Claims/Codex Sinaiticus Treats Barnabas and the Shepherd as Scripture`. Nothing here rests on Batovici's thesis any longer; the Limits bullet cites his *Biblica* article.
+**Checked by:** source-node run on the split, 2026-12-06 (pipeline, not a human)
 
 ### V6. The leaves at the end of Mark
 **Status:** corrected
@@ -122,7 +119,7 @@ Process notes: every codexsinaiticus.org page was read from Wayback captures (20
 **Kind:** content
 **Node:** `Evidence/Codex Sinaiticus`
 **Source:** Dan Batovici, "The Apostolic Fathers in Codex Sinaiticus and Codex Alexandrinus", *Biblica* 97/4 (2016), 581–605.
-**What the node says:** That Batovici argues the reception of Barnabas and the Shepherd does not support their being canonical for those who ordered the codex, and that they were "more likely" included "as recommended secondary books".
+**What the node says:** That Batovici argues Barnabas and the Shepherd were "more likely" included "as recommended secondary books". The fuller sentence stands in `Claims/Codex Sinaiticus Treats Barnabas and the Shepherd as Scripture`, where the same check is open as its V6.
 **What is open:** the body of the article. Both sentences match the abstract; the argument behind them is unread.
 **What would settle it:** the article, pp. 581–605.
 **Needs:** Batovici 2016, The Apostolic Fathers in Codex Sinaiticus
