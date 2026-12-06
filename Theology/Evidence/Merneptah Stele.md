@@ -50,7 +50,7 @@ A second copy of the hymn was cut at Karnak, in the Cour de la Cachette. In spri
 
 # Source
 - Catalogue entry: Cairo Museum, Catalogue général no. 34025, Journal d'entrée no. 31408, in the catalogue volume [*Stèles du Nouvel Empire*](https://archive.org/details/LacauSteles1Fasc1), 47–59. Database record: [JE 31408](https://www.globalegyptianmuseum.org/record.aspx?id=15349).
-- Publication: Spiegelberg's [edition of 1896](https://archive.org/details/zeitschriftfr34brug) and Petrie's excavation report, [*Six Temples at Thebes*](https://archive.org/details/sixtemplesattheb00petruoft), sections 24, 29 and 48. The Karnak copy: the [publication of 1923](https://www.ifao.egnet.net/bifao/21/4/).
+- Publication: Spiegelberg's [edition of 1896](https://archive.org/details/zeitschriftfr34brug) and Petrie's excavation report, [*Six Temples at Thebes*](https://archive.org/details/sixtemplesattheb00petruoft), sections 24, 29 and 48. The Karnak copy: the [publication of 1923](https://web.archive.org/web/20220618033953/https://www.ifao.egnet.net/bifao/21/4/).
 - Translation: Breasted, [*Ancient Records of Egypt*](https://archive.org/details/ancientrecordsof03brea_0), vol. 3, sections 602–617.
 - Source checks still open on this node are tracked in the repo under `Verification/`.
 
@@ -60,7 +60,7 @@ A second copy of the hymn was cut at Karnak, in the Cour de la Cachette. In spri
 [^spiegelberg-1896]: Wilhelm Spiegelberg, ["Der Siegeshymnus des Merneptah auf der Flinders Petrie-Stele"](https://archive.org/details/zeitschriftfr34brug), *Zeitschrift für ägyptische Sprache und Alterthumskunde* 34 (1896), 1–25, at 11, 14, 23–25.
 [^breasted-1897]: James Henry Breasted, ["The Israel Tablet"](https://archive.org/details/jstor-3140348), *The Biblical World* 9/1 (1897), 62–68.
 [^breasted-1906]: James Henry Breasted, [*Ancient Records of Egypt*](https://archive.org/details/ancientrecordsof03brea_0), vol. 3 (University of Chicago Press, 1906), sections 602–617, 256–264.
-[^kuentz-1923]: Charles Kuentz, ["Le double de la stèle d'Israël à Karnak"](https://www.ifao.egnet.net/bifao/21/4/), *Bulletin de l'Institut français d'archéologie orientale* 21 (1923), 113–117.
+[^kuentz-1923]: Charles Kuentz, ["Le double de la stèle d'Israël à Karnak"](https://web.archive.org/web/20220618033953/https://www.ifao.egnet.net/bifao/21/4/), *Bulletin de l'Institut français d'archéologie orientale* 21 (1923), 113–117.
 [^frevel-2023]: Christian Frevel, [*History of Ancient Israel*](https://www.sbl-site.org/wp-content/uploads/2024/12/9781628375121.pdf), Archaeology and Biblical Studies 32 (SBL Press, 2023), 18–19, 55–58, 96, 102–103.
 [^finkelstein-mazar-2007]: Israel Finkelstein and Amihai Mazar, [*The Quest for the Historical Israel: Debating Archaeology and the History of Early Israel*](https://www.sbl-site.org/wp-content/uploads/2024/12/FinkelsteinMazar.pdf), ed. Brian B. Schmidt, Archaeology and Biblical Studies 17 (Society of Biblical Literature, 2007), 30, 74, 93–94.
 [^lemche-2001]: Niels Peter Lemche, ["On the Problems of Reconstructing Pre-Hellenistic Israelite (Palestinian) History"](https://doi.org/10.5508/jhs.2000.v3.a1), *Journal of Hebrew Scriptures* 3 (2001), article 1, 1–14, sections 5.1–5.2.
