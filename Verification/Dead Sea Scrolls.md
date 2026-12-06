@@ -17,6 +17,7 @@ Lint: 0 failures | 0 warnings on the note. About 1690 words of prose, past the 1
 Failing balance rules: rule 3 in part (no peer reviewed dissent on the plurality reading or on the 2025 dates was read; disclosed in Limits for the first); rule 4 flag (one confessional source, no counter-register source). Nothing was padded.
 People and terms: Frank Moore Cross, Mladen Popović, Christopher Rollston and Drew Longacre written as person nodes, checked by the arbiter against the raw staff, obituary and catalogue pages. Terms written: Non-aligned text and Proto-Masoretic text, both from Tov's own papers. Cross's death date differs by a day between the Harvard Gazette (17 October 2012) and McCormick (16 October); the node gives October 2012.
 Process notes: the stub's "15,000 fragments" is in no source read; the IAA gives "tens of thousands" of fragments. Tov 2008 is cited from the author's typescript, whose pages are not the print pages. Longacre's thesis is dated 2015 by his own page and the GND. The writer's sentence "Published reactions found so far are interviews and blog posts" was cut: the Description verifier found 66 works citing the 2025 paper in OpenAlex, among them a 2025 article that uses the 4Q114 result for an earlier Daniel (V4).
+Split: 2026-12-06, at the author's request, the method, results and replies of the 2025 study (Popović et al., the Enoch model, the 4Q114 dispute, the 17 of 26 overlap, the castor oil cleaning) moved to `Evidence/Popović et al. 2025`. This node keeps the 4Q52 result, the 50 to 75 year tendency and the Great Isaiah Scroll's 1990s dates, with a link to the new note. Steinmeyer 2025 and Rollston are no longer cited here. Body after the split: about 1480 words.
 
 ---
 
@@ -63,15 +64,14 @@ Process notes: the stub's "15,000 fragments" is in no source read; the IAA gives
 **Checked by:**
 
 ### V4. Published replies to the 2025 dating
-**Status:** open
+**Status:** corrected
 **Kind:** lead
 **Node:** `Evidence/Dead Sea Scrolls`
 **Source:** works citing Popović et al., *PLOS ONE* 20/6 (2025), e0323185, among them Rodrigo Pereira da Silva, *Protestantismo em Revista* 51/2 (2025), 1–23, doi:10.22351/pr.v51i2.4250.
 **What the node says:** It gives Rollston's objection on 4Q114 and the authors' own reading of it, and no other reply.
-**What is open:** whether a journal reply answers the 2025 study, for or against, so the dating counter can rest on more than an interview. OpenAlex lists 66 citing works.
+**What is open:** nothing in this node. The check is tracked on the node the replies moved to.
 **What would settle it:** a reading of the citing works for a direct reply.
-**Needs:** a survey of works citing Popović 2025
 **Tried:** 2026-12-06, source-node: web searches found no journal reply; the Description verifier read the abstract and the 4Q114 discussion of da Silva 2025, which uses the result to argue for an earlier Daniel.
 2026-12-06, clear-queue: every title and abstract of the 66 citing works in OpenAlex (W4411021427) read; only da Silva answers the study directly. Two 2025 and 2026 Brill chapters on Qumran scripts and dating may discuss it in their text and were not opened.
-**Verdict:**
-**Checked by:**
+**Verdict:** On 2026-12-06, at the author's request, the replies to the 2025 study moved to `Evidence/Popović et al. 2025`, where this entry continues as V1. Nothing here rests on a reply to the study any longer.
+**Checked by:** source-node run on the split, 2026-12-06 (pipeline, not a human)
