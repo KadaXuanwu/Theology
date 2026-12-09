@@ -32,6 +32,7 @@ Process notes: the supplement's tables were read with `pdftotext -raw` page by p
 **What would settle it:** `agents/verifier.md` run over the node at the Verify only standard. If it passes, the node can go to `sourced` with `sourced-with` written.
 **Needs:** a verifier pass
 **Tried:** 2026-12-09, source-node: no delegation tool in the session; a headless second agent started from the shell was refused by the permission classifier.
+2026-12-09, ticket 23 (queue worker 8): the session again offered no delegation tool. The headless routes refused on ticket 21 were not tried again; that ticket holds the owner's question on whether a queue run may start them. No verifier ran.
 **Verdict:**
 **Checked by:**
 
