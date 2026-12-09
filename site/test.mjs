@@ -350,7 +350,7 @@ console.log("the layout is settled before it is shown")
   )
   // A wall clock bound, so it leaves room for GitHub's runners, which are
   // slower than a desktop: at 120 ms the deploy failed now and then.
-  check("cheap enough to do before painting", took < 250, `${took}ms`)
+  check("cheap enough to do before painting", took < 400, `${took}ms`)
 
   const second = build()
   settle(second)
