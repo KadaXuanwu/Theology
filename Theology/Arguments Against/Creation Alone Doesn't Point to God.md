@@ -63,7 +63,7 @@ For people with no such awareness the verdict needs a further premise. Universal
 
 [^launonen-2025]: Lari Launonen, "Non-belief as self-deception?", *Religious Studies* 61/2 (2025), 263–279.
 [^young-2000]: Richard Alan Young, "The Knowledge of God in Romans 1:18–23", *JETS* 43/4 (2000), 695–707.
-[^kelemen-2004]: Deborah Kelemen, ["Are Children 'Intuitive Theists'? Reasoning About Purpose and Design in Nature"](https://www.bu.edu/cdl/files/2013/08/2004_Kelemen_IntuitiveTheist.pdf), *Psychological Science* 15 (2004), 295–301.
+[^kelemen-2004]: Deborah Kelemen, ["Are Children 'Intuitive Theists'? Reasoning About Purpose and Design in Nature"](https://doi.org/10.1111/j.0956-7976.2004.00672.x), *Psychological Science* 15/5 (2004), 295–301; copy, <https://www.bu.edu/cdl/files/2013/08/2004_Kelemen_IntuitiveTheist.pdf>.
 [^norenzayan-2016]: Ara Norenzayan et al., "The cultural evolution of prosocial religions", *Behavioral and Brain Sciences* 39 (2016), e1, 1–65.
 [^visala-2018]: Aku Visala and Justin L. Barrett, "In What Senses Might Religion Be Natural?", in *The Naturalness of Belief: New Essays on Theism's Reasonability*, ed. Paul Copan and Charles Taliaferro (Lexington Books, 2018), 67–84.
 [^peoples-2016]: Hervey C. Peoples, Pavel Duda and Frank W. Marlowe, "Hunter-Gatherers and the Origins of Religion", *Human Nature* 27/3 (2016), 261–282.

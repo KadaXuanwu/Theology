@@ -73,7 +73,7 @@ Pew Research Center, "Religious 'Nones' in America", 24 January 2024.
 
 **Something with a URL.** Link the title, keep the rest plain.
 ```
-Deborah Kelemen, [Are Children "Intuitive Theists"?](https://www.bu.edu/cdl/files/2013/08/2004_Kelemen_IntuitiveTheist.pdf), *Psychological Science* 15 (2004), 295–301.
+Deborah Kelemen, ["Are Children 'Intuitive Theists'? Reasoning About Purpose and Design in Nature"](https://doi.org/10.1111/j.0956-7976.2004.00672.x), *Psychological Science* 15/5 (2004), 295–301; copy, <https://www.bu.edu/cdl/files/2013/08/2004_Kelemen_IntuitiveTheist.pdf>.
 ```
 
 ## Authors

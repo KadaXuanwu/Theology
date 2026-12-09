@@ -12,7 +12,7 @@ Human minds reach for agents and purpose by default. People see intent behind am
 Cognitive science of religion, roughly 1993 onwards. [[Stewart Guthrie]] proposed that religion is systematic anthropomorphism, seeing the world as humanlike. [[Justin Barrett]] formalised the agent half as the Hyperactive Agency Detection Device (HADD), the tendency to assume an agent behind unexplained events because missing a real predator costs more than a false alarm. [[Deborah Kelemen]] developed the purpose half. [[Pascal Boyer]] added why some supernatural ideas spread better than others.
 
 # Based On
-- [[Kelemen 2004]] children default to purpose-based explanations of natural things, and the bias persists in trained scientists under time pressure.
+- [[Kelemen 2004]] children default to purpose-based explanations of natural things. The paper is a review and asks whether this makes them "intuitive theists"; the scientists under time pressure are a 2013 follow-up.
 - [[Peoples, Duda & Marlowe 2016]] what the instinct produces at population level: animism everywhere, a creator in a minority of societies.
 - Stewart Guthrie put the case that religion begins in reading the world as if it were a person.[^guthrie-1993]
 - Justin Barrett is the source of the HADD model, also written as Hypersensitive Agency Detection Device, the same idea.[^barrett-2000][^barrett-2004]

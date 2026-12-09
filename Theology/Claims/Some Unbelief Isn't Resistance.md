@@ -63,7 +63,7 @@ The *Stanford Encyclopedia of Philosophy* entry by [[Daniel Howard-Snyder]] and 
 [^plantinga-wcb]: Alvin Plantinga, *Warranted Christian Belief* (Oxford University Press, 2000).
 [^calvin-institutes]: John Calvin, [*Institutes of the Christian Religion*](https://www.ccel.org/ccel/calvin/institutes.iii.iv.html), trans. Henry Beveridge (Calvin Translation Society, 1845), I.3.
 [^jarnefelt-2015]: Elisa Järnefelt, Caitlin Canfield and Deborah Kelemen, "The divided mind of a disbeliever", *Cognition* 140 (2015), 72–88.
-[^kelemen-2004]: Deborah Kelemen, ["Are Children 'Intuitive Theists'? Reasoning About Purpose and Design in Nature"](https://www.bu.edu/cdl/files/2013/08/2004_Kelemen_IntuitiveTheist.pdf), *Psychological Science* 15 (2004), 295–301.
+[^kelemen-2004]: Deborah Kelemen, ["Are Children 'Intuitive Theists'? Reasoning About Purpose and Design in Nature"](https://doi.org/10.1111/j.0956-7976.2004.00672.x), *Psychological Science* 15/5 (2004), 295–301; copy, <https://www.bu.edu/cdl/files/2013/08/2004_Kelemen_IntuitiveTheist.pdf>.
 [^bradley-2014]: David F. Bradley, [*The Reasons of Atheists/Agnostics for Nonbelief in God's Existence Scale: Development and Initial Validation*](http://rave.ohiolink.edu/etdc/view?acc_num=case1396559920), MA thesis, Department of Psychology, Case Western Reserve University, 2014.
 [^bradley-2018]: David F. Bradley et al., "The Reasons of Atheists and Agnostics for Nonbelief in God's Existence Scale: Development and initial validation", *Psychology of Religion and Spirituality* 10/3 (2018), 263–275.
 [^green-stump-2016]: Adam Green and Eleonore Stump, "Introduction", in *Hidden Divinity and Religious Belief: New Perspectives*, ed. Adam Green and Eleonore Stump (Cambridge University Press, 2016), 1–10.

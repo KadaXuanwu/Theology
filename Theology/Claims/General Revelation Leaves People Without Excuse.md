@@ -21,7 +21,7 @@ Needs sources. A systematic treatment of general revelation with named holders a
 - [Acts 17:26–27](https://www.biblegateway.com/passage/?search=Acts%2017:26-27&version=NIV) God set out where people would live so they would reach for him and perhaps find him.
 - Calvin argues for a natural sense of God in everyone from birth, which is why he says there is no honest unbelief.[^calvin-institutes]
 - [[Humans Are Primed to See Agents and Purpose]] is the empirical support usually cited for this today.
-- [[Kelemen 2004]] the specific finding that carries most of the weight: the purpose instinct is early and not taught.
+- [[Kelemen 2004]] the specific finding that carries most of the weight: the purpose instinct shows up early, and the paper leaves open whether children pick up the design idea from adult culture.
 
 # Carries
 - It removes the plea of ignorance. Someone who never heard the gospel is still answerable for what creation showed, so an objection built on people who never had the chance has to argue that creation shows less than Paul says it does.
