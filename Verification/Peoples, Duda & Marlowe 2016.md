@@ -13,7 +13,7 @@ Sentences: about 60 | no cold verifier pass | the arbiter checked every quotatio
 Effort: same. The counter is the coding of the high gods trait, stated from the paper's own variable, the codebook, Lightner et al. and Sawada, at the same tier and register as the main case. No published critique aimed at this paper was found: about 16 of the some 230 citing works listed by OpenAlex were opened, chosen by title, and each cites it with approval or as data. Singh 2018 (V3) and Keating 2023 (V4), the most relevant by title, could not be opened.
 Rulings: not run, evidence note
 Points: none in the frontmatter
-Lint: see the pull request; about 1230 words of prose.
+Lint: 0 failures | 0 warnings on the node. About 1231 words of prose, counting the footnote markers.
 Failing balance rules: none
 People and terms: none written. Peoples, Duda and Marlowe have person nodes. No other person is named in the prose; the ethnographer and his teacher in Sawada's account are left unnamed so no person node is needed. The two reconstruction methods are described rather than named, so no glossary entry is needed.
 Clear-queue: run by the arbiter as finder for the three leads V2 to V4, and nothing new was reached. Its cold checker could not run. V1 needs a cold verifier, which this session cannot start.
