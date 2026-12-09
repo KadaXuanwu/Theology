@@ -16,6 +16,7 @@ Points: none in the frontmatter
 Lint: 0 failures | 0 warnings on the note's prose after one 35 word sentence was cut down; six publisher DOI links answer 403 to the checker and are listed as unverified, not dead.
 Failing balance rules: none. Rule 5 is only half met (French not checked).
 People and terms: bethany ojalehto, Sandra R. Waxman and Douglas L. Medin written as person nodes from Cornell (Wayback capture), Frontiers Loop, Northwestern pages and CVs, and Crossref; the arbiter checked the descriptions against those pages and dropped "founder" for Waxman, which her page does not say. No glossary term written: "teleological" appears only inside quotations.
+Arbiter additions after the cold pass, checked against the raw texts and not by a cold verifier: the 2013 paper's schooling account and its Alzheimer's reading (manuscript pp. 10 and Box 1), the Schachner 2017 "weigh against" sentence and its undergraduate sample (PMC copy), the closing line on university students, and the Kampourakis "not conclusive" clause. Person nodes: the arbiter rechecked every Work record in Crossref and found no report of Medin's death (Rumelhart Prize, September 2025).
 Process notes: the 2004 paper swaps the labels of its two Casler and Kelemen 2003 manuscripts between text and reference list, and two of its attributions (the "told that adults apply physical explanation" point and the undergraduate claim, both to Kelemen 2003) were not found in Kelemen 2003. The note does not rest on either.
 
 ---

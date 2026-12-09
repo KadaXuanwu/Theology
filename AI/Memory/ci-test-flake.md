@@ -15,6 +15,8 @@ On 2026-12-01 the same check failed on this PC for the first time, in the source
 
 On 2026-12-02 the author approved timing it in a fresh process. `node site/test.mjs --time-settle` settles the layout five times and prints the fastest, and the check runs that as a child process against the same 250 ms bound. One run alone swung between 96 and 246 ms on this PC within a few minutes, with the machine busy or not; the fastest of five stayed between 82 and 161 ms.
 
+On 2026-12-09, in the source run on Kelemen 2004, `--time-settle` gave 314 to 317 ms on this PC three times running, and the clean tree (all of that run's changes stashed) failed the same way, so the check was already failing before the run. The run was pushed with the check failing and the author was asked whether to raise the bound.
+
 **What follows:** a failure of this check now means the layout itself got slower, or the runner was slow for all five runs. Run `node site/test.mjs --time-settle` a few times before reading anything into one number.
 
 **How to apply:** when the Test step fails on GitHub and passes locally, read the public annotations (`/check-runs/<job id>/annotations`) and ask the author to look at the log or re-run the job before touching any test. Changing a test or its limit is a site change for the author to approve, see [[site-build]]. A deploy also fails at the lint step on any source URL that answers 404, including a Wayback capture the archive stops serving.
