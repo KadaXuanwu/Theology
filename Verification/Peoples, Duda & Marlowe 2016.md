@@ -9,8 +9,8 @@ Sources: 7 total | academic 6 | neutral-secondary 1 | confessional 0 | counter 0
 Best source: main A, academic (the paper and its supplement, open access, read in full) | counter A, academic (Lightner, Bendixen and Purzycki, read in full in the submitted version; Sawada 2001, read in full)
 Continental: OpenAlex lists two German and three French works citing the paper; none is a critique by its title, and none was opened. Schmidt's theory of primitive monotheism, the German school behind the Mbuti creator report, is reached only through Sawada 2001.
 Newest academic source: 2023 (Lightner, Bendixen and Purzycki).
-SENTENCES_PLACEHOLDER
-Effort: same, as the whole node verifier recounted it. The counter is the coding of the high gods trait, stated from the paper's own variable, the codebook, Lightner et al. and Sawada, and the shamanism count from Singh 2018, at the same tier and register as the main case. No published critique aimed at this paper as a whole was found: about 16 of the some 230 citing works listed by OpenAlex were opened in the first run, and the verifier searched some 256 by keyword. Nelson 2026 (V5), a general critique of foragers as stand-ins for early humans that cites the paper, is closed access.
+Sentences: 73 checked | 61 supported | 11 fixed | 0 cut | 1 unopened | 0 protected-flag, from the three cold verifiers over the whole node. The density pass cut 3 more: a framing sentence in Shows and two Limits sentences that repeated the Description. The one unopened sentence is the node's pointer to this file, which the verifiers were barred from opening; it stands, since V2 and V5 are open. The fourth verifier, over every sentence changed or added: 32 checked | 27 supported | 5 fixed | 0 cut | 0 unopened | 0 protected-flag. Every fix was checked by the arbiter against the page before it went in. Every source was read in full; Lightner et al. in its submitted version only, which the footnote names.
+Effort: same, as the whole node verifier recounted it. The counter is the coding of the high gods trait, stated from the paper's own variable, the codebook, Lightner et al. and Sawada, and the shamanism count from Singh 2018, at the same tier and register as the main case. No published critique aimed at this paper as a whole was found: about 16 of the some 230 citing works listed by OpenAlex were opened in the first run, and the verifier searched some 256 by keyword. Nelson 2026 (V5), which cites the paper and by its abstract questions foragers as the field's referent communities, is closed access.
 Rulings: not run, evidence note
 Points: none in the frontmatter
 Lint: 0 failures | 0 warnings on the node.
@@ -33,7 +33,7 @@ Process notes: the supplement's tables were read with `pdftotext -raw` page by p
 **Tried:** 2026-12-09, source-node: no delegation tool in the session; a headless second agent started from the shell was refused by the permission classifier.
 2026-12-09, ticket 23 (queue worker 8): the session again offered no delegation tool. The headless routes refused on ticket 21 were not tried again; that ticket holds the owner's question on whether a queue run may start them. No verifier ran.
 2026-12-09, ticket 23 (queue worker 8), second run: the session could start subagents. Three cold verifiers split the node by section, each reading every source in full from local copies of the open access files, and a fourth checked every sentence the fixes changed or added.
-**Verdict:** VERDICT_PLACEHOLDER
+**Verdict:** Passed after fixes. Whole node: 73 checked | 61 supported | 11 fixed | 0 cut | 1 unopened | 0 protected-flag, and 3 density cuts; the changed sentences again: 32 checked | 27 supported | 5 fixed. The fixes that changed meaning: the Lightner pages were PDF sheet numbers, one above the printed folios (now 1, 4 and 13), and its 1920 and 95 percent figures cover the Standard Cross-Cultural Sample's 168 coded societies; the closing claim on creator deities was a conditional view the paper credits to other studies, about an "omniscient and potentially morally punishing" deity; the absence of active spirits and gods is now given as the conclusion's own words; Sawada's second cause, that the ethnographer was a Christian priest, was added; the sample now names the eight societies dropped for lack of tree data or farming; the paper's "may be" on lability and its siding with the 1995 study are kept.
 **Checked by:** source-node cold verifiers, 2026-12-09 (pipeline, not a human)
 
 ### V2. Braddock's chapter on prehistoric nonbelief, not opened
@@ -79,16 +79,16 @@ Process notes: the supplement's tables were read with `pdftotext -raw` page by p
 **Verdict:** The preprint names the paper once, in its introduction (PDF p. 2), as an example of ancestral state estimation applied to religion, and nowhere discusses its tree, data or results. Its general findings (PDF p. 23: the equal rates model is the most accurate; parsimony does poorly on long branches; fewer than 128 tips is error prone) are not applied to this paper, so carrying them as a limit would be the vault's own inference. The node stands as it is.
 **Checked by:** clear-queue run, 2026-12-09 (pipeline, not a human)
 
-### V5. Nelson 2026 on foragers as stand-ins for early humans, not opened
+### V5. Nelson 2026 on foragers as referent communities, not opened
 **Status:** open
 **Kind:** lead
 **Node:** `Evidence/Peoples, Duda & Marlowe 2016`
 **Source:** Robin G. Nelson, "Adjusting the Aperture: Decolonizing Time in Studies of Human Behavior and Evolution", *American Journal of Biological Anthropology* (2026), doi 10.1002/ajpa.70187.
-**What the node says:** nothing. The article cites the paper and, by its abstract, criticises the use of present-day foragers as stand-ins for early humans, which is the paper's premise. The node's first limit carries the paper's own caveat on this (p. 263).
+**What the node says:** nothing. The article cites the paper (OpenAlex reference list). Its abstract criticises treating foraging peoples as "the most appropriate referent communities" for studying human behaviour and evolution, and asks researchers to "move beyond assumptions about what has or has not changed in foraging communities". The node's first limit carries the paper's own caveat on this (p. 263).
 **What is open:** whether the article says anything about this paper's sample or reconstruction.
 **What would settle it:** the article, any copy.
 **Needs:** Nelson 2026, Adjusting the Aperture
-**Tried:** 2026-12-09, source-node (cold verifier, second run): abstract only, found in an OpenAlex search of the works citing the paper.
+**Tried:** 2026-12-09, source-node (cold verifier, second run): abstract only, found in an OpenAlex search of the works citing the paper; the arbiter read the abstract through OpenAlex and confirmed the paper in its reference list.
 2026-12-09, clear-queue (arbiter): OpenAlex marks it closed access with no repository copy (any_repository_has_fulltext false).
 **Verdict:**
 **Checked by:**
