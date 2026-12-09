@@ -6,3 +6,4 @@ dist/
 
 # Wrangler local secrets
 .dev.vars
+.queue/
