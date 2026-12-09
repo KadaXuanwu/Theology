@@ -14,3 +14,4 @@ Since 2026-09-15 the repo is laid out for any coding agent, not one vendor. Work
 - Write "the agent", "a subagent", "a smaller model". Never a vendor, product, tool or model name, anywhere but that one shim file. A case insensitive grep for the vendor name before committing should hit only the shim.
 - New instructions go in `AGENTS.md`, never in the shim.
 - The user decided on 2026-09-15 that this is enough. No vendor specific skills folder comes back, so do not suggest one.
+- One exception, approved 2026-12-09: Scriptorium's setup puts its `ticket` skill in `.claude/skills/ticket`. Scriptorium owns `SKILL.md` and rewrites it on every setup run; Theology's own ticket rules go in `PROJECT.md` beside it. Do not move it or add other skills there.

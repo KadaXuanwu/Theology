@@ -1,0 +1,6 @@
+{
+    "name": "Theology",
+    "plugins": { "claude": {} },
+    "commands": ["npm"],
+    "port": 8773
+}
