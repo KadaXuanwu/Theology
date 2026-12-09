@@ -1,8 +1,11 @@
 ---
 type: term
 kind: biblical studies
-status: drafted
+status: sourced
 tags: []
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Fable 5.2
 ---
 # Description
 The first Greek translation of each book, or unit of translation, in the Septuagint collection.[^nets-2007] The editors of *A New English Translation of the Septuagint* call "Old Greek" a "more suitable term" than "Septuagint" for "the earliest rendition into Greek" of each book.[^nets-2007]
