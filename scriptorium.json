@@ -2,5 +2,12 @@
     "name": "Theology",
     "plugins": { "claude": {} },
     "commands": ["npm"],
-    "port": 8773
+    "port": 8773,
+    "complexities": {
+        "sourcing": {
+            "description": "a node to source (source-node skill): research, verify and write it to sourced",
+            "models": ["claude-opus-5-5@xhigh"],
+            "advisor": true
+        }
+    }
 }
