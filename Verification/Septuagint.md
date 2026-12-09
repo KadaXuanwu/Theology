@@ -59,6 +59,7 @@ Process notes: the stub's "the prophets later" is carried with Tov's date. Tov's
 **What would settle it:** the Isaiah entries of the 2004 Verzeichnis, or the online catalogue searched by book and date.
 **Needs:** Rahlfs 2004, Verzeichnis der griechischen Handschriften
 **Tried:** 2026-12-09, source-node: the Göttingen catalogue pages for Ra 943 and Ra 965 load their content by script, and the XML route asks for a login, dropped; the 2004 Verzeichnis not found in an open copy.
+2026-12-09, clear-queue (worker 8 as finder, ticket 21): the Trismegistos LDAB search answered a security check, dropped.
 **Verdict:**
 **Checked by:**
 
@@ -72,6 +73,7 @@ Process notes: the stub's "the prophets later" is carried with Tov's date. Tov's
 **What would settle it:** Rösel 1991 or its 2018 reprint read in full, then Troxel 2003.
 **Needs:** Rösel 1991, Die Jungfrauengeburt des endzeitlichen Immanuel
 **Tried:** 2026-12-09, source-node: Troxel 2003 has a Crossref record, and OpenAlex for its DOI lists no open copy; OpenAlex found de Sousa 2008 with an open HAL copy, read in full and now cited; OpenAlex and Crossref give the 2018 reprint of Rösel (10.2307/j.ctv64h75k.12, pp. 197–220) with no open copy; the SBL Press site search answered 403; Lust 2004 found only as citations.
+2026-12-09, clear-queue (worker 8 as finder, ticket 21): OpenAlex lists the 2018 reprint volume (10.2307/j.ctv64h75k) as closed access with no repository copy.
 **Verdict:**
 **Checked by:**
 
@@ -85,5 +87,6 @@ Process notes: the stub's "the prophets later" is carried with Tov's date. Tov's
 **What would settle it:** `agents/verifier.md` run over the node at the Verify only standard. If it passes, the node can go to `sourced` with `sourced-with` written.
 **Needs:** a verifier pass
 **Tried:** 2026-12-09, source-node: arbiter's own pass, 14 sentences changed.
+2026-12-09, clear-queue run of ticket 21 (queue worker 8): the session offered no delegation tool. A headless child session answered a one word test, but a headless verifier with a tool allowlist, and then one with no permissions reading staged copies of the cited sources, were both refused by the host's permission check. No verifier ran.
 **Verdict:**
 **Checked by:**

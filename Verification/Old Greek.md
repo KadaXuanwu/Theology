@@ -19,5 +19,6 @@ Lint: 0 failures | 0 warnings.
 **What would settle it:** `agents/verifier.md` run over the node. If it passes, the node can go to `sourced` with `sourced-with` written.
 **Needs:** a verifier pass
 **Tried:** 2026-12-09, source-node: the arbiter read every source the node cites.
+2026-12-09, clear-queue run of ticket 21 (queue worker 8): the session offered no delegation tool. A headless child session answered a one word test, but a headless verifier with a tool allowlist, and then one with no permissions reading staged copies of the cited sources, were both refused by the host's permission check. No verifier ran.
 **Verdict:**
 **Checked by:**
