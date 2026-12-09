@@ -3,11 +3,9 @@ type: person
 kind: biblical scholar
 born: 1954
 location: Rutgers University, Cornell University
-status: sourced
+status: drafted
 tags:
   - old-testament
-sourced-with:
-  - Claude Opus 5.5
 ---
 # Description
 Gary A. Rendsburg is an American scholar of the Hebrew Bible and its language, Blanche and Irving Laurie Professor of Jewish History at Rutgers University since 2004, after a chair at Cornell University.[^gnd-rendsburg] His 1995 article argued that an Aramean scribe would write bytdwd on the Tel Dan inscription as one word.[^hagelia-2009]

@@ -3,19 +3,19 @@
 Open source checks for `Theology/Evidence/Tel Dan Stele.md`. Format is in [README.md](README.md).
 
 ## Run record
-Built: 2026-12-09, source-node, Source mode, queue worker run on ticket 10
+Built: 2026-12-09, source-node, Source mode, queue worker run on ticket 10. Left `drafted`: no cold verifier could run (V8).
 Fields: the material researcher's scope as primary and the scholarship researcher's with the steelman's scope for the reception, both worked in one session; no subagents could be started. Northwest Semitic philology was touched (the word division of bytdwd) and not commissioned: the note takes it from Hagelia 2009 and Frevel 2023, read in full. No debate.
 Sources: 5 total | academic 5 | neutral-secondary 0 | confessional 0 | counter 0 | academic share 100 percent
 Best source: main A, academic (Frevel 2023 and Hagelia 2009, read in full) | counter A, academic (Hagelia 2009, reporting Lemche and Thompson, Davies, Knauf, de Pury and Römer, Athas and the forgery charges; Frevel 2023 on what the reading does not show)
 Continental: checked. German and French work (Knauf, de Pury and Römer; Couturier; Dietrich; Kottsieper; Müller) reached only through Hagelia's survey. Robker's WiBiLex entry of 2015 refused the request (CloudFront 403). Frevel 2023 is the English edition of a German history.
 Newest academic source: 2026 (Wesołowski), then 2023 (Frevel)
-Sentences: no cold verifier ran. The headless session that would have run `agents/verifier.md` was refused by the host's permission check, so the writer checked the draft sentence by sentence against the raw text of the three PDFs, with a script matching every quotation. 58 checked | 51 supported | 7 fixed | 1 cut | 0 unopened | 0 protected-flag. Fixed: Frevel's sentence on the assumed width, quoted wrong at first; a label in quotation marks that no source uses ("house of X"); the 2002 article's lack of a final conclusion; "main" for Hagelia's "major" project; the Hadad clause, now quoted with its restored word; Athas's dating read off Hagelia and his arrangement read off Wesołowski; the page list of the Hagelia footnote. Cut: Frevel's description of the stone as an orthostat, which needed a glossary entry for one clause.
+Sentences: no cold verifier ran. The headless session that would have run `agents/verifier.md` was refused by the host's permission check, so the arbiter checked the draft sentence by sentence against the raw text of the three PDFs, with a script matching every quotation. About 60 checked; about 10 fixed, 1 cut, 0 unopened, 0 protected-flag; the counts are approximate, since no verifier report was produced. Fixed: Frevel's sentence on the assumed width, quoted wrong at first; a label in quotation marks that no source uses ("house of X"); the 2002 article's lack of a final conclusion; "main" for Hagelia's "major" project; the Hadad clause, now quoted with its restored word; the editors' second date, now "the time of Hazael" alone, since a date before 842 BC would put the text before the deaths it reports; Athas's arrangement and his king of Judah, read off Wesołowski's clean page 296; Thompson's wording, now paraphrased; a marker added to the line 31 sentence; three sentences over 30 words split; the page list of the Hagelia footnote. Cut: Frevel's description of the stone as an orthostat, which needed a glossary entry for one clause.
 Effort: same. The counter's holders are named with their years and readings, and what came of each is given from the survey that reports it. Their own papers were not opened (V4 to V7), and nor were the editors' (V1, V2).
 Rulings: not run, evidence note
 Points: 3 carried | 0 not carried
-Lint: 0 failures | 0 warnings on the note. On the person nodes: the DOI of Athas 2006 answers 403 to the checker, and a lobid record timed out once.
+Lint: see the PR of ticket 10 for the final check; the note had 0 failures and 0 warnings at `drafted`.
 Failing balance rules: none
-People and terms: Avraham Biran, Joseph Naveh, Hallvard Hagelia, Philip R. Davies, Gary A. Rendsburg and George Athas written as person nodes, from their GND records, catalogue records and Hagelia 2009, checked in the same session and not cold. No new glossary entry.
+People and terms: Avraham Biran, Joseph Naveh, Hallvard Hagelia, Philip R. Davies, Gary A. Rendsburg and George Athas written as person nodes at `drafted`, from their GND and Library of Congress records, catalogue records and Hagelia 2009, each with a V1 `unchecked` in its own file. The GND gives Biran's birthplace as Rosh Pinna and a Library of Congress note as Petah Tikva, so the node gives the date alone. No new glossary entry.
 Template items: no catalogue number was found in any source the run could open (V3). The Israel Museum as the holder rests on Hagelia's account of seeing the fragments there.
 Process notes: the find day of Fragment A is given as July in one lead and as 21 June in a French translation of Finkelstein and Silberman, seen only as a snippet; the note gives the year alone. The Israel Antiquities Authority numbers 1993-3162 and 1996-125 turned up only in a snippet of a user-uploaded scan and are not in the note.
 
@@ -129,4 +129,19 @@ Process notes: the find day of Fragment A is given as July in one lead and as 21
 **Tried:** 2026-12-09, source-node: Internet Archive full-text search (reviews and citing works only); two independent works read in full report the same arguments (Hagelia 2009; Wesołowski 2026).
 2026-12-09, clear-queue: no open copy of the book; reviews in CBQ 67 (2005) and Bibliotheca Sacra 164 (2007) located through index snippets, not read.
 **Verdict:** partial. Hagelia and Wesołowski agree on the arrangement, the author and the kings; the date of 796 BC and the reading as Jerusalem rest on Hagelia alone.
-**Checked by:** source-node run, 2026-12-09 (pipeline, not a human)
+**Checked by:** source-node run, 2026-12-09 (pipeline, not a human; ruled by the arbiter, since no cold checker could run)
+
+---
+
+### V8. No cold verifier pass
+**Status:** open
+**Kind:** unchecked
+**Node:** `Evidence/Tel Dan Stele`
+**Source:** every footnote in the node
+**What the node says:** the whole body
+**What is open:** a cold pass by `agents/verifier.md`. The arbiter checked every quotation against raw source text and re-read every sentence against its page, which is not a cold pass. No finder or checker worked V1 to V7 either.
+**What would settle it:** a verifier run at the Verify only standard over the node, then `sourced` with `sourced-with`.
+**Needs:** a verifier pass
+**Tried:** 2026-12-09, source-node: the session had no delegation tool; the call starting the verifier as a headless session with the node, its sources and the verifier brief was refused by the permission check.
+**Verdict:**
+**Checked by:**
