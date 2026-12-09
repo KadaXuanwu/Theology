@@ -1,7 +1,7 @@
 ---
 type: evidence
 kind: artefact
-status: stub
+status: drafted
 tags:
   - scripture
   - old-testament
@@ -11,6 +11,42 @@ points:
   - The Aleppo Codex is older, around 930 AD, but lost much of its text after 1947.
 ---
 # Description
+The Leningrad Codex is a parchment manuscript of the complete Hebrew Bible, held by the National Library of Russia in St Petersburg as Evr. I B 19 A.[^nlr-catalogue][^khan-2020] Scholars cite it as I Firkovitch Evr. I B 19a, or as B 19A.[^khan-2020][^tov-2017-essence] It has 491 leaves.[^nlr-catalogue] Its text is the [[Masoretic Text]], with vowel signs, accents and notes in the margins.[^khan-2020][^tov-2017-essence]
+
+A note in the codex gives its date in five systems of reckoning that do not fully agree. [[Geoffrey Khan]] reads them as pointing to about 1008 or 1009.[^khan-2020] The library's catalogue gives 1008 to 1010, and [[Emanuel Tov]] gives 1009.[^nlr-catalogue][^tov-2017-essence] One of its notes says it was written at Fustat in Egypt, then checked and corrected "according to the most exact texts of Ben Asher".[^khan-2020] The catalogue gives the place as Cairo.[^nlr-catalogue]
+
+One scribe wrote the consonants and added the vowel signs.[^khan-2020] On folio 479r he calls himself a student of [[Aaron ben Asher]].[^crowther-2022] The codex came to the library in 1863 with the first collection of [[Abraham Firkovich]].[^nlr-catalogue]
+
+[[Paul Kahle]] made it the basis of the Hebrew text of the third edition of *Biblia Hebraica* (Stuttgart, 1929 to 1937).[^khan-2020][^fueck-1977] A facsimile edition appeared in 1998.[^beck-1998]
+
 # Shows
+- It is the oldest dated manuscript of the whole Hebrew Bible. The library's catalogue calls it the "oldest complete dated copy".[^nlr-catalogue] Khan writes that it "has been preserved in its entirety and it contains the complete text of the Bible".[^khan-2020]
+- The Aleppo Codex is older, and it was complete until 1947. The Aleppo Codex website dates it to about 930, Tov to about 925.[^ofer-intro][^tov-2017-essence] One scribe copied its consonants, and Aaron ben Asher added the vowel signs, accents and notes.[^khan-2020] It was damaged in riots in Aleppo in 1947 and reached Jerusalem in 1958. Almost all of its Five Books of Moses is lost, except the last chapters of Deuteronomy.[^ofer-intro]
+- It is the base text of the *Biblia Hebraica* series of critical editions. Khan writes that after Kahle's edition "it has been used for all subsequent editions".[^khan-2020] Those include *Biblia Hebraica Stuttgartensia* and *Biblia Hebraica Quinta*.[^crowther-hornkohl-khan-2022][^tov-2017-essence] The planned *Hebrew Bible: A Critical Edition* will use it too.[^hornkohl-2020] So does an edition printed in Tel Aviv in 1973 and revised in 2001.[^khan-2020]
+- Kahle's choice of it replaced the printed text held authoritative since 1524 with a form of the text centuries older.[^fueck-1977]
+- It is the usual yardstick for comparing the biblical [[Dead Sea Scrolls]] with the medieval text. Tov writes that scholars take "the most complete medieval Masoretic source that is closest to the Ben-Asher school" as "a yardstick for comparison", namely L.[^tov-2017-essence] Measured that way, the biblical texts from Judean Desert sites other than Qumran "display almost complete identity in consonants with codex L".[^tov-2017-essence] In 2020 he put the difference of such scrolls from it at "merely up to two percent of their words".[^tov-2020]
+
 # Limits
+- It is a careful copy, not the work of a Masoretic authority. Khan writes that it was made "after the close of the Masoretic period", unlike the Aleppo Codex, which Aaron ben Asher vocalised himself.[^khan-2020] Some of its first vowel signs and accents were changed in the correction its note describes, mostly toward what the Aleppo Codex has.[^khan-2020] A medieval list records differences between Ben Asher and a rival Masorete. Where it does, the Leningrad Codex sides with Ben Asher in 90 percent of cases, the Aleppo Codex in 94 percent.[^khan-2020]
+- It is the standard text of the *Biblia Hebraica* line, not of every edition. The Hebrew University Bible and other Israeli editions rest on the Aleppo Codex.[^khan-2020][^tov-2017-essence]
+- As a yardstick it is a reference point, and only for the consonants. Tov compares the consonants after setting aside the medieval layers of vowels and accents.[^tov-2017-essence] He names the Aleppo Codex as a second point of comparison, "closer to the Ben Asher school, but lacking the Torah", and writes that L "hardly differs" from it.[^tov-2017-essence][^tov-2020]
+- "Oldest complete" rests on two qualifiers. The Aleppo Codex is older but has not been complete since 1947, and it has no dated note of its own. The Aleppo Codex website dates it from a Pentateuch of 929 by the same scribe, now in St Petersburg as Evr. II B 17.[^aleppocodex-vicissitudes] Its original notes survive only in copies.[^khan-2020]
+- Accounts of the damage to the Aleppo Codex differ. Its website puts it in a riot on 2 December 1947, reports "no signs of burning", and concludes that the leaves were torn out.[^aleppocodex-vicissitudes] It counts 294 leaves left of an original 487.[^ofer-intro] Khan writes that the synagogue was set on fire in 1948 and that "only about three-quarters" of the manuscript survived.[^khan-2020]
+
 # Source
+- Catalogue entry: National Library of Russia, Evr. I B 19 A, in the library's exhibition catalogue of its Hebrew manuscripts.[^nlr-catalogue]
+- Publication: *Biblia Hebraica*, third edition (Stuttgart, 1929 to 1937), with the text prepared by Paul Kahle.[^khan-2020][^fueck-1977] Facsimile: *The Leningrad Codex: A Facsimile Edition* (Eerdmans and Brill, 1998).[^beck-1998]
+- Editions: *Biblia Hebraica Stuttgartensia* (Stuttgart, 1967 to 1977) and *Biblia Hebraica Quinta* (Stuttgart, 2004 onward, unfinished).[^tov-2017-essence]
+- Source checks still open on this node are tracked in the repo under `Verification/`.
+
+[^nlr-catalogue]: National Library of Russia, [*Еврейские рукописи в Российской национальной библиотеке: Каталог выставки*](http://web.archive.org/web/20160912161234/http://expositions.nlr.ru/ex_manus/firkovich/catalog.php) (Hebrew Manuscripts in the National Library of Russia: Exhibition Catalogue), comp. O. V. Vasil'eva and B. I. Zaikovskii, Wayback Machine capture of 12 September 2016; the live address now opens a general index. Translations from the Russian are the node's.
+[^khan-2020]: Geoffrey Khan, [*The Tiberian Pronunciation Tradition of Biblical Hebrew*](https://doi.org/10.11647/OBP.0163), vol. 1, Cambridge Semitic Languages and Cultures 1 (Open Book Publishers, 2020), 22, 24–28.
+[^tov-2017-essence]: Emanuel Tov, ["The Essence and History of the Masoretic Text"](https://catholicstudiesacademy.com/wp-content/uploads/2018/05/Emanuel-Tov-The-Essence-and-History-of-the-Masoretic-Text.pdf), *Bogoslovlje* 76/1 (2017), 7–26, at 10 and 12.
+[^tov-2020]: Emanuel Tov, ["The Biblical DSS as Representing Variety in Judaism and Early Christianity"](https://doshisha.repo.nii.ac.jp/record/739/files/r002000150002.pdf), *Journal of the Interdisciplinary Study of Monotheistic Religions* 15 (2020), 4–20, at 4.
+[^crowther-2022]: Daniel J. Crowther, ["Why are there Two Systems of Tiberian Ṭeʿamim?"](https://doi.org/10.11647/OBP.0330.08), in *Studies in the Masoretic Tradition of the Hebrew Bible*, ed. Daniel J. Crowther, Aaron D. Hornkohl and Geoffrey Khan, Cambridge Semitic Languages and Cultures 15 (Open Book Publishers, 2022), 289–328, at 291.
+[^crowther-hornkohl-khan-2022]: Daniel J. Crowther, Aaron D. Hornkohl and Geoffrey Khan, ["Preface"](https://doi.org/10.11647/OBP.0330.11), in *Studies in the Masoretic Tradition of the Hebrew Bible*, Cambridge Semitic Languages and Cultures 15 (Open Book Publishers, 2022), xi–xiv, at xii.
+[^hornkohl-2020]: Aaron D. Hornkohl, ["Discord between the Tiberian Written and Reading Traditions"](https://doi.org/10.11647/OBP.0207.07), in *Studies in Semitic Vocalisation and Reading Traditions*, ed. Aaron D. Hornkohl and Geoffrey Khan, Cambridge Semitic Languages and Cultures 3 (Open Book Publishers, 2020), 227–280, at 227.
+[^fueck-1977]: Johann W. Fück, ["Kahle, Paul"](https://www.deutsche-biographie.de/sfz39490.html), *Neue Deutsche Biographie* 11 (1977), 24–25.
+[^beck-1998]: Astrid B. Beck, David Noel Freedman and James A. Sanders, eds., [*The Leningrad Codex: A Facsimile Edition*](https://doi.org/10.1163/9789004677050) (Eerdmans; Brill, 1998).
+[^ofer-intro]: Yosef Ofer, ["Introduction"](http://web.archive.org/web/20160104193802/http://www.aleppocodex.org/links/6.html), *The Aleppo Codex* website, Wayback Machine capture of 4 January 2016; the live site now shows a holding page.
+[^aleppocodex-vicissitudes]: ["The Vicissitudes of the Aleppo Codex"](http://web.archive.org/web/20151229002427/http://www.aleppocodex.org/links/10.html), *The Aleppo Codex* website, Wayback Machine capture of 29 December 2015, sections on the date of the codex and 4.10.
