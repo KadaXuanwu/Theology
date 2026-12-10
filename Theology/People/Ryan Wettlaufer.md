@@ -12,7 +12,7 @@ sourced-with:
   - Claude Fable 5.2
 ---
 # Description
-Ryan Wettlaufer is a Canadian New Testament scholar who works on conjectural emendation, the restoring of a reading that no surviving manuscript has.[^wettlaufer-2013][^gnd-wettlaufer] In 2012 he was Lecturer of New Testament at St. Michael's College in the University of Toronto.[^wettlaufer-2012]
+Ryan Wettlaufer is a Canadian New Testament scholar who works on conjectural emendation in the text of the New Testament.[^wettlaufer-2013][^gnd-wettlaufer] In 2012 he was Lecturer of New Testament at St. Michael's College in the University of Toronto.[^wettlaufer-2012]
 
 # Work
 - "Unseen Variants: Conjectural Emendation and the New Testament", in *Editing the Bible: Assessing the Task Past and Present*, ed. John S. Kloppenborg and Judith H. Newman (Society of Biblical Literature, 2012), 171–193.[^wettlaufer-2012]

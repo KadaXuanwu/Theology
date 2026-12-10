@@ -18,7 +18,7 @@ Virginia Brown was a Latin palaeographer and a Fellow of the Pontifical Institut
 
 # Work
 - *The Textual Transmission of Caesar's Civil War* (Brill, 1972).[^hbz-brown-1972]
-- "Latin Manuscripts of Caesar's *Gallic War*", in *Palaeographica, diplomatica et archivistica: studi in onore di Giulio Battelli* (Edizioni di Storia e Letteratura, 1979).[^jones-2012]
+- "Latin Manuscripts of Caesar's *Gallic War*", in *Palaeographica, diplomatica et archivistica: studi in onore di Giulio Battelli* (Edizioni di Storia e Letteratura, 1979).[^garcia-villena-2008][^hbz-battelli]
 - Editor of *Mediaeval Studies* from 1974 to 1988.[^pims-brown]
 
 # Stated Position
@@ -26,4 +26,5 @@ None found in print.
 
 [^pims-brown]: Pontifical Institute of Mediaeval Studies, ["Virginia Brown (1940–2009)"](https://pims.ca/article/virginia-brown-1940-2009/), in memoriam.
 [^hbz-brown-1972]: hbz union catalogue, [*The Textual Transmission of Caesar's Civil War*](https://lobid.org/resources/990060954780206441) (Brill, 1972).
-[^jones-2012]: Clay Jones, ["The Bibliographical Test Updated"](https://web.archive.org/web/20260616154434/https://www.equip.org/articles/the-bibliographical-test-updated/), *Christian Research Journal* 35/3 (2012), n. 17.
+[^garcia-villena-2008]: Ana José García Villena, ["Aproximación a la actividad correctora del texto del *Bellum Gallicum* de César durante el siglo XIV"](https://doi.org/10.23808/rel.v8i0.87863), *Revista de Estudios Latinos* 8 (2008), 127–141, at 129 n. 5.
+[^hbz-battelli]: hbz union catalogue, [*Palaeographica, diplomatica et archivistica: studi in onore di Giulio Battelli*](https://lobid.org/resources/990217107620206441), 2 vols. (Edizioni di Storia e Letteratura, 1979).
