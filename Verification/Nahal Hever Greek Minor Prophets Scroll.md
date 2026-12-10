@@ -30,6 +30,7 @@ Process notes: the 2019 find was announced in March 2021; the stub's "2021" is t
 **What would settle it:** DJD VIII, the plate and transcription pages for column 8 and the note on Mi 5:1, read in print.
 **Needs:** Tov 1990, The Greek Minor Prophets Scroll from Nahal Hever (DJD VIII)
 **Tried:** 2026-12-10, source-node: archive.org full-text search with an identifier filter, by the targeted researcher and again by the cold verifier; Leon Levy images 8Hev1 viewed; Brill and Oxford pages not reachable; no open copy found.
+2026-12-10, clear-queue: no review or article quoting the column 8 transcription or the note on Mi 5:1 found; nothing new.
 
 ### V2. The dates the edition reports
 **Status:** partial
@@ -41,6 +42,7 @@ Process notes: the 2019 find was announced in March 2021; the stub's "2021" is t
 **What would settle it:** DJD VIII, pp. 19–26.
 **Needs:** Tov 1990, The Greek Minor Prophets Scroll from Nahal Hever (DJD VIII)
 **Tried:** 2026-12-10, source-node: archive.org full-text search; Irigoin 1994 read in full on Persée.
+2026-12-10, clear-queue: Parsons's own citation of Kahle p. 226 for Roberts and Schubart found in a snippet; the chapter's pages still not seen.
 
 ### V3. Barthélemy's 1953 date in his own words
 **Status:** partial
@@ -52,6 +54,9 @@ Process notes: the 2019 find was announced in March 2021; the stub's "2021" is t
 **What would settle it:** *Revue Biblique* 60 (1953), 18–29, or the reprint.
 **Needs:** Barthélemy 1953, Redécouverte d'un chaînon manquant (Revue Biblique 60)
 **Tried:** 2026-12-10, source-node: archive.org full-text search of the 1974 reprint; Persée has reviews only; no open copy of RB 60 found.
+2026-12-10, clear-queue: the sentence confirmed in snippets of the Cross and Talmon reprint (1975), "la très belle onciale de notre ms. se situe au mieux vers la fin du Ier siècle après J.-C."; the snippet names no hand, so that it means the first hand rests on Parsons's report; the RB page and the Jellicoe printing not reached.
+**Verdict:** partial. The wording stands in a reprint other than the one cited; the page and the hand are open.
+**Checked by:** clear-queue run, 2026-12-10 (pipeline, not a human)
 
 ### V4. Roberts's reply in Kahle
 **Status:** partial
@@ -59,10 +64,13 @@ Process notes: the 2019 find was announced in March 2021; the stub's "2021" is t
 **Node:** `Evidence/Nahal Hever Greek Minor Prophets Scroll`
 **Source:** Paul E. Kahle, *The Cairo Geniza*, 2nd ed. (Basil Blackwell, 1959), 226–227.
 **What the node says:** That Roberts, answering from Barthélemy's facsimile, placed the hand in a type known in Egyptian papyri from the middle of the second century BC onward.
-**What is open:** the snippet breaks off after "to the"; where the type range ends was not seen, so the node says "onward". The page comes from Parsons's citation of Kahle and the snippet's context.
+**What is open:** the exact page of the reply, within pp. 225–227 by the book's index.
 **What would settle it:** Kahle 1959, pp. 226–227.
 **Needs:** Kahle 1959, The Cairo Geniza
 **Tried:** 2026-12-10, source-node: archive.org full-text search only.
+2026-12-10, clear-queue: snippets of the cited printing (cairogeniza0000paul_q1f6) give the full range, "from the middle of the 2nd century B.C. to the 2nd century A.D."; the index puts Roberts at pp. 225–227.
+**Verdict:** corrected. The node said "onward"; it now gives the range to the second century AD, as the snippet prints it. The page is still open.
+**Checked by:** clear-queue run, 2026-12-10 (pipeline, not a human)
 
 ### V5. The numbering and MurXII in *The Dead Sea Scrolls Bible*
 **Status:** partial
@@ -74,6 +82,9 @@ Process notes: the 2019 find was announced in March 2021; the stub's "2021" is t
 **What would settle it:** DJD II (Benoit, Milik and de Vaux, 1961), 181–205, the Micah column of Mur88.
 **Needs:** Benoit 1961, Les grottes de Murabba'at (DJD II)
 **Tried:** 2026-12-10, source-node: archive.org full-text search; Leon Levy MUR88 entry gives the DJD reference and the period only.
+2026-12-10, clear-queue: DJD II (lesgrottesdemura0002unse) snippets head the column "Col. XIV: Mich 4:12–6:7 (Pl. LXIV)", so the verse falls within the column the editors assign; whether its words survive or fall in a gap was not seen.
+**Verdict:** partial. The column range takes in the verse; its survival in ink is open.
+**Checked by:** clear-queue run, 2026-12-10 (pipeline, not a human)
 
 ### V6. The 2019 fragments
 **Status:** open
@@ -85,6 +96,7 @@ Process notes: the 2019 find was announced in March 2021; the stub's "2021" is t
 **What would settle it:** the two papers.
 **Needs:** Riestra 2022, These Are the Things You Are to Do (Textus 31)
 **Tried:** 2026-12-10, source-node: Brill's PDF and DOI landing answer 403 to curl; OpenAlex lists no other copy; the IAA press release on gov.il answers 403.
+2026-12-10, clear-queue: OpenAlex lists the 2022 article as CC BY NC, but Brill still answers 403 and no other copy was found.
 
 ### V7. Rösel on the divine name
 **Status:** open
@@ -96,3 +108,4 @@ Process notes: the 2019 find was announced in March 2021; the stub's "2021" is t
 **What would settle it:** the article.
 **Needs:** Rösel 2007, The Reading and Translation of the Divine Name (JSOT 31/4)
 **Tried:** 2026-12-10, source-node: Crossref abstract; SAGE answers 403.
+2026-12-10, clear-queue: a reprint in *Tradition and Innovation* (SBL Press, 2018) found by record; JSTOR answers with a challenge, not opened.
