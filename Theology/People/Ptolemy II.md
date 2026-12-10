@@ -4,10 +4,13 @@ kind: king
 born: 309 or 308 BC, Cos
 died: c. 28 January 246 BC
 location: Alexandria
-status: drafted
+status: sourced
 tags:
   - antiquity
   - old-testament
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Ptolemy II Philadelphus was the second Ptolemaic ruler of Egypt, and the son of the first.[^goyette-2010][^bennett][^edmonds-1912] The Letter of Aristeas credits him with starting the Greek translation of the Torah.[^tov-lxx]
