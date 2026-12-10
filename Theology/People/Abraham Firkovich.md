@@ -4,13 +4,16 @@ kind: collector
 born: 1786 or 1787, Lutsk
 died: June 1874, Chufut-Kale
 location: Lutsk, Constantinople, Crimea
-status: drafted
+status: sourced
 tags:
   - manuscripts
   - hebrew-bible
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Fable 5.2
 ---
 # Description
-Abraham Firkovich was a Karaite scholar who collected manuscripts in Jerusalem, the Caucasus and Egypt, most of which went to what is now the National Library of Russia.[^je-1903][^khan-2020] He was accused of forging notes on many biblical codices in his first collection and of backdating tombstones, a charge the library says made later scholars unjustifiably wary of his whole collection.[^nlr-history]
+Abraham Firkovich was a Karaite scholar who collected manuscripts in Jerusalem, the Caucasus and Egypt, most of which went to what is now the National Library of Russia.[^je-1903][^khan-2020] He was accused of forging notes in many biblical codices of his first collection and backdating tombstones, which the library says made later scholars unjustifiably wary of the whole collection.[^nlr-history]
 
 # Work
 - *Masah u-Meribah* (Eupatoria, 1838), a work against the rabbinic tradition, which he later repudiated.[^je-1903]
