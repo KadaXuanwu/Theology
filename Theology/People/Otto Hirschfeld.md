@@ -11,7 +11,7 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-Otto Hirschfeld was a German historian of Roman administration and an editor of Latin inscriptions.[^oebl-hirschfeld] He held the chair of Roman history and epigraphy at Berlin.[^oebl-hirschfeld]
+Otto Hirschfeld was a German historian of Roman administration and an editor of Latin inscriptions.[^oebl-hirschfeld][^gnd-hirschfeld] He held the chair of Roman history and epigraphy at Berlin.[^oebl-hirschfeld]
 
 # Work
 - *Untersuchungen auf dem Gebiete der römischen Verwaltungsgeschichte*, vol. 1 (1877).[^oebl-hirschfeld]
@@ -23,4 +23,5 @@ Otto Hirschfeld was a German historian of Roman administration and an editor of 
 None found in print.
 
 [^oebl-hirschfeld]: ["Hirschfeld, Otto (1843–1922), Altertumsforscher und Epigraphiker"](https://www.biographien.ac.at/oebl/oebl_H/Hirschfeld_Otto_1843_1922.xml), *Österreichisches Biographisches Lexikon 1815–1950*, vol. 2 (1959), 332–333.
+[^gnd-hirschfeld]: Deutsche Nationalbibliothek, [GND 116914149, "Hirschfeld, Otto"](https://lobid.org/gnd/116914149.json).
 [^hirschfeld-1905]: Otto Hirschfeld, [*Die kaiserlichen Verwaltungsbeamten bis auf Diocletian*](https://archive.org/details/diekaiserlichenv00hirsuoft), 2nd ed. (Weidmannsche Buchhandlung, 1905).

@@ -1,7 +1,7 @@
 ---
 type: person
 kind: historian
-location: University of Pécs
+location: Pécs
 status: sourced
 tags: []
 sourced-with:

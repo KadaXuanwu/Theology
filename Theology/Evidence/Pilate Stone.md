@@ -22,7 +22,7 @@ The front was smoothed all over. Its left half is knocked off, taking the start 
 
 Letters in square brackets are restored. The record prints what survives as [---]S TIBERIEVM / [----]NTIVS PILATVS / [-----]ECTVS IVDA[--]E / [-----]E[-------].[^barron-ciip] Alföldy reports that parts of the N opening line 2 and of the E closing line 3 survive, as Frova had read them. Line 4 keeps a mark for a long vowel and, below it, a vertical stroke.[^alfoldy-1999]
 
-The record's edition, a restoration, reads [Nauti]s(?) Tiberieum / [--- Po]ntius Pilatus / [praef]ectus Iudae[a]e / [ref]eci[t]. Its translation is "For the sailors (?), Pontius Pilate, prefect of Judea, restored the Tiberieum".[^barron-ciip] It dates the inscription 26 to 36 CE, the years Alföldy gives for Pilate's term.[^barron-ciip][^alfoldy-2002]
+The record's edition, which follows Alföldy's restoration, reads [Nauti]s(?) Tiberieum / [--- Po]ntius Pilatus / [praef]ectus Iudae[a]e / [ref]eci[t]. Its translation is "For the sailors (?), Pontius Pilate, prefect of Judea, restored the Tiberieum".[^barron-ciip] It dates the inscription 26 to 36 CE, the years Alföldy gives for Pilate's term.[^barron-ciip][^alfoldy-2002]
 
 The Israel Museum holds the stone as IAA 1961-529. It is *Corpus Inscriptionum Iudaeae/Palaestinae* (CIIP) II 1277 and *L'Année épigraphique* (AE) 1963, 104.[^barron-ciip][^alfoldy-1999] A cast is kept in Milan.[^alfoldy-1999]
 
@@ -32,7 +32,7 @@ The Israel Museum holds the stone as IAA 1961-529. It is *Corpus Inscriptionum I
 - [[Tacitus]] writes that Christ "Tiberio imperitante per procuratorem Pontium Pilatum supplicio adfectus erat", put to death under Tiberius by the [[Procurator|procurator]] Pontius Pilate.[^tacitus-fisher] [[Josephus]] calls Pilate ἐπίτροπος in the *Jewish War* and "ὁ τῆς Ἰουδαίας ἡγεμὼν" in the *Antiquities*.[^josephus-niese]
 - [[Emil Schürer]] wrote, in the 1891 English edition, that the usual title of an equestrian governor was procurator, though Augustus "seems" to have preferred praefectus. By Claudius at the latest, he held, procurator prevailed everywhere but Egypt. He cited Tacitus among the witnesses that procurator "is the correct title".[^schurer-1891] He judged the material [[Otto Hirschfeld]] had gathered in 1889 for praefectus in Judaea "insufficient", "although this may be admitted as possible".[^schurer-1891]
 - In 1905 Hirschfeld argued from Egypt and the other provinces under equestrian governors that Judaea's early title was more likely praefectus. He gave Tacitus's word little weight and Josephus's shifting *eparchos*, *epitropos* and *hegemon* none. He noted that no inscription, which would decide the question, survived for any governor of Judaea before Vespasian.[^hirschfeld-1905]
-- The record says it "clarifies a minor point of provincial administration". In its account procurator meant only financial officials in the early empire, and was not widely used for governors until Claudius.[^barron-ciip]
+- The record says the inscription "clarifies a minor point of provincial administration". In its account procurator meant only financial officials in the early empire, and was not widely used for governors until Claudius.[^barron-ciip]
 
 # Limits
 - Line 1 keeps only its end. Alföldy reckons from the symmetry of the layout that about five letters are lost.[^alfoldy-1999] Taylor reports that the published corpus of Caesarea's inscriptions allows five or six, and lists ten proposals that it finds wanting. Most are too long, she adds.[^taylor-2006]
