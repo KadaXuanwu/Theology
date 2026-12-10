@@ -11,6 +11,7 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Publius Cornelius Tacitus was a Roman historian, consul in 97 and later [[Proconsul|proconsul]] of Asia under Trajan.[^klebs-1897][^gudeman-1900] In *Annals* 15.44 he reports that Christus, from whom the Christians took their name, was executed by the [[Procurator|procurator]] Pontius Pilate in the reign of Tiberius.[^andresen-1913][^tacitus-annals]
@@ -24,7 +25,7 @@ Publius Cornelius Tacitus was a Roman historian, consul in 97 and later [[Procon
 # Stated Position
 In *Annals* 15.44 he calls the Christians' movement "exitiabilis superstitio", translated "a most mischievous superstition". He calls Judaea "originem eius mali", "the first source of the evil".[^andresen-1913][^tacitus-annals]
 
-At the word for the Christians the second Medicean, the one manuscript on which every other copy of *Annals* 11–16 depends, now reads *christianos*.[^linck-1913] The 1913 Leipzig edition records that it was corrected from *chrestianos*, apparently by a later hand.[^andresen-1913]
+At the word for the Christians the second Medicean manuscript now reads *christianos*.[^linck-1913] The 1913 Leipzig edition records that it was corrected from *chrestianos*, apparently by a later hand.[^andresen-1913]
 
 
 [^klebs-1897]: Elimar Klebs (ed.), [*Prosopographia imperii Romani saec. I. II. III.*](https://archive.org/details/prosopographiaim01akaduoft), vol. 1 (Reimer, 1897), 467–468, no. 1200.
