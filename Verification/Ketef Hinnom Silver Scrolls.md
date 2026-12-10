@@ -13,7 +13,8 @@ Sentences: two cold verifiers split by section, the first also doing the whole-n
 Effort: less on the counter. The late-date case (Renz 1995, Berlejung 2008, Na'aman 2011) is given by its dates and its venue, and its grounds are not stated, because none of the three could be opened (V11 to V13). The main case's 2004 edition was not opened either and is quoted through Dzwiza.
 Rulings: not run, evidence note
 Points: 2 carried | 1 carried in part. Point 1: 1979, Jerusalem and the date are carried (Grenzer and Feitosa, Ngo, Dzwiza, the museum catalogues). "The oldest known object carrying text that also stands in the Bible" is carried as the sources' own wordings, attributed: "earliest known citations of biblical texts" (the 2004 edition via Dzwiza), "earliest known fragments of a biblical text" (the museum), "the oldest biblical texts currently extant" (Cline), and the excavator's narrower "words similar to Biblical verses". No source read uses the author's wording. Point 2: carried; amulets, not a manuscript (Dzwiza, Leipziger, the museum), with the wording against Numbers and the readings of it as quotation, close variant and paraphrase. Point 3: carried in part. The 2004 edition rests on photographs dated to 1994 by one BAS account, with the imaging article in 2003, so "2004" is the edition. What it changed is carried only as a 2012 abstract's "clearer picture" and the museum's "confirmed the original dating"; the edition itself was not opened. What it did not settle is carried: no good palaeographic parallels, a repository used into the Persian period with Hellenistic objects at its mouth, and late datings in 2008 and 2021 and the 2011 to 2012 exchange.
-Lint: see the PR.
+Lint: 0 failures | 4 warnings on the note: the DOI links of Barkay 1992, Barkay et al. 2003, Barkay et al. 2004 and Valkama 2020 answer 403 to the link checker. They are publisher DOIs that refuse scripts, so they stay.
+Clear-queue: one finder worked V1, V11, V12, V13 and V15, and the arbiter checked its V13 finding against a second citing work. V13 is partial (the year confirmed); the rest stay open. The other entries got only the source run's own attempts, listed in their Tried lines; no checker ran.
 Failing balance rules: rule 9 (effort), as above. Rules 2 and 4 pass after Waaler 2002 was cut.
 People and terms: none created. The excavator, the editors and the late-date scholars stay unnamed in the prose; Emanuel Tov is linked to his existing node.
 Process notes: Leipziger 2021, 359, gives Israel Museum registration numbers 471/60 and 713/60 citing Berlejung 2014; the node reports them as his. The Israel Museum's online collection answered with a bot check and was not used. The Israel Museum, the 2005 catalogues and Dzwiza agree on IAA 1980-1495 for the smaller plaque; no source read assigns 1980-1496 to KH1 in so many words. OpenAlex's shared daily budget was spent during the run.
@@ -30,6 +31,7 @@ Process notes: Leipziger 2021, 359, gives Israel Museum registration numbers 471
 **What would settle it:** The chapter, 175–196, in the publisher's copy.
 **Needs:** Valkama 2020, Blessings and Curses
 **Tried:** 2026-12-10, source-node run: vr-elibrary answered 403; Crossref has no licence and OpenAlex marks it closed; HELDA holds only other chapters; Internet Archive full-text search on the user upload gave the snippets.
+2026-12-10, clear-queue: vr-elibrary 403; CORE, HELDA, DOAB and OAPEN hold nothing; only the user upload exists, not opened.
 **Verdict:**
 **Checked by:**
 
@@ -160,6 +162,7 @@ Process notes: Leipziger 2021, 359, gives Israel Museum registration numbers 471
 **What would settle it:** Pages 447–456.
 **Needs:** Renz 1995, Die althebräischen Inschriften
 **Tried:** 2026-12-10, source-node run: no free copy; WBG has no preview; Internet Archive full-text search gave no hit.
+2026-12-10, clear-queue: no copy; a snippet of *Biblica* 88 (2007) reads "J. Renz, however, places the work in the Hellenistic period", which confirms the date was in print and gives no grounds or page.
 **Verdict:**
 **Checked by:**
 
@@ -173,21 +176,23 @@ Process notes: Leipziger 2021, 359, gives Israel Museum registration numbers 471
 **What would settle it:** The article, especially p. 212.
 **Needs:** Berlejung 2008, Ein Programm fürs Leben
 **Tried:** 2026-12-10, source-node run: De Gruyter paywall; no author copy found.
+2026-12-10, clear-queue: Crossref record only (ZAW 120/2, 2008); De Gruyter answered with a challenge; a snippet of *Semitica* 63 (2021) says Berlejung and Na'aman both argue for a fifth century date.
 **Verdict:**
 **Checked by:**
 
 ### V13. Na'aman 2011, the reappraisal, and its year
-**Status:** open
+**Status:** partial
 **Kind:** content
 **Node:** `Evidence/Ketef Hinnom Silver Scrolls`
 **Source:** Nadav Na'aman, "A New Appraisal of the Silver Amulets from Ketef Hinnom", *Israel Exploration Journal* 61/2 (2011), 184–195.
 **What the node says:** A reappraisal in volume 61 drew a rejoinder in volume 62.
-**What is open:** Not opened; its date and grounds are not in the node. The year is unconfirmed: Smoak 2017 n. 1 prints "IEJ 61 (2012)"; IEJ is not in Crossref, and OpenAlex's shared budget was spent.
-**What would settle it:** The article, or a record of IEJ 61/2.
+**What is open:** The article is not opened; its date and grounds are not in the node.
+**What would settle it:** The article, 184–195.
 **Needs:** Na'aman 2011, New Appraisal
 **Tried:** 2026-12-10, source-node run: JSTOR is a dead route; Crossref no record; OpenAlex budget spent.
-**Verdict:**
-**Checked by:**
+2026-12-10, clear-queue: Elenchus of Biblica 27 (Internet Archive full text) prints "IEJ 61 (2011) 184-195"; the arbiter found the Zondervan handbook (`zondervanhandboo0000pric`, full-text snippet) printing "61 (2011)" for the same article; JSTOR answered with a bot check; the Israel Exploration Society site lists only current volumes.
+**Verdict:** The year 2011 is confirmed by two citing works (Elenchus of Biblica 27; the Zondervan handbook), against Smoak 2017's "2012". The node's footnote stands.
+**Checked by:** clear-queue run, 2026-12-10 (pipeline, not a human)
 
 ### V14. Aḥituv 2012, the rejoinder
 **Status:** open
@@ -212,6 +217,7 @@ Process notes: Leipziger 2021, 359, gives Israel Museum registration numbers 471
 **What would settle it:** The article, 41–71.
 **Needs:** Barkay 2004, Amulets from Ketef Hinnom
 **Tried:** 2026-12-10, source-node run: JSTOR and University of Chicago Press dead routes; no author copy found.
+2026-12-10, clear-queue: Crossref confirms BASOR 334 (May 2004), 41–71, byline Barkay, Lundberg, Vaughn, Zuckerman; no copy of the article reachable.
 **Verdict:**
 **Checked by:**
 
