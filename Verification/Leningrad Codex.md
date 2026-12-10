@@ -23,31 +23,31 @@ Process notes: left out as Wikipedia-only leads: dimensions and layout, the deco
 ---
 
 ### V1. No cold verifier pass
-**Status:** open
+**Status:** confirmed
 **Kind:** unchecked
 **Node:** `Evidence/Leningrad Codex`
 **Source:** every footnote in the node
 **What the node says:** the whole body
-**What is open:** a cold pass by `agents/verifier.md`. The arbiter checked every quotation against raw source text and re-read every sentence against its page, which is not a cold pass.
+**What is open:** nothing
 **What would settle it:** a verifier run at the Verify only standard over the node, then `sourced` with `sourced-with`.
-**Needs:** a verifier pass
 **Tried:** 2026-12-09, source-node: the session had no delegation tool; a bare headless call to a second agent from the shell answered, and the call starting the verifier with the node, its sources and the verifier brief was refused.
-**Verdict:**
-**Checked by:**
+2026-12-10, clear-queue run of ticket 25 (queue worker 8): `agents/verifier.md` run as five cold subagents, four over the sections and one over the whole note for density, structure, balance and the adversarial pass, then one more over the rewritten sentences.
+**Verdict:** Cold verifier pass at the Verify only standard: 83 checked | 46 supported | 31 fixed | 5 cut | 1 unopened | 0 protected-flag; the recheck of the rewritten sentences RECHECK. The one unopened source is the 1998 facsimile, read as its Crossref record, which carries only the fact of its publication; Outhwaite's bibliography (p. 339) gives its subtitle and both publishers. Every other source was opened at full access. All fixes and cuts are applied, except where a fix would have named a person with no node in the vault (see the run record).
+**Checked by:** clear-queue run, 2026-12-10 (pipeline, not a human)
 
 ### V2. Outhwaite on the colophon and the patron
-**Status:** partial
+**Status:** confirmed
 **Kind:** lead
 **Node:** `Evidence/Leningrad Codex`
 **Source:** Benjamin M. Outhwaite, "Beyond the Leningrad Codex: Samuel b. Jacob in the Cairo Genizah", in *Studies in Semitic Linguistics and Manuscripts: A Liber Discipulorum in Honour of Professor Geoffrey Khan*, ed. Nadia Vidro, Ronny Vollandt, Esther-Miriam Wagner and Judith Olszowy-Schlanger, Studia Semitica Upsaliensia 30 (Uppsala University Library, 2018), 320–340.
 **What the node says:** at first, nothing on the patron, with Fustat (Khan) and Cairo (catalogue) for the place. Now it cites the chapter for the note on folio 1r, the place, the year 4770 from Creation and the dispute over the place.
-**What is open:** a cold check of the sentences that now cite the chapter, under V1.
+**What is open:** nothing
 **What would settle it:** the verifier pass in V1.
-**Needs:** a verifier pass
 **Tried:** 2026-12-09, source-node: OpenAlex lists a submitted version in the Cambridge repository (doi 10.17863/cam.70702); its download answered 503 three times.
 2026-12-09, clear-queue: OpenAlex lists the whole volume on Uppsala's DiVA (diva2:1192909); its PDF opened, and the chapter was read in full at pp. 320–340.
-**Verdict:** Read in full. The note on folio 1r, in Outhwaite's translation (p. 323), says the codex "was written, furnished with vocalisation and masora, and carefully checked in Fusṭāṭ" and completed in Sivan 4770 from Creation, with four other reckonings; Outhwaite says readings of "Cairo" are mistaken. The patron is "Mevoraḵ ben Joseph ben Netanʾel" (p. 323), "known as Ibn Yazdād ha-Kohen" (p. 324). The node was written to the chapter in this run; it still names no patron.
-**Checked by:** clear-queue run, 2026-12-09 (pipeline, not a human)
+2026-12-10, clear-queue run of ticket 25 (queue worker 8): the cold verifiers read the chapter in full on DiVA and checked every sentence that cites it.
+**Verdict:** Read in full. The note on folio 1r, in Outhwaite's translation (p. 323), says the codex "was written, furnished with vocalisation and masora, and carefully checked in Fusṭāṭ" and completed in Sivan 4770 from Creation, with four other reckonings; Outhwaite says readings of "Cairo" are mistaken. The patron is "Mevoraḵ ben Joseph ben Netanʾel" (p. 323), "known as Ibn Yazdād ha-Kohen" (p. 324). The cold verifiers confirmed the sentences citing the chapter, with three fixes: the folio 1r note is placed on p. 321, the translation runs pp. 323–326, and the 491 leaves are confirmed on p. 330 n. 60. The node still names no patron.
+**Checked by:** clear-queue run, 2026-12-10 (pipeline, not a human)
 
 ### V3. The dated manuscripts catalogue
 **Status:** open
@@ -60,6 +60,7 @@ Process notes: left out as Wikipedia-only leads: dimensions and layout, the deco
 **Needs:** Beit-Arié 1997, Codices hebraicis litteris exarati 1
 **Tried:** 2026-12-09, source-node: Crossref gives the volume only through two reviews, Rouse in *Speculum* (2000), 891–893, and Schmelzer in *AJS Review* (2001), 114–118.
 2026-12-09, clear-queue: the Rouse review's DOI resolves to the University of Chicago Press, which answered 403; the Schmelzer review's DOI opens a Cambridge Core abstract page, with the review itself not open; no open copy of the volume found through OpenAlex.
+2026-12-10, clear-queue (finder and cold checker, ticket 25): no open copy of vol. 1 and no scan on the Internet Archive; an open review of vol. 4 (journals.openedition.org/ccm/20328) describes the series format, a French edition and translation of each colophon, but not the Leningrad entry; the Cambridge Core pages for the 2001 reviews of vol. 1 give the header and a first-page preview only. No checker ruling, since nothing was found.
 **Verdict:**
 **Checked by:**
 
@@ -69,27 +70,29 @@ Process notes: left out as Wikipedia-only leads: dimensions and layout, the deco
 **Node:** `Evidence/Leningrad Codex`
 **Source:** Matti Friedman, *The Aleppo Codex: A True Story of Obsession, Faith, and the Pursuit of an Ancient Bible* (Algonquin Books, 2012).
 **What the node says:** that accounts of the damage differ: a riot of 2 December 1947 with no signs of burning (the Aleppo Codex website) against a fire in 1948 (Khan). Khan cites Friedman among his sources for the codex's history.
-**What is open:** whether Friedman's account changes when or how the leaves were lost, which bears on point 3's "after 1947".
+**What is open:** what Friedman 2012 says on when and how the leaves were lost, and so whether point 3's "after 1947" needs qualifying. A Biblical Archaeology Society teaser for Ofer's 2015 *Biblical Archaeology Review* article gives 1957 for the codex's arrival in Israel, against the 1958 the node takes from the Aleppo Codex website; the teaser is not a source to cite.
 **What would settle it:** the book's chapters on the riot and on the codex in Israel.
 **Needs:** Friedman 2012, The Aleppo Codex
 **Tried:** 2026-12-09, source-node: not opened.
 2026-12-09, clear-queue: Internet Archive full-text search finds the book as a lending-library scan (aleppocodextrues0000frie), snippets only, which show nothing on the loss of the leaves; no open copy.
+2026-12-10, clear-queue (finder and cold checker, ticket 25): the Internet Archive item is a restricted lending scan whose in-item search answers "Item not available"; the Biblical Archaeology Society teaser for Yosef Ofer, "The Mystery of the Missing Pages of the Aleppo Codex", *Biblical Archaeology Review* (July/August 2015), says Ofer discusses Friedman's findings but gives none of them, and the article is for members only; Ofer's *Textus* 26 (2016), 173–198, is closed. Checker ruling: open.
 **Verdict:**
 **Checked by:**
 
 ### V5. Iakerson on the codex and its provenance
-**Status:** open
+**Status:** partial
 **Kind:** lead
 **Node:** `Evidence/Leningrad Codex`
 **Source:** S. M. Iakerson, "Leningradskii kodeks. Belletrizovannoe opisanie", in *Peterburgskoe vostokovedenie: Al'manakh. Festschrift v chest' I. A. Alimova* (Peterburgskoe Vostokovedenie, 2024), 361–371, doi 10.69538/PV.2024.53.51.017.
 **What the node says:** nothing on where Firkovich obtained the codex; only that it came to the library with his first collection in 1863.
-**What is open:** the article itself, which a secondary listing cites for the shelf mark, the reading of the colophon's dates and the codex's provenance.
+**What is open:** the article's body, pp. 366–370: where Firkovich obtained the codex, and Iakerson's reading of the dates. The abstract dates the copying "between 1008 and 1013", wider than any date the node gives, but in the Russian abstract "1008—1013?" stands after the patron's name, so it may not be a date of copying.
 **What would settle it:** the article, pp. 366–370.
 **Needs:** Iakerson 2024, Leningradskii kodeks
 **Tried:** 2026-12-09, source-node: Crossref gives the record.
 2026-12-09, clear-queue: the listing on search.rads-doi.org loads by script and showed no text; no open copy found.
-**Verdict:**
-**Checked by:**
+2026-12-10, clear-queue (finder and cold checker, ticket 25): the rads-doi.org record carries the Russian and English abstracts in its page head, read; Crossref gives pp. 361–371; CyberLeninka and eLIBRARY answered 403; no publisher site and no full text found. Checker ruling: partial.
+**Verdict:** Abstract only, from the DOI record (search.rads-doi.org/project/17812/object/257938). It confirms the citation, Fustat ("old Cairo"), the scribe Samuel ben Jacob, the patron "Меворах бен Иосеф бен Нетанэль, известный как Бен Аздад", and acquisition by the library in 1863. It promises an account of how the codex was found and gives none. Nothing in the node changes on an abstract.
+**Checked by:** clear-queue run, 2026-12-10 (pipeline, not a human)
 
 ### V6. Stern on the place of writing
 **Status:** open
@@ -101,5 +104,20 @@ Process notes: left out as Wikipedia-only leads: dimensions and layout, the deco
 **What would settle it:** the book, p. 199.
 **Needs:** Stern 2017, The Jewish Bible
 **Tried:** 2026-12-09, source-node: read only as Outhwaite quotes it; the book was not searched.
+2026-12-10, clear-queue (finder, ticket 25): no scan on the Internet Archive; the University of Washington Press page answers "Book not found" and the De Gruyter chapter page is dead; Crossref puts p. 199 in chapter 4, "The Jewish Bible since the Sixteenth Century", pp. 159–204. Stern's sentence not seen. No checker ruling, since nothing was found.
+**Verdict:**
+**Checked by:**
+
+### V7. Volume of Tov's article in Bogoslovlje
+**Status:** open
+**Kind:** metadata
+**Node:** `Evidence/Leningrad Codex`
+**Source:** Emanuel Tov, "The Essence and History of the Masoretic Text", *Bogoslovlje* 76/1 (2017), 7–26.
+**What the node says:** the footnote cites the article as vol. 76, issue 1.
+**What is open:** the volume number. The copy read, a re-post of the published pages, prints "БОГОСЛОВЉЕ 1 • 2017" with no volume; the year, issue and pages are confirmed from it.
+**What would settle it:** the journal's own record of the 2017 issue, or a catalogue record of the article.
+**Needs:** Tov 2017, The Essence and History of the Masoretic Text
+**Tried:** 2026-12-10, cold verifier (ticket 25): Crossref and OpenAlex hold no record of the article; the faculty's site gave no list of issues.
+2026-12-10, clear-queue (arbiter as finder, ticket 25): Crossref has no journal record for *Bogoslovlje*; the faculty's journal page (bfspc.bg.ac.rs/bogoslovlje) lists editors and guidelines but no issues; the journal's own site (bogoslovlje.pbf.rs) answered 200 with no archive in its page. No checker ruling, since nothing was found.
 **Verdict:**
 **Checked by:**
