@@ -40,7 +40,7 @@ The 1907 commentary reports some twenty or more later copies of Annals 11–16 a
 - [[Bart D. Ehrman]] reports the argument as holding that nobody agonizes over whether we have what Tacitus and other ancient authors wrote. He writes that having more manuscripts than other works does not by itself show what the New Testament authors wrote.[^ehrman-2017]
 
 # Limits
-- The catalogue numbers rest on the editions cited. The library's own catalogue and image viewer were not reached for this note.
+- The library's own catalogue lists the codices as Plut. 68.1, Mediceus I, and Plut. 68.2, Mediceus II, but gives no date or description.[^bml-opac] Its image viewer was not reached for this note.
 - The second Medicean's date rests on its script and decoration, and it has moved.[^malloch-2013] For the first Medicean, the 1884 commentary reports that one scholar identified it with a manuscript known at Fulda in the 9th century, while most then dated it later.[^furneaux-1884]
 - How the second Medicean reached Florence before 1427 is not documented. The usual account, set out with the 1902 facsimile, has it taken from Monte Cassino before 1370 by a man whose books later passed to the 1427 collector. A 1976 study calls this story "incredibly fantastic".[^oliver-1976]
 - After 1951 a Leiden manuscript was argued to be a witness independent of the second Medicean, in work that culminated in a 1957 book. Few were convinced, but editions of 1960 and 1961 used it so. Reviews and articles were "most of them sceptical, many of them hostile".[^oliver-1976]
@@ -54,7 +54,7 @@ The 1907 commentary reports some twenty or more later copies of Annals 11–16 a
 - No source opened for this note calls the Annals the standard case for the New Testament comparison.
 
 # Source
-- Catalogue: Laurentian Library, Florence, Laurentianus Mediceus 68.1 and 68.2, given in the 1906 edition as plut. lxviii. 1 and 2.[^fisher-1906][^malloch-2013][^woodman-2017] Page images of the first Medicean were on the library's image viewer in 2017.[^damon-2017]
+- Catalogue: Laurentian Library, Florence, Laurentianus Mediceus 68.1 and 68.2, given in the 1906 edition as plut. lxviii. 1 and 2.[^fisher-1906][^malloch-2013][^woodman-2017][^bml-opac] Page images of the first Medicean were on the library's image viewer in 2017.[^damon-2017]
 - Facsimile: photographs of every leaf of both codices (Sijthoff, Leiden, 1902).[^andresen-1913] The second Medicean is in *Codices Graeci et Latini photographice depicti* 7, 2.[^linck-1913]
 - Editions: Oxford, 1906, and Leipzig, 1913, for the whole Annals; Cambridge, 2013, for book 11, and 2017, for books 5–6.[^fisher-1906][^andresen-1913][^malloch-2013][^woodman-2017]
 - Source checks still open on this node are tracked in the repo under `Verification/`.
@@ -65,6 +65,7 @@ The 1907 commentary reports some twenty or more later copies of Annals 11–16 a
 [^furneaux-1907]: Henry Furneaux (ed.), [*The Annals of Tacitus*, vol. 2, *Books XI–XVI*](https://archive.org/details/corneliitacitian0002henr), 2nd ed., rev. H. F. Pelham and C. D. Fisher (Clarendon Press, 1907), [1]–[4] and 416–417.
 [^malloch-2013]: S. J. V. Malloch, [*The Annals of Tacitus: Book 11*](https://assets.cambridge.org/97811070/11106/excerpt/9781107011106_excerpt.pdf), Cambridge Classical Texts and Commentaries (Cambridge University Press, 2013), 9–10.
 [^woodman-2017]: A. J. Woodman (ed.), *The Annals of Tacitus: Books 5 and 6*, Cambridge Classical Texts and Commentaries (Cambridge University Press, 2017), ["Sigla"](https://doi.org/10.1017/9781316591406.004).
+[^bml-opac]: Biblioteca Medicea Laurenziana, online catalogue, [Plut. 68.1](http://opac.bmlonline.it/Record.htm?record=728412454669) and [Plut. 68.2](http://opac.bmlonline.it/Record.htm?record=729312454759).
 [^damon-2017]: Cynthia Damon, ["Aere Perennius: Woodman on Annales V and VI"](https://doi.org/10.29173/histos375), *Histos* 11 (2017), LX–LXIX.
 [^bartera-2016]: Salvador Bartera, ["A New Edition of Annales XI"](https://doi.org/10.29173/histos353), review of S. J. V. Malloch, *The Annals of Tacitus: Book 11*, *Histos* 10 (2016), lxxix–lxxxiii.
 [^linck-1913]: Kurt Linck, [*De Taciti quod ad Christianos spectat testimonio*](https://archive.org/details/detacitiquodadch00linc), inaugural dissertation, Königsberg (Lippert, Naumburg, 1913), 61–63 and 78–80; part print of *Religionsgeschichtliche Versuche und Vorarbeiten* 14/1, whose pages it keeps.
