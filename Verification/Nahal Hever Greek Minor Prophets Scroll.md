@@ -9,10 +9,10 @@ Sources: 19 total | academic 16 | neutral-secondary 3 (BBC News, *The Dead Sea S
 Best source: main A, academic (Göttingen catalogue and Tov 2008, read in full) | counter A, academic (Rösel 2007, abstract only; Irigoin 1994, read in full, on the reconstruction and the one scroll or two question)
 Continental: checked. Barthélemy 1953 (French) at snippet through the 1974 reprint, Irigoin 1994 (French) in full, Rösel (German author, English article) at abstract. Barthélemy 1963 and Fraenkel 2020 (German, cited by the Göttingen catalogue on the one scroll or two question) not opened.
 Newest academic source: 2025 (Popović et al.); on the scroll itself, 2024 (Göttingen catalogue).
-Sentences: one cold verifier on the whole note: 73 checked | 33 supported | 37 fixed | 3 cut | 0 unopened | 0 protected-flag, all applied. Of the fixes, 22 were snippet access, 4 abstract, 9 wording and 2 inference. The divine name dispute was cut from Shows to one Limits bullet, since it concerns the Septuagint in general.
+Sentences: one cold verifier on the whole note: 73 checked | 33 supported | 37 fixed | 3 cut | 0 unopened | 0 protected-flag. The 11 wording and inference fixes were applied. Of the 26 access verdicts (22 snippet, 4 abstract), the nine load bearing sentences on the Micah 5:2 readings, which rest on DJD VIII at snippet access, were cut and their readings moved to V1; the rest went to V2 to V7. The divine name dispute was cut from Shows to one Limits bullet, since it concerns the Septuagint in general.
 Effort: less on the counter in the draft (the kyrios view came in only through its opponent). Fixed by stating Rösel's and Shaw's positions in their own words in Limits; Pietersma 1984 is still reached only through Tov.
 Rulings: not run, evidence note
-Points: 1 carried in part. The verse survives in part: the edition prints much of the Greek of Micah 5:2 (5:1 in its numbering), and the word Bethlehem falls in a gap with room for βηθλεεμ or ἄρτου (DJD VIII, full-text snippets of the cited printing). The scroll is not shown to be the oldest copy: the Hebrew 4Q81 frag. 5 is listed at about 50 BC, though its identification is questioned. "Around 50 BC" is the lower end of Roberts's range of 50 BC to AD 50; the edition's palaeographer gives the later first century BC.
+Points: 1 carried in part. That the verse is on the scroll is carried: the Göttingen catalogue, read in full, lists the Micah text from the start of 5:2(1). Which of its words are in ink is not carried: the edition, seen only in full-text snippets, prints much of the Greek with the word Bethlehem in a gap (V1). The scroll is not shown to be the oldest copy: the Hebrew 4Q81 frag. 5 is listed at about 50 BC, though its identification is questioned. "Around 50 BC" is the lower end of Roberts's range of 50 BC to AD 50; the edition's palaeographer gives the later first century BC.
 Lint: 0 failures | 1 warning on the note: the DOI of Rösel 2007 answers 403 to the checker (publisher page; the DOI is right per Crossref).
 Failing balance rules: rule 3 at the access level only (the counter's best source on the divine name is abstract only). No advocacy is cited; Stafford 1998, a Jehovah's Witness book that repeats the 50 BC figure, was found and not used.
 People and terms: Dominique Barthélemy written as a person node; Kaige, Tetragrammaton and Palaeo-Hebrew script written as glossary entries. One cold verifier on all four: 23 checked | 14 supported | 6 fixed | 0 cut, all applied. Barthélemy's birth place differs: the *Dictionnaire biographique des frères prêcheurs* gives Le Pallet, the BnF record Paris; the node follows the Dominican dictionary, which gives his civil status in detail. Parsons, Skeat, Schubart, Kahle, Pietersma, Rösel, Shaw, Guillaume, Tigchelaar, Aharoni, Lifshitz and Kraft stay in footnotes, so no nodes were made for them.
@@ -20,13 +20,13 @@ Process notes: the 2019 find was announced in March 2021; the stub's "2021" is t
 
 ---
 
-### V1. The Micah 5:2 transcription and the editor's note on the gap
-**Status:** partial
-**Kind:** page
+### V1. Which words of Micah 5:2 are in ink
+**Status:** open
+**Kind:** lead
 **Node:** `Evidence/Nahal Hever Greek Minor Prophets Scroll`
 **Source:** Emanuel Tov, *The Greek Minor Prophets Scroll from Naḥal Ḥever (8ḤevXIIgr)*, DJD VIII (Clarendon Press, 1990), column 8, lines 32–35, the word index and the notes on Mi 5:1.
-**What the node says:** The edition labels the verse 5:1(2), prints it in column 8, lines 32–35, with the readings οἶκο[ς], ὀλι[γ]οστὸς, ἐξ[ελεύσε]ται, ἄρχ[ο]ντα, ἔξοδοι, ἀ[ρ]χῆς, χ[ιλιάσιν ιο]υδα, Ἐκ σοῦ μοι ἐξ[ελεύσε]ται and ἐν τῷ ι[σραηλ]; the word after οἶκο[ς] falls in a gap; the note reads "In the lacuna there is room for just βηθλεεμ (thus Barth. with W Ach Sa) or ἄρτου"; the note points to "approximations to MT by omission of elements".
-**What is open:** all of this was read in Internet Archive full-text search snippets of the cited printing (the lending scan greekminorprophe0008unse), so the wording stands in that printing but the pages are not known, the dotted letters cannot be seen in the OCR, and the note goes on "(with or without" and a word the OCR garbles. The left hand transcription page, which Irigoin says carries the letters as they stand, was not seen. A check of the Leon Levy images by the targeted researcher agreed with the edition; it is not a source.
+**What the node says:** that the catalogue lists the Micah text from the start of 5:2(1) and does not say which of the verse's words are in ink. The sentences on the edition's readings were cut because they rest on snippets.
+**What is open:** full-text snippets of the cited printing (the lending scan greekminorprophe0008unse) show the edition labelling the verse 5:1(2) in column 8, lines 32–35, with οἶκο[ς], ὀλι[γ]οστὸς, ἐξ[ελεύσε]ται, ἄρχ[ο]ντα, ἔξοδοι, ἀ[ρ]χῆς, χ[ιλιάσιν ιο]υδα, Ἐκ σοῦ μοι ἐξ[ελεύσε]ται and ἐν τῷ ι[σραηλ], and a note: "Mi 5:1 οἶκο[ς ---] (LXX: Βηθλεεμ οἶκος) ... In the lacuna there is room for just βηθλεεμ (thus Barth. with W Ach Sa) or ἄρτου", going on "(with or without" and a word the OCR garbles. So the name Bethlehem appears to fall in a gap. The pages, the dotted letters and the left hand transcription page were not seen. A model's reading of the Leon Levy images agreed with the edition; it is not a source. The cut paragraph is kept in the run's scratch folder and in the PR for ticket #17.
 **What would settle it:** DJD VIII, the plate and transcription pages for column 8 and the note on Mi 5:1, read in print.
 **Needs:** Tov 1990, The Greek Minor Prophets Scroll from Nahal Hever (DJD VIII)
 **Tried:** 2026-12-10, source-node: archive.org full-text search with an identifier filter, by the targeted researcher and again by the cold verifier; Leon Levy images 8Hev1 viewed; Brill and Oxford pages not reachable; no open copy found.
@@ -37,7 +37,7 @@ Process notes: the 2019 find was announced in March 2021; the stub's "2021" is t
 **Kind:** page
 **Node:** `Evidence/Nahal Hever Greek Minor Prophets Scroll`
 **Source:** Peter J. Parsons, "The Scripts and Their Date", in DJD VIII (1990), 19–26.
-**What the node says:** Barthélemy's 1953 and 1963 dates, Schubart's Augustan date, Roberts's 50 BC to AD 50, Skeat's first century BC, and Parsons's "tentatively ... later i B.C.", with his proviso on photographs and "such a dating is possible, though not of course necessary".
+**What the node says:** Barthélemy's 1953 and 1963 dates, the Augustan date he accepted in 1963 (Wilhelm Schubart's), the view of the second scholar consulted (T. C. Skeat), Roberts's 50 BC to AD 50, Skeat's first century BC, and Parsons's "tentatively ... later i B.C.", with his proviso on photographs and "such a dating is possible, though not of course necessary".
 **What is open:** read only as full-text snippets of the cited printing; the page of each statement, except the conclusion at p. 26, is not known. Irigoin's 1994 review, read in full, reports Roberts's range, Skeat's view and Parsons's conclusion the same way.
 **What would settle it:** DJD VIII, pp. 19–26.
 **Needs:** Tov 1990, The Greek Minor Prophets Scroll from Nahal Hever (DJD VIII)
@@ -69,7 +69,7 @@ Process notes: the 2019 find was announced in March 2021; the stub's "2021" is t
 **Needs:** Kahle 1959, The Cairo Geniza
 **Tried:** 2026-12-10, source-node: archive.org full-text search only.
 2026-12-10, clear-queue: snippets of the cited printing (cairogeniza0000paul_q1f6) give the full range, "from the middle of the 2nd century B.C. to the 2nd century A.D."; the index puts Roberts at pp. 225–227.
-**Verdict:** corrected. The node said "onward"; it now gives the range to the second century AD, as the snippet prints it. The page is still open.
+**Verdict:** partial. The node's "onward" was brought into line with the snippet, which gives the range to the second century AD; the page is still open.
 **Checked by:** clear-queue run, 2026-12-10 (pipeline, not a human)
 
 ### V5. The numbering and MurXII in *The Dead Sea Scrolls Bible*
