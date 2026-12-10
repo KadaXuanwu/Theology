@@ -9,7 +9,7 @@ tags:
   - old-testament
 ---
 # Description
-Philip R. Davies was a British biblical scholar and emeritus professor of biblical studies at the University of Sheffield.[^gnd-davies] In 1994 he disputed the reading "House of David" on the Tel Dan inscription.[^hagelia-2009]
+Philip R. Davies was a British biblical scholar and emeritus professor of biblical studies at the University of Sheffield.[^gnd-davies] He disputed the reading "House of David" on the Tel Dan inscription.[^hagelia-2009]
 
 # Work
 - *Behind the Essenes* (1987).[^lobid-davies-1987]
