@@ -16,7 +16,7 @@ sourced-with:
   - Claude Fable 5.2
 ---
 # Description
-The Septuagint is the ancient Jewish translation of the Hebrew scriptures into Greek.[^tov-lxx] Its name is Latin for "seventy".[^tov-lxx] It comes from the legend, first told in the Letter of Aristeas, that seventy-two elders translated the Torah at the request of Ptolemy II, king of Egypt.[^tov-lxx][^nets-2007] He reigned from 285 to 246 BC.[^tov-lxx][^nets-2007] The other books were translated in later centuries, some of them elsewhere, and the name of the first translation came to cover them all.[^nets-2007][^tov-lxx]
+The Septuagint is the ancient Jewish translation of the Hebrew scriptures into Greek.[^tov-lxx] Its name is Latin for "seventy".[^tov-lxx] It comes from the legend, first told in the Letter of Aristeas, that seventy-two elders translated the Torah at the request of [[Ptolemy II]], king of Egypt.[^tov-lxx][^nets-2007] He reigned from 285 to 246 BC.[^tov-lxx][^nets-2007] The other books were translated in later centuries, some of them elsewhere, and the name of the first translation came to cover them all.[^nets-2007][^tov-lxx]
 
 The collection holds Greek versions of every book of the Hebrew Bible. It also holds the [[Apocrypha]]: Hebrew books such as Sirach and Baruch, and books first written in Greek, such as 3 and 4 Maccabees.[^tov-lxx][^nets-3makk][^nets-4makk]
 
