@@ -30,6 +30,7 @@ Process notes: the count of 6,199 is a tally through the register's metadata int
 **What would settle it:** pp. 585–586 of the article.
 **Needs:** Parker 2007, Textual Criticism and Theology
 **Tried:** 2026-12-10, source-node: Holmes 2012, 113 (read in full, both quotations exact); Crossref (volume, issue, pages); OpenAlex lists no open copy; the SAGE page is paywalled. The same gap is V1 of The New Testament Has More Manuscript Support Than Other Ancient Works.
+2026-12-10, clear-queue: the reprint is ch. 24, pp. 323–334, of Parker's *Manuscripts, Texts, Theology: Collected Papers 1977–2007* (De Gruyter, 2009), per Crossref (10.1515/9783110211948.3.323), no open copy; Internet Archive full-text search found no copy of either printing; Google Books answered a bot check.
 **Verdict:**
 **Checked by:**
 
@@ -43,6 +44,7 @@ Process notes: the count of 6,199 is a tally through the register's metadata int
 **What would settle it:** https://ntvmr.uni-muenster.de/en_US/intfblog/-/blogs/how-many-greek-new-testament-manuscripts-are-there-really-the-latest-numbers
 **Needs:** Leggett 2023, How Many Greek New Testament Manuscripts Are There Really
 **Tried:** 2026-12-10, source-node: Gurry's two posts (read in full); the institute's post answered 403 to curl; the register's Removed feature queried through the API: 6 papyrus and 43 majuscule plain numbers struck, matching Gurry; 177 minuscule and 193 lectionary numbers struck today.
+2026-12-10, clear-queue: the institute's post and its blog index answered 403; no Wayback route, since the live page refuses rather than is gone; no other page quoting the institute's figures found.
 **Verdict:**
 **Checked by:**
 
@@ -56,5 +58,6 @@ Process notes: the count of 6,199 is a tally through the register's metadata int
 **What would settle it:** Brown's chapter in the Battelli Festschrift (Jones gives pp. 105–107).
 **Needs:** Brown 1979, Latin Manuscripts of Caesar's Gallic War
 **Tried:** 2026-12-10, source-node: García Villena 2008 and 2006 (read in full); Jones 2012 (read in full); the hbz record of the Festschrift (two volumes, contents not seen); no open copy found.
+2026-12-10, clear-queue: library catalogues give the Festschrift but not its contents; an Internet Archive snippet of Hixson and Gurry (eds.) 2019, in a user upload and so a snippet only, gives the chapter as "Pages 105-57 in vol. 1", against Jones's 105–107; Google Books answered a bot check; Brown's figure not found.
 **Verdict:**
 **Checked by:**
