@@ -4,6 +4,9 @@ kind: historian
 location: University of Pécs
 status: sourced
 tags: []
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
 ---
 # Description
 Tibor Grüll is a Hungarian ancient historian in the Department of Ancient History at the University of Pécs.[^grull-2025] He has written on the Pilate inscription from Caesarea, on Roman inscriptions from Phrygia and on literacy in the Roman Empire.[^grull-2001][^grull-2021][^grull-2025]

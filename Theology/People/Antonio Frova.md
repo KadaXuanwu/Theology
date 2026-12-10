@@ -7,6 +7,9 @@ location: Milan, Caesarea Maritima
 status: sourced
 tags:
   - archaeology
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
 ---
 # Description
 Antonio Frova was an Italian archaeologist who directed the Italian archaeological mission at Caesarea Maritima, sponsored by the Istituto Lombardo of Milan.[^gnd-frova][^cni-1961] He reported the stone bearing the name of Pontius Pilate, found in the Roman theatre, to Israel's Director of Antiquities.[^cni-1961]

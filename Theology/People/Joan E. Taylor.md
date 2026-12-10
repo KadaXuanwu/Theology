@@ -4,6 +4,9 @@ kind: biblical scholar
 location: University of Waikato, King's College London
 status: sourced
 tags: []
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
 ---
 # Description
 Joan E. Taylor is Emerita Professor of Christian Origins and Second Temple Judaism at King's College London.[^kcl-taylor] She works across literature, language, history and archaeology on the New Testament, Second Temple Judaism, the Dead Sea Scrolls and the figures of the Gospels, Pontius Pilate among them.[^kcl-taylor]

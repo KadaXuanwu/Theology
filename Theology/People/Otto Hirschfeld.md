@@ -6,6 +6,9 @@ died: 27 March 1922, Berlin
 location: Berlin, Vienna, Prague, Göttingen
 status: sourced
 tags: []
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
 ---
 # Description
 Otto Hirschfeld was a German historian of Roman administration and an editor of Latin inscriptions.[^oebl-hirschfeld] He held the chair of Roman history and epigraphy at Berlin.[^oebl-hirschfeld]

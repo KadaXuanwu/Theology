@@ -6,6 +6,9 @@ died: 6 November 2011, Athens
 location: Heidelberg, Bochum, Bonn, Budapest
 status: sourced
 tags: []
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
 ---
 # Description
 Géza Alföldy was a German Hungarian historian of the Roman Empire and its inscriptions, professor of ancient history at the University of Heidelberg.[^gnd-alfoldy][^ae-alfoldy] He worked on Roman social, military and administrative history and the history of the Roman provinces.[^ae-alfoldy]

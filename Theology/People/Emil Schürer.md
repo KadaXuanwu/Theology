@@ -6,6 +6,9 @@ died: 30 April 1910, Göttingen
 location: Leipzig, Giessen, Kiel, Göttingen
 status: sourced
 tags: []
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
 ---
 # Description
 Emil Schürer was a German Protestant theologian and historian of the Jewish people in the time of Jesus.[^dahm-2007] He founded the review journal *Theologische Literaturzeitung* and wrote more than 500 reviews for it.[^dahm-2007]
