@@ -13,7 +13,7 @@ sourced-with:
   - Claude Fable 5.2
 ---
 # Description
-Aaron ben Asher was one of the Masoretes of Tiberias, scholars who "devoted themselves to preserving the traditions of writing and reading the Bible".[^khan-2020] He supplied the vowel signs, accents and notes of the Aleppo Codex.[^khan-2020]
+Aaron ben Asher was one of the [[Masorete|Masoretes]] of Tiberias.[^khan-2020] He supplied the vowel signs, accents and notes of the Aleppo Codex.[^khan-2020]
 
 # Work
 - The vowel signs, accents and notes of the Aleppo Codex, whose consonants were copied by another scribe.[^khan-2020] The codex was written in about 930.[^ofer-intro]
