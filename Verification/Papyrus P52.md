@@ -16,7 +16,7 @@ Points: 0 carried in full | 1 carried in part. "A fragment of John 18" is carrie
 Lint: 0 failures | 0 warnings on the note or the two person nodes.
 Failing balance rules: none. Access is uneven: the main case was read in full, the counter's two journal articles at their opening paragraph or abstract and through the author's posts (V4, V5).
 People and terms: created Colin H. Roberts and Bernard Grenfell. Orsini, Clarysse, Tuckett, Schmidt, Colwell and Eric Turner stay in the footnotes or unnamed. "Palaeography", "recto", "verso" and "nomina sacra" were kept out of the prose instead of given entries.
-Process notes: the stub's "Roberts and the Alands put it around 125" and "Orsini and Clarysse at 125 to 175" were not used as written: Roberts gives "first half of the second century" and no year, and no edition of the Alands' handbook was reached. No source states a count of about 110 legible letters, so the note gives Roberts's seven partial lines a side. No source says whether P52 has been radiocarbon dated, so the note is silent on it. Internet Archive was offline for part of the run.
+Process notes: the stub's "Roberts and the Alands put it around 125" and "Orsini and Clarysse at 125 to 175" were not used as written: Roberts gives "first half of the second century" and no year, and no edition of the Alands' handbook was reached. No source states a count of about 110 legible letters, so the note gives Roberts's seven partial lines a side. No source says whether P52 has been radiocarbon dated, so the note is silent on it. Internet Archive was offline for part of the run. Clear-queue then read Colwell's review in a scan of the journal and entry 457 of the 1938 catalogue on its page image; the note now cites the review directly and gives the catalogue's width of 5.8 cm beside the library's 6.0.
 
 ---
 
@@ -30,6 +30,7 @@ Process notes: the stub's "Roberts and the Alands put it around 125" and "Orsini
 **What would settle it:** The article, p. 544.
 **Needs:** Tuckett 2001, P52 and Nomina Sacra
 **Tried:** 2026-12-10, source-node: Cambridge Core page (opening paragraph only); OpenAlex lists no open copy.
+2026-12-10, clear-queue: OpenAlex and Crossref (the publisher's page only); Semantic Scholar (closed); Cambridge Core page and its PDF address (the opening paragraph again, the body paywalled); Internet Archive holds no scan of *NTS* 47/4, and its full-text search on both quoted phrases found nothing.
 **Verdict:**
 **Checked by:**
 
@@ -43,21 +44,22 @@ Process notes: the stub's "Roberts and the Alands put it around 125" and "Orsini
 **What would settle it:** *APF* 35 (1989), 11–12.
 **Needs:** Schmidt 1989, Zwei Anmerkungen zu P. Ryl. III 457
 **Tried:** 2026-12-10, source-node: Crossref record (metadata only); De Gruyter answered with a challenge page, not passed.
+2026-12-10, clear-queue: Crossref (record, pages 11–12 confirmed); OpenAlex (closed, no repository copy); De Gruyter Brill answered a bot check, dropped; Internet Archive full-text search on the title (no hit); Tuckett 2001, note 2 (the citation and his summary only); Google Books (429).
 **Verdict:**
 **Checked by:**
 
 ### V3. Colwell's 1936 review
-**Status:** open
+**Status:** corrected
 **Kind:** content
 **Node:** `Evidence/Papyrus P52`
 **Source:** E. C. Colwell, review of C. H. Roberts, *An Unpublished Fragment of the Fourth Gospel in the John Rylands Library*, *Journal of Religion* 16/3 (1936), 368–369.
 **What the node says:** A 1936 review of his edition advised readers to "hesitate to close the door on the possibility that it may be later than A.D. 150".
-**What is open:** The review was not read. The quotation comes from Nongbri's post of 27 July 2018, which quotes it at length.
+**What is open:** nothing
 **What would settle it:** The review, 368–369.
-**Needs:** Colwell 1936, review of Roberts
 **Tried:** 2026-12-10, source-node: the University of Chicago Press page answered 403; Crossref record only.
-**Verdict:**
-**Checked by:**
+2026-12-10, clear-queue: Internet Archive full-text search on the quoted words found the issue scan `sim_journal-of-religion_1936-07_16_3`; its text and the page image of p. 368 read.
+**Verdict:** Confirmed in *The Journal of Religion* 16/3 (July 1936), "Recent Books", 368–369, signed Ernest Cadman Colwell, read in the archive.org scan of the issue. On p. 368: "he will even hesitate to close the door on the possibility that it may be later than A.D. 150." The quotation is verbatim. The footnote now cites the review at 368 with the scan, in place of Nongbri's post.
+**Checked by:** clear-queue run, 2026-12-10 (pipeline, not a human)
 
 ### V4. Nongbri 2005, the body of the article
 **Status:** open
@@ -69,6 +71,7 @@ Process notes: the stub's "Roberts and the Alands put it around 125" and "Orsini
 **What would settle it:** The article, its closing pages.
 **Needs:** Nongbri 2005, The Use and Abuse of P52
 **Tried:** 2026-12-10, source-node: Cambridge Core (opening paragraph only); OpenAlex lists no open copy.
+2026-12-10, clear-queue: OpenAlex (closed); Crossref (pages 23–48 only); Cambridge Core page and its PDF address (opening paragraph, paywall); brentnongbri.com (no copy of the article); Internet Archive full-text search on both quotations (no hit) and no scan of *HTR* 98/1.
 **Verdict:**
 **Checked by:**
 
@@ -82,31 +85,33 @@ Process notes: the stub's "Roberts and the Alands put it around 125" and "Orsini
 **What would settle it:** The article, in full.
 **Needs:** Nongbri 2020, Palaeography, Precision and Publicity
 **Tried:** 2026-12-10, source-node: Cambridge Core abstract; the NVA record behind OpenAlex's repository link (hdl.handle.net/11250/4868318) carries no file.
+2026-12-10, clear-queue: OpenAlex and Unpaywall (closed, no open location); Semantic Scholar (closed); Crossref (record and abstract); the NVA record via hdl.handle.net/11250/4868318 (no file attached); DOAJ and Europe PMC (nothing); CORE answered 403; brentnongbri.com and its Wayback captures (no copy).
 **Verdict:**
 **Checked by:**
 
 ### V6. The width in the 1938 catalogue
-**Status:** open
+**Status:** corrected
 **Kind:** lead
 **Node:** `Evidence/Papyrus P52`
 **Source:** C. H. Roberts, *Catalogue of the Greek and Latin Papyri in the John Rylands Library Manchester*, vol. III (Manchester University Press, 1938), no. 457.
 **What the node says:** It measures 8.9 by 6.0 cm (Rylands record; Roberts 1936 gives 8.9 by 6).
-**What is open:** The OCR of the 1938 entry reads "8-9 x 5-8 cm", which may be 8.9 by 5.8. Not checked against the page image.
+**What is open:** nothing
 **What would settle it:** The page image of entry 457 in the archive.org scan `catalogueofgreek03john`.
-**Needs:** Roberts 1938, Catalogue vol. III
 **Tried:** 2026-12-10, source-node: archive.org OCR text read; image not checked.
-**Verdict:**
-**Checked by:**
+2026-12-10, clear-queue: the page image of entry 457 (`page/n24.jpg`, printed p. 1) viewed at full size.
+**Verdict:** The 1938 catalogue, entry 457, p. 1, reads "8·9 × 5·8 cm.", with raised decimal points: 8.9 by 5.8 cm, against the library record's 8.9 by 6.0. The Münster register's traditional view also gives "8,9x5,8". The Description now gives both: "The library's record gives its size as 8.9 by 6.0 cm. Colin Roberts, who first published it, gives 8.9 by 5.8 cm in his 1938 catalogue."
+**Checked by:** clear-queue run, 2026-12-10 (pipeline, not a human)
 
 ### V7. Two date labels in the Münster register
-**Status:** open
+**Status:** partial
 **Kind:** lead
 **Node:** `Evidence/Papyrus P52`
 **Source:** Institut für Neutestamentliche Textforschung, *Kurzgefasste Liste*, entry P52 (docID 10052), NTVMR API.
 **What the node says:** The register gives AD 125 to 175, without naming who set that range.
-**What is open:** The document record reads "II (M)" with 125 and 175; the shelf record of the same entry reads "II (A)". What the letters stand for, and which label the register means, is not documented in what was read.
+**What is open:** What the "(A)" and "(M)" labels stand for. The node uses neither, so its wording does not depend on it.
 **What would settle it:** INTF documentation of the date codes, or the printed *Liste*.
-**Needs:** INTF Liste documentation
+**Needs:** Aland 1994, Kurzgefasste Liste
 **Tried:** 2026-12-10, source-node: the API at detail=document and detail=shelfInstance, read in full.
-**Verdict:**
-**Checked by:**
+2026-12-10, clear-queue: the API at both levels again in json, xml, csv and the traditional view in English and German; the API's parameter page; the `/liste` page (a script shell); the NTVMR catalogue and document modules searched for a key to the labels (none).
+**Verdict:** The document record gives "II (M)" with origEarly 125 and origLate 175; the API labels these the earliest and latest year the manuscript was copied, and its traditional view prints "II (M)" in the date column. "II (A)" stands only in the shelf record's display field. The record names no source for the range, so "registers it as AD 125 to 175, without naming who set that range" stands.
+**Checked by:** clear-queue run, 2026-12-10 (pipeline, not a human)

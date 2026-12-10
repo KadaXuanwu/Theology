@@ -19,5 +19,6 @@ Lint: 0 failures | 0 warnings on the note
 **What would settle it:** Hunt's British Academy memoir, or the death notice in *The Times*, May 1926.
 **Needs:** Hunt 1926, Bernard Pyne Grenfell
 **Tried:** 2026-12-10, source-node: the British Academy site answered a Cloudflare challenge, not passed; ODNB and the *Dictionary of British Classicists* paywalled; *Aegyptus* 8 (1927), 114–116 not reached.
+2026-12-10, clear-queue: Internet Archive holds public scans of *Proceedings of the British Academy* for other years but not vol. 12 (1926); its full-text search on his full name with Perth, Eley and the May dates found only lending scans and catalogues, among them the *Concise DNB 1901–1970* entry, whose snippet gives no day; *The Classical Review* May, July and September 1926 (public scans) do not mention him.
 **Verdict:**
 **Checked by:**
