@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Joseph Naveh.md`. Format is in [README.m
 ## Run record
 Built: 2026-12-09, source-node, written in the Tel Dan Stele run by the arbiter with no subagents, then verified cold in a second run (ticket 27) by a verifier subagent on Claude Opus 5.5 and a second over the rewritten text, each consulting Claude Fable 5.2 as an advisor. To sourced.
 Sentences: 14 checked | 13 supported | 1 fixed | 0 cut | 0 unopened | 0 protected-flag. Recheck of the rewritten text: 2 checked | 2 supported. The fix: the Masada volume is cited as the book by Yadin and Naveh, Masada I, from its catalogue record. `kind: linguist` rests on the GND record; the Library of Congress record and Hagelia call him an epigrapher.
-Lint: 0 failures | 0 warnings beyond the link checker's 403 and timeout answers from id.loc.gov, doi.org and lobid.org, whose records the verifiers read by their JSON routes.
+Lint: 0 failures | 0 warnings beyond the link checker's 403 answers from id.loc.gov (and doi.org on George Athas), whose records the verifiers read by their JSON routes and Crossref.
 
 ---
 

@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Hallvard Hagelia.md`. Format is in [READ
 ## Run record
 Built: 2026-12-09, source-node, written in the Tel Dan Stele run by the arbiter with no subagents, then verified cold in a second run (ticket 27) by a verifier subagent on Claude Opus 5.5 and a second over the rewritten text, each consulting Claude Fable 5.2 as an advisor. To sourced.
 Sentences: 10 checked | 7 supported | 2 fixed | 0 cut | 1 unopened | 0 protected-flag. Recheck of the rewritten text: 3 checked | 3 supported. The fixes: "Norwegian" dropped, since the GND record carries only a country code; the unused page 148 dropped from the footnote. The unopened sentence is "None found in print." under Stated Position (V2).
-Lint: 0 failures | 0 warnings beyond the link checker's 403 and timeout answers from id.loc.gov, doi.org and lobid.org, whose records the verifiers read by their JSON routes.
+Lint: 0 failures | 0 warnings beyond the link checker's 403 answers from id.loc.gov (and doi.org on George Athas), whose records the verifiers read by their JSON routes and Crossref.
 
 ---
 

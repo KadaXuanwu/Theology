@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Avraham Biran.md`. Format is in [README.
 ## Run record
 Built: 2026-12-09, source-node, written in the Tel Dan Stele run by the arbiter with no subagents, then verified cold in a second run (ticket 27) by a verifier subagent on Claude Opus 5.5 and a second over the rewritten text, each consulting Claude Fable 5.2 as an advisor. To sourced.
 Sentences: 13 checked | 12 supported | 1 fixed | 0 cut | 0 unopened | 0 protected-flag. Recheck of the rewritten text: 3 checked | 1 supported | 2 fixed. The fixes: "Israeli" dropped, since only the Library of Congress record carries it, quoting Wikipedia; the dates of 1966 and 1974 taken out of the Description, as the template asks; "led the excavations at Tel Dan" now rests on Hagelia's p. 143, and "dug from the first season" on his p. 1, after the recheck found that no source said he led it from the first season.
-Lint: 0 failures | 0 warnings beyond the link checker's 403 and timeout answers from id.loc.gov, doi.org and lobid.org, whose records the verifiers read by their JSON routes.
+Lint: 0 failures | 0 warnings beyond the link checker's 403 answers from id.loc.gov (and doi.org on George Athas), whose records the verifiers read by their JSON routes and Crossref.
 
 ---
 

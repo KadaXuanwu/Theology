@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Gary A. Rendsburg.md`. Format is in [REA
 ## Run record
 Built: 2026-12-09, source-node, written in the Tel Dan Stele run by the arbiter with no subagents, then verified cold in a second run (ticket 27) by a verifier subagent on Claude Opus 5.5 and a second over the rewritten text, each consulting Claude Fable 5.2 as an advisor. To sourced.
 Sentences: 10 checked | 6 supported | 4 fixed | 0 cut | 0 unopened | 0 protected-flag. Recheck of the rewritten text: 6 checked | 6 supported. The fixes: "American" dropped, since the GND record carries only a country code; the Library of Congress record ("Old Testament scholars") and the Rutgers faculty page now carry his field and his chair; the dates taken out of the Description; the 1988 article cited with its journal, volume and pages; page 51 dropped from the Hagelia footnote.
-Lint: 0 failures | 0 warnings beyond the link checker's 403 and timeout answers from id.loc.gov, doi.org and lobid.org, whose records the verifiers read by their JSON routes.
+Lint: 0 failures | 0 warnings beyond the link checker's 403 answers from id.loc.gov (and doi.org on George Athas), whose records the verifiers read by their JSON routes and Crossref.
 
 ---
 
