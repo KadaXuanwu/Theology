@@ -2,6 +2,10 @@
 type: term
 kind: palaeography
 status: sourced
+sourced-with:
+  - Claude Sonnet 5.5
+  - Claude Opus 5.5
+  - Claude Fable 5.2
 tags: []
 ---
 # Description

@@ -2,10 +2,14 @@
 type: term
 kind: biblical studies
 status: sourced
+sourced-with:
+  - Claude Sonnet 5.5
+  - Claude Opus 5.5
+  - Claude Fable 5.2
 tags: []
 ---
 # Description
-The four letter Hebrew name of God, written YHWH, which the *Jewish Encyclopedia* calls "the distinctive personal name of the God of Israel".[^je-1905] Early rabbinic works called it simply "the Name", and also "the Tetragrammaton" or "the Quadriliteral Name".[^je-1905] It was written in consonants only, and the form "Jehovah" arose from reading those consonants with the vowels of Adonai ("Lord"), which the [[Masorete|Masoretes]] wrote into the text to show that Adonai was to be read in its place.[^je-1905] Scribes of the Judean Desert scrolls wrote the name in more than one way: usually in the square script, in some twenty-eight texts in [[Palaeo-Hebrew script|paleo-Hebrew]] characters, and in some in four dots set in its place.[^tov-2004]
+The four letter Hebrew name of God, written YHWH, which the *Jewish Encyclopedia* calls "the distinctive personal name of the God of Israel".[^je-1905] Early rabbinic works called it simply "the Name", and also "the Tetragrammaton" or "the Quadriliteral Name".[^je-1905] It was written in consonants only, and the form "Jehovah" arose from reading those consonants with the vowels of Adonai ("Lord"), which the [[Masorete|Masoretes]] wrote into the text to show that Adonai was to be read in its place.[^je-1905] Most scribes of the Qumran texts wrote it in the square script. In twenty-eight texts, a count Tov queries as perhaps twenty-nine, it is in [[Palaeo-Hebrew script|paleo-Hebrew]] characters, and in some four dots stand in its place.[^tov-2004]
 
 # Source
 - "Names of God", sections "Biblical Data" (under "Yhwh") and "In Rabbinical Literature" (under "The Name"), *The Jewish Encyclopedia*, vol. 9, pp. 160–161.[^je-1905]

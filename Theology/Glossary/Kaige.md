@@ -2,10 +2,14 @@
 type: term
 kind: biblical studies
 status: sourced
+sourced-with:
+  - Claude Sonnet 5.5
+  - Claude Opus 5.5
+  - Claude Fable 5.2
 tags: []
 ---
 # Description
-A Jewish revision of the [[Old Greek]] that brings it closer to the Hebrew text later contained in the [[Masoretic Text]], named after its most characteristic rendering, καίγε ("at least"), of the Hebrew particle גם ("also").[^tov-1999][^tov-2005] Emanuel Tov describes the Jewish revisions found at Nahal Hever as made "towards" the "proto-rabbinic (proto-Masoretic)" Hebrew text.[^tov-2008-greek] The group is usually called kaige-Th, or kaige-Theodotion, because "in antiquity Theodotion's name was attached to this anonymous revision".[^tov-1999] In the Greek Minor Prophets scroll from Nahal Hever, 8HevXIIgr, Tov finds "overwhelming evidence" for a revision of the Old Greek "(probably part of the kaige-Th group)". One mark of it is that "the reviser attempted to express every element of the Hebrew with a separate Greek element".[^tov-2008-greek] Whether the group is one recension is open: Tov wrote in 1972 that it "is hard to determine whether the group indeed forms a unity", and that the evidence he cites from Schmitt means it "must have been composed of at least two layers".[^tov-1999]
+A Jewish revision of the [[Old Greek]] that brings it closer to the Hebrew text later contained in the [[Masoretic Text]], named after its most characteristic rendering, καίγε ("at least"), of the Hebrew particle גם ("also").[^tov-1999][^tov-2005] Emanuel Tov describes the Jewish revisions found at the Judean Desert sites other than Qumran as made "towards" the "proto-rabbinic (proto-Masoretic)" Hebrew text.[^tov-2008-greek] Tov calls the group kaige-Th, or kaige-Theodotion, because "in antiquity Theodotion's name was attached to this anonymous revision".[^tov-1999] In the Greek Minor Prophets scroll from Nahal Hever, 8HevXIIgr, Tov finds "overwhelming evidence" for a revision of the Old Greek "(probably part of the kaige-Th group)". One mark of it is that "the reviser attempted to express every element of the Hebrew with a separate Greek element".[^tov-2008-greek] Whether the group is one recension was questioned by Tov, who wrote that it "is hard to determine whether the group indeed forms a unity", and that the evidence he cites from Schmitt means it "must have been composed of at least two layers".[^tov-1999]
 
 # Source
 - Emanuel Tov, "The Greek Biblical Texts from the Judean Desert", section on 8HevXII gr, and the summary, author's copy pp. 25–26 and 28.[^tov-2008-greek]
