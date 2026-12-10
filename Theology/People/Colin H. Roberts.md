@@ -1,8 +1,8 @@
 ---
 type: person
 kind: papyrologist
-born: 8 June 1909
-died: 11 February 1990
+born: 8 June 1909, Stoke Newington
+died: 11 February 1990, Broadwindsor
 location: Oxford
 status: sourced
 tags:
@@ -15,7 +15,7 @@ sourced-with:
   - Claude Fable 5.2
 ---
 # Description
-Colin H. Roberts was a papyrologist who identified and published Papyrus P52, a fragment of the Fourth Gospel held in the John Rylands Library.[^rylands-p52] He was a Fellow of St John's College, Oxford, and Secretary to the Delegates of Oxford University Press.[^roberts-1936][^who-was-who]
+Colin H. Roberts was a papyrologist who identified and published Papyrus P52, a fragment of the Fourth Gospel held in the John Rylands Library.[^rylands-p52] He was a Fellow of St John's College, Oxford, and Secretary to the Delegates of Oxford University Press.[^roberts-1936][^who-was-who][^dnb-1996]
 
 # Work
 - *An Unpublished Fragment of the Fourth Gospel in the John Rylands Library* (Manchester University Press, 1935).[^roberts-1935]
@@ -33,4 +33,5 @@ None found in print.
 [^roberts-1979]: Colin H. Roberts, *Manuscript, Society and Belief in Early Christian Egypt* (Oxford University Press for the British Academy, 1979).
 [^roberts-skeat-1983]: Colin H. Roberts and T. C. Skeat, *The Birth of the Codex* (Oxford University Press for the British Academy, 1983).
 [^who-was-who]: ["Roberts, Colin Henderson"](https://doi.org/10.1093/ww/9780199540884.013.u168578), *Who Was Who* (Oxford University Press, 2007).
+[^dnb-1996]: D. A. Russell, "Roberts, Colin Henderson (1909–1990)", in C. S. Nicholls (ed.), *The Dictionary of National Biography 1986–1990* (Oxford University Press, 1996), 376–377; scan, <https://archive.org/details/dictionaryofnati19861990lees>.
 [^rylands-p52]: John Rylands Research Institute and Library, ["Greek P 457"](https://www.digitalcollections.manchester.ac.uk/view/MS-GREEK-P-00457/1), *Manchester Digital Collections*; record fields in the [IIIF manifest](https://www.digitalcollections.manchester.ac.uk/iiif/MS-GREEK-P-00457).
