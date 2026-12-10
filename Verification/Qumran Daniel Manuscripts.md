@@ -12,26 +12,27 @@ Newest academic source: 2025 (Popović et al.; da Silva)
 Sentences: two cold verifiers split by section: 75 checked | 55 supported | 19 fixed | 4 cut (density) | 0 unopened | 0 protected-flag, all applied.
 Effort: same (Description verifier).
 Rulings: not run, evidence note
-Points: 2 carried | 1 carried in part. Point 1: eight, by the IAA catalogue, Nel 2006 and Machiela 2023, with Machiela's "or possibly nine" (Puech's 4QDn f) and the doubt whether 4Q116 held the whole book. Point 2: Cross's late second century date and his "half century" remark are carried, and Segal 2021 and Suchard 2022 carry the 167 to 164 BC and 160s dates for the visions; "the oldest" is not carried, since Nel 2006 dates 4Q116 the same as 4Q114, and Nel reports Ulrich's edition date for 4Q114 as 50 BC. The radiocarbon range, 230 to 160 BC kept or 355 to 285 BC dropped, stands beside it. Point 3: carried; only 4Q116 holds Daniel 9, at 9:12–17 (Nel 2006, checked against the ETCBC data).
-Lint: see the delivery; no warning on the note.
+Points: 2 carried | 1 carried in part. Point 1: eight, by the IAA catalogue, Nel 2006 and Machiela 2023, with Machiela's "or possibly nine" (Puech's 4QDn f) and the doubt whether 4Q116 held the whole book. Point 2: Cross's late second century date and his "half century" remark are carried, and Segal 2021 and Suchard 2022 carry the 167 to 164 BC and 160s dates for the visions; "the oldest" is not carried, since Nel 2006 dates 4Q116 the same as 4Q114, and so does Ulrich's 2001 table (V1). Nel's report that the edition dates 4Q114 to 50 BC was taken out after clear-queue found Flint and Ulrich 2001 against it. The radiocarbon range, 230 to 160 BC kept or 355 to 285 BC dropped, stands beside it. Point 3: carried; only 4Q116 holds Daniel 9, at 9:12–17 (Nel 2006, checked against the ETCBC data).
+Lint: 0 failures | 0 warnings on the note. About 1200 words of prose.
 Failing balance rules: rule 3 on the 4Q114 radiocarbon range: the range rests on Tier A academic work and the replies to it are an interview and blog comments. No peer reviewed reply was found. Limits names the venues.
 People and terms: none created. Every person named in the prose has a node. Nel, Machiela, Suchard and Segal stay in the footnotes; Antiochus IV is not named, so no node was needed. "Siglum" and "semicursive" were taken out of the prose rather than given entries.
-Process notes: the Popović et al. paper says 4Q114 "preserves Daniel 8–11"; every list read gives 10:5–11:29, and the note states both. The S2 appendix shows 4Q114 was first measured on a machine retired in 2017, so the note says the study gave the age, not that it was measured in 2025. Nel's Tables 1 and 2 misalign in `pdftotext -layout`; `-raw` pairs them correctly. Where the template asks for the current location, only the Cave 1 holders were found; see V4.
+Process notes: the Popović et al. paper says 4Q114 "preserves Daniel 8–11"; every list read gives 10:5–11:29, and the note states both. The S2 appendix shows 4Q114 was first measured on a machine retired in 2017, so the note says the study gave the age, not that it was measured in 2025. Nel's Tables 1 and 2 misalign in `pdftotext -layout`; `-raw` pairs them correctly. For the current location, the Cave 1 holders and Machiela's general statement on the Cave 4 scrolls were found; no statement names the holder of 6Q7 (V4).
 
 ---
 
 ### V1. Ulrich's own dates and the extent of 4Q116
-**Status:** open
+**Status:** partial
 **Kind:** content
 **Node:** `Evidence/Qumran Daniel Manuscripts`
 **Source:** Eugene Ulrich, editions of 4QDan a–e, in *Qumran Cave 4.XI: Psalms to Chronicles*, Discoveries in the Judaean Desert XVI (Clarendon Press, 2000), 239–289, esp. 270 and 287.
 **What the node says:** The palaeographic dates given for 4Q112, 4Q113 and 4Q115 (from Machiela 2023), the account of Cross's changing date for 4Q114 (from the S4 appendix of Popović et al. 2025, which cites DJD XVI), Nel's report that Ulrich dates 4Q114 to 50 BC, and Ulrich's judgement that 4Q116 held only a segment of the book (reported by Tov 2008).
-**What is open:** every one of these is read in a source that reports DJD XVI, not in DJD XVI. The two reports of the 4Q114 date pull apart: S4 has Cross back at the late second century, Nel has Ulrich at 50 BC.
+**What is open:** DJD XVI itself, at 270 (the date of 4Q114) and 287 (the extent of 4Q116). Nel 2006, 611 says Ulrich's edition dates 4Q114 to 50 BC; Flint 2001 says the edition "retains the earlier dating", and Ulrich's own 2001 table gives "late 2nd or early 1st c. BCE". Only the edition settles which is right.
 **What would settle it:** DJD XVI, 270 (palaeography of 4Q114) and 287 (format and extent of 4Q116); the 1989 preliminary edition in *BASOR* 274, 3–26, would answer the first.
 **Needs:** Ulrich 2000, DJD XVI
 **Tried:** 2026-12-10, source-node: Crossref records for the *BASOR* articles (no abstract); the Oxford and Brill pages refuse curl; Internet Archive full-text search returned nothing usable for "4QDane" or "4Q116".
-**Verdict:**
-**Checked by:**
+2026-12-10, clear-queue: Machiela 2023 (OAPEN PDF) read in full, 232, 236 and 240, gives the Ulrich dates as the node does; Internet Archive full-text search of the Archive's lending scan of Collins and Flint, *The Book of Daniel: Composition and Reception* (Brill, 2001): Ulrich's "The Text of Daniel in the Qumran Scrolls", Table 1 at 574, has 4Q114 and 4Q116 at "late 2nd or early 1st c. BCE", and Flint's chapter at 331 says Cross later listed 4QDan c at 100–50 BCE but "in the recent critical edition Eugene Ulrich retains the earlier dating" (snippets); a Princeton Symposium note (snippet) points to Ulrich in *BASOR* 274, 18 for 4Q116 holding only parts of chapter 9; DJD XVI not on the Archive, publisher pages refuse curl.
+**Verdict:** Machiela's report of Ulrich's dates for 4Q112, 4Q113 and 4Q115 is confirmed in full. The snippets from Ulrich and Flint 2001 contradict Nel's 50 BC, so the node's sentence reporting Nel's 50 BC was taken out by the source-node run; the node now gives Cross's dates and Nel's own range only. DJD XVI was not read.
+**Checked by:** clear-queue run, 2026-12-10 (pipeline, not a human)
 
 ### V2. Page of Cross's "half century" sentence
 **Status:** partial
@@ -39,12 +40,13 @@ Process notes: the Popović et al. paper says 4Q114 "preserves Daniel 8–11"; e
 **Node:** `Evidence/Qumran Daniel Manuscripts`
 **Source:** Frank Moore Cross, *The Ancient Library of Qumran*, 3rd ed. (Sheffield Academic Press, 1995).
 **What the node says:** Cross wrote that one copy, in the script of the late second century BC, is "no more than about a half century younger than the autograph" of Daniel.
-**What is open:** the wording is confirmed in the 1995 printing by Internet Archive full-text snippets, and Nel 2006 and the S4 appendix quote it in full. The page is not confirmed; Nel gives 43.
+**What is open:** the page of the 1995 printing seen directly. Nel 2006, 611 and Flint 2001, n. 7 (snippet) both give 43 for the Fortress imprint; the node cites the Sheffield imprint, and Nel follows Flint closely, so the two are not independent.
 **What would settle it:** the page of the 1995 printing.
 **Needs:** Cross 1995, The Ancient Library of Qumran
 **Tried:** 2026-12-10, source-node: Internet Archive full-text search of the Archive's own lending scans (1958, 1961 and 1995 printings) gives the wording but no page; Google Books quota exhausted.
-**Verdict:**
-**Checked by:**
+2026-12-10, clear-queue: Internet Archive full-text search of both 1995 lending scans (Sheffield, ancientlibraryof0000cros; Fortress, ancientlibraryof0000cros_i9n8) confirms the wording, page_num 1 for the whole file; the search-inside endpoint answers "Item not available"; Google Books API 429; *Reason & Revelation* 45/8 (2025) gives 43 for the 1961 edition, which does not bear on 1995.
+**Verdict:** The wording stands in both 1995 printings (snippets). The page, 43 by two citing works for the Fortress imprint, is not seen.
+**Checked by:** clear-queue run, 2026-12-10 (pipeline, not a human)
 
 ### V3. What Puech's 4QDn f holds
 **Status:** open
@@ -52,22 +54,24 @@ Process notes: the Popović et al. paper says 4Q114 "preserves Daniel 8–11"; e
 **Node:** `Evidence/Qumran Daniel Manuscripts`
 **Source:** Émile Puech, "Un nouveau manuscrit de Daniel: 4QDnf = 4Q116a", in *Is There a Text in This Cave? Studies in the Textuality of the Dead Sea Scrolls in Honour of George J. Brooke*, ed. Ariel Feldman, Maria Cioată and Charlotte Hempel (Brill, 2017), 123–132.
 **What the node says:** that Puech proposed a ninth copy, 4QDn f, in 2017, and that the 2023 handbook counts it among the copies with text from the Aramaic chapters.
-**What is open:** the chapter itself: which fragments Puech assigns to 4QDn f and which verses. This decides whether the count of eight and the absence of Daniel 9:24–27 hold for it too.
+**What is open:** which fragments and verses Puech assigns to 4QDn f, and so whether the count of eight and the absence of Daniel 9:24–27 hold for it.
 **What would settle it:** Puech's chapter, 123–132.
 **Needs:** Puech 2017, Un nouveau manuscrit de Daniel
 **Tried:** 2026-12-10, source-node: Crossref record (title, pages, year) and Machiela 2023's report, read in full; brill.com refuses curl.
-**Verdict:**
-**Checked by:**
+2026-12-10, clear-queue: Crossref record confirmed; brill.com and doi.org refuse curl; OpenAlex title search returned nothing; Internet Archive full-text search finds no copy, only Machiela 2023 (read in full, 223, 230, 234) and a bibliography entry in a user uploaded CSCO volume (snippet).
+**Verdict:** Machiela 2023 makes 4QDn f conditional: five copies hold Aramaic chapters, "or six, if Puech is correct". The node's Limits sentence was reworded to keep that condition. The chapter itself was not reached.
+**Checked by:** clear-queue run, 2026-12-10 (pipeline, not a human)
 
 ### V4. Where the Cave 4 and Cave 6 copies are held
-**Status:** open
+**Status:** partial
 **Kind:** lead
 **Node:** `Evidence/Qumran Daniel Manuscripts`
 **Source:** Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library, entries 4Q112-1 to 4Q116-1 and 6Q7-1.
 **What the node says:** that the IAA catalogue lists 4Q112 to 4Q116 and 6Q7 with its own numbers and that the IAA supplied the 4Q114 samples. It does not say who holds the six.
-**What is open:** a source that states the current holder of 4Q112 to 4Q116 and 6Q7. The catalogue pages give numbers, not a holder.
+**What is open:** a statement naming the holder of each of 4Q112 to 4Q116, and anything at all on 6Q7.
 **What would settle it:** an IAA or Israel Museum statement of custody for these fragments, or a catalogue such as Tov's *Revised Lists* that gives the holder.
 **Needs:** Tov 2010, Revised Lists of the Texts from the Judaean Desert
 **Tried:** 2026-12-10, source-node: the eight IAA manuscript pages read in full (no holder field filled); Popović et al. S2 says only that the 4Q114 samples came from the IAA.
-**Verdict:**
-**Checked by:**
+2026-12-10, clear-queue: Machiela 2023 (OAPEN PDF), printed page 12, read in full; IAA "Conservation", "Discovery and Publication" and "Discovery Sites" pages give nothing on these fragments; Tov's *Revised Lists* on the Archive is a lending scan and its snippets show no Daniel entry.
+**Verdict:** Machiela 2023, 12: the IAA took over the scrolls kept at the Palestine Archaeological Museum after 1967, "eventually moving them to their current location, at the Israel Museum in Jerusalem". The node now says this of the Cave 4 scrolls. Machiela's profiles place 4Q112, 4Q113 and 4Q115 at that museum; 4Q114, 4Q116 and 6Q7 are not covered by a statement naming them.
+**Checked by:** clear-queue run, 2026-12-10 (pipeline, not a human)
