@@ -9,11 +9,11 @@ Sources: 23 total (the Popović appendices and the two IAA records counted as on
 Best source: main A, academic (Flint's edition in DJD XXXVIII, not read; Popović et al. 2025 and the ETCBC transcription read in full) | counter A, academic (Swenson 2004 and Linville 2005, read in full)
 Continental: checked by the reception researcher. Tournay (VT 1973), Barthélemy's *Critique textuelle* IV and *Psalm 22 und die Passionsgeschichten der Evangelien* (2007) were found as snippets or citations only; nothing reachable treats the verse in full. German and French full-text queries with diacritics failed to run.
 Newest academic source: 2025 (Popović et al.); on the reading, Salvesen 2024. Flint 1997 and 2000 are over 25 years old and nothing newer on the verb reading was read in full (Postell and Justiss 2025, abstract only, V10).
-Sentences: three cold verifiers split by section: 92 checked | 43 supported | 46 fixed | 2 cut | 0 unopened | 0 protected-flag. All fixes applied. The arbiter also cut the Gallican Psalter sentence (Tier C source) and the sentence on the Septuagint as the older witness (no source).
+Sentences: three cold verifiers split by section: 92 checked | 43 supported | 46 fixed | 2 cut | 0 unopened | 0 protected-flag. All fixes applied. A fourth, narrow cold pass over the sentences added after them and the two person notes: 48 checked | 32 supported | 11 fixed | 0 cut | 3 consistent with snippets only (Reed 1994, V4) | 2 statements of absence; all fixes applied. The arbiter also cut the Gallican Psalter sentence (Tier C source) and the sentence on the Septuagint as the older witness (no source).
 Effort: less on the main case (Description verifier). Applied: the verb reading now stands in Flint's co-edited translation (snippet, V7), a 1990 study's "least troublesome reading" (through Linville), de Rossi's conclusion that the written כארו should be restored, and the Latin witnesses with *fixerunt*. The studies proposing verbs stay unnamed in prose, cited through Swenson and Linville, to keep person nodes to the scholars the note quotes.
 Rulings: not run, evidence note
-Points: 1 carried in part | 1 carried. Point 1: not carried as worded. The scroll is the one Judaean Desert copy where the disputed word survives legibly, but 4Q88 also holds the verse (its word all uncertain or restored), medieval Hebrew manuscripts carry the waw form, and the Greek, Latin and Syriac versions read verbs. AD 50–68 is Flint's palaeographic date; Cross gives AD 75–100 and the radiocarbon range is AD 10–205. Point 2: carried in Shows (the two readings, the letter, the form, the meaning, the versions, where the readings stand).
-Lint: 0 failures | 0 warnings on the note or the two person notes beyond link checks: the DOIs of Linville 2005 and Salvesen 2024 answer 403 to the checker and the two Wayback issue files answer 429 (rate limit); all four were read live by the verifiers.
+Points: 1 carried in part | 1 carried. Point 1: not carried as worded. Swenson calls it the only Dead Sea Scrolls text of the verse, but 4Q88 also holds it (its word all uncertain or restored), medieval Hebrew manuscripts carry the waw form, and the Greek, Latin and Syriac versions read verbs. AD 50–68 is Flint's palaeographic date; Cross gives AD 75–100 and the radiocarbon range is AD 10–205. Point 2: carried in Shows (the two readings, the letter, the form, the meaning, the versions, where the readings stand).
+Lint: 0 failures | 0 warnings on the note or the two person notes beyond link checks: the DOIs of Linville 2005 and Salvesen 2024 answer 403 to the checker and the two Wayback issue files answer 429 (rate limit); all four were read live by the verifiers. About 1,700 words of prose, past the 1,500 split line: the Shows bullets on the versions, the roots and the meaning belong to the verse more than the scroll, and would split into a claim note on the reading of Psalm 22:16, which the vault lacks. Not split here, since the ticket scopes this node only.
 Failing balance rules: rule 9 in part. The verb reading's defenders are not read in full in their own words; Flint's edition and monograph were unreachable and reach the note through Swenson, who argues the other way.
 People and terms: Kristin M. Swenson and James R. Linville written as person nodes from their author and university pages, Crossref records and their JBL articles. Swenson's birthplace is on her own site without a year, so `born` is left out; Linville's 1998 and 2008 imprints rest on catalogue records. No glossary entry was written: the Peshitta, the Cairo Genizah and the Palestine Archaeological Museum are identified in a clause, and the later Greek revisions are described rather than named.
 Process notes: the stub's "excavated at the Cave of Letters" is not carried. The catalogues put the Psalm 22 pieces in the Seiyal collection and join them to Yadin's excavated Psalm 15 fragment. The radiocarbon sample is from fragment 10 (S10, Table S20), not from the Psalm 22 fragments. The ETCBC readme gives Flint's edition as pp. 142–166 against 141–166 in Bouzard's note (V1). Two researchers each made one request that broke the access rules (a changed user agent, a search query); both were refused by the sandbox and nothing from them was used. The vault's argument note says this scroll was radiocarbon dated to AD 10 to 205; that holds for the scroll, though the sample came from another fragment of it.
@@ -139,3 +139,63 @@ Process notes: the stub's "excavated at the Cave of Letters" is not carried. The
 **Needs:** Postell 2025, The Crux of Psalm 22:17
 **Tried:** 2026-12-10, source-node: the PDF answered 403 and jbtc.org 522; abstract only.
 2026-12-10, clear-queue: OpenAlex search rate limited; not retried.
+
+### V11. Vall's 1997 proposal
+**Status:** partial
+**Kind:** content
+**Node:** `Evidence/Nahal Hever Psalms Scroll`
+**Source:** Gregory Vall, "Psalm 22:17B: 'The Old Guess'", *Journal of Biblical Literature* 116/1 (1997), 45–56.
+**What the node says:** That a 1997 study revived the proposal אסרו, "they bound", with letters transposed and then miscorrected.
+**What is open:** Vall's own argument; the node reports it through Swenson 2004 and Linville 2005, both read in full.
+**What would settle it:** the article in full.
+**Needs:** Vall 1997, The Old Guess
+**Tried:** 2026-12-10, source-node: publisher page closed; no free copy found by the researchers.
+2026-12-10, clear-queue: OpenAlex lists no open location for the JBL articles; Wayback holds no capture of the sbl-site issue files for 116/1 and 117/3; the other two were not found in a free copy.
+
+### V12. Kaltner's 1998 reply
+**Status:** partial
+**Kind:** content
+**Node:** `Evidence/Nahal Hever Psalms Scroll`
+**Source:** John Kaltner, "Psalm 22:17b: Second Guessing 'The Old Guess'", *Journal of Biblical Literature* 117/3 (1998), 503–506.
+**What the node says:** That a 1998 reply read "bind" from an Arabic cognate, changing only yod to waw.
+**What is open:** Kaltner's own argument; reported through Swenson and Linville, read in full.
+**What would settle it:** the article in full.
+**Needs:** Kaltner 1998, Second Guessing
+**Tried:** 2026-12-10, source-node: publisher page closed; no free copy found by the researchers.
+2026-12-10, clear-queue: OpenAlex lists no open location for the JBL articles; Wayback holds no capture of the sbl-site issue files for 116/1 and 117/3; the other two were not found in a free copy.
+
+### V13. Allen's 1971 reading
+**Status:** partial
+**Kind:** content
+**Node:** `Evidence/Nahal Hever Psalms Scroll`
+**Source:** Leslie C. Allen, "Cuckoos in the Textual Nest: At 2 Kings xx. 13; Isa. xlii. 10; xlix. 24; Ps. xxii. 17; 2 Chron. v. 9", *Journal of Theological Studies* 22 (1971), 143–150.
+**What the node says:** That Swenson reports a 1971 reading of a verb whose root was "otherwise lost in Hebrew".
+**What is open:** Allen's own words; the quotation is as Swenson gives it.
+**What would settle it:** the article in full.
+**Needs:** Allen 1971, Cuckoos in the Textual Nest
+**Tried:** 2026-12-10, source-node: publisher page closed; no free copy found by the researchers.
+2026-12-10, clear-queue: OpenAlex lists no open location for the JBL articles; Wayback holds no capture of the sbl-site issue files for 116/1 and 117/3; the other two were not found in a free copy.
+
+### V14. Roberts's 1973 root
+**Status:** partial
+**Kind:** content
+**Node:** `Evidence/Nahal Hever Psalms Scroll`
+**Source:** J. J. M. Roberts, "A New Root for an Old Crux, Ps. XXII 17c", *Vetus Testamentum* 23 (1973), 247–252.
+**What the node says:** That a 1973 study proposed a root related to Akkadian karû, "to be short, shrunken, shriveled".
+**What is open:** Roberts's own argument; reported through Swenson, read in full.
+**What would settle it:** the article in full.
+**Needs:** Roberts 1973, A New Root for an Old Crux
+**Tried:** 2026-12-10, source-node: publisher page closed; no free copy found by the researchers.
+2026-12-10, clear-queue: OpenAlex lists no open location for the JBL articles; Wayback holds no capture of the sbl-site issue files for 116/1 and 117/3; the other two were not found in a free copy.
+
+### V15. Heinemann's 1990 view
+**Status:** partial
+**Kind:** content
+**Node:** `Evidence/Nahal Hever Psalms Scroll`
+**Source:** Mark H. Heinemann, "An Exposition of Psalm 22", *Bibliotheca Sacra* 147 (1990), 286–308.
+**What the node says:** That Linville reports a 1990 study holding "pierced" to be "the least troublesome reading".
+**What is open:** Heinemann's own words at p. 296; the node quotes Linville's report of them.
+**What would settle it:** the article in full.
+**Needs:** Heinemann 1990, An Exposition of Psalm 22
+**Tried:** 2026-12-10, source-node: publisher page closed; no free copy found by the researchers.
+2026-12-10, clear-queue: OpenAlex lists no open location for the JBL articles; Wayback holds no capture of the sbl-site issue files for 116/1 and 117/3; the other two were not found in a free copy.
