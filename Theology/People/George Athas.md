@@ -1,13 +1,16 @@
 ---
 type: person
 kind: biblical scholar
-location: Moore Theological College, Sydney
-status: drafted
+location: Moore Theological College, Newtown
+status: sourced
 tags:
   - old-testament
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Fable 5.2
 ---
 # Description
-George Athas is a scholar of the Old Testament and director of research at Moore Theological College in Sydney.[^loc-athas][^moore][^gnd-athas] His doctoral dissertation, submitted to the University of Sydney, was the first on the Tel Dan inscription.[^hagelia-2009]
+George Athas is a scholar of the Old Testament and director of research at Moore Theological College.[^loc-athas][^moore][^gnd-athas] His doctoral dissertation, submitted to the University of Sydney, was the first on the Tel Dan inscription.[^hagelia-2009]
 
 # Work
 - *The Tel Dan Inscription: A Reappraisal and a New Interpretation* (2003).[^lobid-athas-2003]

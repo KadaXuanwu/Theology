@@ -3,9 +3,12 @@ type: person
 kind: biblical scholar
 born: 1954
 location: Rutgers University, Cornell University
-status: drafted
+status: sourced
 tags:
   - old-testament
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Gary A. Rendsburg is a scholar of the Hebrew Bible who holds the Blanche and Irving Laurie Chair in Jewish History at Rutgers University, after a chair at Cornell University.[^loc-rendsburg][^rutgers][^gnd-rendsburg] An article of his argued that an Aramean scribe would write bytdwd on the Tel Dan inscription as one word.[^hagelia-2009]

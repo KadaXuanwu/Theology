@@ -4,9 +4,12 @@ kind: linguist
 born: 21 January 1928
 died: 11 November 2011
 location: Hebrew University of Jerusalem
-status: drafted
+status: sourced
 tags:
   - ancient-near-east
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Joseph Naveh was an Israeli scholar of Semitic languages and ancient scripts, and a professor at the Hebrew University of Jerusalem.[^gnd-naveh][^loc-naveh] With [[Avraham Biran]] he edited the Aramaic inscription from Tel Dan.[^hagelia-2009]

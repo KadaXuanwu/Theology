@@ -4,9 +4,12 @@ kind: biblical scholar
 born: 20 April 1945, Cardiff
 died: 31 May 2018
 location: University of Sheffield
-status: drafted
+status: sourced
 tags:
   - old-testament
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Philip R. Davies was a British biblical scholar and emeritus professor of biblical studies at the University of Sheffield.[^gnd-davies] He disputed the reading "House of David" on the Tel Dan inscription.[^hagelia-2009]
