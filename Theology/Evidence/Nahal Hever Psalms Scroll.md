@@ -79,4 +79,4 @@ Flint dated the handwriting to AD 50–68. [[Frank Moore Cross]] called the scri
 [^lagarde-1874]: Paul de Lagarde, ed., [*Psalterium iuxta Hebraeos Hieronymi*](https://archive.org/details/psalteriumiuxta00lagagoog) (B. G. Teubner, 1874), Psalm 21(22):17.
 [^derossi-1788]: Giovanni Bernardo de Rossi, [*Variae lectiones Veteris Testamenti*](https://archive.org/details/VariaeLectiones), vol. 4 (Bodoni, 1788), Psalmi, at XXII 17, 14–19.
 [^rashi-ps]: Rashi on [Psalms 22:17](https://www.sefaria.org/Rashi_on_Psalms.22.17), trans. A. J. Rosenberg, *The Judaica Press Complete Tanach with Rashi*, Sefaria.
-[^kimhi-ps]: David Kimhi, commentary on Psalm 22:17, in [*The Longer Commentary of R. David Ḳimḥi on the First Book of Psalms*](https://www.sefaria.org/Radak_on_Psalms.22.17), trans. R. G. Finch (Society for Promoting Christian Knowledge, 1919), Sefaria.
+[^kimhi-ps]: David Kimhi, commentary on Psalm 22:17, in [*The Longer Commentary of R. David Ḳimḥi on the First Book of Psalms*](https://www.sefaria.org/Radak_on_Psalms.22.17), trans. R. G. Finch (London, 1919), Sefaria.
