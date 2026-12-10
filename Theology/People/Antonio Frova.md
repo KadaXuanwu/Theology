@@ -3,7 +3,7 @@ type: person
 kind: archaeologist
 born: 21 July 1914, Verona
 died: 19 May 2007, Milan
-location: Milan, Caesarea Maritima
+location: Caesarea Maritima
 status: sourced
 tags:
   - archaeology

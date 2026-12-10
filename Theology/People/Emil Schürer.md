@@ -15,7 +15,8 @@ Emil Schürer was a German Protestant theologian and historian of the Jewish peo
 
 # Work
 - *Lehrbuch der neutestamentlichen Zeitgeschichte* (1874).[^dahm-2007]
-- *Geschichte des jüdischen Volkes im Zeitalter Jesu Christi*, 3 vols. (1886–1890), an expansion of the *Lehrbuch*; an English revision edited by Geza Vermes and others appeared as *The History of the Jewish People in the Age of Jesus Christ*, 3 vols. (1973–1987).[^dahm-2007]
+- *Geschichte des jüdischen Volkes im Zeitalter Jesu Christi*, 3 vols. (1886–1890), an expansion of the *Lehrbuch*.[^dahm-2007]
+- *The History of the Jewish People in the Age of Jesus Christ*, an English revision edited by Geza Vermes and others, 3 vols. (1973–1987).[^dahm-2007]
 - *A History of the Jewish People in the Time of Jesus Christ*, div. 1, vol. 2, trans. John Macpherson (Charles Scribner's Sons, 1891).[^schurer-1891]
 
 # Stated Position

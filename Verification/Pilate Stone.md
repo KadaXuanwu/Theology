@@ -9,7 +9,7 @@ Sources: 8 total | academic 7 | neutral-secondary 1 | confessional 0 | counter 0
 Best source: main A, academic (Alföldy 1999 and 2002, read in full) | counter A, academic (Taylor 2006, read in full in the repository copy of the published version)
 Continental: checked. German read in full (Alföldy 1999 and 2002, Hirschfeld 1905). Italian (Frova 1961, Degrassi 1964, Di Stefano Manzella 1997, Alföldy 2012), French (Labbé 1991, first page only; the Persée PDF answered with a bot check) and Hungarian (Grüll 2001 and 2002) reached only through footnotes or the record.
 Newest academic source: 2006 (Taylor, read in full); the record was updated 2026-10-06 and cites nothing after 2012.
-Sentences: two cold verifiers split by section. Description, Source and footnotes: 35 checked | 27 supported | 6 fixed | 0 cut | 0 unopened | 0 protected-flag. Shows and Limits: 65 checked | 53 supported | 11 fixed | 1 cut | 0 unopened | 0 protected-flag, with five more sentences cut in the density pass. All applied.
+Sentences: two cold verifiers split by section. Description, Source and footnotes: 35 checked | 27 supported | 6 fixed | 0 cut | 0 unopened | 0 protected-flag. Shows and Limits: 65 checked | 53 supported | 11 fixed | 1 cut | 0 unopened | 0 protected-flag, with five more sentences cut in the density pass. All applied. A third, on the sentences changed after that round and on the six person nodes and the term: 54 checked | 45 supported | 9 fixed | 0 cut | 0 unopened | 0 protected-flag, all applied.
 Effort: same, by the first verifier. The counter names its best defender, Taylor, at the same tier and register, stated from her own words.
 Rulings: not run, evidence note
 Points: 3 carried | 0 not carried. Point 1: 1961, the theatre of Caesarea, the Israel Museum, inv. IAA 1961-529 (the record; Taylor and Alföldy's autopsy for the museum). Point 2: Tacitus's procuratorem from Fisher's text, Josephus's Greek from Niese, Schürer 1891 and Hirschfeld 1905 on the title before the stone, Taylor and the record on what it shows. Point 3: the surviving letters from the record's diplomatic text and Alföldy 1999; the proposals for lines 1 and 4 from Alföldy's survey, Taylor and Grüll as Alföldy reports him; the two readings of line 3.
@@ -50,7 +50,7 @@ Process notes: the Israel Museum's collection page answers scripts with a bot ch
 **Status:** open
 **Kind:** lead
 **Node:** `Evidence/Pilate Stone`
-**Source:** Tibor Grüll, "Pilate's Tiberieum: A New Approach", *Acta Antiqua Academiae Scientiarum Hungaricae* 41/3–4 (2001), 267–278.
+**Source:** Tibor Grüll, "Pilate's Tiberiéum: A New Approach", *Acta Antiqua Academiae Scientiarum Hungaricae* 41/3–4 (2001), 267–278.
 **What the node says:** That Grüll read the Tiberieum as games, restoring [Munu]s in line 1 and [de suo] e[didit] in line 4, with Pilate staging games for Tiberius in the theatre at his own cost, all "as Alföldy reports".
 **What is open:** Grüll's own text, and whether Alföldy's added brackets match what Grüll proposed.
 **What would settle it:** the article, pp. 267–278.
