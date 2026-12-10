@@ -9,7 +9,7 @@ Sources: 13 total | academic 11 | neutral-secondary 2 (Steinmeyer in *Bible Hist
 Best source: main A, academic (Popović et al. 2025 with S2 and S4; Nel 2006; Machiela 2023, all read in full) | counter B, neutral-secondary (Rollston in Steinmeyer 2025) and C (Elgvin's comments); da Silva 2025 is academic but argues for an earlier date, not against the radiocarbon range.
 Continental: checked by the reception researcher. Koch, Albertz and Kratz came up only as cited in Machiela and Suchard; Puech 2017 (French) located, not read; nothing by Koch, Kratz, Puech or Lemaire on the Qumran copies was reachable.
 Newest academic source: 2025 (Popović et al.; da Silva)
-Sentences: two cold verifiers split by section: 75 checked | 55 supported | 19 fixed | 4 cut (density) | 0 unopened | 0 protected-flag, all applied.
+Sentences: two cold verifiers split by section: 75 checked | 55 supported | 19 fixed | 4 cut (three for density, one contradicted by Nel's table) | 0 unopened | 0 protected-flag. Every fix was applied as given except one: the verifier asked to name Antiochus IV, and the note avoids the name instead ("royal decrees", "the king who issued them"). A narrow cold recheck of the eight sentences written or changed after the verifiers and the clear-queue pass: 5 supported | 3 fixed, applied (the Israel Museum sentence, the 11Q13 restoration, the Cave 1 find account).
 Effort: same (Description verifier).
 Rulings: not run, evidence note
 Points: 2 carried | 1 carried in part. Point 1: eight, by the IAA catalogue, Nel 2006 and Machiela 2023, with Machiela's "or possibly nine" (Puech's 4QDn f) and the doubt whether 4Q116 held the whole book. Point 2: Cross's late second century date and his "half century" remark are carried, and Segal 2021 and Suchard 2022 carry the 167 to 164 BC and 160s dates for the visions; "the oldest" is not carried, since Nel 2006 dates 4Q116 the same as 4Q114, and so does Ulrich's 2001 table (V1). Nel's report that the edition dates 4Q114 to 50 BC was taken out after clear-queue found Flint and Ulrich 2001 against it. The radiocarbon range, 230 to 160 BC kept or 355 to 285 BC dropped, stands beside it. Point 3: carried; only 4Q116 holds Daniel 9, at 9:12–17 (Nel 2006, checked against the ETCBC data).
@@ -75,3 +75,27 @@ Process notes: the Popović et al. paper says 4Q114 "preserves Daniel 8–11"; e
 2026-12-10, clear-queue: Machiela 2023 (OAPEN PDF), printed page 12, read in full; IAA "Conservation", "Discovery and Publication" and "Discovery Sites" pages give nothing on these fragments; Tov's *Revised Lists* on the Archive is a lending scan and its snippets show no Daniel entry.
 **Verdict:** Machiela 2023, 12: the IAA took over the scrolls kept at the Palestine Archaeological Museum after 1967, "eventually moving them to their current location, at the Israel Museum in Jerusalem". The node now says this of the Cave 4 scrolls. Machiela's profiles place 4Q112, 4Q113 and 4Q115 at that museum; 4Q114, 4Q116 and 6Q7 are not covered by a statement naming them.
 **Checked by:** clear-queue run, 2026-12-10 (pipeline, not a human)
+
+### V5. The edition of the Cave 1 copies
+**Status:** open
+**Kind:** content
+**Node:** `Evidence/Qumran Daniel Manuscripts`
+**Source:** D. Barthélemy and J. T. Milik, *Qumran Cave I*, Discoveries in the Judaean Desert I (Clarendon Press, 1955), 150–152; John C. Trever, "Completion of the Publication of Some Fragments from Qumran Cave 1", *Revue de Qumrân* 5/3 (1965), 323–344.
+**What the node says:** that 1Q71 and 1Q72 are edited in DJD I, 150–152, that Trever published photographs of them in 1965, and Trever's dates for the two hands (from Machiela 2023).
+**What is open:** the edition and Trever's article themselves; the node takes their pages and Trever's dates from the IAA catalogue and Machiela 2023, read in full.
+**What would settle it:** DJD I, 150–152, and Trever 1965, 323–344.
+**Needs:** Barthélemy 1955, Qumran Cave I
+**Tried:** 2026-12-10, source-node: the IAA catalogue pages for 1Q71 and 1Q72 and Machiela 2023, 223–228, read in full; the editions not looked for beyond them.
+2026-12-10, clear-queue finder: DJD I and *Revue de Qumrân* 5 are not on the Internet Archive; JSTOR and Oxford Academic answer with a challenge. Snippets of Fitzmyer 1978 confirm Trever 1965 at 323–344 with the Daniel plates at 342–343. Trever's dates may come from a later article, "1QDan a, the Latest of the Qumran Manuscripts", *Revue de Qumrân* 7 (1970), 277–286, not the 1965 one. Snippets only, so no checker pass.
+
+### V6. The edition and date of 6Q7
+**Status:** open
+**Kind:** content
+**Node:** `Evidence/Qumran Daniel Manuscripts`
+**Source:** M. Baillet, J. T. Milik and R. de Vaux, *Les "petites grottes" de Qumrân*, Discoveries in the Judaean Desert III (Clarendon Press, 1962), 114–116.
+**What the node says:** that 6Q7 is edited in DJD III, 114–116, and that Nel 2006 dates it to about AD 50.
+**What is open:** the editor's own date for 6Q7, which the node gives only through Nel 2006 and the IAA catalogue's period label.
+**What would settle it:** DJD III, 114–116.
+**Needs:** Baillet 1962, Les petites grottes de Qumrân
+**Tried:** 2026-12-10, source-node: the IAA catalogue page for 6Q7 (record) and Nel 2006, 609–610, read in full; Internet Archive full-text search snippets of DJD XXXIX confirm only that 6Q7 is edited in DJD III.
+2026-12-10, clear-queue finder: DJD III is on the Internet Archive only as a lending scan, and no free full copy was found. A snippet of Hartman and Di Lella's Anchor Bible *Daniel* (1978) reads "and Milik date 6QDan to ca. A.D. 50", which agrees with Nel but cuts off before the first name. Snippets only, so no checker pass.
