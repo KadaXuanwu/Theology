@@ -32,6 +32,7 @@ People and terms: created George F. R. Ellis, Craig Callender and Quentin Smith,
 **What would settle it:** the book's pp. 202–204 read in full.
 **Needs:** van Inwagen 1983, An Essay on Free Will
 **Tried:** 2026-12-11, source-node: Internet Archive metadata search (no item) and full-text search (other books only); Pruss 2009, author's text §2.3.2, read in full; his Metaphysics and the 1996 symposium with Lowe, no open copy.
+**Tried:** 2026-12-11, clear-queue: Internet Archive full-text search on the argument's wording (no hit); no open copy of the book found.
 **Verdict:**
 **Checked by:**
 
@@ -45,6 +46,7 @@ People and terms: created George F. R. Ellis, Craig Callender and Quentin Smith,
 **What would settle it:** the article read in full.
 **Needs:** Amijee 2021, Explaining contingent facts
 **Tried:** 2026-12-11, source-node: Springer page (abstract, paywall preview); OpenAlex (no open copy, then rate limited); the author's research page (no copy listed).
+**Tried:** 2026-12-11, clear-queue: Crossref (178/4, 1163–1181, record only); Springer PDF (login, dropped); OpenAlex and Semantic Scholar (rate limited).
 **Verdict:**
 **Checked by:**
 
@@ -58,5 +60,6 @@ People and terms: created George F. R. Ellis, Craig Callender and Quentin Smith,
 **What would settle it:** the volume's table of contents or the chapter's first and last printed pages.
 **Needs:** Pearce 2017, Foundational Grounding
 **Tried:** 2026-12-11, source-node: OUP chapter page (bot check); Crossref (DOI 10.1093/oso/9780198806967.003.0011, no pages); the accepted manuscript says only "Forthcoming".
+**Tried:** 2026-12-11, clear-queue: Crossref (print date 21 September 2017 and abstract, no pages); OUP and OpenAlex blocked.
 **Verdict:**
 **Checked by:**
