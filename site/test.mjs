@@ -24,6 +24,7 @@ import { keepScroll, showCurrent } from "./assets/tree.js"
 import { SECTIONS, parseFrontmatter, slugify } from "./lib/content.mjs"
 import { createRenderer, htmlToText } from "./lib/markdown.mjs"
 import {
+  FAR,
   FIT,
   RING_EXTENT,
   fitCamera,
@@ -386,6 +387,143 @@ console.log("the layout is settled before it is shown")
     settledSpread > ringSpread,
     `ring ${ringSpread.toFixed(3)} -> settled ${settledSpread.toFixed(3)}`,
   )
+}
+
+console.log("a big overview settles on the tree before the first paint")
+{
+  const data = await readGraphData()
+  // What presettle() in graph.js runs above FAR.minNodes: 200 steps at most.
+  const settleFar = (g) => {
+    let a = 1
+    for (let steps = 0; a > 0.004 && steps < 200; steps++) a = stepForces(g.nodes, g.links, a, 0, true)
+    return g
+  }
+  const settleExact = (g) => {
+    let a = 1
+    for (let steps = 0; a > 0.004 && steps < 200; steps++) a = stepForces(g.nodes, g.links, a, 0)
+    return g
+  }
+  check("the vault is big enough to use the tree", data.nodes.length > FAR.minNodes, `${data.nodes.length} notes`)
+  const first = settleFar(ringStart(data))
+  const second = settleFar(ringStart(data))
+  check(
+    "same layout every time on the tree too",
+    first.nodes.every((n, i) => n.x === second.nodes[i].x && n.y === second.nodes[i].y),
+  )
+  // The layout is chaotic, so node by node the tree's layout lands elsewhere,
+  // as it would after any change to a start position. What a reader sees is
+  // its size and how long its links are, so those stay within 10 percent of
+  // the exact sum's. On 2026-12-11 both were within 5 percent, here and at twice the notes.
+  const exact = settleExact(ringStart(data))
+  const radius = (g) => Math.sqrt(g.nodes.reduce((s, n) => s + n.x * n.x + n.y * n.y, 0) / g.nodes.length)
+  const linkLength = (g) =>
+    g.links.reduce((s, l) => s + Math.hypot(l.source.x - l.target.x, l.source.y - l.target.y), 0) / g.links.length
+  const near = (a, b) => Math.abs(a / b - 1) < 0.1
+  check(
+    "as wide as the exact layout",
+    near(radius(first), radius(exact)),
+    `${radius(first).toFixed(0)} vs ${radius(exact).toFixed(0)}`,
+  )
+  check(
+    "with links as long",
+    near(linkLength(first), linkLength(exact)),
+    `${linkLength(first).toFixed(1)} vs ${linkLength(exact).toFixed(1)}`,
+  )
+}
+
+// The wait before the overview paints, timed in a real browser: the page as
+// served, with every category shown and the Sourced switch off, which is the
+// biggest the overview gets. Then again with every note and link copied once,
+// for a vault twice the size. presettle() in graph.js marks its own time.
+//
+// The bound holds both. On 2026-12-11 headless Edge on a desktop took about
+// 160 ms at 556 notes and 370 ms at 1112 on the tree, and 265 and 1030 ms on
+// the exact sum, so 750 ms fails the exact sum at twice the notes and leaves
+// room for a slower machine. Each figure is the fastest of three loads.
+// It needs Chrome or Edge on the machine (GitHub's Ubuntu runner has Chrome);
+// without either it says so and skips rather than stopping the deploy.
+console.log("the overview paints without a long wait")
+{
+  const PAINT_BUDGET = 750
+  const { chromium } = await import("playwright-core")
+  let browser = null
+  for (const channel of ["chrome", "msedge"]) {
+    try {
+      browser = await chromium.launch({ channel, headless: true })
+      break
+    } catch {
+      /* try the next browser */
+    }
+  }
+  if (!browser) {
+    console.log("  skip no Chrome or Edge found, so the overview was not timed")
+  } else {
+    const dist = resolve(repoRoot, "dist")
+    const { readdir } = await import("node:fs/promises")
+    const graphName = (await readdir(dist)).find((f) => /^graph.[a-f0-9]+.json$/.test(f))
+    const data = JSON.parse(await readFile(resolve(dist, graphName), "utf8"))
+    const doubled = {
+      nodes: [...data.nodes, ...data.nodes.map((n) => ({ ...n, id: `${n.id} (copy)` }))],
+      links: [
+        ...data.links,
+        ...data.links.map((l) => ({ source: `${l.source} (copy)`, target: `${l.target} (copy)` })),
+      ],
+    }
+    const types = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json" }
+    const timeOverview = async (graph) => {
+      let fastest = null
+      for (let load = 0; load < 3; load++) {
+        const page = await browser.newPage()
+        await page.addInitScript(() => {
+          localStorage.setItem("hiddenGraphKinds.2", "[]")
+          localStorage.setItem("sourcedOnly", "0")
+        })
+        // The page is served from dist by the browser itself, so no port is
+        // needed. The base path does not matter: every link is relative.
+        await page.route("http://site.test/**", async (route) => {
+          let path = decodeURIComponent(new URL(route.request().url()).pathname)
+          if (path.endsWith("/")) path += "index.html"
+          if (/\/graph\.[a-f0-9]+\.json$/.test(path)) {
+            return route.fulfill({ body: JSON.stringify(graph), contentType: "application/json" })
+          }
+          try {
+            const body = await readFile(resolve(dist, `.${path}`))
+            const type = types[path.slice(path.lastIndexOf("."))] ?? "application/octet-stream"
+            await route.fulfill({ body, contentType: type })
+          } catch {
+            await route.fulfill({ status: 404, body: "" })
+          }
+        })
+        await page.goto("http://site.test/graph/")
+        await page.waitForFunction(() => performance.getEntriesByName("graph-presettle").length > 0, null, {
+          timeout: 60000,
+        })
+        const [entry] = await page.evaluate(() =>
+          performance.getEntriesByName("graph-presettle").map((e) => ({ ms: e.duration, ...e.detail })),
+        )
+        await page.close()
+        if (!fastest || entry.ms < fastest.ms) fastest = entry
+      }
+      return fastest
+    }
+    for (const [label, graph] of [
+      ["as it is", data],
+      ["at twice the notes", doubled],
+    ]) {
+      const timed = await timeOverview(graph)
+      check(
+        `${label}, it timed every note on the map`,
+        timed.nodes === graph.nodes.length && timed.steps === 200,
+        `${timed.nodes} of ${graph.nodes.length} notes, ${timed.steps} steps`,
+      )
+      check(
+        `${label}, it settles within ${PAINT_BUDGET} ms`,
+        timed.ms < PAINT_BUDGET,
+        `${Math.round(timed.ms)} ms for ${timed.nodes} notes`,
+      )
+    }
+    await browser.close()
+  }
 }
 
 console.log("the graph is never left invisible")

@@ -167,32 +167,32 @@ export function fitCamera(nodes, width, height, labelRoom = noLabel, pad = FIT.p
   const box = extentBox(nodes, scale, labelRoom)
   return { scale, x: box.midX / scale, y: box.midY / scale }
 }
+// Above this many nodes the push between every pair of nodes is worked out
+// with a Barnes Hut tree before the first paint: a group of nodes far enough
+// away pushes as one node at its centre of mass. The pair by pair sum grows
+// with the square of the nodes, and on 2026-12-11 it held the overview with
+// every category shown (556 notes) back by about 265 ms in headless Edge, and
+// by about 1030 ms at twice the notes. On the tree that is about 160 and 370 ms.
+// `theta` is how far is far enough: a group counts as one once its width is
+// under theta times its distance. 0.9 is d3-force's default
+// (https://d3js.org/d3-force/many-body#manyBody_theta). The tree is not the
+// exact sum, so the layout differs from the pair by pair one, but a nudge of a
+// billionth of a pixel to one start position moves it about as far: the layout
+// is chaotic, and what stays put is its spread, its link lengths and how close
+// nodes come. A graph of FAR.minNodes or fewer, like the overview as it opens
+// with its default filters (76 notes), runs the exact sum as before, and so
+// does every step after the first paint.
+export const FAR = { minNodes: 150, theta: 0.9 }
+
 // One step of the simulation. Pure apart from mutating node x/y/vx/vy, which
 // keeps it testable outside a browser.
-export function stepForces(nodes, links, alpha, alphaTarget = 0) {
-  for (let i = 0; i < nodes.length; i++) {
-    const a = nodes[i]
-    for (let j = i + 1; j < nodes.length; j++) {
-      const b = nodes[j]
-      let dx = b.x - a.x
-      let dy = b.y - a.y
-      let distSq = dx * dx + dy * dy
-      if (distSq < 0.01) {
-        // Perfectly coincident nodes have no direction to separate along.
-        dx = 0.1 + i * 0.01
-        dy = 0.1 + j * 0.01
-        distSq = dx * dx + dy * dy
-      }
-      const dist = Math.sqrt(distSq)
-      const force = FORCES.repulsion / Math.max(distSq, FORCES.minDistance * FORCES.minDistance)
-      const fx = (dx / dist) * force
-      const fy = (dy / dist) * force
-      a.vx -= fx
-      a.vy -= fy
-      b.vx += fx
-      b.vy += fy
-    }
-  }
+// `far` asks for the tree above FAR.minNodes nodes. Only the settle before the
+// first paint asks for it. On the tree a released drag did not come to rest
+// within the 10000 ticks that "it comes to rest" in site/test.mjs allows at 556
+// notes, where the exact sum does, so dragging stays on the exact sum.
+export function stepForces(nodes, links, alpha, alphaTarget = 0, far = false) {
+  if (far && nodes.length > FAR.minNodes) repelFar(nodes)
+  else repelPairs(nodes)
 
   for (const link of links) {
     const { source: a, target: b } = link
@@ -223,6 +223,189 @@ export function stepForces(nodes, links, alpha, alphaTarget = 0) {
   }
 
   return alphaTarget + (alpha - alphaTarget) * FORCES.alphaDecay
+}
+
+// The push between every pair of nodes, summed pair by pair.
+function repelPairs(nodes) {
+  for (let i = 0; i < nodes.length; i++) {
+    const a = nodes[i]
+    for (let j = i + 1; j < nodes.length; j++) {
+      const b = nodes[j]
+      let dx = b.x - a.x
+      let dy = b.y - a.y
+      let distSq = dx * dx + dy * dy
+      if (distSq < 0.01) {
+        // Perfectly coincident nodes have no direction to separate along.
+        dx = 0.1 + i * 0.01
+        dy = 0.1 + j * 0.01
+        distSq = dx * dx + dy * dy
+      }
+      const dist = Math.sqrt(distSq)
+      const force = FORCES.repulsion / Math.max(distSq, FORCES.minDistance * FORCES.minDistance)
+      const fx = (dx / dist) * force
+      const fy = (dy / dist) * force
+      a.vx -= fx
+      a.vy -= fy
+      b.vx += fx
+      b.vy += fy
+    }
+  }
+}
+
+// The tree lives in flat arrays that grow with the graph and are reused from
+// step to step, so a step allocates nothing. Cell 0 is the whole layout; every
+// cell has four children, one per quarter, and -1 marks a missing one. A leaf
+// holds a chain of nodes in `chain`: one node, or several that sit on the same
+// point or past the depth limit.
+const tree = { size: 0 }
+function growTree(n) {
+  if (tree.size >= n) return
+  const cells = 8 * n + 16
+  Object.assign(tree, {
+    size: n,
+    x: new Float64Array(n),
+    y: new Float64Array(n),
+    chain: new Int32Array(n),
+    midX: new Float64Array(cells),
+    midY: new Float64Array(cells),
+    half: new Float64Array(cells),
+    mass: new Float64Array(cells),
+    sumX: new Float64Array(cells),
+    sumY: new Float64Array(cells),
+    leaf: new Int32Array(cells),
+    kids: new Int32Array(cells * 4),
+    stack: new Int32Array(cells * 4),
+  })
+}
+
+function repelFar(nodes) {
+  const n = nodes.length
+  growTree(n)
+  const { x: X, y: Y, chain, midX, midY, half, mass, sumX, sumY, leaf, kids, stack } = tree
+  let minX = Infinity
+  let minY = Infinity
+  let maxX = -Infinity
+  let maxY = -Infinity
+  for (let i = 0; i < n; i++) {
+    X[i] = nodes[i].x
+    Y[i] = nodes[i].y
+    minX = Math.min(minX, X[i])
+    maxX = Math.max(maxX, X[i])
+    minY = Math.min(minY, Y[i])
+    maxY = Math.max(maxY, Y[i])
+  }
+
+  let cells = 0
+  const addCell = (x, y, h) => {
+    const c = cells++
+    midX[c] = x
+    midY[c] = y
+    half[c] = h
+    mass[c] = 0
+    sumX[c] = 0
+    sumY[c] = 0
+    leaf[c] = -1
+    kids.fill(-1, c * 4, c * 4 + 4)
+    return c
+  }
+  const quarter = (c, x, y) => (x >= midX[c] ? 1 : 0) + (y >= midY[c] ? 2 : 0)
+  const child = (c, q) => {
+    if (kids[c * 4 + q] < 0) {
+      const h = half[c] / 2
+      kids[c * 4 + q] = addCell(midX[c] + (q & 1 ? h : -h), midY[c] + (q & 2 ? h : -h), h)
+    }
+    return kids[c * 4 + q]
+  }
+
+  addCell((minX + maxX) / 2, (minY + maxY) / 2, Math.max(maxX - minX, maxY - minY) / 2 + 1)
+  for (let i = 0; i < n; i++) {
+    const x = X[i]
+    const y = Y[i]
+    chain[i] = -1
+    for (let c = 0, depth = 0; ; depth++) {
+      if (mass[c] === 0) {
+        leaf[c] = i
+      } else if (leaf[c] >= 0) {
+        const resident = leaf[c]
+        if (depth > 30 || (X[resident] === x && Y[resident] === y)) {
+          chain[i] = chain[resident]
+          chain[resident] = i
+        } else {
+          // Move the resident down a level, then go on placing this node.
+          leaf[c] = -1
+          const s = child(c, quarter(c, X[resident], Y[resident]))
+          leaf[s] = resident
+          mass[s] = mass[c]
+          sumX[s] = sumX[c]
+          sumY[s] = sumY[c]
+        }
+      }
+      mass[c]++
+      sumX[c] += x
+      sumY[c] += y
+      if (leaf[c] >= 0) break
+      c = child(c, quarter(c, x, y))
+    }
+  }
+
+  const theta2 = FAR.theta * FAR.theta
+  const floor = FORCES.minDistance * FORCES.minDistance
+  const push = FORCES.repulsion
+  for (let i = 0; i < n; i++) {
+    const xi = X[i]
+    const yi = Y[i]
+    let fx = 0
+    let fy = 0
+    let top = 0
+    stack[top++] = 0
+    while (top > 0) {
+      const c = stack[--top]
+      if (leaf[c] >= 0) {
+        for (let j = leaf[c]; j >= 0; j = chain[j]) {
+          if (j === i) continue
+          let dx = X[j] - xi
+          let dy = Y[j] - yi
+          let distSq = dx * dx + dy * dy
+          if (distSq < 0.01) {
+            // The same way apart as repelPairs, seen from either node.
+            const sign = i < j ? 1 : -1
+            dx = sign * (0.1 + Math.min(i, j) * 0.01)
+            dy = sign * (0.1 + Math.max(i, j) * 0.01)
+            distSq = dx * dx + dy * dy
+          }
+          const dist = Math.sqrt(distSq)
+          const force = push / (distSq > floor ? distSq : floor)
+          fx -= (dx / dist) * force
+          fy -= (dy / dist) * force
+        }
+        continue
+      }
+      const m = mass[c]
+      const dx = sumX[c] / m - xi
+      const dy = sumY[c] / m - yi
+      const distSq = dx * dx + dy * dy
+      const width = half[c] * 2
+      // A cell the node sits in is always opened, so a node never pushes on
+      // itself through its own group.
+      const far =
+        width * width < theta2 * distSq &&
+        (Math.abs(xi - midX[c]) > half[c] || Math.abs(yi - midY[c]) > half[c])
+      if (far) {
+        const dist = Math.sqrt(distSq)
+        const force = (push * m) / (distSq > floor ? distSq : floor)
+        fx -= (dx / dist) * force
+        fy -= (dy / dist) * force
+      } else {
+        const k = c * 4
+        if (kids[k] >= 0) stack[top++] = kids[k]
+        if (kids[k + 1] >= 0) stack[top++] = kids[k + 1]
+        if (kids[k + 2] >= 0) stack[top++] = kids[k + 2]
+        if (kids[k + 3] >= 0) stack[top++] = kids[k + 3]
+      }
+    }
+    nodes[i].vx += fx
+    nodes[i].vy += fy
+  }
 }
 
 // Deterministic start positions, so the layout is the same on every load.
@@ -556,11 +739,12 @@ export function mount(el, data, options = {}) {
   // Each step is O(n^2), so a large vault gets fewer of them rather than a
   // frozen page. At this size the whole thing costs a couple of milliseconds.
   function presettle() {
+    const started = performance.now()
     const maxSteps = nodes.length > 150 ? 200 : 600
     let a = 1
     let steps = 0
     while (a > FORCES.alphaMin && steps < maxSteps) {
-      a = stepForces(nodes, links, a, 0)
+      a = stepForces(nodes, links, a, 0, true)
       steps++
     }
     alpha = 0
@@ -568,6 +752,9 @@ export function mount(el, data, options = {}) {
       n.vx = 0
       n.vy = 0
     }
+    // The browser check in site/test.mjs reads this to time the wait before
+    // the first paint.
+    performance.measure("graph-presettle", { start: started, detail: { nodes: nodes.length, steps } })
   }
 
   // Fingers are blunter than a cursor, so touch gets a wider hit area.

@@ -5,7 +5,7 @@ metadata:
   type: project
 ---
 
-The vault is published at <https://kadaxuanwu.github.io/Theology> by `.github/workflows/deploy.yml` on every push to `main` that touches `Theology/`, `site/` or the build files. Built by `site/build.mjs`, written for this vault, with the steps it runs in `site/lib`. Only dependency is `marked`.
+The vault is published at <https://kadaxuanwu.github.io/Theology> by `.github/workflows/deploy.yml` on every push to `main` that touches `Theology/`, `site/` or the build files. Built by `site/build.mjs`, written for this vault, with the steps it runs in `site/lib`. Only dependency is `marked`. `playwright-core` is a dev dependency since 2026-12-11, for the browser timing in `site/test.mjs`; it drives the Chrome or Edge already on the machine and downloads no browser.
 
 It ran on Quartz v5 first, from 2026-08-23. Replaced the same week.
 
