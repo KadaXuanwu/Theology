@@ -9,16 +9,16 @@ Sources: 19 total | academic 13 | neutral-secondary 4 | confessional 2 | counter
 Best source: main A, academic (Effingham 2024, read in full; Cutter's draft for the culpability gap) | counter A, academic (Aquinas *Summa theologiae* I-II q.87 a.4–5 and *Summa contra Gentiles* IV.93–95, Latin and English; Cutter's draft; Haratine and Smith 2024; all read in full)
 Continental: checked. Crossref in German and French and Persée in French; Ansorge and Beintker (Jahrbuch für Biblische Theologie 2023) and Danz (NZSTh 2011) located, not opened. None cited.
 Newest academic source: 2025 (Wierzbicka); Cutter forthcoming
-Sentences: 88 checked | 61 supported | 23 fixed | 4 cut | 0 unopened | 0 protected-flag. Three cold verifiers split the node by section. The verifiers' replacement wordings were applied as given and not re-checked. The arbiter added three sentences after verification (Ragland on the status premise and on "at least one infinitely serious sin", Himma's conditional verdict), each checked by the arbiter against the raw IEP page and the Crossref abstract, and removed a Tier C reader comment that padded the thin side of the Matthew 25:46 dispute.
-Effort: less on the counter at first verification. The arbiter stated the status premise as Ragland gives it, the reply that everyone commits at least one infinitely serious sin, and Himma's verdict that the continuing sin response turns on the character of the suffering.
+Sentences: 88 checked | 61 supported | 23 fixed | 4 cut | 0 unopened | 0 protected-flag. Three cold verifiers split the node by section. The verifiers' replacement wordings were applied as given and not re-checked. The arbiter added sentences after verification (Ragland on the status premise, Himma's conditional verdict, LSJ distinguishing αἰώνιος from ἀΐδιος, the Carries sentence naming the two defences) and removed a Tier C reader comment that padded the thin side of the Matthew 25:46 dispute. A fourth cold verifier re-checked those sentences and the Retributivism entry: 14 checked | 6 supported | 7 fixed | 1 cut (three Limits sentences that repeated other sections; the remaining Ragland line moved to Disputed By), all applied.
+Effort: less on the counter at first verification. The arbiter stated the status premise as Ragland gives it, and Himma's verdict that the continuing sin response turns on the character of the suffering.
 Rulings: crux flipped. FOR first: whether an everlasting penalty must exceed the desert of a finite life, which it fails to do if its total is finite (Cutter) or the fault goes on after death (Aquinas). AGAINST first: whether a fault can stay unremitted after death as the person's own fixed will rather than because God withholds remission. Strong counter held in both orders. Debaters ran on two model families.
 Crux: The claim reaches an endless hell only if endless means infinite, or if no fault can last after death as the person's own.
 Strong counter: an everlasting penalty is not by that fact an infinite one (Aquinas, I-II q.87 a.4 ad 3 and a.5 ad 3; Cutter, separately, from inside retributivism).
 Points: none in the frontmatter
-Lint: LINTLINE
+Lint: 0 failures | 0 warnings on the node, the two person nodes and the term
 Failing balance rules: 4 (all advocacy is confessional: Edwards's sermon and the Catechism, cited as primary statements of what they teach); 3 on the status principle itself (its academic defences, Kabay 2005 and Crisp through Rogers and Conroy 2015, were reached only in abstract); 3 on Matthew 25:46 (no peer reviewed lexical defence of "everlasting" was reached, while Wierzbicka and Ramelli and Konstan were read in full).
 Not carried from the draft, unverified: Adams's slap case, the wergild guess and the killing parallel (Adams 1975 and 1993 unopened, see V6); Bauckham's "fullest exposition" and the ACUTE "significant minority" line (snippets only); the Lewis quotation; Fudge, Walls, Kvanvig, Swinburne, VanArragon and the choice model's holders by name.
-People: Jonathan Edwards and Brian Cutter written and verified in this run. Edwards 12 checked | 7 supported | 5 fixed | 0 cut | 0 unopened. Cutter 11 | 5 | 4 | 2 | 0. Lint: 0 failures on both.
+People and terms: Jonathan Edwards, Brian Cutter and the term Retributivism written and verified in this run. Edwards 12 checked | 7 supported | 5 fixed | 0 cut | 0 unopened. Cutter 11 | 5 | 4 | 2 | 0. Lint: 0 failures on both.
 
 ---
 
@@ -137,14 +137,14 @@ Change for the node, made 2026-11-01: all of the above. The two optional sentenc
 
 ---
 
-### V6. Adams 1975 and 1993 read only through others
+### V6. Adams 1975 read only through others
 **Status:** open
 **Kind:** content
 **Node:** `Claims/No Finite Life Deserves Infinite Punishment`
-**Source:** Marilyn McCord Adams, "Hell and the God of Justice", *Religious Studies* 11/4 (1975), 433–447; "The Problem of Hell: A Problem of Evil for Christians", in Eleonore Stump (ed.), *A Reasoned Faith* (Cornell University Press, 1993), 301–327
-**What the node says:** Origins and Based On report Adams through others: Talbott's encyclopedia entry cites her 1993 chapter at p. 313 for the "most crucial question" and her 1975 paper at p. 442 against God's greatness as the decisive factor in guilt; Effingham cites 1975 p. 442 on ignorance and pp. 442–444 against Aquinas's sovereign argument; Cutter cites 1993 at p. 7 n. 10. Each sentence names the reporting source.
-**What is open:** Adams's own text. Neither work was opened, so what she argues at those pages, and the old draft's slap case, wergild guess and killing parallel, rest on nothing read.
-**What would settle it:** the 1975 article at pp. 442–444 and the 1993 chapter at p. 313.
+**Source:** Marilyn McCord Adams, "Hell and the God of Justice", *Religious Studies* 11/4 (1975), 433–447
+**What the node says:** Based On reports the 1975 paper through others: Talbott's encyclopedia entry cites p. 442 against God's greatness as the decisive factor in guilt; Effingham cites p. 442 on ignorance and pp. 442–444 against Aquinas's sovereign argument. Each sentence names the reporting source. The 1993 chapter is V8.
+**What is open:** Adams's own text. The article was not opened, so what she argues at those pages, and the old draft's slap case, wergild guess and killing parallel, rest on nothing read.
+**What would settle it:** the article at pp. 442–444.
 **Needs:** Adams 1975, Hell and the God of Justice
 **Tried:** 2026-12-11, source-node: Cambridge Core (paywall); Crossref (record, 11/4, 433–447); Semantic Scholar (closed); PhilPapers and CORE (403); Internet Archive (only the 1975 volume index); no author or course copy of either found; a search engine route was refused by the run's permission layer.
 **Tried:** 2026-12-11, clear-queue: Internet Archive full text (snippets from citing works only); *A Reasoned Faith* exists only as lending scans with no page text; PhilPapers captures not used, since the live site answers 403; Google Books API (quota spent).
@@ -164,5 +164,37 @@ Change for the node, made 2026-11-01: all of the above. The two optional sentenc
 **Needs:** Kvanvig 1993, The Problem of Hell
 **Tried:** 2026-12-11, source-node: Crossref (chapter records); Oxford Academic (paywall); no open copy found.
 **Tried:** 2026-12-11, clear-queue: Internet Archive (no item for the book, only citing works); Google Books API (quota spent).
+**Verdict:**
+**Checked by:**
+
+---
+
+### V8. Adams 1993 read only through others
+**Status:** open
+**Kind:** content
+**Node:** `Claims/No Finite Life Deserves Infinite Punishment`
+**Source:** Marilyn McCord Adams, "The Problem of Hell: A Problem of Evil for Christians", in Eleonore Stump (ed.), *A Reasoned Faith* (Cornell University Press, 1993), 301–327
+**What the node says:** Origins reports, through Talbott's encyclopedia entry, that Adams and "many others" see as "the most crucial question" how a finite being's sin could deserve an infinite penalty (p. 313); Based On reports that Cutter cites the chapter for the doubt that humans meet the conditions for infinite culpability (p. 7 n. 10); Limits reports Ragland's bibliography calling it "advocating for universalism".
+**What is open:** Adams's own text at p. 313.
+**What would settle it:** the chapter at p. 313.
+**Needs:** Adams 1993, The Problem of Hell
+**Tried:** 2026-12-11, source-node: no author or course copy found; the book is a lending scan only; a search engine route was refused by the run's permission layer.
+**Tried:** 2026-12-11, clear-queue: Internet Archive full text (snippets from citing works only; *A Reasoned Faith* exists only as lending scans with no page text); Google Books API (quota spent).
+**Verdict:**
+**Checked by:**
+
+---
+
+### V9. Rogers and Conroy 2015 at abstract only
+**Status:** open
+**Kind:** content
+**Node:** `Claims/No Finite Life Deserves Infinite Punishment`
+**Source:** Andrew Rogers and Nathan Conroy, "A New Defense of the Strong View of Hell", in *The Concept of Hell*, ed. Benjamin McCraw and Robert Arp (Palgrave Macmillan, 2015), 49–65
+**What the node says:** Disputed By and Limits: a 2015 chapter reports that Crisp answered Talbott by appeal to the principle that guilt grows with the rank of the one offended.
+**What is open:** the chapter body. The sentence says no more than the Springer abstract ("Oliver Crisp has defended the SVoH against Talbott by invoking the Status Principle").
+**What would settle it:** the chapter, and whether it names the Crisp work it means.
+**Needs:** Rogers and Conroy 2015, A New Defense of the Strong View of Hell
+**Tried:** 2026-12-11, source-node: Springer (abstract only); Unpaywall, OpenAlex and Semantic Scholar (closed).
+**Tried:** 2026-12-11, clear-queue: OpenAlex (daily budget spent); DOAJ (not listed); Internet Archive full text (nothing).
 **Verdict:**
 **Checked by:**
