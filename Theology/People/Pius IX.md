@@ -15,7 +15,7 @@ Pius IX, born Giovanni Maria Mastai-Ferretti, was the pope who issued the Syllab
 - *Singulari quadam*, allocution, 9 December 1854.[^singulari-1854]
 - *Quanto conficiamur moerore*, encyclical, 10 August 1863.[^quanto-1863]
 - *Quanta cura*, encyclical, with the Syllabus of Errors attached, 8 December 1864.[^ott-pius][^quanta-1864]
-- *Aeterni Patris*, the bull of 29 June 1868 convening the First Vatican Council, which opened on 8 December 1869.[^aeterni-1868]
+- *Aeterni Patris*, the bull of 29 June 1868 convening the First Vatican Council, which opened on 8 December 1869.[^aeterni-1868][^ott-pius]
 
 # Stated Position
 In 1863 he wrote that those "struggling with invincible ignorance about our most holy religion" who keep the natural law and are "ready to obey God" are "able to attain eternal life by the efficacious virtue of divine light and grace".[^quanto-1863] The same section calls it "a very grave error" to believe "that it is possible to arrive at eternal salvation although living in error and alienated from the true faith and Catholic unity".[^quanto-1863]
