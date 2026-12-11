@@ -2249,14 +2249,14 @@ console.log("a citation is written once and pointed at")
   const list = page.match(/<section class="footnotes"[\s\S]*?<\/section>/)?.[0] ?? ""
   check("the citations are listed under the note", list.includes("<ol>"), list.slice(0, 60))
   check("each list item is addressable", /<li id="fn-[a-z0-9-]+">/.test(list), list.slice(0, 200))
-  check("the citation keeps its formatting", list.includes("<em>Journal of Religious History</em>"))
+  check("the citation keeps its formatting", list.includes("<em>British Numismatic Journal</em>"))
   check("and offers the way back", list.includes('class="fn-back"'))
 
   // One citation used three times is still one list entry, or the same
   // reference would be numbered 1, 2 and 3 in the same note.
-  const smith = (page.match(/href="#fn-smith-2025"/g) ?? []).length
-  const smithEntries = (list.match(/id="fn-smith-2025"/g) ?? []).length
-  check("a citation used repeatedly is listed once", smithEntries === 1 && smith > 1, `${smith} refs, ${smithEntries} entries`)
+  const repeated = (page.match(/href="#fn-crawfurd-1911"/g) ?? []).length
+  const repeatedEntries = (list.match(/id="fn-crawfurd-1911"/g) ?? []).length
+  check("a citation used repeatedly is listed once", repeatedEntries === 1 && repeated > 1, `${repeated} refs, ${repeatedEntries} entries`)
 
   // ...but each of those markers needs its own anchor, or the jump back from
   // the list lands on whichever one the browser happened to see first.
