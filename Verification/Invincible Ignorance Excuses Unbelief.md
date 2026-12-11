@@ -2,6 +2,26 @@
 
 Open source checks for `Theology/Claims/Invincible Ignorance Excuses Unbelief.md`. Format is in [README.md](README.md).
 
+## Run record
+Built: 2026-12-11, source-node, Source mode, from drafted to sourced
+Fields: text, material, scholarship and steelman researchers; church history and historical theology, philosophy, cognitive science of religion and psychology, sociology of religion. Named under FIELDS TOUCHED and not commissioned: law (Vitoria and the law of nations, which the node does not use), canon law and documentary editing (covered by the text and church history researchers through Denzinger 1911 and the 1952 printing of the 1949 letter), Reformed theology (covered by the text and steelman researchers through Schaff and the OPC text). The material researcher returned dated publication records only, as expected for a doctrinal claim. No targeted researcher ran on the rulings' NEEDS SOURCE list: Sullivan 1992, Bullivant 2012, Martin 2012 and a modern reading of Baius 68 are in-copyright books with no open copy found in Phase 1; the arbiter checked Swinburne 2005 by full-text search.
+Sources: 23 total | academic 7 strict (Bullivant, Orsy, Rooney, Swinburne, Bradley, Denzinger-Bannwart, Schaff) | primary texts 3 (Aquinas, in the Dominican Fathers translation, Latin from Corpus Thomisticum) | Catholic dogmatic commentary 3 (Granderath 1892, Vacant 1895, Healy in Communio) | neutral-secondary 3 (the AER printing of the 1949 letter, Harent in the DTC, D'Costa in the SAET) | church and confessional texts 7 (Florence, Quanto conficiamur, Syllabus, Dei Filius, Lumen Gentium, the Catechism, the Larger Catechism) | counter 0 | academic share 30% strict, 43% with Aquinas, 57% with the dogmatic commentaries
+Best source: main A, academic (Bullivant 2011, read in full) | counter A, academic for the internal counter (Aquinas ST II-II q.10 a.1; Healy 2015, read in full) and confessional primary for the Reformed counter (Westminster in Schaff)
+Continental: checked. French: Vacant 1895 and Harent's DTC article "Infidèles (Salut des)" (1923), read in full; Capéran 1934, a restricted lending scan, not read. Latin: Denzinger 1911, Granderath 1892, Corpus Thomisticum, Lumen Gentium. German: Rahner, Ratzinger and Kasper in copyright, not reached; Pollack and Rosta 2017 at abstract only. The draft's Pollack 2014 preprint was not found and is dropped.
+Newest academic source: 2026 (Rooney)
+Sentences: about 85 checked | about 66 supported | 14 fixed | 2 cut | 4 unopened, not load bearing (the Swinburne bullet, snippet only) | 0 protected-flag. The two shares overlapped, so the counts are approximate. Two cold verifiers split the node: A took Description, Origins, Based On and Carries plus density and balance; B took Disputed By, Limits and all footnote metadata. Swinburne's quotations rest on full-text snippets of the 2005 printing (V2). A third verifier read the four new person nodes: 39 checked, 32 pass, 6 fixed, 0 cut, 1 unopened (the number of volumes of Vacant 1895; reworded).
+Effort: less on the counter, found by both verifiers. Fixed in part: the Larger Catechism Q. 60 sentence on those who never heard was added, and the Description no longer answers the lead objection before it is stated. Left: Ralph Martin is reached only through Healy's report of him, since his 2012 book was not opened; the restrictive exclusivist case has no academic defender cited (D'Costa names Carl Henry as one of its best exponents; Henry was not opened).
+Rulings: crux held in both orders | strong counter held in both orders. Debaters ran on Claude Sonnet 5.5 (FOR, the skeptic, since only Arguments Against link the claim) and Claude Haiku 5.5 (AGAINST, the theologian).
+Crux: whether the texts from 1854 to 1964 state one teaching that widened (Bullivant) or break at Vatican II (Sullivan, reached through Orsy's review); in 1964 the ignorance is called sine culpa, not invincibilis.
+Strong counter: freedom from the guilt of unbelief is not salvation. Aquinas leaves those who never heard liable for other sins, and the 1949 letter requires supernatural faith and perfect charity.
+Points: 6 carried | 4 carried in part (4, 5, 6 and 10 say more than their sources; the gaps are listed in the pull request)
+Lint: 0 failures on the node
+Failing balance rules: 1 (academic share under half on a strict venue count: most sources are the church texts the claim reports, cited for their own wording); 3 (the Reformed counter rests on confessional primary texts and a Tier B encyclopaedia entry, against Bullivant's peer reviewed article for the main case; no academic Reformed or evangelical defender was opened); 5 in part (German not reached).
+Models: the librarian, the eight researchers, the FOR debater, the two person agents and the three verifiers ran on Claude Sonnet 5.5. The AGAINST debater ran on Claude Haiku 5.5. Both rulings and the writer ran on Claude Opus 5.5, as did the arbiter. The arbiter consulted an advisor on Claude Fable 5.2; no subagent did.
+People and terms: created Pius IX, Gavin D'Costa, Theodor Granderath and Alfred Vacant. No term was created. The arbiter's rewording after the two verifier reports (the Swinburne bullet, the Orsy and crux sentences, the De veritate step, the Larger Catechism Q. 60 sentence, the Aquinas limit) was not read again by a cold verifier; each rests on wording a verifier quoted from the raw text.
+
+---
+
 Carried over from the 20 September 2026 refresh of Condemned for One Honest Mistake, which built this claim. That run's Verification file was replaced by the 29 September run, so its entries on this claim and the nodes built with it move here.
 
 ---
@@ -13,8 +33,8 @@ Carried over from the 20 September 2026 refresh of Condemned for One Honest Mist
 **Source:** all of them
 **What the node says:** the claim carries the invincible ignorance material that used to sit in the argument, the glossary entry defines its term of art, and the person nodes carry the lives.
 **What is open:** the claim node itself was not verified in this run and is due a `source-node` run, which must carry every point in its frontmatter. The verifier marked these sentences `unopened`. In Karl Rahner: the Stated Position quotation and its footnote `rahner-dialogue` (*Karl Rahner in Dialogue*, p. 207, borrow only, page not seen).
-**What would settle it:** a verifier pass over each. The claim is due a `source-node` run, which must carry every point in its frontmatter.
-**Needs:** a source-node run
+**What would settle it:** a verifier pass over each. The claim is due a `source-node` run, which must carry every point in its frontmatter. Since 2026-12-11 only the Rahner quotation (`rahner-dialogue`, p. 207) is open: the claim node has had its run.
+**Needs:** Rahner 1986, Karl Rahner in Dialogue
 **Tried:** 2026-11-01, clear-queue: no finder or checker; a cold verifier pass, sentence by sentence, over the glossary entry and the six person nodes. Checked, pass, fix, cut, unopened: Invincible ignorance 7/4/3/0/0; Sullivan 11/6/4/1/0; Vitoria 15/6/8/0/1; Rahner 15/5/7/0/3; Healy 11/9/2/0/0; Berger 15/9/6/0/0; Martin 12/6/6/0/0. Britannica refused curl and WebFetch; the claim node was not run.
 **Verdict:** The claim node was not read in this run. The verifier read the glossary entry and the six person nodes sentence by sentence against the sources it could open: 86 checked, 45 pass, 36 fix, 1 cut, 4 unopened. Per node, checked/pass/fix/cut/unopened: Invincible ignorance 7/4/3/0/0; Sullivan 11/6/4/1/0; Vitoria 15/6/8/0/1; Rahner 15/5/7/0/3; Healy 11/9/2/0/0; Berger 15/9/6/0/0; Martin 12/6/6/0/0. Where a change below names a footnote key the verifier did not give, or builds one footnote from several of its items, the key and the build are the arbiter's. A footnote carries no note on how a source was read (citation style rule 7), so the verifier's notes of that kind are left out of the footnote text. Errors of fact come first in each node, then the citation repairs.
 
@@ -71,4 +91,19 @@ Carried over from the 20 September 2026 refresh of Condemned for One Honest Mist
 - Citation. Work, *A Life in the Spirit*. The cited page names no book; OSV News names the memoir and its subject. Now: `*A Life in the Spirit: A Memoir*, on the early Catholic charismatic renewal.[^cwr-martin]` Change to: `*A Life in the Spirit: A Memoir*, on the early Catholic charismatic renewal.[^osv-martin]`
 
 Change for the node, made 2026-11-01: all of the above. Not made: the note on the Source line of Invincible ignorance that Nealy alone signs the Moral Aspect section, for which no wording was given. Nothing in the nodes rests on the two Britannica footnotes the verifier marked `unopened`, since both were removed. The Thompson sentence was narrowed when applied: "Logic textbooks use the phrase" reads "In logic teaching the phrase names", since its one source is a single college teaching page.
-**Checked by:** clear-queue run, 2026-11-01 (pipeline, not a human)
+**Tried:** 2026-12-11, source-node: the claim node was rebuilt from the sources up and read sentence by sentence by two cold verifiers; see the run record.
+**Checked by:** clear-queue run, 2026-11-01, and source-node run, 2026-12-11 (pipeline, not a human)
+
+### V2. Swinburne 2005, full-text snippets only
+**Status:** partial
+**Kind:** content
+**Node:** `Claims/Invincible Ignorance Excuses Unbelief`
+**Source:** Richard Swinburne, *Faith and Reason*, 2nd edn (Clarendon Press, 2005), 209
+**What the node says:** in Based On, that the threat of "an everlasting Hell" applies "at most only to those whose false belief is due to a culpable failure to investigate religious beliefs adequately"; that a loving God might allow salvation to those who sought the good and failed without fault; and at pp. 208–209 that where the gospel "has not impinged on a person's conscience, such faith is enough", of a faith that in "Catholic terminology" "suffices for salvation".
+**What is open:** the pages of the first two quotations, the words that name "such faith", and whether Swinburne states these views or reports them. Every phrase is confirmed in the 2005 printing by Internet Archive full-text search (item faithreason0000swin_z6p4), and p. 209 from the running head in the snippet. The word "implicit" appears in no snippet, so the point's "implicit faith" is not carried.
+**What would settle it:** the 2005 printing, pp. 208–209 and the pages before, read in full. "Where the Christian Gospel" opens p. 209 under its running head, so the faith it refers to is named on p. 208.
+**Needs:** Swinburne 2005, Faith and Reason
+**Tried:** 2026-12-11, source-node: Internet Archive full-text search on six phrases, which found them in the 2005 printing (faithreason0000swin_z6p4), the 1981 printing and Responsibility and Atonement (1989); the 2005 item is a lending scan and was not borrowed. The 1981 snippet reads "... Catholic terminology, which suffices for salvation. Where the Christian Gospel has not impinged on a man's conscience, such faith is enough".
+**Tried:** 2026-12-11, clear-queue: no further route found; Google Books was not tried, and the philosophy researcher found no review quoting the passage.
+**Verdict:**
+**Checked by:**
