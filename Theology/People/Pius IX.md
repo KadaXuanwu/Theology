@@ -7,6 +7,10 @@ location: Rome
 status: sourced
 tags:
   - catholic
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Pius IX, born Giovanni Maria Mastai-Ferretti, was the pope who issued the Syllabus of Errors and convened the First Vatican Council.[^ott-pius] The vault cites him for the 1854 allocution that, in [[Stephen Bullivant]]'s words, "introduced the Thomistic principle of invincible ignorance into the Church's magisterial teaching on salvation".[^bullivant-2011]

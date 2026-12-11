@@ -7,6 +7,10 @@ location: Ditton Hall, Exaeten, Rome, Valkenburg
 status: sourced
 tags:
   - catholic
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Theodor Granderath was a German Jesuit who edited the acts of the First Vatican Council and wrote its history from the council's own records.[^lauchert-1909] The vault cites his commentary on what the council's constitution *Dei Filius* defined about doubting the faith.[^granderath-1892]
