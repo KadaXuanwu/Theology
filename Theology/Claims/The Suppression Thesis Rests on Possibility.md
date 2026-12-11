@@ -17,12 +17,12 @@ Baker-Hytch distinguishes defenders who describe the fallen condition without of
 # Origins
 [[J. L. Schellenberg]] put the charge in *Divine Hiddenness and Human Reason*.[^schellenberg-1993] Answering the Responsibility Argument, he writes at p. 197 that "there seems no non-question-begging way to defend this view", and that the empirical evidence gives no reason to think there have not always been inculpable non-believers.
 
-[[Evan Fales]] sharpened it into circularity against Alvin Plantinga's model.[^fales-2003] At p. 364 he argues that if the model explains unbelief by a dulled faculty, then uses Christian belief as the criterion for that faculty being present, "we are left with no independent reason to concede the existence of these mechanisms". At p. 361 he adds that "no competent investigation of the sort required to confirm the existence of a SD has been done".
+[[Evan Fales]] sharpened it into circularity against [[Alvin Plantinga]]'s model.[^fales-2003] At p. 364 he argues that if the model explains unbelief by a dulled faculty, then uses Christian belief as the criterion for that faculty being present, "we are left with no independent reason to concede the existence of these mechanisms". At p. 361 he adds that "no competent investigation of the sort required to confirm the existence of a SD has been done".
 
 Baker-Hytch states it from inside the tradition.[^baker-hytch-2025] Of the authors who work by describing the fallen condition he writes at p. 652 that they "don't obviously offer anything that could be regarded as positive evidence that this really is the way things are with humans".
 
 # Based On
-- That group retreats to possibility. [[Alvin Plantinga|Plantinga]] claims for his model "only that it is (1) possible, (2) subject to no philosophical objections that do not assume that Christian belief is false", at p. 351.[^plantinga-wcb] [[James Dominic Rooney]] writes that "for purposes of rejecting the divine hiddenness argument, we do not need to prove that the biblical account of original sin is correct but only that it is possible some such culpable resistance to God occurred", at p. 648.[^rooney-2024]
+- That group retreats to possibility. Plantinga claims for his model "only that it is (1) possible, (2) subject to no philosophical objections that do not assume that Christian belief is false", at p. 351.[^plantinga-wcb] [[James Dominic Rooney]] writes that "for purposes of rejecting the divine hiddenness argument, we do not need to prove that the biblical account of original sin is correct but only that it is possible some such culpable resistance to God occurred", at p. 648.[^rooney-2024]
 - On Rooney's model the loss is of a supernatural gift, so nothing shows up in the faculties themselves: "it is not the case that the current absence of this experience results from some positive harm empirically discoverable in our faculties", at p. 647.[^rooney-2024] He still thinks indirect evidence for the Fall can be weighed.
 - Across 93 studies and 11,653 participants, religious priming "does not... reliably affect non-religious participants". In the subset testing that directly, the mean effect for non-religious and low religiosity participants was g = 0.04, p = .71.[^shariff-2016]
 - [[Some Unbelief Isn't Resistance]] holds the cases the thesis has to absorb. [[Humans Are Primed to See Agents and Purpose]] holds the instinct it is usually grounded in, and [[Kelemen 2004]] the study most often cited for it.
@@ -50,7 +50,7 @@ Baker-Hytch states it from inside the tradition.[^baker-hytch-2025] Of the autho
 [^baker-hytch-2025]: Max Baker-Hytch, "On sin-based responses to divine hiddenness", *Religious Studies* 61/3 (2025), 650–664.
 [^plantinga-wcb]: Alvin Plantinga, *Warranted Christian Belief* (Oxford University Press, 2000).
 [^rooney-2024]: James Dominic Rooney, "We Deserve It: An Augustinian Response to Divine Hiddenness Arguments", *New Blackfriars* 105/6 (2024), 636–650.
-[^shariff-2016]: Azim Shariff, Aiyana Willard, Teresa Andersen and Ara Norenzayan, *Personality and Social Psychology Review* 20/1 (2016), 27–48.
+[^shariff-2016]: Azim F. Shariff et al., "Religious Priming: A Meta-Analysis With a Focus on Prosociality", *Personality and Social Psychology Review* 20/1 (2016), 27–48.
 [^bahnsen-1996]: Greg Bahnsen, *Always Ready* (Covenant Media, 1996), ch. 26.
-[^jong-2012]: Jonathan Jong et al., *Journal of Experimental Social Psychology* 48 (2012), 983–989.
-[^hitzeman-2017]: Cortney Hitzeman and Colin Wastell, *Journal of Cognition and Culture* 17 (2017), 27–50.
+[^jong-2012]: Jonathan Jong, Jamin Halberstadt and Matthias Bluemke, "Foxhole atheism, revisited: The effects of mortality salience on explicit and implicit religious belief", *Journal of Experimental Social Psychology* 48/5 (2012), 983–989.
+[^hitzeman-2017]: Cortney Hitzeman and Colin Wastell, "Are Atheists Implicit Theists?", *Journal of Cognition and Culture* 17/1–2 (2017), 27–50.
