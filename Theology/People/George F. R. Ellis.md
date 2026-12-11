@@ -13,7 +13,7 @@ George F. R. Ellis is a cosmologist who specialises, in his words, in "general r
 
 # Work
 - "Issues in the Philosophy of Cosmology", in *Philosophy of Physics*, ed. J. Butterfield and J. Earman (Elsevier, 2007), 1183–1285, which sets out themes from the uniqueness of the universe to fine tuning and multiverses.[^ellis-2007]
-- With colleagues, work on an eternal cosmological model and on multiverses, as he describes it in 2004.[^templeton-statement]
+- With colleagues, work on an eternal cosmological model and on multiverses, as he describes it in his Templeton statement.[^templeton-statement]
 
 # Stated Position
 On accepting the Templeton Prize he said of himself: "I am also a Quaker, having joined the Religious Society of Friends in 1974".[^templeton-statement]

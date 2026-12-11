@@ -11,7 +11,7 @@ sourced-with:
 tags: []
 ---
 # Description
-Quentin Smith was a philosopher who wrote on whether big bang cosmology bears on the existence of God, and who argued that the universe is self-caused.[^craig-smith-1993][^smith-2008] He was Professor of Philosophy at Western Michigan University.[^craig-smith-1993]
+Quentin Smith was a philosopher who wrote on whether big bang cosmology bears on the existence of God, and who argued that the universe is self-caused.[^craig-smith-1993][^smith-2008][^gnd-smith] He was Professor of Philosophy at Western Michigan University.[^craig-smith-1993]
 
 # Work
 - *Theism, Atheism, and Big Bang Cosmology*, with [[William Lane Craig]] (Clarendon Press, 1993).[^craig-smith-1993]
@@ -22,4 +22,5 @@ In a speech to the Atheist Alliance convention on 6 April 1996 he said: "So, in 
 
 [^craig-smith-1993]: William Lane Craig and Quentin Smith, *Theism, Atheism, and Big Bang Cosmology* (Clarendon Press, 1993), contributor note.
 [^smith-2008]: Quentin Smith, ["A Cosmological Argument for a Self-Caused Universe"](https://infidels.org/library/modern/quentin-smith-self-caused/), Internet Infidels, 1 February 2008.
+[^gnd-smith]: Deutsche Nationalbibliothek, [GND authority record 133524171X, "Smith, Quentin"](https://d-nb.info/gnd/133524171X), dates of birth and death.
 [^smith-1996]: Quentin Smith, ["Two Ways to Prove Atheism"](https://infidels.org/library/modern/quentin-smith-atheism/), speech to the Atheist Alliance convention, Minneapolis, 6 April 1996, Internet Infidels.
