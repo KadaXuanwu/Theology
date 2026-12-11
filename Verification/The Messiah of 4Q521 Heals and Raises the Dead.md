@@ -9,15 +9,15 @@ Sources: 19 total (18 footnotes, the Collins footnote holds two works) | academi
 Best source: main A, academic (Geddis 2020, read in full; Collins 1994 and 1995 are A, academic, reached only through Geddis and Darlack) | counter A, academic (García Martínez 1993 and Puech 2010, read in full)
 Continental: checked. Spanish: García Martínez 1993 and Puech 2010, read in full. French: Starcky 1956 through García Martínez's quotation; Grappe 1998 and 2001 read in full (HAL) and dropped from the node, since his venue is confessional and the counter needed no fourth source; Philonenko 2002, first page only. German: Kvalbein (ZNW 88, 1997), Zimmermann (1998), Bergmeier (ZDMG 1995), records or snippets only.
 Newest academic source: 2020
-Sentences: 77 checked | 45 supported | 30 fixed | 2 cut | 0 unopened | 0 protected-flag. Three cold verifiers split the sections. The arbiter then cut three more sentences: the Grappe sentence (confessional venue, not named in the prose), the line reporting Puech 1999 through Darlack alone (balance rule 2; now V6), and a closing line in Disputed By that no source stated.
+Sentences: 77 checked | 45 supported | 30 fixed | 2 cut | 0 unopened | 0 protected-flag. Three cold verifiers split the sections. The Description follows the wording the first verifier proposed, split in two for length; no cold pass re-read it after the fixes. The arbiter then cut five more sentences: the count of non-biblical uses of the verb and the bullet on 11Q13 ii 18, which the arbiter added from the first verifier's report and no source read in full ties to line 12 (now V8), the Grappe sentence (confessional venue, not named in the prose), the line reporting Puech 1999 through Darlack alone (balance rule 2; now V6), and a closing line in Disputed By that no source stated.
 Effort: less on the main case. The claim's leading defender, Collins, could be read only through two theses and search snippets, while the counter was read in full. The Collins sentences are attributed to Geddis as reporter, and the entries V1 and V2 below hold what is open.
 Rulings: crux flipped. A: the Lord is the grammatical subject of line 12, and the question is whether he acts through the anointed one because the good news clause borrows Isaiah 61:1. B: whether the unmarked "he" of line 12 takes its referent from the Lord of line 11 or from the anointed one of line 1. The writer took B and kept A's point inside it. Strong counter held in both orders. Debaters ran on Claude Fable 5.2 (FOR) and Claude Opus 5.5 (AGAINST).
 Crux: Line 12 names no subject. Its verbs follow straight on from the Lord named in line 11, but its last clause takes the wording of Isaiah 61:1, whose messenger is anointed, and the Hebrew Bible never makes God the subject of that verb. Which of these decides who acts is open.
 Strong counter: García Martínez reads the Lord of line 11 as the one who heals, raises and brings the news in line 12, finding Wise and Tabor's readings of lines 10 and 11 impossible on the photograph; Puech 2010 gives the acts to God himself in the days of the messiah; Akagi 2017 judges God more likely.
 Points: none in the frontmatter
-Lint: see the PR; the node runs about 1490 words of prose.
+Lint: 0 failures | 1 warning on the node, a 31 word sentence in the Description, split. The node runs about 1470 words of prose. Link warnings: the Sefarad DOI (certificate the checker cannot verify) and the JSP DOI (403 to scripts).
 Failing balance rules: 3 at the access achieved: the main side's Tier A sources (Collins 1994 and 1995, Tabor and Wise 1992) were not opened, against a Tier A counter read in full. Disclosed here and in Effort.
-Models: the librarian, the five researchers, the two targeted researchers and both person agents ran on Claude Sonnet 5.5. The FOR debater ran on Claude Fable 5.2. The AGAINST debater, both rulings, the writer, the three section verifiers and the person verifier ran on Claude Opus 5.5. No separate clear-queue run: the targeted researchers had already tried the routes in access-routes.md on every entry below, recorded in each Tried line.
+Models: the librarian, the five researchers, the two targeted researchers and both person agents ran on Claude Sonnet 5.5. The FOR debater ran on Claude Fable 5.2. The AGAINST debater, both rulings, the writer, the three section verifiers and the person verifier ran on Claude Opus 5.5. clear-queue did not run on this file, to keep the run within its budget. Each entry's Tried line holds only this run's own attempts, so every entry still waits for its clear-queue attempt.
 People and terms: created Aaron William Geddis and Kai Akagi. Every other person named in the prose has a node. Benjamin Wold and Abegg are cited by work only. No new term.
 
 ---
@@ -110,5 +110,18 @@ People and terms: created Aaron William Geddis and Kai Akagi. Every other person
 **What would settle it:** the article read in full.
 **Needs:** Wold 2012, Agency and Raising the Dead
 **Tried:** 2026-12-11, source-node: publisher page (bot check, dropped), Crossref record. Read through Geddis 2020, 60–61, and Akagi 2017.
+**Verdict:**
+**Checked by:**
+
+### V8. 11Q13 ii 18, the herald called anointed
+**Status:** open
+**Kind:** lead
+**Node:** `Claims/The Messiah of 4Q521 Heals and Raises the Dead`
+**Source:** Florentino García Martínez, Eibert J. C. Tigchelaar and Adam S. van der Woude, *Qumran Cave 11.II: 11Q2–18, 11Q20–31*, Discoveries in the Judaean Desert 23 (Clarendon Press, 1998)
+**What the node says:** nothing. In the ETCBC transcription of 11Q13 ii 18 the herald who brings good news is "the anointed of the spirit", with the last letter restored and two letters marked uncertain. If a study read in full ties this herald to line 12 of 4Q521, it bears on the claim's case.
+**What is open:** the edition's reading of the line, and whether any study read in full uses it for 4Q521.
+**What would settle it:** DJD 23 on 11Q13 ii 15–20, and a study linking it to 4Q521 2 ii 12.
+**Needs:** García Martínez 1998, DJD 23
+**Tried:** 2026-12-11, source-node: ETCBC/dss transcription read in full; DJD 23 catalogue record only.
 **Verdict:**
 **Checked by:**
