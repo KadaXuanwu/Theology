@@ -348,9 +348,20 @@ console.log("the layout is settled before it is shown")
   const took = Number(
     execFileSync(process.execPath, [fileURLToPath(import.meta.url), "--time-settle"], { encoding: "utf8" }),
   )
-  // A wall clock bound, so it leaves room for GitHub's runners, which are
-  // slower than a desktop: at 120 ms the deploy failed now and then.
-  check("cheap enough to do before painting", took < 400, `${took}ms`)
+  // Each step weighs every pair of nodes against each other, so the time grows
+  // with the square of the notes: a fixed bound in ms fails as the vault grows
+  // (120, 250 and then 400 ms were each outgrown). The bound is per pair per
+  // step. On 2026-12-11 a desktop gave 8 to 10 ns from 200 to 556 notes, and
+  // GitHub's runners stay under 9 ns, since they passed 400 ms at 556 notes.
+  // 25 ns leaves room for a busy machine, where the fastest of five runs still
+  // swings by a factor of two. A step that got slower per pair fails it.
+  const pairSteps = steps * ((data.nodes.length * (data.nodes.length - 1)) / 2)
+  const nsPerPair = (took * 1e6) / pairSteps
+  check(
+    "cheap enough to do before painting",
+    nsPerPair < 25,
+    `${took}ms for ${data.nodes.length} notes, ${nsPerPair.toFixed(1)} ns per pair per step`,
+  )
 
   const second = build()
   settle(second)
