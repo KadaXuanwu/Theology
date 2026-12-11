@@ -168,18 +168,20 @@ export function fitCamera(nodes, width, height, labelRoom = noLabel, pad = FIT.p
   return { scale, x: box.midX / scale, y: box.midY / scale }
 }
 // Above this many nodes the push between every pair of nodes is worked out
-// with a Barnes Hut tree: a group of nodes far enough away pushes as one node
-// at its centre of mass. The pair by pair sum grows with the square of the
-// nodes, and at 413 notes it held the overview's first paint back by about
-// 165 ms in Edge, 600 ms at twice the notes. `theta` is how far is far
-// enough: a group counts as one once its width is under theta times its
-// distance. 0.9 is the value d3-force ships with. It is not the exact sum, so
-// the layout differs from the pair by pair one, but by no more than a nudge of
-// a billionth of a pixel to one start position already moves it: the layout
-// is chaotic, and what stays the same is its spread, its link lengths and how
-// close nodes come. Below the cutoff, which covers every local graph and the
-// overview as it opens, the exact sum runs as before, and so does every step
-// after the first paint.
+// with a Barnes Hut tree before the first paint: a group of nodes far enough
+// away pushes as one node at its centre of mass. The pair by pair sum grows
+// with the square of the nodes, and on 2026-12-11 it held the overview with
+// every category shown (556 notes) back by about 265 ms in headless Edge, and
+// by about 1030 ms at twice the notes. On the tree that is about 160 and 370 ms.
+// `theta` is how far is far enough: a group counts as one once its width is
+// under theta times its distance. 0.9 is d3-force's default
+// (https://d3js.org/d3-force/many-body#manyBody_theta). The tree is not the
+// exact sum, so the layout differs from the pair by pair one, but a nudge of a
+// billionth of a pixel to one start position moves it about as far: the layout
+// is chaotic, and what stays put is its spread, its link lengths and how close
+// nodes come. A graph of FAR.minNodes or fewer, like the overview as it opens
+// with its default filters (76 notes), runs the exact sum as before, and so
+// does every step after the first paint.
 export const FAR = { minNodes: 150, theta: 0.9 }
 
 // One step of the simulation. Pure apart from mutating node x/y/vx/vy, which

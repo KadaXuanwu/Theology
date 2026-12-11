@@ -14,5 +14,8 @@
   },
   "dependencies": {
     "marked": "^18.0.10"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0"
   }
 }
