@@ -4,13 +4,17 @@ kind: theologian
 born: c. 1483 to 1493, Vitoria
 died: 12 August 1546, Salamanca
 location: University of Salamanca; earlier Valladolid and Paris
-status: drafted
+status: sourced
 tags:
   - salvation
   - catholic
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
-Francisco de Vitoria was a Spanish Dominican theologian at Salamanca whose lectures on the Spanish conquest of the Americas were later used to make him the founding father of international law.[^nce-vitoria][^allemann-2019] The vault cites him for holding that Indians to whom the faith was never announced are damned for "their mortal sins or idolatry, but not for the sin of unbelief".[^bullivant-2011]
+Francisco de Vitoria was a Spanish Dominican theologian at Salamanca whose lectures on the conquest of the Americas were later used to make him the founding father of international law.[^nce-vitoria][^allemann-2019] The vault cites him for holding that Indians to whom the faith was never announced are damned for "their mortal sins or idolatry, but not for the sin of unbelief".[^bullivant-2011]
 
 # Work
 - *De Potestate Civili*, probably delivered at Christmas 1528, the earliest of his surviving *relectiones*.[^pagden-1991]

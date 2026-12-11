@@ -3,10 +3,14 @@ type: person
 kind: theologian
 born: 1942
 location: Renewal Ministries, Ann Arbor, Michigan; formerly Sacred Heart Major Seminary, Detroit
-status: drafted
+status: sourced
 tags:
   - salvation
   - catholic
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Ralph Martin is a Catholic theologian and the president of Renewal Ministries, who directed the graduate programmes in the New Evangelization at Sacred Heart Major Seminary in Detroit.[^rm-bio][^osv-martin] The vault cites him, as [[Nicholas J. Healy Jr.]] reports him, for reading Vatican II to teach that the conditions for salvation without the gospel are "very often" not met.[^healy-2015][^martin-response]
