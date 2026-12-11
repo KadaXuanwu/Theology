@@ -27,14 +27,13 @@ Carried over from the 20 September 2026 refresh of Condemned for One Honest Mist
 ---
 
 ### V1. The claim and the nodes built with it were never checked cold
-**Status:** partial
+**Status:** corrected
 **Kind:** unchecked
 **Node:** `Claims/Invincible Ignorance Excuses Unbelief`, `Glossary/Invincible ignorance`, and in `People/`: Francis A. Sullivan, Francisco de Vitoria, Karl Rahner, Nicholas J. Healy Jr., Peter Berger, Ralph Martin
 **Source:** all of them
 **What the node says:** the claim carries the invincible ignorance material that used to sit in the argument, the glossary entry defines its term of art, and the person nodes carry the lives.
-**What is open:** the claim node itself was not verified in this run and is due a `source-node` run, which must carry every point in its frontmatter. The verifier marked these sentences `unopened`. In Karl Rahner: the Stated Position quotation and its footnote `rahner-dialogue` (*Karl Rahner in Dialogue*, p. 207, borrow only, page not seen).
+**What is open:** nothing. The Rahner quotation from *Karl Rahner in Dialogue*, p. 207, and its footnote `rahner-dialogue` are no longer in the node: since 2026-12-11 its Stated Position quotes his February 1984 address, read in full.
 **What would settle it:** a verifier pass over each. The claim is due a `source-node` run, which must carry every point in its frontmatter. Since 2026-12-11 only the Rahner quotation (`rahner-dialogue`, p. 207) is open: the claim node has had its run.
-**Needs:** Rahner 1986, Karl Rahner in Dialogue
 **Tried:** 2026-11-01, clear-queue: no finder or checker; a cold verifier pass, sentence by sentence, over the glossary entry and the six person nodes. Checked, pass, fix, cut, unopened: Invincible ignorance 7/4/3/0/0; Sullivan 11/6/4/1/0; Vitoria 15/6/8/0/1; Rahner 15/5/7/0/3; Healy 11/9/2/0/0; Berger 15/9/6/0/0; Martin 12/6/6/0/0. Britannica refused curl and WebFetch; the claim node was not run.
 **Verdict:** The claim node was not read in this run. The verifier read the glossary entry and the six person nodes sentence by sentence against the sources it could open: 86 checked, 45 pass, 36 fix, 1 cut, 4 unopened. Per node, checked/pass/fix/cut/unopened: Invincible ignorance 7/4/3/0/0; Sullivan 11/6/4/1/0; Vitoria 15/6/8/0/1; Rahner 15/5/7/0/3; Healy 11/9/2/0/0; Berger 15/9/6/0/0; Martin 12/6/6/0/0. Where a change below names a footnote key the verifier did not give, or builds one footnote from several of its items, the key and the build are the arbiter's. A footnote carries no note on how a source was read (citation style rule 7), so the verifier's notes of that kind are left out of the footnote text. Errors of fact come first in each node, then the citation repairs.
 
@@ -92,7 +91,8 @@ Carried over from the 20 September 2026 refresh of Condemned for One Honest Mist
 
 Change for the node, made 2026-11-01: all of the above. Not made: the note on the Source line of Invincible ignorance that Nealy alone signs the Moral Aspect section, for which no wording was given. Nothing in the nodes rests on the two Britannica footnotes the verifier marked `unopened`, since both were removed. The Thompson sentence was narrowed when applied: "Logic textbooks use the phrase" reads "In logic teaching the phrase names", since its one source is a single college teaching page.
 **Tried:** 2026-12-11, source-node: the claim node was rebuilt from the sources up and read sentence by sentence by two cold verifiers; see the run record.
-**Checked by:** clear-queue run, 2026-11-01, and source-node run, 2026-12-11 (pipeline, not a human)
+**Tried:** 2026-12-11, source-node run of ticket 87 (queue worker 8): the six person nodes were researched again and rewritten, read sentence by sentence by six cold verifiers, then rechecked. All six are `sourced`; their run records are in their own files under `Verification/` where something is open or was removed. Internet Archive full-text search shows the *Dialogue* sentence in the 1986 printing (item karlrahnerindial00rahn) next to the page marker 208, but no page for the sentence itself.
+**Checked by:** clear-queue run, 2026-11-01, and source-node runs, 2026-12-11 (pipeline, not a human)
 
 ### V2. Swinburne 2005, full-text snippets only
 **Status:** partial
