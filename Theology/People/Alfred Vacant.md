@@ -10,7 +10,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Jean-Michel-Alfred Vacant was a French priest who taught theology at the seminary of Nancy and began the *Dictionnaire de théologie catholique*.[^bnf-vacant][^dtc-1903] The vault cites his study of the First Vatican Council's constitutions on what *Dei Filius* defined about doubting the faith.[^vacant-1895]

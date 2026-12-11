@@ -9,7 +9,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Gavin D'Costa is a theologian who has been professor of Catholic theology at the University of Bristol and works on how Christianity regards other religions.[^loc-dcosta][^dcosta-2022] The vault cites his encyclopaedia entry for who holds [[Restrictive exclusivism|restrictive exclusivism]].[^dcosta-2022]
