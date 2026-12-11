@@ -63,6 +63,7 @@ Process notes: the stub cited Wikipedia and gave the healing to "his messiah"; b
 **What would settle it:** The copyright page of the printing Geddis used, and pp. 1044–1045.
 **Tried:** 2026-12-05, source-node: Geddis 2020 read in full; hbz records for vols. 1 and 2 (Brill, 1997 and 1998); the Study Edition itself not opened.
 2026-12-05, clear-queue: Open Library OL9083873M and OL27342652M; LC MARC record, LCCN 99054107; Internet Archive full-text search of Hempel 2000 (damascustexts0000hemp), snippet.
+2026-12-11, ticket #84: DNB record [952055163](https://d-nb.info/952055163) gives vol. 2, 4Q274–11Q31, as Leiden, Boston, Köln: Brill, 1998, pp. 628–1360, ISBN 90-04-11059-3; hbz HT009004687 agrees. The hbz record with an Eerdmans ISBN (HT013233465) is the 2000 paperback. The copyright page is still not opened. Geddis 2020, 57, n. 22, reread: "Vol. 2 (Grand Rapids, MI: Eerdmans, 1997), 1044"; n. 23 gives 1045. Brill 1998 stands, and the claim The Messiah of 4Q521 Heals and Raises the Dead already cites it so.
 **Verdict:** Vol. 2 first appeared from Brill in 1998 (Open Library OL9083873M; Hempel 2000 cites "1998 ... (Leiden: E.J. Brill): II"). Eerdmans appears only on the 2000 paperback co-edition and a 2019 reprint. The footnote read "(Eerdmans, 1997)", copied from Geddis; it now reads "(Brill, 1998)" and its key is garcia-martinez-1998. Pages 1044–1045 are as Geddis prints them, which the footnote says.
 **Checked by:** clear-queue run, 2026-12-05 (pipeline, not a human)
 
