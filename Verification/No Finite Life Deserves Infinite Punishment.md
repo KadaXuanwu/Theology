@@ -2,22 +2,39 @@
 
 Open source checks for `Theology/Claims/No Finite Life Deserves Infinite Punishment.md`. Format is in [README.md](README.md).
 
-Carried over from disclosures the node itself made. Nothing else in this node has been audited, so an entry missing here does not mean a source was confirmed.
+## Run record
+Built: 2026-12-11, source-node, Source mode, from drafted to sourced
+Fields: philosophy; church history and historical theology; linguistics (αἰώνιος in Matthew 25:46). Named under FIELDS TOUCHED and not commissioned: ancient history and law (wergild tariffs, earthly punishment), sociology (whether conditional immortality is gaining ground). The node rests on none of them. The material researcher found nothing in scope.
+Sources: 19 total | academic 13 | neutral-secondary 4 | confessional 2 | counter 0 | academic share 68%. Counting Aquinas, Anselm and Augustine as confessional primaries, as Edwards is counted, gives 9 of 19, 47%.
+Best source: main A, academic (Effingham 2024, read in full; Cutter's draft for the culpability gap) | counter A, academic (Aquinas *Summa theologiae* I-II q.87 a.4–5 and *Summa contra Gentiles* IV.93–95, Latin and English; Cutter's draft; Haratine and Smith 2024; all read in full)
+Continental: checked. Crossref in German and French and Persée in French; Ansorge and Beintker (Jahrbuch für Biblische Theologie 2023) and Danz (NZSTh 2011) located, not opened. None cited.
+Newest academic source: 2025 (Wierzbicka); Cutter forthcoming
+Sentences: 88 checked | 61 supported | 23 fixed | 4 cut | 0 unopened | 0 protected-flag. Three cold verifiers split the node by section. The verifiers' replacement wordings were applied as given and not re-checked. The arbiter added three sentences after verification (Ragland on the status premise and on "at least one infinitely serious sin", Himma's conditional verdict), each checked by the arbiter against the raw IEP page and the Crossref abstract, and removed a Tier C reader comment that padded the thin side of the Matthew 25:46 dispute.
+Effort: less on the counter at first verification. The arbiter stated the status premise as Ragland gives it, the reply that everyone commits at least one infinitely serious sin, and Himma's verdict that the continuing sin response turns on the character of the suffering.
+Rulings: crux flipped. FOR first: whether an everlasting penalty must exceed the desert of a finite life, which it fails to do if its total is finite (Cutter) or the fault goes on after death (Aquinas). AGAINST first: whether a fault can stay unremitted after death as the person's own fixed will rather than because God withholds remission. Strong counter held in both orders. Debaters ran on two model families.
+Crux: The claim reaches an endless hell only if endless means infinite, or if no fault can last after death as the person's own.
+Strong counter: an everlasting penalty is not by that fact an infinite one (Aquinas, I-II q.87 a.4 ad 3 and a.5 ad 3; Cutter, separately, from inside retributivism).
+Points: none in the frontmatter
+Lint: LINTLINE
+Failing balance rules: 4 (all advocacy is confessional: Edwards's sermon and the Catechism, cited as primary statements of what they teach); 3 on the status principle itself (its academic defences, Kabay 2005 and Crisp through Rogers and Conroy 2015, were reached only in abstract); 3 on Matthew 25:46 (no peer reviewed lexical defence of "everlasting" was reached, while Wierzbicka and Ramelli and Konstan were read in full).
+Not carried from the draft, unverified: Adams's slap case, the wergild guess and the killing parallel (Adams 1975 and 1993 unopened, see V6); Bauckham's "fullest exposition" and the ACUTE "significant minority" line (snippets only); the Lewis quotation; Fudge, Walls, Kvanvig, Swinburne, VanArragon and the choice model's holders by name.
+People: Jonathan Edwards and Brian Cutter written and verified in this run. Edwards 12 checked | 7 supported | 5 fixed | 0 cut | 0 unopened. Cutter 11 | 5 | 4 | 2 | 0. Lint: 0 failures on both.
 
 ---
 
 ### V1. Crisp, abstract only
-**Status:** partial
+**Status:** corrected
 **Kind:** content
 **Node:** `Claims/No Finite Life Deserves Infinite Punishment`
 **Source:** Oliver D. Crisp, "Divine Retribution: A Defence", *Sophia* 42:2 (2003), 35–52
 **What the node says:** Crisp defends a retributive view of divine punishment against Talbott.
-**What is open:** whether the 2003 article itself, in Crisp's own voice, defends the infinite seriousness principle, on what ground, and at which page. Only the abstract and a second hand quotation were reached. No copy of the article was found.
+**What is open:** nothing. The node no longer carries the sentence.
 **What would settle it:** the article. Does Crisp defend the infinite seriousness principle itself, and on what ground.
-**Needs:** Crisp 2003, Divine Retribution: A Defence
 **Tried:** 2026-11-01, clear-queue: Crossref (record matches the footnote); OpenAlex and Semantic Scholar (closed, no repository copy); Springer and Bristol portal (abstract only); PhilPapers (403); Internet Archive full text (only citing works); Cambridge Core, Ehrlich 2011 (abstract only); Wollen's Substack post (quotes p. 40); Crisp's 2025 Durham thesis (read in full).
+**Tried:** 2026-12-11, source-node: Springer and Crossref (abstract only); Unpaywall, OpenAlex and Semantic Scholar (closed); PhilPapers, PhilArchive and CORE (403).
 **Verdict:** The node's sentence holds as worded. The Springer abstract of *Sophia* 42/2 says Crisp sets out a version of the traditional retributive view of divine punishment and defends it against Talbott. The abstract of Ehrlich's 2011 reply in *Religious Studies* 47/1 independently describes Crisp's responses to Talbott's challenges to the Augustinian retributivist view. Both are abstracts. Whether Crisp defends the infinite seriousness principle himself stays open. Wollen's Substack post of 19 August 2023 quotes Crisp at p. 40 saying that God's dignity is infinite, so an offence against God is infinitely serious. That is a second hand quotation. It does not show whether Crisp argues the point in his own voice or reports it. In his 2025 Durham thesis, pp. 59–60, Crisp cites the 2003 article for Anselm's retributive view, then says Anselm's claims now look much less secure. That is Crisp in 2025, not the article. It bears on any sentence that presents Crisp as a current defender of the principle. The node's sentence does not, so it needs no change.
-**Checked by:** clear-queue run, 2026-11-01 (pipeline, not a human)
+2026-12-11: the source-node run rebuilt the node and dropped this sentence and the Crisp 2003 footnote, so nothing in the node rests on this entry now. The node reports Crisp's reply to Talbott only through the Rogers and Conroy abstract, which V2 covers.
+**Checked by:** clear-queue run, 2026-11-01; source-node run, 2026-12-11 (pipeline, not a human)
 
 ---
 
@@ -31,6 +48,7 @@ Carried over from disclosures the node itself made. Nothing else in this node ha
 **What would settle it:** any current academic defence of the principle, read properly, so the two sides sit at the same access level.
 **Needs:** Kabay 2005, Is the Status Principle Beyond Salvation?
 **Tried:** 2026-11-01, clear-queue: Effingham 2024 (Springer open access PDF, read in full); Haratine and Smith 2024 (UCLouvain PDF, read in full); Cutter's draft (read in full, see V5); Kabay 2005 and Rogers and Conroy 2015 (Springer, abstract only); Crisp 2003 (abstract only); Kabay's 2002 UWA thesis (Cloudflare challenge, dropped); web search for an open defence (PhilArchive 403, nothing else).
+**Tried:** 2026-12-11, source-node: Kabay 2005, Crisp 2003 and Rogers and Conroy 2015 at Springer (abstract only); Unpaywall, OpenAlex and Semantic Scholar (closed); PhilPapers, PhilArchive and CORE (403); Edwards, *The Justice of God in the Damnation of Sinners* (1773 reprint, public domain scan, read in full); Haratine and Smith 2024 and Cutter's draft (read in full again). The rebuilt node cites the Kabay abstract for "A 2005 paper in *Sophia* argues that objections to it 'are far from conclusive'" and the Rogers and Conroy abstract for "A 2015 chapter reports that Crisp answered Talbott by appeal to it". Both sentences say no more than the abstracts, which a cold verifier confirmed.
 **Verdict:** Two current academic treatments of the principle can now be read at the same access level as Adams, and neither is an unreserved defence. Effingham (*Sophia* 63/1 (2024), 85–97, version of record, read in full) presents his paper as defending the response he traces to Aquinas, Anselm and Edwards. On p. 91 he calls the status ground, Aquinas's prince argument, fairly unconvincing. On p. 95 he concludes that our best evidence is that harming God does not merit an infinite punishment, and on p. 96 that the response solves only the logical problem of hell. Haratine and Smith (*TheoLogica* 8/1 (2024), 6–29, version of record, read in full) defend a retributive Anselmian hell and say they do not rely on the standard infinite demerit argument (pp. 7, 20, 23). Cutter's draft (see V5) names the principle and sets it aside (pp. 7, 25). Kabay's abstract says he defends the principle, and the abstract of Rogers and Conroy says Crisp used it against Talbott. Kabay 2005, Rogers and Conroy 2015 and Crisp 2003 all stay at abstract. So the asymmetry is narrowed, not closed: an unreserved defence read in full is still missing. This bears on the node's sentence "Two more defend it in print this century" and on its Effingham footnote. The V4 fix below changes both, and its wording follows this finding.
 **Checked by:** clear-queue run, 2026-11-01 (pipeline, not a human)
 
@@ -60,6 +78,7 @@ Carried over from disclosures the node itself made. Nothing else in this node ha
 **What would settle it:** a verifier pass over the three sentences and the two person nodes.
 **Needs:** Himma 2003, Eternally Incorrigible
 **Tried:** 2026-11-01, clear-queue: cold verifier pass, Verify only, over the claim's Effingham, Himma and Talbott sentences and both person nodes. Opened the Talbott entry, Effingham 2024 (open access PDF, full), Himma 2003 (record and abstract), the Birmingham profile, Crossref records and the OUP biography through retailer copies. 24 checked | 9 pass | 15 fix | 0 cut | 0 unopened.
+**Tried:** 2026-12-11, source-node: the claim node was rebuilt and verified cold; its Effingham and Talbott sentences were re-read in full. Himma 2003: Cambridge Core and Crossref (abstract only); Unpaywall, OpenAlex and Semantic Scholar (closed). The node now cites only what the abstract says: the concession, that the damned go on sinning, and that success "depends on the character of the suffering that is experienced in hell". The two person nodes were not in this run's scope.
 **Verdict:** 24 checked | 9 pass | 15 fix | 0 cut | 0 unopened. The nine that pass are not listed. Each line below gives the node's current words in backticks, the replacement word for word, and the source that carries it.
 
 **Claims/No Finite Life Deserves Infinite Punishment**
@@ -109,5 +128,36 @@ Change for the node, made 2026-11-01: all of the above. The two optional sentenc
 **What would settle it:** the full text. If it says what the snippet says, it belongs in Countered By as the strongest current answer to this node.
 **Needs:** Cutter forthcoming, Hell and Proportionality
 **Tried:** 2026-11-01, clear-queue: PhilArchive (403 to curl and web fetch); Crossref and OpenAlex (no record, unpublished); web search (found Cutter's own site); Cutter's Google Sites page (lists the paper as forthcoming, links a Google Drive file); that Drive PDF (200, read in full, 27 numbered pages).
+**Tried:** 2026-12-11, source-node: Crossref (no record); the Drive draft (live, read in full, same file as before); Cutter's Publications page and CV (list the paper as forthcoming in *Oxford Studies in Philosophy of Religion*). The node now cites the draft under Disputed By and Limits, with pages from the draft. Only the version of record is open.
 **Verdict:** Confirmed from the author's own copy, https://drive.google.com/file/d/10jGyT9-5BVseQaszKas_QaWFBthi_Or2/view, linked from Cutter's Google Sites page and read in full. It has 27 numbered pages and no version label, and the pages below are its own. The node does not cite Cutter. The earlier snippet's account holds, with one precision. Cutter sets out the objection as six premises, the third being that no one's earthly deeds merit infinite punishment (p. 6), and says his responses target the second, the step from everlasting suffering as punishment to an infinite punishment (pp. 6, 8). His two lines are that everlasting suffering does not entail infinite suffering (section 3), and that infinite suffering does not entail infinite negative well-being (section 4, pp. 1–2). He does not argue for the third premise so much as leave it standing. He notes a culpability difficulty for the reply that offences against a God of infinite dignity merit infinite punishment (p. 7, citing Aquinas, *Summa Theologiae* Ia2ae q. 87 a. 4, and Anselm, *Cur Deus Homo* I.21). On p. 25 he sets that reply aside, along with other replies that ask us to revise our ordinary intuitions about what people deserve. On p. 25 he also concedes that, taking desert intuitions at face value, a hell of permanent extreme agony should be rejected, and claims only that a punishment involving everlasting suffering need not violate such constraints (pp. 25–26). On p. 2 he says the paper accepts that the sufferings of hell are properly construed as retributive punishment. Change for the node, made 2026-11-01: under Disputed By, add the bullet `- Brian Cutter does not dispute that no earthly deeds merit an infinite punishment. He denies instead that everlasting suffering must be an infinitely severe punishment, since it need not add up to infinite suffering, and infinite suffering need not mean infinitely negative well-being.[^cutter-forthcoming] He sets aside the reply that offences against a God of infinite dignity merit infinite punishment, and grants that, on ordinary intuitions about desert, a hell of permanent extreme agony should be rejected.` and add the footnote `[^cutter-forthcoming]: Brian Cutter, "Hell and Proportionality", *Oxford Studies in Philosophy of Religion* (forthcoming); author's draft, https://drive.google.com/file/d/10jGyT9-5BVseQaszKas_QaWFBthi_Or2/view, pp. 1–2, 6–8, 25–26.` The footnote follows citation style rule 8. The draft carries no version label, so it is called neither a preprint nor an accepted manuscript.
 **Checked by:** clear-queue run, 2026-11-01 (pipeline, not a human)
+
+---
+
+### V6. Adams 1975 and 1993 read only through others
+**Status:** open
+**Kind:** content
+**Node:** `Claims/No Finite Life Deserves Infinite Punishment`
+**Source:** Marilyn McCord Adams, "Hell and the God of Justice", *Religious Studies* 11/4 (1975), 433–447; "The Problem of Hell: A Problem of Evil for Christians", in Eleonore Stump (ed.), *A Reasoned Faith* (Cornell University Press, 1993), 301–327
+**What the node says:** Origins and Based On report Adams through others: Talbott's encyclopedia entry cites her 1993 chapter at p. 313 for the "most crucial question" and her 1975 paper at p. 442 against God's greatness as the decisive factor in guilt; Effingham cites 1975 p. 442 on ignorance and pp. 442–444 against Aquinas's sovereign argument; Cutter cites 1993 at p. 7 n. 10. Each sentence names the reporting source.
+**What is open:** Adams's own text. Neither work was opened, so what she argues at those pages, and the old draft's slap case, wergild guess and killing parallel, rest on nothing read.
+**What would settle it:** the 1975 article at pp. 442–444 and the 1993 chapter at p. 313.
+**Needs:** Adams 1975, Hell and the God of Justice
+**Tried:** 2026-12-11, source-node: Cambridge Core (paywall); Crossref (record, 11/4, 433–447); Semantic Scholar (closed); PhilPapers and CORE (403); Internet Archive (only the 1975 volume index); no author or course copy of either found; a search engine route was refused by the run's permission layer.
+**Verdict:**
+**Checked by:**
+
+---
+
+### V7. Kvanvig 1993 read only through others
+**Status:** open
+**Kind:** content
+**Node:** `Claims/No Finite Life Deserves Infinite Punishment`
+**Source:** Jonathan Kvanvig, *The Problem of Hell* (Oxford University Press, 1993)
+**What the node says:** Based On names Talbott's citation of Kvanvig at pp. 40–50; Limits reports, through Ragland's entry, that Kvanvig notes intentions bear on the degree of punishment.
+**What is open:** Kvanvig's own text. Chapter 2, "The Strong View of Hell", pp. 25–66, is known from the Crossref chapter record only.
+**What would settle it:** the book at pp. 25–66.
+**Needs:** Kvanvig 1993, The Problem of Hell
+**Tried:** 2026-12-11, source-node: Crossref (chapter records); Oxford Academic (paywall); no open copy found.
+**Verdict:**
+**Checked by:**
