@@ -56,7 +56,7 @@ What a threat produces is fear and compliance. On [[William L. Moran|Moran]]'s r
 [^catechism]: *Catechism of the Catholic Church*, [§1033–1037](https://www.vatican.va/archive/ENG0015/__P2O.HTM) and [§1453](https://www.vatican.va/archive/ENG0015/__P4D.HTM).
 [^sep-coercion]: Scott Anderson, ["Coercion"](https://plato.stanford.edu/entries/coercion/), *Stanford Encyclopedia of Philosophy*, revised 23 January 2023.
 [^nozick-1969]: Robert Nozick, "Coercion", in *Philosophy, Science, and Method: Essays in Honor of Ernest Nagel*, ed. Sidney Morgenbesser, Patrick Suppes and Morton White (St Martin's Press, 1969), 440–472.
-[^talbott-sep]: Thomas Talbott, "Heaven and Hell in Christian Thought", *Stanford Encyclopedia of Philosophy*, revised 10 May 2025.
+[^talbott-sep]: Thomas Talbott, ["Heaven and Hell in Christian Thought"](https://plato.stanford.edu/entries/heaven-hell/), *Stanford Encyclopedia of Philosophy*, revised 10 May 2025.
 [^schellenberg-1993]: J. L. Schellenberg, *Divine Hiddenness and Human Reason* (Cornell University Press, 1993).
 [^aristotle-ne]: Aristotle, *Nicomachean Ethics* III.1, 1110a4–1110a19.
 [^aquinas-st-i-ii-6]: Aquinas, *Summa theologiae* I-II q.6 aa.4–6.
@@ -81,4 +81,4 @@ What a threat produces is fear and compliance. On [[William L. Moran|Moran]]'s r
 [^manis-2015]: R. Zachary Manis, ["The Doxastic Problem of Hell"](https://doi.org/10.1093/acprof:oso/9780198722335.003.0009), in *Oxford Studies in Philosophy of Religion*, vol. 6, ed. Jonathan L. Kvanvig (Oxford University Press, 2015), 203–223.
 [^walls-1992]: Jerry Walls, *Hell: The Logic of Damnation* (University of Notre Dame Press, 1992).
 [^swinburne-1983]: Richard Swinburne, "A Theodicy of Heaven and Hell", in *The Existence and Nature of God*, ed. Alfred J. Freddoso (University of Notre Dame Press, 1983), 37–54.
-[^ragland-iep]: C. P. Ragland, "Hell", *Internet Encyclopedia of Philosophy*.
+[^ragland-iep]: C. P. Ragland, ["Hell"](https://iep.utm.edu/hell/), *Internet Encyclopedia of Philosophy*.
