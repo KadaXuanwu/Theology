@@ -3,7 +3,7 @@ type: person
 kind: philosopher
 born: 9 April 1917, Bath
 died: 23 June 2011
-location: University of Oxford: Christ Church, Keble College, Oriel College
+location: University of Oxford (Christ Church, Keble College, Oriel College)
 status: sourced
 tags: []
 sourced-with:
@@ -22,7 +22,7 @@ Basil Mitchell was a philosopher of religion at Oxford, a fellow of Keble Colleg
 - *Faith and Criticism* (Clarendon Press, 1994), his Sarum Lectures.[^brown-2013][^byrne-1996]
 
 # Stated Position
-He was a Christian. In a collection of his essays he wrote: "Had I listened to the philosophers at that time I could not have remained a Christian. Had I listened to the theologians I could not have become a philosopher", adding "or not, at any rate, a philosopher of religion".[^mitchell-1991]
+He was a Christian.[^brown-2013] In a collection of his essays he wrote: "Had I listened to the philosophers at that time I could not have remained a Christian. Had I listened to the theologians I could not have become a philosopher", adding "or not, at any rate, a philosopher of religion".[^mitchell-1991]
 
 [^brown-2013]: David Brown, ["Basil George Mitchell 1917–2011"](https://www.britac.ac.uk/sites/default/files/11%20Mitchell.pdf), *Biographical Memoirs of Fellows of the British Academy* 12 (2013), 303–321. The Library of Congress authority record, <https://id.loc.gov/authorities/names/n50033564.json>, and the GND record, <https://lobid.org/gnd/118931237>, give the same dates of birth and death.
 [^flew-1955]: Antony Flew and Alasdair MacIntyre (eds), *New Essays in Philosophical Theology* (SCM Press, 1955); catalogue record, <https://archive.org/details/newessaysinphilo0000flew_u8s1>.
