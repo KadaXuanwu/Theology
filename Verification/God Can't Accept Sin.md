@@ -32,7 +32,7 @@ No published reply to Adams 1997, p. 98, was found: Crossref citing works and In
 **What is open:** Stump's own text. The quotation (p. 285) and the summary come from Junius Johnson's review in the Journal of Analytic Theology 9 (2021), read in full, and the SEP's Atonement entry §5.3, read in full.
 **What would settle it:** Stump 2018, ch. 3 and p. 285, read in full
 **Needs:** Stump 2018, Atonement
-**Tried:** 2026-12-12, source-node run: OUP Academic chapter pages (Cloudflare check), Crossref chapter records (titles and abstracts only, no pages), NDPR (refuses scripts), Religious Studies and European Journal for Philosophy of Religion reviews (login).
+**Tried:** 2026-12-12, source-node run: OUP Academic chapter pages (Cloudflare check), Crossref chapter records (titles and abstracts only, no pages), NDPR (refuses scripts), Religious Studies and European Journal for Philosophy of Religion reviews (login). 2026-12-12, clear-queue: finder found the p. 285 words only as an Internet Archive full-text snippet of a user upload, with no page; PhilPapers, PhilArchive and CORE (Cloudflare), Google Books (429), the Asbury repository copy of Thurow and Strabbing (Cloudflare) gave nothing more.
 **Verdict:**
 **Checked by:**
 
@@ -45,19 +45,19 @@ No published reply to Adams 1997, p. 98, was found: Crossref citing works and In
 **What is open:** whether Murphy holds atonement required or only fitting. His précis and reply (JAT 11, 2023) and five symposium papers were read in full; none states it.
 **What would settle it:** Murphy 2021, ch. 9 read in full
 **Needs:** Murphy 2021, Divine Holiness and Divine Action
-**Tried:** 2026-12-12, source-node run: OUP Academic and doi.org (Cloudflare check), Crossref chapter records (titles and pages), NDPR review (refuses scripts), the Journal of Analytic Theology symposium (read in full).
+**Tried:** 2026-12-12, source-node run: OUP Academic and doi.org (Cloudflare check), Crossref chapter records (titles and pages), NDPR review (refuses scripts), the Journal of Analytic Theology symposium (read in full). 2026-12-12, clear-queue: finder read the OUP chapter abstract through its Crossref record (a normative obstacle; past sin not dealt with) and Internet Archive full-text snippets of chapter sections; nothing says whether atonement is required or fitting. Reading Religion and Themelios (403).
 **Verdict:**
 **Checked by:**
 
 ### V3. A modern commentary on Isaiah 59:1–2 and Habakkuk 1:13
-**Status:** open
+**Status:** partial
 **Kind:** lead
 **Node:** `Claims/God Can't Accept Sin`
 **Source:** Francis I. Andersen, *Habakkuk*, Anchor Bible 25 (Doubleday, 2001), on Habakkuk 1:12–13
 **What the node says:** Based On and Limits rest the readings of Isaiah 59:1–2, Isaiah 6 and 33, Psalm 5:4 and Habakkuk 1:13 on Keil and Delitzsch, Skinner 1898 and Driver 1906.
-**What is open:** whether a modern critical commentary reads these verses the same way (vintage rule 6).
+**What is open:** Andersen's own text on Habakkuk 1:12–13, and any modern commentary on Isaiah 59:1–2, Isaiah 6 and 33 and Psalm 5:4. Andersen's reading of Habakkuk 1:12–17 is known through one review read in full; see Verdict.
 **What would settle it:** Andersen on Habakkuk 1:12–13, or a modern commentary on Isaiah 56–66, read in full
 **Needs:** Andersen 2001, Habakkuk
-**Tried:** 2026-12-12, source-node run: OpenAlex (budget spent), DOAJ (nothing on these verses), Internet Archive full-text search (not usable that day); Robertson (NICOT) and Andersen named by the debaters, neither opened.
-**Verdict:**
-**Checked by:**
+**Tried:** 2026-12-12, source-node run: OpenAlex (budget spent), DOAJ (nothing on these verses), Internet Archive full-text search (not usable that day); Robertson (NICOT) and Andersen named by the debaters, neither opened. 2026-12-12, clear-queue: DOAJ title search on Habakkuk (13 articles, none on 1:12–13 or Isaiah 59:1–2); found Marvin A. Sweeney's review of Andersen, *Journal of Hebrew Scriptures* (2003), open full text at jhsonline.org; the arbiter re-read it in place of a separate cold checker. Robertson, Sweeney's Berit Olam and modern Isaiah commentaries: no open copy.
+**Verdict:** Partly settled, through a review. Sweeney reports that Andersen "recognizes the prophet's perplexity at YHWH's willingness to tolerate the excessive cruelty of the Babylonians" in Habakkuk 1:12–17. That agrees with the node's Limits reading of 1:13, taken from Driver; nothing in the node changes.
+**Checked by:** clear-queue run, 2026-12-12 (pipeline, not a human)
