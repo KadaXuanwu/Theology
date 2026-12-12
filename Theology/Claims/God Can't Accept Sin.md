@@ -51,8 +51,8 @@ God does not receive a sinner into communion while the sin stands unaddressed, a
 - Source checks still open on this node are tracked in the repo under `Verification/`.
 
 [^anselm-cdh]: Anselm, *Cur Deus Homo* I.12, in the [Deane translation](https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp) (Open Court, 1903).
-[^owen-1653]: John Owen, [*A Dissertation on Divine Justice*](https://archive.org/details/worksofjohnowen10owen) (Oxford, 1653), in *Works*, ed. William H. Goold, vol. 10 (T. and T. Clark, 1850), 496, 513–514.
-[^owen-1648]: John Owen, [*Salus Electorum, Sanguis Jesu, or The Death of Death in the Death of Christ*](https://archive.org/details/worksofjohnowen10owen) (1648), II.2, in *Works*, ed. William H. Goold, vol. 10 (T. and T. Clark, 1850), 205–206, with Goold's note.
+[^owen-1653]: John Owen, [*A Dissertation on Divine Justice*](https://archive.org/details/worksofjohnowen10owen) (Oxford, 1653), in *Works*, ed. William H. Goold, vol. 10 (T. and T. Clark, 1862), 496, 513–514.
+[^owen-1648]: John Owen, [*Salus Electorum, Sanguis Jesu, or The Death of Death in the Death of Christ*](https://archive.org/details/worksofjohnowen10owen) (1648), II.2, in *Works*, ed. William H. Goold, vol. 10 (T. and T. Clark, 1862), 205–206, with Goold's note.
 [^turretin]: Francis Turretin, [*Institutio theologiae elencticae*](https://archive.org/details/institutiotheolo02turr), III.19.9 and XIV.10.16 and 23, in the edition of J. D. Lowe (Edinburgh, 1847), vol. 1, 214, and vol. 2, 371–374.
 [^bavinck-1898]: Herman Bavinck, [*Gereformeerde dogmatiek*](https://www.gutenberg.org/ebooks/68527), vol. 3 (J. H. Bos, 1898), §42, para. 10.
 [^calvin-institutes]: John Calvin, [*Institutes of the Christian Religion*](https://archive.org/details/institutesofchribeve02calv), trans. Henry Beveridge, vol. 2 (Calvin Translation Society, 1845), II.12.1 and III.11.2.
