@@ -7,6 +7,7 @@ tags: []
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Samuel Schindler is a philosopher of science at the Centre for Science Studies at Aarhus University, who earlier taught at the University of Birmingham. He works on how scientific theories relate to evidence, including theoretical virtues and what makes a hypothesis ad hoc.[^schindler-site][^schindler-2018]

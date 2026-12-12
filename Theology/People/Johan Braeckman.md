@@ -7,9 +7,10 @@ tags: []
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
-Johan Braeckman is a philosopher who was a full professor in the Department of Philosophy and Moral Sciences at Ghent University until 2024. His fields include philosophical anthropology, philosophy of the natural sciences and evolutionary psychology, and he has written on creationism and pseudoscience with [[Maarten Boudry]] and [[Stefaan Blancke]].[^ugent-braeckman][^orcid-braeckman][^boudry-2012]
+Johan Braeckman is a philosopher who was a full professor in the Department of Philosophy and Moral Sciences at Ghent University.[^ugent-braeckman][^orcid-braeckman] His fields include philosophical anthropology, philosophy of the natural sciences and evolutionary psychology, and he has written on creationism with [[Maarten Boudry]] and [[Stefaan Blancke]], and on pseudoscience with Boudry.[^ugent-braeckman][^boudry-2012][^boudry-2011]
 
 # Work
 - *Ethiek van DNA tot 9/11*, edited with Bert de Reuver and Thomas Vervisch (Amsterdam University Press, 2005).[^braeckman-2005]
