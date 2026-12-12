@@ -5,19 +5,19 @@ Open source checks for `Theology/Claims/Jesus Existed.md`. Format is in [README.
 ## Run record
 Built: 2026-12-12, source-node, Source mode
 Fields: text, material, scholarship, steelman, ancient history and classics, Jewish studies and rabbinic literature, philosophy (method of history), plus one targeted researcher on the rulings' NEEDS SOURCE list. FIELDS TOUCHED also named church history, Syriac, Arabic and Greek philology, New Testament studies and folklore (the Rank-Raglan hero type in Carrier's prior). They sit inside the text, scholarship and steelman scopes, and no further field was commissioned.
-Sources: 25 total | academic 15 | neutral-secondary 10 | confessional 0 | counter 0 | academic share 60%
+Sources: 25 total | academic 14 | neutral-secondary 10 | confessional 0 | counter 1 | academic share 56%
 Best source: main A, academic (Lightfoot 1887, Klausner 1925, Goguel 1926, all read in full, with the primary texts) | counter A, academic (Carrier 2012 and 2014, abstracts only; Petterson 2015 read in full for the book's method)
 Continental: checked. French: Goguel, read in full in the 1926 English translation; Guignebert 1933 and two Goguel articles on Persée gave nothing on existence. German: Drews and the 1910 replies (Bousset, Jülicher, Weiss, Troeltsch) as catalogue records only; a 2025 Vandenhoeck & Ruprecht chapter, "Jesus hat doch gelebt!", by title only; Johann Maier 1978 not reached.
 Newest academic source: 2025 (Schmidt, abstract only); newest read in full: 2015 (Petterson)
-Sentences: 65 checked | 39 supported | 22 fixed | 4 cut | 3 unopened | 0 protected-flag
+Sentences: 65 checked | 39 supported | 22 fixed | 1 cut | 3 unopened | 0 protected-flag (the verifier's counts; the arbiter's further cuts are listed below)
 Effort: less on the main case, as drafted. Fixed: Ehrman's own grounds, the independent sources behind the Gospels and Paul's writings, now stand in Origins; Schmidt's 2025 thesis that Josephus knew people at the apostles' trials now stands in Limits. Still short on both sides: no modern specialist was read in full (Gathercole, Schmidt, Gullotta for the main case; Carrier's book and articles for the counter).
 Rulings: crux held in both orders | strong counter held in both orders. Roles: the theologian FOR, the skeptic AGAINST; the nodes linking here are two Arguments For nodes and Jesus Resurrected. Ruling B put 1 Corinthians 9:5 into the crux itself and graded the kinship premise "plausible". NEEDS SOURCE: one targeted pass; only Paul's letters (SBLGNT, searched in full) were reached at full access. Gathercole 2018 and Schmidt 2025 gave records only.
 Crux: what Paul means by "the Lord's brother" (Galatians 1:19) and "the Lord's brothers" (1 Corinthians 9:5): a family tie, or a title Christians held. A first century Christian text that calls someone outside Jesus's family a brother of the Lord would support the title reading.
-Strong counter: Carrier's minimal mythicism, with "who was called Christ" in Antiquities 20.200 as "probably an accidental interpolation or scribal emendation" (Carrier 2012).
+Strong counter: Carrier's minimal mythicism, with "brother of the Lord" as any baptised Christian (his 2017 post, counter register, attributed by name) and "who was called Christ" in Antiquities 20.200 as "probably an accidental interpolation or scribal emendation" (Carrier 2012).
 Points: none, the node has no points list.
-Lint: 0 failures on this node, no warnings on it. The full check has one failure elsewhere: the BnF link in People/Alfred Vacant answered 404 to the checker and 303 then 503 to curl the same hour, a server fault, not a dead page. The site test "one zoomed in far enough still makes room" used this node as its example of a small graph; the node now links sixteen notes, so the test takes Anselm instead.
+Lint: 0 failures on this node. Its warnings are link checks only: HuffPost answered 406, the Wayback copy of Olson 429, the OUP DOI of Schmidt 403, and the DOI of Taylor 2006 timed out (also on Pilate Stone). The full check has one failure elsewhere: the BnF link in People/Alfred Vacant redirects to a page that answers 404, so it is dead; it fails on main too and is filed as a follow-up. The site test "one zoomed in far enough still makes room" used this node as its example of a small graph; the node now links sixteen notes, so the test takes Anselm instead.
 Failing balance rules: 6 (the full-access support for the kinship reading and for Antiquities 20.200 dates from 1887 and 1925), 9 (same effort, as above). Rule 3 holds on tier and register, not on access depth: none of the modern specialists on either side was read in full.
-Cut by the arbiter: the sentence giving Carrier's reading of "brother of the Lord" as a title (his book was not opened, and the sentence stated half of the strong counter, so it was load bearing; see V6); Byrskog 2011's "not a quest for his existence as such" (not opened); the Lataster 2019 sentence (it gave a section title and no argument); "and none was found" after Ehrman's lack of a survey; the line on Talmud editions naming him ha-Notzri or Yeshu alone (the cited text shows one reading).
+Cut by the arbiter: the sentence giving Carrier's title reading from his unopened book, since restored from his own 2017 post, read in full (see V6); the Gathercole 2018 sentence in Limits (unread; see V4); Byrskog 2011's "not a quest for his existence as such" (not opened); the Lataster 2019 sentence (it gave a section title and no argument); "and none was found" after Ehrman's lack of a survey; the line on Talmud editions naming him ha-Notzri or Yeshu alone (the cited text shows one reading).
 Drafted lines dropped or corrected: "the brother of Jesus" and "the disciple Peter" (Paul writes "the Lord's brother" and "Cephas"); the denial "dates from nineteenth century critical scholarship" (Goguel traces it to Volney and Dupuis); "a hostile Roman source" and "an audience able to check it" (unsourced framings); the bullet on The Bible Only Speaks Truth (no researcher returned it); the Early Christian Writings link (Tier C).
 Process: to keep the run inside its budget, the clear-queue step ran inline by the arbiter on this file, without a separate finder and checker; its line on each entry records that no route beyond the run's own was tried. One cold verifier checked the node, and a second checked the two person nodes. The arbiter's edits after verification take the verifier's own wording, except the crux's settling condition and the Josephus sentence in Limits, which are the node's own reasoning and were not verified again. The Ehrman quotation added to Origins was checked by the arbiter in the raw page text.
 
@@ -73,10 +73,10 @@ Process: to keep the run inside its budget, the clear-queue step ran inline by t
 
 ### V4. Gathercole on Jesus in Paul's letters
 **Status:** open
-**Kind:** content
+**Kind:** lead
 **Node:** `Claims/Jesus Existed`
 **Source:** Simon Gathercole, "The Historical and Human Existence of Jesus in Paul's Letters", *Journal for the Study of the Historical Jesus* 16/2–3 (2018), 183–212
-**What the node says:** a 2018 study of what Paul's letters say of Jesus's human life bears on whether "the Lord's brother" is a family tie.
+**What the node says:** nothing. A sentence pointing to it from the crux was cut, since the article was not read.
 **What is open:** what the article argues on Galatians 1:19, 1 Corinthians 9:5 and the title reading. Both rulings named it as the work most likely to settle the crux.
 **What would settle it:** the article, pp. 183–212.
 **Needs:** Gathercole 2018, Historical and Human Existence of Jesus in Paul's Letters
@@ -108,8 +108,8 @@ Process: to keep the run inside its budget, the clear-queue step ran inline by t
 **Kind:** lead
 **Node:** `Claims/Jesus Existed`
 **Source:** Richard Carrier, *On the Historicity of Jesus: Why We Might Have Reason for Doubt* (Sheffield Phoenix Press, 2014)
-**What the node says:** nothing in Carrier's name. A sentence giving his reading of "brother of the Lord" as a title Christians held was cut, because the book was not opened and the sentence stated half of the strong counter. The crux still names the title reading without attributing it.
-**What is open:** whether Carrier means all baptised believers or a group among them, and his argument for it. With it read, the strong counter can be stated from his own text.
+**What the node says:** Carrier holds that "brother of the Lord" means any baptised Christian. This is cited from his own 2017 post, read in full, not from the book.
+**What is open:** the book's full argument on the two verses, which the post only sums up.
 **What would settle it:** the book's treatment of Galatians 1:19 and 1 Corinthians 9:5.
 **Needs:** Carrier 2014, On the Historicity of Jesus
 **Tried:** 2026-12-12, source-node: hbz record and Petterson's review (read in full; it does not discuss the verse); the book is in copyright with no open copy.

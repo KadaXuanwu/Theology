@@ -318,7 +318,7 @@ What the pipeline could not confirm in full, across 96 nodes: 0 pending, 238 par
 - [V1](Jesus%20Existed.md#v1-carrier-on-antiquities-20200) open, content. Carrier on Antiquities 20.200
 - [V2](Jesus%20Existed.md#v2-carrier-on-tacitus-annals-1544) open, content. Carrier on Tacitus, Annals 15.44
 - [V3](Jesus%20Existed.md#v3-gullottas-review-of-carrier) open, content. Gullotta's review of Carrier
-- [V4](Jesus%20Existed.md#v4-gathercole-on-jesus-in-pauls-letters) open, content. Gathercole on Jesus in Paul's letters
+- [V4](Jesus%20Existed.md#v4-gathercole-on-jesus-in-pauls-letters) open, lead. Gathercole on Jesus in Paul's letters
 - [V5](Jesus%20Existed.md#v5-schmidt-on-josephus-and-jesus) open, content. Schmidt on Josephus and Jesus
 - [V6](Jesus%20Existed.md#v6-carriers-reading-of-brother-of-the-lord) open, lead. Carrier's reading of "brother of the Lord"
 
