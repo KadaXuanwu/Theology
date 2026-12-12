@@ -27,3 +27,4 @@ Index of things to remember across sessions. One line per memory file.
 - [Bash heredoc apostrophes](bash-heredoc-apostrophes.md) — a heredoc with an odd number of apostrophes fails in the desktop Bash tool; write the file and run it
 - [Verifiers and uploaded scans](verifiers-and-uploaded-scans.md) — a verifier told to try any free route downloads user uploaded scans; point every verifier brief at access-routes.md
 - [Course-site article scans](course-site-article-scans.md) — a journal article scanned on a course site counts as read in full; whole books there do not
+- [Ruling order, single file](ruling-order-single-file.md) — give each philosopher one concatenated card file in its order, or the two order check can silently fail

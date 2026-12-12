@@ -31,7 +31,7 @@ Process: the librarian, the researchers, the skeptic, the three verifiers and th
 **What is open:** what Jeremias argues, and the series and number, which come from a catalogue record. Two 1977 reviews (Melugin in JBL, Hamp in BZ) were found as records only.
 **What would settle it:** Jeremias 1975 read in full, or one of the 1977 reviews
 **Needs:** Jeremias 1975, Die Reue Gottes
-**Tried:** 2026-12-12, source-node run: Deutsche Nationalbibliothek record (edition and year), Crossref records of the two reviews, JSTOR and De Gruyter (bot check, not passed), Google Books (quota spent).
+**Tried:** 2026-12-12, source-node run: Deutsche Nationalbibliothek record (edition and year), Crossref records of the two reviews, JSTOR and De Gruyter (bot check, not passed), Google Books (quota spent). 2026-12-12, clear-queue: OpenAlex (daily budget spent); Crossref (the JBL review by Roy F. Melugin and the BZ review by Vinzenz Hamp as records only; Tobias Schmitz, "Die Rezeption der Reue Gottes in der Theologiegeschichte", in *Die Dynamik der Reue Gottes* (Herder, 2025), 63–121, record only); Internet Archive full-text search (citing snippets in a CBQ article and in *God in the Fray*, nothing on what Jeremias holds); no open reprint or summary found.
 **Verdict:**
 **Checked by:**
 
@@ -41,10 +41,10 @@ Process: the librarian, the researchers, the skeptic, the three verifiers and th
 **Node:** `Claims/God Delays Judgment to Allow Repentance`
 **Source:** Terence E. Fretheim, "The Repentance of God: A Key to Evaluating Old Testament God-Talk", *Horizons in Biblical Theology* 10/1 (1988), 47–70
 **What the node says:** Limits: as for V1.
-**What is open:** what Fretheim argues; only the Crossref record was read. His views were seen only as quoted in other authors' snippets.
-**What would settle it:** Fretheim 1988 read in full
+**What is open:** what Fretheim argues; only the Crossref record and the record of a 2015 reprint were read. His views were seen only as quoted in other authors' snippets.
+**What would settle it:** Fretheim 1988, or its 2015 reprint in *What Kind of God?*, read in full
 **Needs:** Fretheim 1988, The Repentance of God
-**Tried:** 2026-12-12, source-node run: Crossref record (title, volume, pages), Brill (bot check), Luther Seminary Digital Commons (Cloudflare check, not passed), Internet Archive full-text search (snippets in Sanders and others only), OpenAlex (budget spent).
+**Tried:** 2026-12-12, source-node run: Crossref record (title, volume, pages), Brill (bot check), Luther Seminary Digital Commons (Cloudflare check, not passed), Internet Archive full-text search (snippets in Sanders and others only), OpenAlex (budget spent). 2026-12-12, clear-queue: OpenAlex record (one location, Brill, not open access); Crossref found a reprint as "The Repentance of God" in Fretheim, *What Kind of God? Collected Essays* (Eisenbrauns, 2015), DOIs 10.1515/9781575067223-007 and 10.5325/j.ctv1bxgztr.9, neither page opened (JSTOR bot check, De Gruyter empty response); Internet Archive full-text search gave citing snippets only (Gaines, Sanders); his "Study of Jeremiah 18:7–10", *Hebrew Annual Review* 11 (1987), no copy found.
 **Verdict:**
 **Checked by:**
 
@@ -54,9 +54,9 @@ Process: the librarian, the researchers, the skeptic, the three verifiers and th
 **Node:** `Claims/God Delays Judgment to Allow Repentance`
 **Source:** Claus Westermann, *Genesis 12–36* (Augsburg, 1985); Gordon J. Wenham, *Genesis 1–15*, Word Biblical Commentary 1 (Word, 1987); Nahum M. Sarna, *Genesis*, JPS Torah Commentary (Jewish Publication Society, 1989)
 **What the node says:** Based On and Limits: Driver 1905, Gunkel 1922, Rashi and Ramban read Genesis 15:16 as a wait until guilt is full; modern critical commentaries on the verse were not reached.
-**What is open:** whether any modern commentary reads the verse otherwise, or reads it as time to repent.
+**What is open:** whether any modern commentary reads the verse otherwise, or reads it as time to repent. Sarna 1989 has a comment on the phrase, seen only as a snippet of its lemma.
 **What would settle it:** the comment on Genesis 15:16 in one of these commentaries
-**Needs:** Wenham 1987, Genesis 1–15
-**Tried:** 2026-12-12, source-node run: Google Books (quota spent), Internet Archive full-text search (lending scans, snippets only, nothing on the verse found).
+**Needs:** Sarna 1989, Genesis
+**Tried:** 2026-12-12, source-node run: Google Books (quota spent), Internet Archive full-text search (lending scans, snippets only, nothing on the verse found). 2026-12-12, clear-queue: Internet Archive full-text search scoped to the lending scans of Wenham 1987, Westermann (1995 printing) and Sarna 1989: Sarna has a lemma on "the iniquity of the Amorites" in the Genesis 15 comment, snippet only, comment text not returned; Wenham and Westermann gave no hit on the verse; Google Books API (quota spent).
 **Verdict:**
 **Checked by:**
