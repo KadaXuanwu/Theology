@@ -877,7 +877,8 @@ console.log("the opening view leaves room for the labels")
     small.scale === fitCamera(spread, 340, 420).scale && small.scale <= 1.15,
     small.scale.toFixed(3),
   )
-  const close = layout("Jesus Existed", 1)
+  // Needs a note with few neighbours, so the fit zooms in past the label threshold.
+  const close = layout("Anselm", 1)
   check(
     "one zoomed in far enough still makes room",
     fitCamera(close, 268, 235, hoverRoom()).scale < fitCamera(close, 268, 235).scale,
