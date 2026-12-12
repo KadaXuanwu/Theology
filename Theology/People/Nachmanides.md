@@ -13,7 +13,7 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-Nachmanides (Moses ben Nahman, called Ramban) was a [[Talmud|Talmudist]], commentator on the Torah and physician of Gerona and Barcelona.[^je-nachmanides] After defending Judaism at the Barcelona Disputation of 1263 he left Spain, reached Jerusalem on 2 September 1267 and died, probably at Acre.[^nce-nachmanides]
+Nachmanides (Moses ben Nahman, called Ramban) was a [[Talmud|Talmudist]], commentator on the Torah and physician, and a rabbi first at Gerona and then at Barcelona.[^je-nachmanides][^nce-nachmanides] After defending Judaism at the Barcelona Disputation of 1263 he left Aragon, reached Jerusalem on 2 September 1267 and died, probably at Acre.[^je-nachmanides][^nce-nachmanides]
 
 # Work
 - Account of the Barcelona Disputation with Pablo Christiani, held 20 to 24 July 1263.[^je-nachmanides]
@@ -23,6 +23,6 @@ Nachmanides (Moses ben Nahman, called Ramban) was a [[Talmud|Talmudist]], commen
 # Stated Position
 On [Genesis 15:16](https://www.biblegateway.com/passage/?search=Genesis%2015:16&version=NIV): "Had the Amorites repented of their iniquities He would not have utterly destroyed them. Rather, they would have been a levy of bondservants, or they might have gone elsewhere."[^ramban-gen-15-16]
 
-[^je-nachmanides]: Joseph Jacobs, Wilhelm Bacher and Isaac Broydé, ["Moses ben Nahman Gerondi"](https://www.jewishencyclopedia.com/articles/11129-moses-ben-nahman-gerondi), *The Jewish Encyclopedia*, vol. 9 (Funk & Wagnalls, 1905).
-[^nce-nachmanides]: ["Nahmanides (Moses ben Nahman)"](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahmanides-moses-ben-nahman), *New Catholic Encyclopedia*, 2nd edn (Gale, 2003).
+[^je-nachmanides]: Joseph Jacobs, Wilhelm Bacher and Isaac Broydé, ["Moses ben Nahman Gerondi"](https://www.jewishencyclopedia.com/articles/11129-moses-ben-nahman-gerondi), *The Jewish Encyclopedia*, vol. 9 (Funk & Wagnalls, 1905), 87–92.
+[^nce-nachmanides]: E. A. Synan, ["Naḥmanides (Moses ben Naḥman)"](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahmanides-moses-ben-nahman), *New Catholic Encyclopedia*, at encyclopedia.com.
 [^ramban-gen-15-16]: Nachmanides, [*Commentary on the Torah*, Genesis 15:16](https://www.sefaria.org/Ramban_on_Genesis.15.16), trans. Charles B. Chavel (Shilo Publishing House, 1971–1976), Sefaria.
