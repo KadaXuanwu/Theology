@@ -41,7 +41,7 @@ In the older forms, from [[Augustine]] and [[Thomas Aquinas|Aquinas]] to the Lut
 
 # Related
 - [[God Takes a Father's Rights but Not His Duties]] the maker's share of the fault.
-- [[God Can't Accept Sin]] whose Limits ask who answers for the mismatch.
+- [[God Can't Accept Sin]] the holiness that keeps a sinner from God until the sin is dealt with.
 - [[Demanding Belief Without the Proof]] the same principle applied to belief.
 - [[Condemned for One Honest Mistake]] a penalty without a personal fault.
 - [[The Threat of Hell Compels the People Who Believe It]] the free will reply from the penalty's side.
