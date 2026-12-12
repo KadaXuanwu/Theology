@@ -7,7 +7,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Everything the Bible affirms, read in the sense its writers meant, is true. The evangelical Lausanne Covenant of 1974 calls scripture "without error in all that it affirms".[^lausanne-1974] *Dei Verbum*, the Second Vatican Council's 1965 constitution on revelation, holds that "everything asserted by the inspired authors" is "asserted by the Holy Spirit".[^dei-verbum] The evangelical Chicago Statement of 1978 grounds this in God, "who is Himself Truth and speaks truth only".[^icbi-1978]
