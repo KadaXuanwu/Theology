@@ -1,0 +1,62 @@
+# God Delays Judgment to Allow Repentance
+
+Open source checks for `Theology/Claims/God Delays Judgment to Allow Repentance.md`. Format is in [README.md](README.md).
+
+## Run record
+Built: 2026-12-12, source-node, Source mode
+Fields: text, material, scholarship, steelman, philosophy, Jewish studies and rabbinic literature, church history and historical theology, Ancient Near Eastern studies. FIELDS TOUCHED named Hebrew lexicography, Septuagint studies, Second Temple literature and Assyriology; they sit inside the text, Jewish studies and Ancient Near Eastern scopes, and no further field was commissioned. Nothing from the material or Ancient Near Eastern lists reached the node: every entry there was at none or snippet access.
+Sources: 24 total | academic 9 | neutral-secondary 14 (primary texts in translation: JPS, Rahlfs, SBLGNT, NRSVUE Wisdom, Mishnah Taanit, Bavli Rosh Hashanah, Bereshit Rabbah, Vayikra Rabbah with y. Shevi'it, Rashi, Ramban, Augustine, Chrysostom, Aquinas, Calvin) | confessional 1 (Pratt 1993) | counter 0 | academic share 38% (9 of the 10 sources that are not primary texts)
+Best source: main A, academic (Balzer 1991 and Bauckham 1980, read in full) | counter A, academic (Ben Zvi 2009 and Morriston 2009, read in full)
+Continental: checked. German: Balzer 1991 and Gunkel 1922 read in full and cited; Jeremias 1975 reached as records and two 1977 reviews only; Schmitz 2025 (ZAW) read at abstract, not cited. French: Persée returned only reviews (Poffet 1992, Spronck 2008); nothing opened.
+Newest academic source: 2012 (Morriston); on the main side 1991 (Balzer)
+Sentences: 76 checked | 53 supported | 18 fixed | 1 cut | 1 unopened | 0 protected-flag (three cold verifiers, split by section). The main fixes: the Description's opening is "often", not a rule, since the node's own counter cases are warned sentences that stand; 2 Chronicles 36:15–16 gives pity, not a purpose of repentance, so only Jeremiah 26:3 carries the stated purpose for Judah; "most other relentings follow a plea" became "some", and Rehoboam's Judah (2 Chronicles 12:5–12) was added as a third relenting; Zechariah 8:14 recalls a past judgment, it does not announce one; Aquinas and Calvin read an unstated condition into Jonah's announcement, not "every threat"; Chrysostom, like Calvin, holds the flat sentence was given to drive Nineveh to repentance; Pratt's category is announcements carrying an assurance, not oaths alone; Joshua 11:20 and Augustine, City of God 1.8, were requoted from the text. The cut: a sentence carrying no fact in the crux bullet. Two verifiers also marked the pointer bullet to this file for cutting; it stays, as the skill requires it. The unopened sentence is V1 and V2 below, a limit statement, not load bearing.
+Effort: same. The counter is stated from primary text at full access (2 Kings 21–23) with Ben Zvi and Morriston quoted; the main case rests on older and confessional scholarship because the Old Testament studies of divine relenting were not reachable, which Limits says.
+Rulings: crux held in both orders | strong counter flipped: FOR first, Morriston 2009 that no warning to the Canaanites is recorded (with Joshua 11:20 and Wisdom 12:10) / AGAINST first, Ben Zvi 2009's "partial image" with the sentences God will not relent from and Josiah's turning that does not lift the sentence on Judah. The writer took the second as the strong one, because Josiah is a warned case inside the claim's width, and carried the first in full as the next Disputed By bullet. The first ruling in FOR first order read the cards out of order and was rerun from a single file; only the rerun counts. Roles: theologian FOR (Opus 5.5), skeptic AGAINST (Sonnet 5.5); the one argument linking the claim, God Is Brutal and Not Merciful, uses it as a reply. One NEEDS SOURCE pass of three researchers (primary text pulls; Fretheim, Chisholm, Jeremias and Genesis 15:16 commentaries; Copan and Flannagan and published work on delay and justice).
+Crux: whether the rule of Jeremiah 18:7–10 also covers announcements of judgment that state no condition, which the purpose in the title depends on.
+Strong counter: under Manasseh Judah is warned with no condition, Josiah humbles himself, and "GOD did not turn away from the awesome wrath" (2 Kings 21:10–15, 22:15–20, 23:25–27); with Ezekiel 24:14 and Jeremiah 4:28 and Ben Zvi 2009's "partial image".
+Points: none, the node has no points list.
+Lint: 0 failures | 0 warnings on this node and its three new people.
+Failing balance rules: 1 (academic 9 of 24; the claim is about what the texts say, and 9 of the 10 secondary sources are academic). 4 (the one advocacy source, Pratt, is on the main side; the counter needed none). 6 (newest academic source on the main side is Balzer 1991; Schmitz 2025 and McGrew 2024 were reachable only as abstracts or records). 7 (Jeremias, Fretheim and modern commentaries on Genesis 15:16 were not reachable; Limits says so).
+Scope: the claim is written at the width both rulings give: where a warning is recorded the texts make judgment conditional and state a preference for turning; delay held open for repentance is stated for Judah and for the final judgment; Genesis 15:16 is a wait until guilt is full, and its reading as a chance to repent is later (Wisdom 12:10, Ramban). The drafted "Nineveh is the one clear case" was wrong and is gone. Left out: the Ancient Near Eastern parallels (Mesha stele, Mursili II's plague prayers, Atrahasis, Esarhaddon's Babylon inscription), all at none or snippet access; Chisholm 1995 (first two pages only); Fretheim's 1987 Jeremiah 18 paper; open theism and the immutability debate beyond one bullet; Tertullian, Origen, Irenaeus, Avot 5:2 and Pirkei de-Rabbi Eliezer 43 on Nineveh's relapse; Bauckham on 2 Baruch; Copan and Flannagan 2014 (not reached); the firstborn of Egypt, which Exodus 11:4–8 shows was announced; Jeremiah 15:6, whose reading is uncertain.
+Process: the librarian, the researchers, the skeptic, the three verifiers and the person agent ran on Sonnet 5.5, the verifiers against the skill's default model, to keep the run inside its budget; the writer, the theologian and the rulings on Opus 5.5. Subagents and the main session consulted an advisor tool that answered as Fable 5.2. The served models were read from the subagent transcripts. The material researcher sent a custom user agent on its first Wikipedia and Crossref calls, against the brief; nothing was behind a block, and no other agent did. People created: John Chrysostom, Nachmanides, Richard L. Pratt Jr.; their facts were read by the person agent at full access and spot checked by the arbiter against the Jewish Encyclopedia and Catholic Encyclopedia pages. The 1991 study of nḥm (H. R. Balzer) is cited without his name in the prose, since no forename or dates for him were found.
+
+---
+
+### V1. Jeremias on divine relenting
+**Status:** open
+**Kind:** content
+**Node:** `Claims/God Delays Judgment to Allow Repentance`
+**Source:** Jörg Jeremias, *Die Reue Gottes: Aspekte alttestamentlicher Gottesvorstellung*, Biblische Studien 65 (Neukirchener Verlag, 1975)
+**What the node says:** Limits: studies of divine relenting in Old Testament scholarship were not reachable, so where that field stands on whether unconditioned announcements carry a condition is not reported.
+**What is open:** what Jeremias argues, and the series and number, which come from a catalogue record. Two 1977 reviews (Melugin in JBL, Hamp in BZ) were found as records only.
+**What would settle it:** Jeremias 1975 read in full, or one of the 1977 reviews
+**Needs:** Jeremias 1975, Die Reue Gottes
+**Tried:** 2026-12-12, source-node run: Deutsche Nationalbibliothek record (edition and year), Crossref records of the two reviews, JSTOR and De Gruyter (bot check, not passed), Google Books (quota spent).
+**Verdict:**
+**Checked by:**
+
+### V2. Fretheim on the repentance of God
+**Status:** open
+**Kind:** content
+**Node:** `Claims/God Delays Judgment to Allow Repentance`
+**Source:** Terence E. Fretheim, "The Repentance of God: A Key to Evaluating Old Testament God-Talk", *Horizons in Biblical Theology* 10/1 (1988), 47–70
+**What the node says:** Limits: as for V1.
+**What is open:** what Fretheim argues; only the Crossref record was read. His views were seen only as quoted in other authors' snippets.
+**What would settle it:** Fretheim 1988 read in full
+**Needs:** Fretheim 1988, The Repentance of God
+**Tried:** 2026-12-12, source-node run: Crossref record (title, volume, pages), Brill (bot check), Luther Seminary Digital Commons (Cloudflare check, not passed), Internet Archive full-text search (snippets in Sanders and others only), OpenAlex (budget spent).
+**Verdict:**
+**Checked by:**
+
+### V3. A modern commentary on Genesis 15:16
+**Status:** open
+**Kind:** lead
+**Node:** `Claims/God Delays Judgment to Allow Repentance`
+**Source:** Claus Westermann, *Genesis 12–36* (Augsburg, 1985); Gordon J. Wenham, *Genesis 1–15*, Word Biblical Commentary 1 (Word, 1987); Nahum M. Sarna, *Genesis*, JPS Torah Commentary (Jewish Publication Society, 1989)
+**What the node says:** Based On and Limits: Driver 1905, Gunkel 1922, Rashi and Ramban read Genesis 15:16 as a wait until guilt is full; modern critical commentaries on the verse were not reached.
+**What is open:** whether any modern commentary reads the verse otherwise, or reads it as time to repent.
+**What would settle it:** the comment on Genesis 15:16 in one of these commentaries
+**Needs:** Wenham 1987, Genesis 1–15
+**Tried:** 2026-12-12, source-node run: Google Books (quota spent), Internet Archive full-text search (lending scans, snippets only, nothing on the verse found).
+**Verdict:**
+**Checked by:**
