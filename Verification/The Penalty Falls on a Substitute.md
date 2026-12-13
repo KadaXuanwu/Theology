@@ -4,19 +4,19 @@ Open source checks for `Theology/Claims/The Penalty Falls on a Substitute.md`. F
 
 ## Run record
 Built: 2026-12-13, source-node, Source mode, from drafted to sourced
-Fields: philosophy (with law folded in); church history and historical theology. Linguistics and Jewish studies were folded into the text researcher's brief. Named under FIELDS TOUCHED and not commissioned: ancient history and classics (Second Temple martyr texts such as 4 Maccabees 17:22), systematic theology. The material researcher was not commissioned: no find bears on the doctrine
-Sources: 33 total | academic 19 | neutral-secondary 3 | confessional 2 | counter 0 | primary texts cited for their own wording 9 | academic share 58%, or 48% if the *Evangelical Quarterly* (three articles) is counted confessional for its masthead
+Fields: philosophy (with law folded in); church history and historical theology. Linguistics and Jewish studies were folded into the text researcher's brief. Named under FIELDS TOUCHED or by the librarian and not commissioned: Ancient Near Eastern studies, law (folded into philosophy), ancient history and classics (Second Temple martyr texts such as 4 Maccabees 17:22), systematic theology. The material researcher was not commissioned: no find bears on the doctrine
+Sources: 33 total | academic 19 | neutral-secondary 3 | confessional 2 | counter 0 | primary texts cited for their own wording 9 | academic share 58%, counting the peer reviewed *Evangelical Quarterly* (three articles) as academic; counted confessional for its masthead the share would be 48%
 Best source: main A, academic (Holmes 2005, Craig 2018 twice, read in full) | counter A, academic (Lewis 1997, read in full; Murphy 2009 at abstract only)
 Continental: checked. German work on Isaiah 53 (Janowski, Hofius, Stuhlmacher) reached only through an English thesis that quotes it; no German original opened. Italian: the *Dizionario Biografico degli Italiani* on Socinus, read in full. Latin: Anselm in Schmitt's text, read in full
 Newest academic source: 2019
-Sentences: 93 checked | 69 supported | 21 fixed | 2 cut | 1 unopened | 0 protected-flag. Two cold verifiers split the sections
+Sentences: 93 checked | 69 supported | 22 fixed | 1 cut | 1 unopened | 0 protected-flag. Two cold verifiers split the sections. One fix (a reply misattributed to Murphy's critics) was applied as a cut. Sentences the arbiter wrote or changed after the cold pass, not rechecked: the Craig replication lines in Disputed By and Limits, Lewis's conclusion, Murphy's vicarious punishment account, and Romans 3:25 in Based On
 Effort: less on the main case at the crux at first verification. The arbiter stated Craig's answer (guilt copied, not moved), Lewis's own conclusion that we are "of two minds", and Murphy's vicarious punishment account, all from sources read in full or the encyclopedia
 Rulings: crux held in both orders | strong counter held
 Crux: The claim turns on whether a penalty guilty people owe can be borne by one innocent person, so that it stays their penalty and they no longer owe it.
 Strong counter: Punishment condemns the one punished and so cannot pass from the guilty to the innocent (Murphy 2009); a penalty paid by an innocent serves none of punishment's purposes (Lewis 1997); the objection goes back to Socinus.
 Points: none in the frontmatter
 Lint: 0 failures | warnings on the node: three DOI links (Lewis 1997, Dodd 1931, Morris 1951) answer the link checker with 403; each was read in another copy, which the footnote names or which is a library scan. Body about 1,900 words, under the 2,000 cap
-Failing balance rules: 6 (vintage) on the hilasterion line, whose newest source is Bailey 2000; 1 is contingent on how the *Evangelical Quarterly* is counted
+Failing balance rules: 6 (vintage) on the hilasterion line, whose newest source is Bailey 2000
 People: Stephen R. Holmes, David Lewis, Faustus Socinus and Martin Luther written in this run and checked by one cold verifier. Sentences: 46 checked | 42 supported | 3 fixed | 1 cut | 0 unopened
 
 ---

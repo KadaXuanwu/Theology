@@ -24,9 +24,9 @@ Faustus Socinus (Fausto Sozzini) was an Italian antitrinitarian theologian who l
 [[Hugo Grotius]] wrote his *Defensio fidei catholicae de satisfactione Christi* (1617) against him.[^grotius-1617]
 
 # Stated Position
-At the start of his reply to Covet he sets out, in his own words, what he holds. The common view, as Covet puts it, is that Jesus is Saviour because he satisfied the divine justice by which sinners deserved to be condemned. Socinus holds instead that Jesus is Saviour because he announced and confirmed the way of eternal salvation and showed it in his own person, in the example of his life and in rising from the dead. On satisfaction he writes, in a sentence whose opening clause is illegible in the OCR: "... pro peccatis nostris neque illum satisfecisse, neque, ut satisfaceret, opus fuisse, affirmo", "I affirm that he did not make satisfaction for our sins, and that there was no need for him to do so."[^socinus-servatore]
+At the start of his reply to Covet he sets out, in his own words, what he holds. The common view, as Covet puts it, is that Jesus is Saviour because he satisfied the divine justice by which sinners deserved to be condemned. Socinus holds instead that Jesus is Saviour because he announced and confirmed the way of eternal salvation and showed it in his own person, in the example of his life and in rising from the dead.[^socinus-servatore]
 
-The Latin is quoted from the 1656 printing's OCR with spelling modernised, and the English is the vault's.
+The English rendering of the 1656 Latin is the vault's.
 
 The Racovian Catechism is not quoted as his. Rees reports that it was completed after his death by others, and in its chapter on the death of Christ it argues that a satisfaction by payment is opposed to free forgiveness.[^rees-1818]
 
