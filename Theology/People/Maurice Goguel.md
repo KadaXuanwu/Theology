@@ -4,20 +4,24 @@ kind: biblical scholar
 born: 20 March 1880, Paris
 died: 31 March 1955, Paris
 location: Faculté libre de théologie protestante, Paris
-status: drafted
+status: sourced
 tags:
   - historicity
   - jesus
   - new-testament
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
-Maurice Goguel was a French Protestant scholar of the New Testament who taught exegesis and New Testament criticism at the Free Faculty of Protestant Theology in Paris.[^goguel-1926][^hering-1955] In *Jésus de Nazareth: mythe ou histoire?* he surveyed the theories that deny Jesus existed, from [[Constantin-François Volney|Volney]] and [[Charles-François Dupuis|Dupuis]] to [[Bruno Bauer|Bauer]] and [[Arthur Drews|Drews]], and tested the evidence for his existence by the historical method.[^goguel-1926]
+Maurice Goguel was a French Protestant scholar of the New Testament who taught exegesis and New Testament criticism at the Free Faculty of Protestant Theology in Paris.[^goguel-1926][^hering-1955] In *Jésus de Nazareth: mythe ou histoire?* he surveyed denials of Jesus's existence from [[Constantin-François Volney|Volney]] and [[Charles-François Dupuis|Dupuis]] to [[Bruno Bauer|Bauer]] and [[Arthur Drews|Drews]], and weighed the evidence by the historical method.[^goguel-1926]
 
 # Work
 - *Jésus de Nazareth: mythe ou histoire?* (Payot, Paris, 1925); in English as *Jesus the Nazarene: Myth or History?*, trans. Frederick Stephens (D. Appleton, New York, 1926).[^lobid-jesus][^goguel-1926]
 - *La vie de Jésus* (Payot, Paris, 1932).[^lobid-vie]
 - *La naissance du christianisme* (Payot, Paris, 1946).[^lobid-naissance]
-- *L'Église primitive* (Payot, Paris, 1947).[^lobid-eglise][^hering-1955]
+- *L'Église primitive* (Payot, Paris, 1947).[^lobid-eglise]
 
 # Stated Position
 He framed the question as one of fact: "Are there historical proofs of value for the actual existence of Jesus?"[^goguel-1926] His answer closes the book: "The historical reality of the personality of Jesus alone enables us to understand the birth and development of Christianity, which otherwise would remain an enigma, and in the proper sense of the word, a miracle."[^goguel-1926] No statement of his on whether Christianity is true was found in the works cited here. His essay "Témoignage d'un historien" (1946), which Héring names, was not read.[^hering-1955]

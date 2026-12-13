@@ -4,10 +4,14 @@ kind: philosopher
 born: 1 November 1865, Uetersen
 died: 19 July 1935, Illenau
 location: Technische Hochschule Karlsruhe
-status: drafted
+status: sourced
 tags:
   - historicity
   - jesus
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Arthur Drews was a German philosopher at the Technische Hochschule Karlsruhe who taught a concrete monism in the line of Eduard von Hartmann.[^ndb-drews] In *Die Christusmythe* he argued that the Jesus of the Gospels is a figure of myth, and he toured Germany lecturing that Jesus never existed as a man of history.[^ndb-drews][^drews-1910]

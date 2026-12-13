@@ -4,13 +4,17 @@ kind: theologian
 born: 6 September 1809, Eisenberg
 died: 13 April 1882, Rixdorf
 location: Berlin, Bonn
-status: drafted
+status: sourced
 tags:
   - historicity
   - jesus
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
-Bruno Bauer was a German theologian and critic who taught at Berlin and Bonn until his licence to teach was withdrawn over his writings, among them his criticism of the Gospels.[^ndb-bauer][^adb-bauer] He read the Gospel story as the creation of the self-consciousness of the first evangelist, Mark, rather than a report of events.[^ndb-bauer][^adb-bauer]
+Bruno Bauer was a German theologian and critic who taught at Berlin and Bonn until his licence to teach was withdrawn over his writings, including his criticism of the Gospels.[^ndb-bauer][^adb-bauer] He read the Gospel story as the creation of the self-consciousness of the first evangelist, Mark, rather than a report of events.[^ndb-bauer][^adb-bauer]
 
 # Work
 - *Kritik der evangelischen Geschichte der Synoptiker*, 2 vols (Otto Wigand, Leipzig, 1841), with a third and last volume, *Kritik der evangelischen Geschichte der Synoptiker und des Johannes* (Friedrich Otto, Braunschweig, 1842).[^lobid-synoptiker][^bauer-1842] The *Neue Deutsche Biographie* reads this critique as a radical dispute of Jesus's historicity.[^ndb-bauer]

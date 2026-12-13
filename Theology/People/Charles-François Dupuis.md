@@ -4,13 +4,17 @@ kind: scholar
 born: 26 October 1742, Trie-Château
 died: 29 September 1809, Échevannes
 location: Paris (Collège de Lisieux, Collège de France)
-status: drafted
+status: sourced
 tags:
   - historicity
   - jesus
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
-Charles-François Dupuis was a French professor of rhetoric at the Collège de Lisieux and then of humanity at the Collège de France, who studied astronomy and sat in the National Convention.[^eb-1911] In *Origine de tous les cultes* and its abridgment he traced the fables of the ancients to astronomy, and Christianity to the worship of nature and the sun.[^eb-1911][^dupuis-1798]
+Charles-François Dupuis was a French professor of rhetoric at the Collège de Lisieux and of humanity at the Collège de France, who studied astronomy and sat in the National Convention.[^eb-1911] In *Origine de tous les cultes* and its abridgment he traced the fables of the ancients to astronomy, and Christianity to the worship of nature and the sun.[^eb-1911][^dupuis-1798]
 
 # Work
 - *Mémoire sur l'origine des constellations et sur l'explication de la fable par l'astronomie* (1781).[^eb-1911]

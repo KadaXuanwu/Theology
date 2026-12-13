@@ -4,13 +4,17 @@ kind: historian
 born: 1874, Olkienik
 died: 27 October 1958, Jerusalem
 location: Odessa, Warsaw, Hebrew University of Jerusalem
-status: drafted
+status: sourced
 tags:
   - historicity
   - jesus
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
-Joseph Klausner was a Jewish historian, literary critic and Zionist who held chairs at the Hebrew University of Jerusalem, first in Hebrew literature and then in the history of the Second Temple period.[^ej-klausner] His *Jesus of Nazareth*, first published in Hebrew, read Jesus within the Judaism of his time.[^ej-klausner]
+Joseph Klausner was a Jewish historian, literary critic and Zionist who held chairs in Hebrew literature and then in Second Temple history at the Hebrew University of Jerusalem.[^ej-klausner] His *Jesus of Nazareth*, first published in Hebrew, read Jesus within the Judaism of his time.[^ej-klausner]
 
 # Work
 - *Die messianischen Vorstellungen des jüdischen Volkes im Zeitalter der Tannaiten* (Poppelauer, Berlin, 1904), his Heidelberg dissertation.[^lobid-messianischen][^klausner-1925]
