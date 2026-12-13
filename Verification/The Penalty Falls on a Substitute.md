@@ -15,7 +15,7 @@ Rulings: crux held in both orders | strong counter held
 Crux: The claim turns on whether a penalty guilty people owe can be borne by one innocent person, so that it stays their penalty and they no longer owe it.
 Strong counter: Punishment condemns the one punished and so cannot pass from the guilty to the innocent (Murphy 2009); a penalty paid by an innocent serves none of punishment's purposes (Lewis 1997); the objection goes back to Socinus.
 Points: none in the frontmatter
-Lint: 0 failures | warnings on the node: two DOI links (Dodd 1931, Morris 1951) answer the link checker with 403; both were read in library scans
+Lint: 0 failures | warnings on the node: three DOI links (Lewis 1997, Dodd 1931, Morris 1951) answer the link checker with 403; each was read in another copy, which the footnote names or which is a library scan. Body about 1,900 words, under the 2,000 cap
 Failing balance rules: 6 (vintage) on the hilasterion line, whose newest source is Bailey 2000; 1 is contingent on how the *Evangelical Quarterly* is counted
 People: Stephen R. Holmes, David Lewis, Faustus Socinus and Martin Luther written in this run and checked by one cold verifier. Sentences: 46 checked | 42 supported | 3 fixed | 1 cut | 0 unopened
 
@@ -31,6 +31,7 @@ People: Stephen R. Holmes, David Lewis, Faustus Socinus and Martin Luther writte
 **What would settle it:** the article, pp. 253–260.
 **Needs:** Murphy 2009, Not Penal Substitution but Vicarious Punishment
 **Tried:** 2026-12-13, source-node: Crossref and OpenAlex records; PDC abstract page read; the Asbury ePLACE copy that OpenAlex lists answers with a Cloudflare challenge (dead route); PhilPapers via fetch, bot check
+2026-12-13, clear-queue: OpenAlex keyless refused, daily budget spent; Semantic Scholar 429; Internet Archive full text search for the abstract sentence returned 0 hits, and for the title nothing that carries the article; PDC page opens as abstract only; scholar.archive.org answers a bot check; no author-page copy found
 **Verdict:**
 **Checked by:**
 
@@ -44,6 +45,7 @@ People: Stephen R. Holmes, David Lewis, Faustus Socinus and Martin Luther writte
 **What would settle it:** the chapter, or a record giving its pages.
 **Needs:** Hill 2015, Atonement and the Concept of Punishment
 **Tried:** 2026-12-13, source-node: no free copy found in Crossref, OpenAlex or the authors' university repositories; one sentence of it is quoted in Craig 2018 (Religious Studies)
+2026-12-13, clear-queue: Crossref has no record of the chapter; Internet Archive full text search for the exact title returned 0 hits; OpenAlex budget spent; Liverpool repository front page opens, no copy of the chapter found
 **Verdict:**
 **Checked by:**
 
@@ -57,6 +59,7 @@ People: Stephen R. Holmes, David Lewis, Faustus Socinus and Martin Luther writte
 **What would settle it:** Whybray 1978, p. 61.
 **Needs:** Whybray 1978, Thanksgiving for a Liberated Prophet
 **Tried:** 2026-12-13, source-node: Tolley's dissertation on the Internet Archive, read in full; Internet Archive full text search and Google Books for the quoted words, no snippet from Whybray's own book
+2026-12-13, clear-queue: Internet Archive full text search for "This is not vicarious suffering" hits only Tolley 2019; a title search finds only Whybray's *The Second Isaiah* (1983), not opened; OpenAlex budget spent
 **Verdict:**
 **Checked by:**
 
@@ -70,6 +73,7 @@ People: Stephen R. Holmes, David Lewis, Faustus Socinus and Martin Luther writte
 **What would settle it:** the article, with its pages.
 **Needs:** Bailey 2000, Jesus as the Mercy Seat
 **Tried:** 2026-12-13, source-node: tyndalebulletin.org answers 403; biblicalstudies.org.uk sends a Cloudflare check; DOAJ has no copy; Crossref record without pages
+2026-12-13, clear-queue: Crossref gives the DOI and a tyndalebulletin.org PDF link, still no page range; the PDF and doi.org answer 403; Internet Archive full text search for the quoted words and for the title returned no Bailey item
 **Verdict:**
 **Checked by:**
 
@@ -83,18 +87,20 @@ People: Stephen R. Holmes, David Lewis, Faustus Socinus and Martin Luther writte
 **What would settle it:** the article.
 **Needs:** Porter 2004, Swinburnian Atonement and the Doctrine of Penal Substitution
 **Tried:** 2026-12-13, source-node: the Asbury ePLACE copy answers with a Cloudflare challenge; Crossref record only
+2026-12-13, clear-queue: Crossref confirms DOI 10.5840/faithphil20042126 and pages 228–241; Internet Archive full text search for "Swinburnian Atonement" finds no item that carries the article; OpenAlex budget spent; no free copy found
 **Verdict:**
 **Checked by:**
 
 ### V6. Stump's objections in her own words
-**Status:** open
+**Status:** partial
 **Kind:** content
 **Node:** `Claims/The Penalty Falls on a Substitute`
 **Source:** Eleonore Stump, *Atonement* (Oxford University Press, 2018), 77–84
 **What the node says:** Stump holds, in the encyclopedia's summary, that God's love "entails unconditional and unilateral forgiveness"; she adds that no amount of suffering matches eternal separation from God.
-**What is open:** both are read in the encyclopedia and in Craig's 2019 reply, which quotes her; her book was not opened.
+**What is open:** the love sentence is now found in a copy of the book, without page or context. Both are read in the encyclopedia and in Craig's 2019 reply, which quotes her; her book was not opened.
 **What would settle it:** the book, pp. 77–84.
 **Needs:** Stump 2018, Atonement
 **Tried:** 2026-12-13, source-node: OUP pages behind a bot check; Google Books answered 429; Craig 2019 author's copy read in full
+2026-12-13, clear-queue: Internet Archive full text search for "unconditional and unilateral forgiveness" hits a user-uploaded scan of *Atonement* (eleonore-stump-atonement), with no page and no snippet text; not downloaded or read, per the access rules. The phrase exists in a copy of the book; the page and context stay open
 **Verdict:**
 **Checked by:**
