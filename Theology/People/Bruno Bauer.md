@@ -26,8 +26,8 @@ Of the [[Messiah]] of the Gospel story he wrote in 1842: "In der Weissagung, wie
 
 [^ndb-bauer]: Walter Buff, ["Bauer, Bruno"](https://www.deutsche-biographie.de/pnd118507249.html#ndbcontent), *Neue Deutsche Biographie* 1 (1953), 636–637. The GND record, <https://lobid.org/gnd/118507249>, gives the same birth date and 15 April 1882 for his death.
 [^adb-bauer]: Max Heinze, ["Bauer, Bruno"](https://www.deutsche-biographie.de/pnd118507249.html#adbcontent), *Allgemeine Deutsche Biographie* 46 (1902), 236–237. It gives 9 September 1809 for his birth and 13 April 1882, at Rixdorf near Berlin, for his death.
-[^lobid-synoptiker]: hbz union catalogue, [records for *Kritik der evangelischen Geschichte der Synoptiker*](https://lobid.org/resources/search?q=Kritik+der+evangelischen+Geschichte+der+Synoptiker+Bauer).
+[^lobid-synoptiker]: hbz union catalogue, records for *Kritik der evangelischen Geschichte der Synoptiker*: [vol. 1](https://lobid.org/resources/990085200040206441) and [vol. 2](https://lobid.org/resources/990085200050206441) (Wigand, 1841).
 [^bauer-1842]: Bruno Bauer, [*Kritik der evangelischen Geschichte der Synoptiker und des Johannes*](https://archive.org/details/11826447), vol. 3 (Friedrich Otto, 1842), title page and 14. English renderings are the vault's.
-[^lobid-evangelien]: hbz union catalogue, [records for *Kritik der Evangelien und Geschichte ihres Ursprungs*](https://lobid.org/resources/search?q=Bruno+Bauer+Kritik+der+Evangelien+und+Geschichte+ihres+Ursprungs).
-[^bauer-1877]: Bruno Bauer, [*Christus und die Caesaren*](https://archive.org/details/11356978) (Eugen Grosser, 1877), title page and 1.
+[^lobid-evangelien]: hbz union catalogue, records for *Kritik der Evangelien und Geschichte ihres Ursprungs*: [vol. 1, 1850](https://lobid.org/resources/990087374970206441), [vol. 2, 1851](https://lobid.org/resources/990086234880206441), [vol. 3, 1851](https://lobid.org/resources/990086234890206441) and [vol. 4, 1852](https://lobid.org/resources/990086234900206441).
+[^bauer-1877]: Bruno Bauer, [*Christus und die Caesaren*](https://archive.org/details/11356978) (Eugen Grosser, 1877), title page and 1. English renderings are the vault's.
 [^klausner-1925]: Joseph Klausner, [*Jesus of Nazareth: His Life, Times, and Teaching*](https://archive.org/details/jesusofnazarethh0000klau), trans. Herbert Danby (Macmillan, 1925), 86.

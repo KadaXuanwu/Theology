@@ -15,7 +15,7 @@ sourced-with:
   - Claude Fable 5.2
 ---
 # Description
-Maurice Goguel was a French Protestant scholar of the New Testament who taught exegesis and New Testament criticism at the Free Faculty of Protestant Theology in Paris.[^goguel-1926][^hering-1955] In *Jésus de Nazareth: mythe ou histoire?* he surveyed denials of Jesus's existence from [[Constantin-François Volney|Volney]] and [[Charles-François Dupuis|Dupuis]] to [[Bruno Bauer|Bauer]] and [[Arthur Drews|Drews]], and weighed the evidence by the historical method.[^goguel-1926]
+Maurice Goguel was a French Protestant scholar of the New Testament who taught exegesis and New Testament criticism at the Free Faculty of Protestant Theology in Paris.[^goguel-1926][^hering-1955] In *Jésus de Nazareth: mythe ou histoire?* he surveyed denials of Jesus's existence from [[Volney]] and [[Charles-François Dupuis|Dupuis]] to [[Bruno Bauer|Bauer]] and [[Arthur Drews|Drews]], and weighed the evidence by the historical method.[^goguel-1926]
 
 # Work
 - *Jésus de Nazareth: mythe ou histoire?* (Payot, Paris, 1925); in English as *Jesus the Nazarene: Myth or History?*, trans. Frederick Stephens (D. Appleton, New York, 1926).[^lobid-jesus][^goguel-1926]
