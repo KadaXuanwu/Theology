@@ -22,17 +22,18 @@ People: Nicholas Wolterstorff, Ken Esau, Christian Hofreiter and Chaim Hirschens
 ---
 
 ### V1. Seibert's own pages on 1 Samuel 15 and his criterion
-**Status:** open
+**Status:** partial
 **Kind:** content
 **Node:** `Claims/Scripture Can Be God's Word Without Reporting God's Speech`
 **Source:** Eric A. Seibert, *Disturbing Divine Behavior: Troubling Old Testament Images of God* (Fortress Press, 2009), pp. 176, 185
 **What the node says:** Seibert makes "the God Jesus reveals" the "measuring rod" for every Old Testament portrayal of God (p. 185), and of 1 Samuel 15 concludes that "God never issued this genocidal decree" (p. 176), as quoted in Esau's review.
-**What is open:** the wording and pages in the book itself. Both rest on Esau's review, which the node says.
+**What is open:** the page of the "genocidal decree" line and the page of "measuring rod". The Internet Archive snippet shows both phrases in the book, and the "genocidal decree" line runs straight on from the page header "Distinguishing between the Textual God and the Actual God 175", so it may stand on p. 175, not p. 176 as Esau's review gives it. The scan is an upload of unknown edition and the snippet carries no page break, so this is not settled.
 **What would settle it:** the book at pp. 176 and 185.
 **Needs:** Seibert 2009, Disturbing Divine Behavior
 **Tried:** 2026-12-15, source-node: Google Books (bot check, not passed; API quota exhausted); Internet Archive (only a user upload of the whole book, barred); Fortress previews (none reached).
-**Verdict:**
-**Checked by:**
+2026-12-15, clear-queue: Internet Archive full text search on the three phrases returned snippets from an epdf.pub copy of the book, a user upload, so snippets only and nothing read through; Fortress previews (none found).
+**Verdict:** The wording of both quotations stands in the book (Internet Archive snippets: "God never issued this genocidal decree"; "the God Jesus reveals should be the standard, or measuring rod, by which all Old Testament portrayals of God are evaluated"). The pages are not confirmed, and the first snippet points to p. 175. Proposed change for the node, to be checked against a clean copy first: p. 176 to p. 175 for the genocidal decree line.
+**Checked by:** clear-queue run, 2026-12-15 (pipeline, not a human)
 
 ### V2. Swinburne's "cheating and child torture" page
 **Status:** partial
@@ -44,21 +45,23 @@ People: Nicholas Wolterstorff, Ken Esau, Christian Hofreiter and Chaim Hirschens
 **What would settle it:** the 1992 printing at p. 86.
 **Needs:** Swinburne 1992, Revelation
 **Tried:** 2026-12-15, source-node: Internet Archive full text search (snippet, no page); Google Books (bot check, not passed).
+2026-12-15, clear-queue: Internet Archive full text search again: the phrase appears in four scans of the 1992 and 1997 printings and in Divine Evil? (2011), all snippets with no page; no open copy with page numbers found.
 **Verdict:**
 **Checked by:**
 
 ### V3. Stump's "can't function as divine revelation" sentence
-**Status:** partial
+**Status:** corrected
 **Kind:** copy
 **Node:** `Claims/Scripture Can Be God's Word Without Reporting God's Speech`
 **Source:** Eleonore Stump, "The Problem of Evil and the History of Peoples: Think Amalek", in *Divine Evil?* (Oxford University Press, 2011), 179–197, p. 181
 **What the node says:** If a text is rejected because it strikes us as incompatible with our moral intuitions, the texts "can't function as divine revelation is meant to function, as a standard by which human beings can measure and correct human understanding" (p. 181), as Morriston quotes her.
-**What is open:** the wording in the chapter itself. It is read in Morriston 2012 and, as a snippet, in the *Blackwell Companion to the Problem of Evil* citing "(Stump 2011, 181)". The commentator on her chapter in the volume is Paul Draper, not Morriston.
+**What is open:** the node's "can't function" differs from the wording that Divine Evil? (2011) returns in a snippet, "do not function". The page (p. 181) is still unseen. The "as Morriston quotes her" attribution stands for the wording as quoted.
 **What would settle it:** the chapter at p. 181.
 **Needs:** Stump 2011, Think Amalek
 **Tried:** 2026-12-15, source-node: Crossref (pages confirmed); OUP (bot check, not passed); NDPR and PhilPapers (not reached).
-**Verdict:**
-**Checked by:**
+2026-12-15, clear-queue: Internet Archive full text search in the cited volume (Divine Evil?, 2011, snippets). It returns "the texts do not function as divine revelation is meant to function, as a standard by which human beings" and "as a standard by which human beings can measure and correct human understanding". Searches for "can't function" and "cannot function" with the same words return nothing. OpenAlex (record only).
+**Verdict:** The sentence stands in the cited volume, where an Internet Archive snippet reads "the texts do not function as divine revelation is meant to function, as a standard by which human beings can measure and correct human understanding". The node quoted Morriston's "can't function"; it now has the volume's "do not function". Page 181 rests on Morriston and the *Blackwell Companion*, and is still unseen.
+**Checked by:** clear-queue run, 2026-12-15 (pipeline, not a human)
 
 ### V4. How far Wolterstorff means appropriation to reach
 **Status:** open
@@ -70,6 +73,7 @@ People: Nicholas Wolterstorff, Ken Esau, Christian Hofreiter and Chaim Hirschens
 **What would settle it:** the book at the pages named.
 **Needs:** Wolterstorff 1995, Divine Discourse
 **Tried:** 2026-12-15, source-node: Google Books and Internet Archive search inside (blocked or lending only); journal reviews (paywalled); Cambridge (not tried, bot check).
+2026-12-15, clear-queue: Internet Archive full text search for Wolterstorff and appropriation (only citing books, no Divine Discourse text); nothing new.
 **Verdict:**
 **Checked by:**
 
@@ -83,6 +87,7 @@ People: Nicholas Wolterstorff, Ken Esau, Christian Hofreiter and Chaim Hirschens
 **What would settle it:** the chapter, with the comments and his reply.
 **Needs:** Wolterstorff 2011, Reading Joshua
 **Tried:** 2026-12-15, source-node: Crossref and OpenAlex (record, no abstract); OUP (bot check, not passed); NDPR (403); Internet Archive snippets in Copan and Craig, Copan and Flannagan, Versluis.
+2026-12-15, clear-queue: OpenAlex full text search (records only, no open copy); Internet Archive snippets in Copan and Craig, Come Let Us Reason (2012) and Craig and Copan, True Reason (2013) show only the "Reading Joshua" p. 251 hyperbole reading already noted.
 **Verdict:**
 **Checked by:**
 
@@ -96,6 +101,7 @@ People: Nicholas Wolterstorff, Ken Esau, Christian Hofreiter and Chaim Hirschens
 **What would settle it:** the book's chs. 3, 5 and 8.
 **Needs:** Hofreiter 2018, Making Sense of Old Testament Genocide
 **Tried:** 2026-12-15, source-node: Crossref chapter abstracts (read); Oxford Academic and Google Books (bot check, not passed); reviews (not open).
+2026-12-15, clear-queue: No new route: Oxford Academic and Google Books stay barred by the bot check; Internet Archive full text search for the book returned nothing.
 **Verdict:**
 **Checked by:**
 
@@ -109,18 +115,19 @@ People: Nicholas Wolterstorff, Ken Esau, Christian Hofreiter and Chaim Hirschens
 **What would settle it:** the book, ch. 16 (pp. 197–207 per Rauser) and its account of inspiration.
 **Needs:** Copan and Flannagan 2014, Did God Really Command Genocide?
 **Tried:** 2026-12-15, source-node: Rauser's review (read in full); search for snippets (blocked).
+2026-12-15, clear-queue: Internet Archive full text search: snippets in Boyd, Crucifixion of the Warrior God, and in Come Let Us Reason (ch. 13 by Flannagan, citing personal correspondence between Wolterstorff and Copan) only mention the book or Wolterstorff; none gives their own account of appropriation in the 2014 book.
 **Verdict:**
 **Checked by:**
 
 ### V8. Chicago Statement Exposition, copy of record
-**Status:** partial
+**Status:** corrected
 **Kind:** copy
 **Node:** `Claims/Scripture Can Be God's Word Without Reporting God's Speech`
 **Source:** International Council on Biblical Inerrancy, "Chicago Statement on Biblical Inerrancy", October 1978, Exposition
 **What the node says:** "what Scripture says, God says".
-**What is open:** the cited web copy. The bible-researcher.com page answers a plain request with 406, and the alliancenet copy carries the Short Statement but not the Exposition. The wording was read in the 1980 reprint in *Evangelical Review of Theology* 4/1.
+**What is open:** nothing
 **What would settle it:** an open copy of the Exposition that answers plain requests, cited in the footnote.
-**Needs:** Chicago Statement 1978, Exposition
 **Tried:** 2026-12-15, source-node: bible-researcher.com (406); alliancenet.org (Short Statement only); Internet Archive, *Evangelical Review of Theology* 4/1 (1980) text (read, wording exact).
-**Verdict:**
-**Checked by:**
+2026-12-15, clear-queue: found an open copy that answers a plain request: defendinginerrancy.com/chicago-statements/ (200). Its text of the 1978 Chicago Statement, under the heading Exposition, reads "Thus, what Scripture says, God says; its authority is His authority" (raw page text checked). The Internet Archive scan of the 1980 Explaining Inerrancy gives the same wording.
+**Verdict:** The Exposition wording "what Scripture says, God says" is confirmed on an open copy of the full 1978 text, https://defendinginerrancy.com/chicago-statements/. The footnote now cites that copy in place of bible-researcher.com (406).
+**Checked by:** clear-queue run, 2026-12-15 (pipeline, not a human)
