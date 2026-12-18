@@ -3,7 +3,7 @@
 Open source checks for `Theology/People/Karl Popper.md`. Format is in [README.md](README.md).
 
 ## Run record
-Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #153)
+Built: 2026-12-18, refresh-node, Refresh mode, stayed sourced-stale (ticket #153): the Stated Position rests on the Zerin interview, whose wording was seen only in snippets (V2)
 Sentences: 12 checked | 4 supported | 5 fixed | 0 cut | 1 unopened | 2 protected-flag. The death place Croydon was changed to London (GND), the Canterbury and Christchurch location wording to the University of Canterbury (SEP), and the Britannica footnote was removed because it could not be opened.
 Lint: 0 failures | 0 warnings on this node
 

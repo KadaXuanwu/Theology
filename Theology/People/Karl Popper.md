@@ -4,14 +4,13 @@ kind: philosopher
 born: 28 July 1902, Vienna
 died: 17 September 1994, London
 location: the University of Canterbury, New Zealand, and the London School of Economics
-status: sourced
+status: sourced-stale
 tags:
   - philosophy-of-science
   - falsification
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Karl Popper was a philosopher of science who taught in New Zealand during the war and held the chair of logic and scientific method at the London School of Economics. He proposed falsifiability as the line between science and non-science.[^sep-popper][^gnd-popper]

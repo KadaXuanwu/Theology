@@ -2,14 +2,13 @@
 type: person
 kind: philosopher
 location: Auckland, New Zealand
-status: sourced
+status: sourced-stale
 tags:
   - divine-command
   - conquest
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Matthew Flannagan is a New Zealand philosopher and theologian who works on divine command ethics and on the conquest texts.[^flannagan-2023] He wrote *Did God Really Command Genocide?* with [[Paul Copan]].[^mandm-flannagan][^orcid-flannagan]
