@@ -142,12 +142,12 @@ Process: to keep the run inside its budget, the clear-queue step ran inline by t
 ---
 
 ### V8. Bauer's "merely a literary fiction"
-**Status:** pending
+**Status:** corrected
 **Kind:** content
 **Node:** `Claims/Jesus Existed`
 **Source:** Maurice Goguel, *Jesus the Nazarene: Myth or History?*, trans. Frederick Stephens (D. Appleton, 1926), 10; Joseph Klausner, *Jesus of Nazareth*, trans. Herbert Danby (Macmillan, 1925), 86.
 **What the node says:** "Bruno Bauer began from the Gospels in 1841 and came to call Jesus "merely a literary fiction"."
 **What is open:** nothing to fetch. The quoted words are Goguel's summary of Bauer ("The person of Jesus was merely a literary fiction", p. 10), not Bauer's own; no such sentence was found in Bauer's Synoptiker critique (1841 and 1842) or in *Christus und die Caesaren* (1877). Klausner, p. 86, writes that Bauer "at first" thought Jesus might have existed and concluded only in 1877 "that there never had been such a person". The *Neue Deutsche Biographie* reads the critique of 1841 and 1842 as already a radical dispute of Jesus's historicity.
 **Tried:** 2026-12-13, source-node (ticket #108): Goguel p. 10 and Klausner p. 86 read on the page images; Bauer's *Kritik der evangelischen Geschichte der Synoptiker* vol. 3 (1842) and *Christus und die Caesaren* (1877) read in the Bavarian State Library scans; the NDB and ADB entries read in full.
-**Verdict:** The sentence should give the words to Goguel, for example: "[[Bruno Bauer]] began from the Gospels in 1841, and in Goguel's account came to hold that the person of Jesus was "merely a literary fiction".[^goguel-1926]" Ticket #108 allowed no change to the node beyond the six links, so it is left for a touch-up.
+**Verdict:** The sentence should give the words to Goguel, for example: "[[Bruno Bauer]] began from the Gospels in 1841, and in Goguel's account came to hold that the person of Jesus was "merely a literary fiction".[^goguel-1926]" Ticket #108 allowed no change to the node beyond the six links, so it was left for a touch-up. 2026-12-18, ticket #136: the sentence now reads as above, giving the words to Goguel; the wording checked again in the Internet Archive text of Goguel 1926, p. 10.
 **Checked by:** source-node run for ticket #108, 2026-12-13 (pipeline, not a human)
