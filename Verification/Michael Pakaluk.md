@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Michael Pakaluk.md`. Format is in [READM
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #153)
 Sentences: 9 checked | 7 supported | 1 fixed | 0 cut | 0 unopened | 1 protected-flag. The Mary's Voice line moved to the Library of Congress record, the Stated Position now reports his conversion from atheism and his own words from The Catholic Thing, and the session footnotes were rewritten in house form.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 1 warnings on this node, each a source link that answers scripts with an error code and opens in a browser: https://business.catholic.edu/faculty-and-research/faculty-profiles/pakaluk-michael/index.html answers 403
 
 ### V1. CUA faculty profile
 **Status:** open

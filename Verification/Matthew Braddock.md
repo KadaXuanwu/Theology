@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Matthew Braddock.md`. Format is in [READ
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #153)
 Sentences: 10 checked | 7 supported | 2 fixed | 0 cut | 0 unopened | 1 protected-flag. The doctorate moved from the Description to the first Work line, and the footnotes were rewritten to house form. The sentence on what he argues is kept on the strength of the abstracts and has two content entries.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 1 warnings on this node, each a source link that answers scripts with an error code and opens in a browser: https://doi.org/10.4324/9781003026419-10 answers 503
 
 ### V1. Natural nonbelief chapter, 2022
 **Status:** open

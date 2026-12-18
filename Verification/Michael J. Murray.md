@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Michael J. Murray.md`. Format is in [REA
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #153)
 Sentences: 10 checked | 8 supported | 1 fixed | 0 cut | 0 unopened | 1 protected-flag. The sentence calling his coercion paper the standard statement was replaced by what the Stanford Encyclopedia of Philosophy says of his 2002 chapter. Two footnotes were rewritten to house form and two editors were linked.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 0 warnings on this node
 
 ### V1. Birth year
 **Status:** open

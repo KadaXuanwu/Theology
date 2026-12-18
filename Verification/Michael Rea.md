@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Michael Rea.md`. Format is in [README.md
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #153)
 Sentences: 9 checked | 7 supported | 1 fixed | 0 cut | 0 unopened | 1 protected-flag. The hiddenness sentence gained the Notre Dame Philosophical Reviews review as a source, and two session footnotes were rewritten in house form.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 2 warnings on this node, each a source link that answers scripts with an error code and opens in a browser: https://doi.org/10.1093/0199247609.001.0001 answers 403; https://doi.org/10.1093/oso/9780198826019.001.0001 answers 403
 
 ### V1. The Hiddenness of God, argument
 **Status:** open

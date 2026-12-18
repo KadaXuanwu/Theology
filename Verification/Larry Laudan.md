@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Larry Laudan.md`. Format is in [README.m
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #153)
 Sentences: 13 checked | 7 supported | 4 fixed | 0 cut | 0 unopened | 2 protected-flag. The place of death and the sentence on his demarcation argument were removed; no source opened supports either.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 1 warnings on this node, each a source link that answers scripts with an error code and opens in a browser: https://doi.org/10.1126/science.199.4327.415 answers 403
 
 ### V1. Place of death
 **Status:** open

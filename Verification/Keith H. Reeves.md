@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Keith H. Reeves.md`. Format is in [READM
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #153)
 Sentences: 11 checked | 7 supported | 3 fixed | 0 cut | 0 unopened | 1 protected-flag. The claim that he founded the *Journal for Christian Theological Research* was removed from the APU footnote because no source opened states it. The Library of Congress record and the 2012 book now have their own footnotes.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 2 warnings on this node, each a source link that answers scripts with an error code and opens in a browser: https://web.archive.org/web/20160911142047/http://www.apu.edu/faculty/kreeves/ answers 429; https://id.loc.gov/authorities/names/n93092537.html answers 403
 
 ### V1. Founding of the Journal for Christian Theological Research
 **Status:** open

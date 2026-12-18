@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Lari Launonen.md`. Format is in [README.
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, stayed sourced-stale (ticket #153): `kind: philosopher` has no Tier A or B source and is what the node says he is
 Sentences: 9 checked | 3 supported | 3 fixed | 0 cut | 1 unopened | 2 protected-flag. "Philosopher of religion" in the Description became "researcher at the Faculty of Theology", the vault-material sentence became a statement of his 2025 article, the thesis subtitle was removed, and the research portal footnote was deleted because it could not be opened.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 0 warnings on this node
 
 ### V1. Doctoral thesis record
 **Status:** open

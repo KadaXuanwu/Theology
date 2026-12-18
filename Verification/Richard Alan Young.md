@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Richard Alan Young.md`. Format is in [RE
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #153)
 Sentences: 11 checked | 3 supported | 2 fixed | 0 cut | 1 unopened | 5 protected-flag. The death date and place, the birthplace and the Chattanooga State post were removed because no source opened in full gives them. The Dignity Memorial obituary was dropped as a citation.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 1 warnings on this node, each a source link that answers scripts with an error code and opens in a browser: https://id.loc.gov/authorities/names/n92103324.html answers 403
 
 ### V1. Death date and place
 **Status:** open

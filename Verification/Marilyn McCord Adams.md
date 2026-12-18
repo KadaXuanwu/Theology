@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Marilyn McCord Adams.md`. Format is in [
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #153)
 Sentences: 12 checked | 7 supported | 2 fixed | 0 cut | 0 unopened | 3 protected-flag. The end year of her Oxford chair and a chair at UCLA were removed from the Description, and the sentence on the vault's use of her work was replaced by what the University of California memoriam carries.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 0 warnings on this node
 
 ### V1. Years of the Regius chair
 **Status:** open

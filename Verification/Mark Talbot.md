@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Mark Talbot.md`. Format is in [README.md
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #153)
 Sentences: 10 checked | 6 supported | 1 fixed | 0 cut | 0 unopened | 3 protected-flag. The clause on the philosophical implications of Reformed theology and the sentence on his research description were removed because only the Wheaton faculty page carried them. "None found in print" was replaced by a quotation from his 2021 Crossway article. The 2006 chapter title and the footnotes were fixed from the Library of Congress record.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 0 warnings on this node
 
 ### V1. Wheaton research description
 **Status:** open

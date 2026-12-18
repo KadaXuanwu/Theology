@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Matthew Flannagan.md`. Format is in [REA
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #153)
 Sentences: 9 checked | 5 supported | 2 fixed | 0 cut | 0 unopened | 2 protected-flag. The book subtitle stays "Coming to Terms", the Crossref record footnotes became footnotes to the works, Paul Copan was linked, and "None found in print" was replaced by his own site's self-description.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 3 warnings on this node, each a source link that answers scripts with an error code and opens in a browser: https://doi.org/10.5840/philo20121512 answers 403; https://doi.org/10.5840/pc201719228 answers 403; https://doi.org/10.3390/rel14030413 answers 403
 
 ### V1. Book subtitle
 **Status:** open

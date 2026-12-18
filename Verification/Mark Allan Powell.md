@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Mark Allan Powell.md`. Format is in [REA
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #153)
 Sentences: 9 checked | 5 supported | 3 fixed | 0 cut | 0 unopened | 1 protected-flag. The years 1987 and 2018 were removed from the Description; no source opened gives them.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 1 warnings on this node, each a source link that answers scripts with an error code and opens in a browser: https://id.loc.gov/authorities/names/n88268161.html answers 403
 
 ### V1. Years at Trinity Lutheran Seminary
 **Status:** open

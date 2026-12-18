@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Pascal Boyer.md`. Format is in [README.m
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #153)
 Sentences: 9 checked | 7 supported | 0 fixed | 0 cut | 0 unopened | 2 protected-flag. The Description's "standard statement" judgment, which no source carried, became the thesis the sources do carry.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 1 warnings on this node, each a source link that answers scripts with an error code and opens in a browser: https://www.amacad.org/person/pascal-r-boyer answers 403
 
 ### V1. Boyer, birth year
 **Status:** open

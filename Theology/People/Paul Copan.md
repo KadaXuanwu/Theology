@@ -26,6 +26,6 @@ He writes that "the triune God of Scripture is the author of truth", and that Je
 
 [^gnd-copan]: Deutsche Nationalbibliothek, GND [1111584397](https://d-nb.info/gnd/1111584397).
 [^sunsentinel-2007]: "Paul Copan", *Sun-Sentinel*, 17 March 2007, <https://web.archive.org/web/20160303213209/http://articles.sun-sentinel.com/2007-03-17/features/0703150709_1_philosophy-book-religion>.
-[^copan-2008]: Paul Copan, ["How Do You Know You're Not Wrong? A Response to Skepticism"](https://www.paulcopan.com/articles/pdf/How_do_you_know_you're_not_wrong.pdf), *Engage Journal* (Oct.–Dec. 2008).
+[^copan-2008]: Paul Copan, ["How Do You Know You're Not Wrong? A Response to Skepticism"](https://www.paulcopan.com/articles/pdf/How_do_you_know_you%27re_not_wrong.pdf), *Engage Journal* (Oct.–Dec. 2008).
 [^pba-copan]: Palm Beach Atlantic University, ["Paul Copan"](https://www.pba.edu/directory/paul-copan/), directory entry.
 [^copan-cv]: Paul Copan, [curriculum vitae](https://www.paulcopan.com/about/pdf/Paul_Copan-Abbreviated_CV-2025-08.pdf), September 2025.
