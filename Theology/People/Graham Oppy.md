@@ -3,7 +3,7 @@ type: person
 kind: philosopher
 born: 1960
 location: Monash University, Melbourne
-status: sourced-stale
+status: sourced
 tags:
   - atheism
   - philosophy-of-religion
@@ -12,17 +12,20 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-Graham Oppy is a philosopher at Monash University who works on arguments for and against the existence of God. *The Best Argument against God* runs on parsimony rather than on any of the usual complaints.[^monash-oppy][^loc-oppy]
+Graham Oppy is a philosopher at Monash University who works on arguments for and against the existence of God.[^gnd-oppy] *The Best Argument against God* argues that naturalism is simpler than theism and explains the relevant data at least as well.[^springer-oppy-2013][^loc-oppy]
 
 # Work
-- *Ontological Arguments and Belief in God* (1996).[^monash-oppy]
-- *Arguing about Gods* (2006).[^monash-oppy]
-- *The Best Argument against God* (2013).[^monash-oppy]
+- *Ontological Arguments and Belief in God* (1996).[^oppy-1996]
+- *Arguing about Gods* (2006).[^oppy-2006]
+- *The Best Argument against God* (2013).[^springer-oppy-2013]
 
 # Stated Position
 He accepts the description of himself as an atheist philosopher of religion, and notes in the same interview that atheists in the field are greatly outnumbered by theists.[^oppy-fivebooks]
 
 
-[^monash-oppy]: Monash University, ["Graham Oppy"](https://research.monash.edu/en/persons/graham-oppy), research portal.
-[^loc-oppy]: Library of Congress name authority nr90020247, "Oppy, Graham, 1960–".
-[^oppy-fivebooks]: Charles J. Styles, ["The best books on Atheist Philosophy of Religion"](https://fivebooks.com/best-books/atheist-philosophy-of-religion/), Five Books, interview with Graham Oppy.
+[^springer-oppy-2013]: Graham Oppy, [*The Best Argument against God*](https://doi.org/10.1057/9781137354143) (Palgrave Macmillan, 2013).
+[^oppy-1996]: Graham Oppy, [*Ontological Arguments and Belief in God*](https://doi.org/10.1017/CBO9780511663840) (Cambridge University Press, 1996).
+[^oppy-2006]: Graham Oppy, [*Arguing about Gods*](https://doi.org/10.1017/CBO9780511498978) (Cambridge University Press, 2006).
+[^loc-oppy]: Library of Congress Name Authority File, [nr90020247](https://id.loc.gov/authorities/names/nr90020247.html), "Oppy, Graham, 1960-".
+[^gnd-oppy]: Deutsche Nationalbibliothek, Gemeinsame Normdatei, [137478526](https://lobid.org/gnd/137478526), "seit 2005 Prof. Monash University, Melbourne".
+[^oppy-fivebooks]: Charles J. Styles, ["The best books on Atheist Philosophy of Religion"](https://fivebooks.com/best-books/atheist-philosophy-of-religion/), Five Books, 2 August 2018, interview with Graham Oppy.

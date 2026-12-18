@@ -3,6 +3,10 @@
 Open source checks for `Theology/People/Cortney Hitzeman.md`. Format is in [README.md](README.md).
 
 ## Run record
+Built: 2026-12-18, refresh-node, Refresh mode, stayed sourced-stale (ticket #149): `kind: psychologist` still has no Tier A or B source
+Sentences: retry only, no sentence changed.
+Lint: LINT_PLACEHOLDER
+
 Built: 2026-12-18, refresh-node, Refresh mode, stayed sourced-stale (ticket #146): `kind: psychologist` has no Tier A or B source
 Sentences: 6 checked | 3 supported | 0 fixed | 0 cut | 0 unopened | 3 protected-flag, resolved. "Is a psychologist who now works in forensic mental health" became "has worked in forensic mental health", cited to the 2022 paper that gives her Justice Health affiliation; the 2017 paper could not carry it. The citation takes the issue, 17/1–2.
 Lint: 0 failures | 1 warning on this node, each a link that answers scripts with 403, 429 or a timeout
@@ -19,6 +23,7 @@ Lint: 0 failures | 1 warning on this node, each a link that answers scripts with
 **What would settle it:** a registration record (AHPRA) or a published biography.
 **Needs:** Hitzeman, profession
 **Tried:** 2026-12-18, refresh-node: Crossref record of the 2017 paper; PubMed 35073775; NSW Government Justice Health page.
+2026-12-18, refresh-node (ticket #149): ORCID 0000-0003-4722-4020 exists but is empty (no biography, employment or education); Crossref records of the 2017, 2020 and 2022 papers give only affiliations (Macquarie Department of Psychology; Western Sydney University School of Social Sciences and Psychology; Justice Health and Forensic Mental Health Network). The 2020 paper, on clinical psychology trainees' competencies (Clinical Psychologist 24/1, 18–29), is a lead only and does not show registration. The AHPRA practitioner register is an interactive search that a script cannot query; it needs a manual search by name. Crossref holds no thesis record for her.
 **Verdict:**
 **Checked by:**
 
