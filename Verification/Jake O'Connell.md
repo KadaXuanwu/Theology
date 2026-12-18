@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Jake O'Connell.md`. Format is in [README
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, stayed sourced-stale (ticket #149): his field, the post behind `location` and the 2016 book are unconfirmed
 Sentences: 8 checked | 2 supported | 1 fixed | 0 cut | 1 unopened | 4 protected-flag. "New Testament scholar" was removed from the Description because no source states his field; the hallucination sentence was corrected to match the abstract of the article.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 2 warnings on this node, each a source link that answers scripts with an error code: https://doi.org/10.1177/00145246091200061103 answers 403; https://doi.org/10.1111/j.1468-2265.2011.00705.x answers 403
 
 ---
 

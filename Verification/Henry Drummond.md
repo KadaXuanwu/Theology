@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Henry Drummond.md`. Format is in [README
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 11 checked | 10 supported | 0 fixed | 0 cut | 0 unopened | 1 protected-flag. The year 1890 was removed from *The Greatest Thing in the World*; Description sentence 1 tightened.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 0 warnings on this node
 
 ### V1. First publication year of The Greatest Thing in the World
 **Status:** open

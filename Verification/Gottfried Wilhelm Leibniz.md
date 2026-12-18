@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Gottfried Wilhelm Leibniz.md`. Format is
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 10 checked | 6 supported | 0 fixed | 0 cut | 0 unopened | 4 protected-flag. Description tightened to what SEP and IEP state; "published after his death" removed from the *Discourse on Metaphysics* and *Monadology* lines.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 0 warnings on this node
 
 ### V1. Posthumous publication of two works
 **Status:** open

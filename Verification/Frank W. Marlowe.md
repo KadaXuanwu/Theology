@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Frank W. Marlowe.md`. Format is in [READ
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 9 checked | 6 supported | 0 fixed | 0 cut | 0 unopened | 0 protected-flag. The place of death was removed from `died`, the occupation and the religion sentence were replaced by what the memoriam states, and the 2016 Peoples paper was added to Work.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 2 warnings on this node, each a source link that answers scripts with an error code: https://doi.org/10.1002/evan.20046 answers 403; https://id.loc.gov/authorities/names/no99035911.html answers 403
 
 ### V1. Place of death
 **Status:** open

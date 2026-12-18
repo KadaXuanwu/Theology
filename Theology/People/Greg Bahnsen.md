@@ -26,5 +26,5 @@ His own summary is that the proof Christianity is true is that if it were not, n
 
 [^opc-bahnsen]: Orthodox Presbyterian Church, ["Today in OPC History: Greg Bahnsen"](https://opc.org/today.html?history_id=644).
 [^bahnsen-always-ready]: Greg L. Bahnsen, *Always Ready: Directions for Defending the Faith* (Covenant Media Press, 1996).
-[^bahnsen-vantil]: Greg L. Bahnsen, *Van Til's Apologetic: Readings and Analysis* (P&R Publishing, 1998).
+[^bahnsen-vantil]: Greg L. Bahnsen, *Van Til's Apologetic: Readings and Analysis* (P&R Publishing, 1998), Library of Congress catalogue record [98023866](https://lccn.loc.gov/98023866/mods).
 [^lc-bahnsen]: Library of Congress Name Authority File, [n78055440](https://id.loc.gov/authorities/names/n78055440.html).

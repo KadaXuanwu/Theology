@@ -5,7 +5,7 @@ Open source checks for `Theology/People/J. L. Schellenberg.md`. Format is in [RE
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 11 checked | 6 supported | 1 fixed | 0 cut | 1 unopened | 3 protected-flag. The claim that he last held a Christian commitment in early adulthood was removed, and the sceptical religion sentence was rewritten from his own site.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 3 warnings on this node, each a source link that answers scripts with an error code: https://id.loc.gov/authorities/names/n92081754.html answers 403; https://doi.org/10.1093/acprof:oso/9780198733089.001.0001 answers 403; https://doi.org/10.1093/9780198912354.001.0001 answers 403
 
 ---
 

@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Gregory W. Dawes.md`. Format is in [READ
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 10 checked | 7 supported | 0 fixed | 0 cut | 0 unopened | 3 protected-flag. Post updated to emeritus per the Otago staff page; the naturalism sentence now states what the article abstract says. "None found in print" kept.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 3 warnings on this node, each a source link that answers scripts with an error code: https://www.otago.ac.nz/philosophy/our-people/academic-staff/greg-dawes answers 403; https://doi.org/10.4324/9780203876121 answers 503; https://doi.org/10.4324/9781315637723 answers 503
 
 ### V1. In Defense of Naturalism, body of the article
 **Status:** open

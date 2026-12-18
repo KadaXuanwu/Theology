@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Herman Philipse.md`. Format is in [READM
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 12 checked | 9 supported | 1 fixed | 0 cut | 0 unopened | 2 protected-flag. The sentence on the argument of *God in the Age of Science?* was removed, and the title of the 2004 volume now follows the Utrecht page.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 0 warnings on this node
 
 ---
 

@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Greg Bahnsen.md`. Format is in [README.m
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 10 checked | 4 supported | 1 fixed | 0 cut | 0 unopened | 5 protected-flag. Death day, "Jackson" and "Orange County", "apologetics and ethics" and "best known defender" removed or narrowed to what the OPC entry says; the *Van Til's Apologetic* year is re-sourced to a catalogue record and re-checked next batch.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 1 warnings on this node, each a source link that answers scripts with an error code: https://id.loc.gov/authorities/names/n78055440.html answers 403
 
 ### V1. Day of death
 **Status:** open

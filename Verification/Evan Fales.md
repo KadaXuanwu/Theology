@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Evan Fales.md`. Format is in [README.md]
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 9 checked | 6 supported | 3 fixed from source | 0 cut | 0 unopened | 0 protected-flag. The topic list, the Plantinga sentence and the Stated Position were rewritten to what the Iowa page and his chapter show.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 1 warnings on this node, each a source link that answers scripts with an error code: https://id.loc.gov/authorities/names/n88164013.html answers 403
 
 ### V1. Fortress printing of Despair, Optimism, and Rebellion
 **Status:** open

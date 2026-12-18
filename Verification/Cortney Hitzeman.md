@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Cortney Hitzeman.md`. Format is in [READ
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, stayed sourced-stale (ticket #149): `kind: psychologist` still has no Tier A or B source
 Sentences: retry only, no sentence changed.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 1 warnings on this node, each a source link that answers scripts with an error code: https://doi.org/10.1177/10398562211065289 answers 403
 
 Built: 2026-12-18, refresh-node, Refresh mode, stayed sourced-stale (ticket #146): `kind: psychologist` has no Tier A or B source
 Sentences: 6 checked | 3 supported | 0 fixed | 0 cut | 0 unopened | 3 protected-flag, resolved. "Is a psychologist who now works in forensic mental health" became "has worked in forensic mental health", cited to the 2022 paper that gives her Justice Health affiliation; the 2017 paper could not carry it. The citation takes the issue, 17/1–2.

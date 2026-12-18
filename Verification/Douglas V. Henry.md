@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Douglas V. Henry.md`. Format is in [READ
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, stayed sourced-stale (ticket #149): his deanship of the Baylor Honors College and Waco rest on no Tier A or B source; ORCID is self-asserted
 Sentences: retry only, no sentence changed.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 0 warnings on this node
 
 Built: 2026-12-18, refresh-node, Refresh mode, stayed sourced-stale (ticket #146): Description sentence 1 rests on two Baylor pages that answer with a bot check, so it was not read
 Sentences: 6 checked | 2 supported | 0 fixed | 0 cut | 1 unopened | 3 protected-flag. "The standing challenge to Schellenberg's claim" became "argue against Schellenberg's claim", which IEP (Teeninga) and SEP (Howard-Snyder and Green) carry. The birth year now cites LC authority n2003101178.

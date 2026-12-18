@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Erkki V. R. Kojonen.md`. Format is in [R
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 9 checked | 7 supported | 1 fixed | 0 cut | 1 unopened | 0 protected-flag. The first sentence now rests on ESSSAT and the 2016 article, and the thesis footnote lost its unsourced day and month.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 0 warnings on this node
 
 ### V1. Doctoral thesis record
 **Status:** open

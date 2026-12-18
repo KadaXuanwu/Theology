@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Eberhard Bethge.md`. Format is in [READM
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 13 checked | 10 supported | 0 fixed | 0 cut | 0 unopened | 3 protected-flag. "The standard biography" became "Bonhoeffer's biography", since Feil 2011 and Huber 2000 rank it nowhere; Rengsdorf joins `location`; "None found in print" became a confession Feil quotes on page 364.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 1 warnings on this node, each a source link that answers scripts with an error code: https://web.archive.org/web/20120610204946/http://www.ekd.de/vortraege/huber/huber-v3.html answers 429
 
 ---
 

@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Jason Marsh.md`. Format is in [README.md
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 10 checked | 8 supported | 0 fixed | 0 cut | 0 unopened | 2 protected-flag, both corrected from source. The claim that prehistoric unbelief is "the harder case" than the modern demographic pattern was replaced by what the abstracts support; the doctorate now links the repository record.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 1 warnings on this node, each a source link that answers scripts with an error code: https://doi.org/10.5840/monist201396316 answers 403
 
 ---
 

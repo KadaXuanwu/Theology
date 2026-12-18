@@ -12,7 +12,7 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-Graham Oppy is a philosopher at Monash University who works on arguments for and against the existence of God.[^gnd-oppy] *The Best Argument against God* argues that naturalism is simpler than theism and explains the relevant data at least as well.[^springer-oppy-2013][^loc-oppy]
+Graham Oppy is a philosopher at Monash University who works on arguments for and against the existence of God.[^gnd-oppy][^oppy-2006] *The Best Argument against God* argues that naturalism is simpler than theism and explains the relevant data at least as well.[^springer-oppy-2013][^loc-oppy]
 
 # Work
 - *Ontological Arguments and Belief in God* (1996).[^oppy-1996]
