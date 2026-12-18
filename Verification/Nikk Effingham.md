@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Nikk Effingham.md`. Format is in [README
 ## Run record
 Built: 2026-12-18, source-node, written for No Finite Life Deserves Infinite Punishment (ticket #145)
 Sentences: 16 checked | 14 supported | 2 fixed | 0 cut | 0 unopened, all applied. The *Sophia* paper names Aquinas, Anselm and Edwards as defenders of the divine injury response (p. 86), not as its origin. The negative in Stated Position is narrowed to the sources read in full: the staff profile, his website and the *Sophia* paper. The logical and evidential problems of hell are given in his own definitions (p. 94).
-Lint: 0 failures | 3 warnings on this node, each a publisher DOI that answers scripts with 403 or 503 (OUP, Routledge, Wiley) and opens in a browser
+Lint: 0 failures | 3 warnings on this node, each a publisher DOI that answers scripts with 403 or 503 (OUP, Routledge, Wiley)
 
 ---
 

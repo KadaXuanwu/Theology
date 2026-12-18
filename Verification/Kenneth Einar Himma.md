@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Kenneth Einar Himma.md`. Format is in [R
 ## Run record
 Built: 2026-12-18, source-node, written for No Finite Life Deserves Infinite Punishment (ticket #145)
 Sentences: 21 checked | 17 supported | 4 fixed | 0 cut | 0 unopened, all applied. The Afterword's argument, not the whole book, is what Himma says "will convince no one" (p. 112). The 2003 paper's claim is reported as its abstract gives it. The negative in Stated Position is narrowed to the two sources read in full, the 2000 review and the 2003 CV. The CV's list is his areas of specialization, not all his areas. The draft's "continuing guest professor at the Faculty of Law" was dropped: no page that opened states the faculty, and the post title appears only in Crossref's affiliation field for the 2020 book. The draft's University of Washington School of Law post and the Seattle Pacific dates of 2004 to 2011 were dropped: his own CV, captured in January 2003, gives a visiting post at Seattle Pacific from 1999 to 2001 and nothing later.
-Lint: 0 failures | 4 warnings on this node, each a link that answers scripts with 403 or 429 (the OUP DOIs for the 2019 and 2020 books, and the Wayback capture of the CV) and opens in a browser
+Lint: 0 failures | 3 warnings on this node, each a link that answers scripts with 403 or 429 (the OUP DOIs for the 2019 and 2020 books, and the Wayback capture of the CV)
 
 ---
 
