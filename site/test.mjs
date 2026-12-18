@@ -878,7 +878,15 @@ console.log("the opening view leaves room for the labels")
     small.scale.toFixed(3),
   )
   // Needs a note with few neighbours, so the fit zooms in past the label threshold.
-  const close = layout("Anselm", 1)
+  // Picked from the data rather than named: a named note gains neighbours as the
+  // vault grows and stops qualifying (Anselm did when Nikk Effingham was sourced).
+  const fewest = [...data.nodes].sort((a, b) => a.degree - b.degree || a.id.localeCompare(b.id))
+  const closeId = fewest.find((n) => {
+    const scale = fitCamera(layout(n.id, 1), 268, 235).scale
+    return scale > 1.15 && scale < 2.2
+  })?.id
+  check("some note is small enough to zoom in past the label threshold", Boolean(closeId), closeId)
+  const close = layout(closeId, 1)
   check(
     "one zoomed in far enough still makes room",
     fitCamera(close, 268, 235, hoverRoom()).scale < fitCamera(close, 268, 235).scale,
