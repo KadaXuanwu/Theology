@@ -48,7 +48,6 @@ What a threat produces is fear and compliance. On [[William L. Moran|Moran]]'s r
 - [[Demanding Belief Without the Proof]] rests on the same Murray paper.
 - [[Condemned for One Honest Mistake]] takes up the penalty on honest unbelief itself.
 - [[Belief Isn't Directly Chosen]] asks of belief what this node asks of love: whether it can be produced on command at all.
-- [[Obedience Comes Before Evidence]] describes first steps toward God taken under the same penalty.
 
 [^swinburne-1998]: Richard Swinburne, *Providence and the Problem of Evil* (Clarendon Press, 1998).
 [^murray-1993]: Michael J. Murray, "Coercion and the Hiddenness of God", *American Philosophical Quarterly* 30/1 (1993), 27–38.
