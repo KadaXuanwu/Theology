@@ -2,16 +2,17 @@
 type: person
 kind: anthropologist
 location: Washington University in St Louis
-status: sourced-stale
+status: sourced
 tags:
   - cognition
   - anthropology
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
-Pascal Boyer is an anthropologist and cognitive scientist at Washington University in St Louis, with earlier posts at the CNRS in Lyon and at King's College, Cambridge. *Religion Explained* is the standard statement of the case that religious concepts spread because they fit how minds already work.[^boyer-cv][^amacad-boyer]
+Pascal Boyer is an anthropologist and cognitive scientist at Washington University in St Louis, with earlier posts at the CNRS in Lyon and at King's College, Cambridge. His work argues that religious concepts spread because evolved dispositions of the mind make them easy to learn and pass on, the case he set out in *Religion Explained*.[^boyer-cv][^amacad-boyer]
 
 # Work
 - *The Naturalness of Religious Ideas* (1994).[^boyer-cv]

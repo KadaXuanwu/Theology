@@ -15,9 +15,10 @@ Lint: 0 failures | 2 warnings on this node, each a link that answers scripts wit
 **Node:** `People/Cristine H. Legare`
 **Source:** none found
 **What the node says:** no `born` value; the template carries the key.
-**What is open:** the birth year. No Tier A or B source states it.
+**What is open:** her birth year. GND 1054933685 gives her occupation and education but no dateOfBirth.
 **What would settle it:** a library authority record or a published biography that gives it.
 **Needs:** Legare, birth year
 **Tried:** 2026-12-18, refresh-node: UT Experts page (no dates); Crossref records (no dates).
+2026-12-18, clear-queue: GND 1054933685 read in full (Psychologin, University of Texas, BA UC San Diego, MA and PhD Michigan, no dateOfBirth); Library of Congress suggest search (0 hits).
 **Verdict:**
 **Checked by:**

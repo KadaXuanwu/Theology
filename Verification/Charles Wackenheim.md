@@ -15,9 +15,10 @@ Lint: 0 failures | 0 warnings on this node
 **Node:** `People/Charles Wackenheim`
 **Source:** René Epp, "Wackenheim Charles", NetDBA (2002); BnF authority record cb126456992
 **What the node says:** born in Mertzwiller.
-**What is open:** the BnF record gives Paris as his birthplace; the signed NetDBA entry gives Mertzwiller (2 October 1931).
+**What is open:** the place of birth, Mertzwiller (NetDBA) against Paris (BnF). The Library of Congress agrees with NetDBA on the date, 2 October 1931, and gives no place.
 **What would settle it:** a third source with his place of birth, such as a diocesan biography.
 **Needs:** Wackenheim, birthplace
 **Tried:** 2026-12-18, refresh-node: NetDBA (Mertzwiller); data.bnf.fr (Paris); IdRef 06740636X (no place).
+2026-12-18, clear-queue: Library of Congress name authority n83069598 read in full (born 2 October 1931, no place); GND 123223415 ("20. Jh.", no place); IdRef 06740636X (1931, no place); data.bnf.fr (303 redirect, not followed to a result).
 **Verdict:**
 **Checked by:**

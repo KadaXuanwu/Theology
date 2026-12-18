@@ -15,9 +15,10 @@ Lint: 0 failures | 0 warnings on this node
 **Node:** `People/Caitlin Canfield`
 **Source:** none found
 **What the node says:** no `born` value; the template carries the key.
-**What is open:** the birth year. No Tier A or B source states it.
+**What is open:** her birth year. No Tier A or B source states it.
 **What would settle it:** a library authority record or a published biography that gives it.
 **Needs:** Canfield, birth year
 **Tried:** 2026-12-18, refresh-node: NYU Grossman faculty page (no dates); Crossref and PubMed records of the 2015 paper (no dates).
+2026-12-18, clear-queue: GND via lobid (no record); Library of Congress name authority search (no result); Wikidata Q87127475 (bibliographic stub, no dates); VIAF (Cloudflare check).
 **Verdict:**
 **Checked by:**
