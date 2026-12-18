@@ -5,7 +5,7 @@ Open source checks for `Theology/People/David Falk.md`. Format is in [README.md]
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #146)
 Sentences: 6 checked | 2 supported | 0 fixed | 0 cut | 0 unopened | 4 protected-flag, resolved. Removed: the University of British Columbia post, from the Description and `location`, which no source opened carries; the Hendrickson page gives one post, research associate at the Vancouver School of Theology. "The Egyptian background to the Hebrew Bible" was narrowed to "the Egyptian context of the Ark of the Covenant", which is what his book covers. The book takes its full title and its own citation.
-Lint: 0 failures | 0 warnings on this node
+Lint: 0 failures | 1 warning on this node, each a link that answers scripts with 403, 429 or a timeout
 
 ---
 

@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Colin A. Russell.md`. Format is in [READ
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #146)
 Sentences: 12 checked | 4 supported | 1 fixed | 0 cut | 0 unopened | 7 protected-flag, resolved; 6 re-sourced lines passed a second cold check. "His chapter in Ferngren's Science and Religion is the standard short statement of why the conflict thesis fails as history" became "He wrote the chapter on the conflict of science and religion that opens Ferngren's Science and Religion". The Open University obituary answers with a bot check; it was replaced by the ACS Dexter Award biography (2006), GND 139956158 and the Christians in Science presidents page. Removed: "Milton Keynes" from `location`, and the footnote line "Sources disagree on his birth date within 1928".
-Lint: 0 failures | 0 warnings on this node
+Lint: 0 failures | 1 warning on this node, each a link that answers scripts with 403, 429 or a timeout
 
 ---
 

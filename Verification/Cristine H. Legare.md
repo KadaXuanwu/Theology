@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Cristine H. Legare.md`. Format is in [RE
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #146)
 Sentences: 8 checked | 3 supported | 1 fixed | 0 cut | 0 unopened | 4 protected-flag, resolved. "Her work is on how natural and supernatural explanations sit side by side" became "Part of her work is on …": the UT page describes a wider programme. The two papers now carry the sentence, with issue numbers.
-Lint: 0 failures | 0 warnings on this node
+Lint: 0 failures | 2 warnings on this node, each a link that answers scripts with 403, 429 or a timeout
 
 ---
 

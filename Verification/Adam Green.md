@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Adam Green.md`. Format is in [README.md]
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #146)
 Sentences: 9 checked | 9 supported | 0 fixed | 0 cut | 0 unopened | 0 protected-flag. The birth year became the full date, 5 November 1981, from the Library of Congress name authority n2015046104.
-Lint: 0 failures | 1 warning on this node, the Library of Congress link, which answers scripts with 403
+Lint: 0 failures | 1 warning on this node, each a link that answers scripts with 403, 429 or a timeout
 
 ---
 

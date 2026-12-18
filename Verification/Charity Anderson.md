@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Charity Anderson.md`. Format is in [READ
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #146)
 Sentences: 8 checked | 4 supported | 1 fixed | 0 cut | 1 unopened | 2 protected-flag, resolved. Removed: "Her position is that the evidential force of hiddenness is weaker than the argument needs." Nothing read in full carries it, and the 2025 book's abstract leans the other way. "Waco, Texas" was dropped from `location`: no source opened gives it. The two articles now cite their DOIs.
-Lint: 0 failures | 0 warnings on this node
+Lint: 0 failures | 3 warnings on this node, each a link that answers scripts with 403, 429 or a timeout
 
 ---
 

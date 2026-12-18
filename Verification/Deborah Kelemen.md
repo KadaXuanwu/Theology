@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Deborah Kelemen.md`. Format is in [READM
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #146)
 Sentences: 7 checked | 6 supported | 0 fixed | 0 cut | 0 unopened | 1 protected-flag, resolved. The research sentence now cites her 2004 and 2013 papers, which carry it; the BU page does not.
-Lint: 0 failures | 0 warnings on this node
+Lint: 0 failures | 1 warning on this node, each a link that answers scripts with 403, 429 or a timeout
 
 ---
 
