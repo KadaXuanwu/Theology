@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Karl Rahner was a German Jesuit theologian who taught at Innsbruck, Munich and Münster, and was a theologian of the Second Vatican Council.[^ndb-rahner] The vault cites him, through [[Stephen Bullivant]], for the criterion that what counts is not whether someone has heard the gospel but whether they have been "existentially confronted" with it.[^bullivant-2011]

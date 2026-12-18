@@ -10,7 +10,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Charles Wackenheim is a Catholic priest of the diocese of Strasbourg and professor emeritus of fundamental theology in the university's faculty of Catholic theology.[^netdba-wackenheim][^idref-wackenheim] His doctorate in philosophy was a thesis on the critique of religion in Marx's early writings.[^netdba-wackenheim]

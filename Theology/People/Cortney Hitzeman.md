@@ -2,14 +2,13 @@
 type: person
 kind: psychologist
 location: Justice Health and Forensic Mental Health Network, New South Wales
-status: sourced
+status: sourced-stale
 tags:
   - psychology
   - nonbelief
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Cortney Hitzeman has worked in forensic mental health in New South Wales, where a 2022 paper gives her affiliation as the Justice Health and Forensic Mental Health Network.[^parsons-2022] She is first author of the implicit theism study written at Macquarie University.[^hitzeman-2017]

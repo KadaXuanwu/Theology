@@ -9,7 +9,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 David Falk is an Egyptologist who works on ancient Egyptian ritual objects and on the Egyptian context of the Ark of the Covenant. He took his doctorate in Egyptology at Liverpool and is a research associate at the Vancouver School of Theology.[^hendrickson-falk][^falk-2020]

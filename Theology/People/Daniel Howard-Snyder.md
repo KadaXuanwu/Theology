@@ -9,7 +9,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Daniel Howard-Snyder is a philosopher at Western Washington University who works on the problem of evil, on divine hiddenness and on the nature of faith.[^wwu-howard-snyder][^sep-hiddenness] He writes the Stanford Encyclopedia entry on hiddenness with [[Adam Green]].[^sep-hiddenness]

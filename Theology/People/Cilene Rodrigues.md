@@ -8,7 +8,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Cilene Rodrigues is a linguist whose Maryland doctorate was on null subjects in Brazilian Portuguese and Finnish, and who works on language and cognition.[^rodrigues-2004][^pucrio-rodrigues] When the Pirahã reassessment was published she was at the University of Brasília and Emmanuel College in Boston.[^nevins-2009]

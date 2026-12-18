@@ -8,7 +8,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Andrew Nevins is a linguist at University College London, with a second post at the Federal University of Rio de Janeiro.[^cup-nevins][^gnd-nevins] He taught at Harvard before moving to UCL in 2010, and is first named, in alphabetical order, on the reassessment of [[Daniel Everett]]'s claims about Pirahã grammar.[^ucl-nevins][^nevins-2009]

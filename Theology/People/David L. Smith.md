@@ -9,7 +9,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 David L. Smith is a historian of seventeenth century Britain, a fellow of Selwyn College, Cambridge, since 1988. He works on parliaments, the constitution, and monarchy and Royalism.[^selwyn-smith][^ca-smith]

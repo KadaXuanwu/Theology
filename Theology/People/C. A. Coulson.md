@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Charles Alfred Coulson was a theoretical chemist, Rouse Ball Professor of Mathematics at Oxford from 1952 and then its first professor of theoretical chemistry.[^mactutor-coulson][^kalthoff-coulson] He became a Methodist lay preacher as a Cambridge student, sat on the central committee of the World Council of Churches and chaired Oxfam.[^mactutor-coulson][^kalthoff-coulson]

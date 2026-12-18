@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Caspar René Gregory was an American born textual critic of the New Testament who taught at Leipzig.[^ndb-gregory] The register of Greek New Testament manuscripts kept at Münster, the "Gregory-Aland Kurzgefasste Liste", bears his name.[^houghton-2016] His own list appeared in 1908.[^gregory-1908]

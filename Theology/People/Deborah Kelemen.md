@@ -9,7 +9,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Deborah Kelemen is a psychologist at Boston University and directs its Child Cognition Laboratory.[^bu-kelemen] Her work is on how children and adults reason about purpose and design in nature.[^kelemen-2004][^kelemen-2013]

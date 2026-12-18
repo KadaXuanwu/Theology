@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Antony Flew was a philosopher who held chairs at Keele and Reading. "Theology and Falsification" is his, and so is the argument he called the presumption of atheism; late in life he gave up atheism for a form of deism.[^ebsco-flew][^reading-flew][^ncse-flew]

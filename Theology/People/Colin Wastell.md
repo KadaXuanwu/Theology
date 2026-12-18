@@ -9,14 +9,13 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Colin Wastell is a psychologist at Macquarie University, where he founded the counselling psychology programme.[^conversation-wastell] His research is on human thinking and reasoning, including religious ideation.[^conversation-wastell]
 
 # Work
 - *Understanding Trauma and Emotion* (2005).[^wastell-2005]
-- "Are Atheists Implicit Theists?", with [[Cortney Hitzeman]], *Journal of Cognition and Culture* 17 (2017), 27–50.[^hitzeman-2017]
+- "Are Atheists Implicit Theists?", with [[Cortney Hitzeman]], *Journal of Cognition and Culture* 17/1–2 (2017), 27–50.[^hitzeman-2017]
 
 # Stated Position
 None found in print.

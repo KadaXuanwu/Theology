@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Simon Dein is a consultant psychiatrist and anthropologist who has written on religion and health among Hasidic Jews, Evangelical Christians and Sunni Muslims in the UK.[^goldsmiths-dein][^gnd-dein] He is Visiting Professor in Anthropology at Goldsmiths, University of London, and founding editor of the journal *Mental Health, Religion & Culture*.[^goldsmiths-dein]

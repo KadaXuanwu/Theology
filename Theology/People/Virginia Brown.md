@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Virginia Brown was a Latin palaeographer and a Fellow of the Pontifical Institute of Mediaeval Studies in Toronto from 1970.[^pims-brown] The manuscripts of Caesar were the subject of her doctoral thesis at Harvard.[^pims-brown]

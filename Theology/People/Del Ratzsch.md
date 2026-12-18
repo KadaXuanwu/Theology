@@ -10,7 +10,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Del Ratzsch is a philosopher of science, emeritus at Calvin University, who works on design arguments and on the limits of what natural science settles.[^calvin-ratzsch][^loc-ratzsch][^suny-ratzsch]

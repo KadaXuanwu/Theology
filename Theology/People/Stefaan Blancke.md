@@ -7,7 +7,6 @@ tags: []
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Stefaan Blancke is an assistant professor of philosophy of science at Tilburg University, who earlier worked at Ghent University.[^blancke-site][^ugent-blancke] His work covers pseudoscience, cultural evolution and the public understanding of science, including creationism in Europe and, with [[Maarten Boudry]] and [[Johan Braeckman]], intelligent design.[^blancke-site][^blancke-2014][^boudry-2010]

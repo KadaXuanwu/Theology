@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Francisco de Vitoria was a Spanish Dominican theologian at Salamanca whose lectures on the conquest of the Americas were later used to make him the founding father of international law.[^nce-vitoria][^allemann-2019] The vault cites him for holding that Indians to whom the faith was never announced are damned for "their mortal sins or idolatry, but not for the sin of unbelief".[^bullivant-2011]

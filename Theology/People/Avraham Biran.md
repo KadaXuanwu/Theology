@@ -9,7 +9,6 @@ tags:
   - archaeology
 sourced-with:
   - Claude Opus 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Avraham Biran was an archaeologist who led the excavations at Tel Dan, where he dug from the first season.[^gnd-biran][^hagelia-2009] He directed the Nelson Glueck School of Biblical Archaeology at Hebrew Union College in Jerusalem, which made the dig its major project.[^loc-biran][^hagelia-2009]

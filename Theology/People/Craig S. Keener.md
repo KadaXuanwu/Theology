@@ -10,7 +10,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Craig S. Keener is a New Testament scholar at Asbury Theological Seminary who writes very large commentaries and works on the credibility of miracle reports.[^asbury-keener]

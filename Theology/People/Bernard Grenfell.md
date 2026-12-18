@@ -12,7 +12,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Bernard Grenfell was an Oxford papyrologist who excavated Oxyrhynchus for the Egypt Exploration Fund and edited its papyri.[^milne-1926] In Egypt he bought for the John Rylands Library the group of papyri that held Papyrus P52.[^rylands-p52][^roberts-1936]

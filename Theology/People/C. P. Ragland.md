@@ -9,7 +9,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 C. P. Ragland is a philosopher at Saint Louis University, where he chairs the department.[^slu-ragland] His research is on early modern philosophy, especially Descartes, on free will and on the philosophy of religion, including hell.[^slu-ragland][^iep-hell]

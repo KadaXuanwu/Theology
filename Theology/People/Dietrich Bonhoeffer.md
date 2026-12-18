@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Dietrich Bonhoeffer was a German theologian who taught in Berlin, ran the Confessing Church seminary at Finkenwalde, joined the resistance through the Abwehr and was hanged at Flossenbürg.[^ushmm-bonhoeffer][^iep-bonhoeffer]

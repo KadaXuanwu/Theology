@@ -9,7 +9,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Cristine H. Legare is a psychologist at the University of Texas at Austin who directs its Center for Applied Cognitive Science.[^ut-legare] Part of her work is on how natural and supernatural explanations sit side by side in the same people, across cultures and across a lifetime.[^legare-2008][^legare-2012]

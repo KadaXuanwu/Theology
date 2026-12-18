@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 C. S. Lewis was a scholar of medieval and renaissance literature who taught at Oxford for nearly thirty years and then held the Cambridge chair in the subject.[^heck-chronology][^magdalen-lewis] His theology, most notably *The Screwtape Letters* and *Mere Christianity*, established his reputation, and in *The Problem of Pain* he held that "the doors of hell are locked on the inside".[^magdalen-lewis][^talbott-sep]

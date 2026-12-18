@@ -8,7 +8,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Caitlin Canfield is a developmental psychologist in the Department of Pediatrics at NYU Grossman School of Medicine, working on child development and health equity for families in poverty.[^nyu-canfield] Her paper in the cognitive science of religion came from Boston University's Department of Psychological and Brain Sciences, where she took her PhD.[^nyu-canfield][^jarnefelt-2015]

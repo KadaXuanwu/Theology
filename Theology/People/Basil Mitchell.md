@@ -9,7 +9,6 @@ tags: []
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Basil Mitchell was a philosopher of religion at Oxford, a fellow of Keble College and then Nolloth Professor of the Philosophy of the Christian Religion, with a fellowship at Oriel College.[^brown-2013] In *The Justification of Religious Belief* he set aside formal arguments for God's existence in favour of a "cumulative case", and his parable of the partisan in "Theology and Falsification" became a much used example.[^brown-2013]

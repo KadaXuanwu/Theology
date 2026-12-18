@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Andrew Dickson White was a historian, the first president of Cornell, and a United States minister to Germany and Russia.[^bancroft-1922] No book, not even John William Draper's, did more than his two volume history of the warfare of science with theology to fix in the public mind the idea that science and religion are at war.[^lindberg-numbers]

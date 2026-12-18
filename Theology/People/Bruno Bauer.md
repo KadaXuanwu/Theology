@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Bruno Bauer was a German theologian and critic who taught at Berlin and Bonn until his licence to teach was withdrawn over his writings, including his criticism of the Gospels.[^ndb-bauer][^adb-bauer] He read the Gospel story as the creation of the self-consciousness of the first evangelist, Mark, rather than a report of events.[^ndb-bauer][^adb-bauer]

@@ -9,7 +9,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Charity Anderson is a philosopher at Baylor University who works on evidence and on divine hiddenness.[^baylor-anderson][^oup-anderson]

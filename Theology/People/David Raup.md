@@ -10,7 +10,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 David Raup was a palaeontologist who worked on extinction and on what the fossil record can and cannot show about it. He taught at Rochester and Chicago and was dean of sciences at the Field Museum.[^uchicago-raup]

@@ -10,7 +10,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Daniel Everett is a linguist at Bentley University who worked with the Pirahã of the Amazon over four decades, living among them for some eight years. He went as a missionary and left without his religion, and his claim that the language has no recursion is contested.[^everett-about]

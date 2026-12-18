@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Gary R. Habermas is a philosopher of religion and Distinguished Research Professor at Liberty University in Lynchburg, Virginia.[^habermas-cv][^gnd-habermas] He writes on the historical case for the resurrection of Jesus, and has surveyed what critical scholars have published on it since 1975.[^habermas-2005]

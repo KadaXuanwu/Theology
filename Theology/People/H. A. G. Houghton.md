@@ -10,7 +10,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 H. A. G. Houghton is Professor of New Testament Textual Scholarship at the University of Birmingham and, since 2017, Director of its Institute for Textual Scholarship and Electronic Editing.[^birmingham-houghton] He works on the Latin New Testament and has published a study of the Gospel text that Augustine used.[^birmingham-houghton]

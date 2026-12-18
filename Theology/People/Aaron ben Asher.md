@@ -10,7 +10,6 @@ tags:
   - textual-criticism
 sourced-with:
   - Claude Opus 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Aaron ben Asher was one of the [[Masorete|Masoretes]] of Tiberias.[^khan-2020] He supplied the vowel signs, accents and notes of the Aleppo Codex.[^khan-2020]

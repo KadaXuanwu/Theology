@@ -10,7 +10,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Alexander R. Pruss is a philosopher at Baylor University who works on the [[Principle of sufficient reason|principle of sufficient reason]], causation and infinity.[^pruss-cv][^baylor-pruss] He holds doctorates in both philosophy and mathematics.[^pruss-cv]

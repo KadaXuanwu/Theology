@@ -10,7 +10,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Andrew Pinsent is a philosopher and former Research Director of Oxford's Ian Ramsey Centre for Science and Religion, and was a particle physicist on the DELPHI experiment at CERN before taking a second doctorate in philosophy. He was ordained a Catholic priest for the diocese of Arundel and Brighton.[^ramsey-pinsent][^gnd-pinsent]

@@ -9,7 +9,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Peter J. Gurry is a New Testament scholar who works on the textual criticism of the Greek New Testament.[^gnd-gurry] He has taught New Testament at Phoenix Seminary.[^gnd-gurry]

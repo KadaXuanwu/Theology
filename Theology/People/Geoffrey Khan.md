@@ -9,7 +9,6 @@ tags:
   - textual-criticism
 sourced-with:
   - Claude Opus 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Geoffrey Khan is an emeritus professor in Middle Eastern Studies at the University of Cambridge, where he was Regius Professor of Hebrew.[^ames][^obp-2022] His research covers Biblical Hebrew, especially its medieval traditions, Neo-Aramaic dialects and medieval Arabic documents.[^obp-2022]

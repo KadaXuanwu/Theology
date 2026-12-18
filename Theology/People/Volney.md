@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Constantin-François Chassebeuf de Volney was a French writer and orientalist who travelled in Egypt and Syria, sat in the National Assembly and later in the Chamber of Peers.[^daru-1826][^volney-1791] In *Les Ruines* a vision shows the world's religious leaders setting out their creeds, and a group under no standard tracing them all to one origin.[^volney-1826]

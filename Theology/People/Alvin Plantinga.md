@@ -10,7 +10,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Alvin Plantinga is a philosopher, emeritus at Notre Dame, who taught at Calvin from 1963 to 1982. His [[Reformed epistemology|reformed epistemology]] argues that belief in God can be rational without being based on argument from other beliefs, a case he develops in his [[Warrant|warrant]] trilogy.[^nd-plantinga][^templeton-plantinga]

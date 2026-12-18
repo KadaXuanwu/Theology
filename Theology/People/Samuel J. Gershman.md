@@ -7,7 +7,6 @@ tags: []
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Samuel J. Gershman is a professor in the Department of Psychology and the Center for Brain Science at Harvard University, where he leads the Computational Cognitive Neuroscience Lab. The lab uses behavioural, neural and computational methods to study how the brain learns structured knowledge from little data and uses it to guide behaviour.[^harvard-cbs][^gershman-lab]

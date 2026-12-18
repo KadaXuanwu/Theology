@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Aristotle studied under Plato at the Academy, tutored Alexander, and founded the Lyceum in Athens.[^sep-aristotle] His *Meteorologica* explains thunder and lightning by a dry exhalation driven out of the clouds.[^aristotle-meteor]

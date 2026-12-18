@@ -11,7 +11,7 @@ Lint: 0 failures | 3 warnings on this node, each a link that answers scripts wit
 
 ### V1. The Baylor department page is unopened
 **Status:** open
-**Kind:** copy
+**Kind:** content
 **Node:** `People/Charity Anderson`
 **Source:** Baylor University, "Dr Charity Anderson", department page
 **What the node says:** she is a philosopher at Baylor who works on evidence and on divine hiddenness.
