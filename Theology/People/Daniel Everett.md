@@ -15,9 +15,9 @@ sourced-with:
 Daniel Everett is a linguist at Bentley University who worked with the Pirahã of the Amazon over four decades, living among them for some eight years. He went as a missionary and left without his religion, and his claim that the language has no recursion is contested.[^everett-about]
 
 # Work
-- "Cultural Constraints on Grammar and Cognition in Pirahã: Another Look at the Design Features of Human Language", *Current Anthropology* (2005).[^everett-2005]
+- "Cultural Constraints on Grammar and Cognition in Pirahã: Another Look at the Design Features of Human Language", *Current Anthropology* 46/4 (2005), 621–646.[^everett-2005]
 - *Don't Sleep, There Are Snakes: Life and Language in the Amazonian Jungle* (2008).[^everett-about]
-- "Pirahã Culture and Grammar: A Response to Some Criticisms", *Language* (2009).[^everett-2009]
+- "Pirahã Culture and Grammar: A Response to Some Criticisms", *Language* 85/2 (2009), 405–442.[^everett-2009]
 - *Language: The Cultural Tool* (2012).[^everett-about]
 - *How Language Began* (2017).[^everett-about]
 
