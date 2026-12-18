@@ -19,10 +19,11 @@ Lint: 0 failures | 0 warnings on this node
 **Node:** `People/Douglas V. Henry`
 **Source:** Baylor University, Honors College and Department of Philosophy pages
 **What the node says:** he is a philosopher at Baylor University and dean of its Honors College; `kind: philosopher`; `location: Baylor University, Waco, Texas`.
-**What is open:** all of it. Both Baylor pages and Baylor news answer with a Cloudflare check. GND 1050795997 gives a Baylor affiliation but the occupation "Theologe", and says nothing of the deanship or of Waco.
+**What is open:** his deanship of the Honors College and Waco. Library records give only a Baylor affiliation, the occupation "Theologe" and the birth year 1971.
 **What would settle it:** either Baylor page read in a browser, or a Baylor announcement of his appointment as dean.
 **Needs:** Baylor, Henry Honors College page
 **Tried:** 2026-12-18, refresh-node: honors.baylor.edu and philosophy.artsandsciences.baylor.edu (Cloudflare check, not passed); GND 1050795997 (Baylor, Theologe); Crossref records (no affiliation).
 2026-12-18, refresh-node (ticket #149): ORCID 0000-0003-0126-4369 lists Dean, Honors College, Baylor University, Waco TX, with no end date, and Ph.D. and M.A. in philosophy from Vanderbilt, but the record is self-asserted, with no source organisation, and was last modified in 2016, so it is not Tier A or B and does not show the post is current; GND 1050795997 (Baylor, Theologe); Crossref (no affiliation); Baylor University Press site search (no author page); Baker author page (no text served); VIAF (Cloudflare check). A general web search was not run.
+2026-12-18, clear-queue: GND 1050795997 (Baylor, Theologe, born 1971, no deanship or Waco); Library of Congress n2003101178 (CIP title page note, b. 1971, no post); Baylor pages not retried (Cloudflare check recorded earlier); no web search available.
 **Verdict:**
 **Checked by:**

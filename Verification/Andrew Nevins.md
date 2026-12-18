@@ -19,5 +19,6 @@ Lint: 0 failures | 0 warnings on this node
 **What would settle it:** a library authority record or a published biography that gives it.
 **Needs:** Nevins, birth year
 **Tried:** 2026-12-18, refresh-node: GND 14188620X (no dates); Library of Congress name authority no2005045128 (no dates); UCL profile API (no dates).
+2026-12-18, clear-queue: GND 14188620X (no dateOfBirth); Wikidata Q58468042 (no birth date); data.bnf.fr cb16133571d ("19..", Paris, not a year and not tied to him); VIAF (Cloudflare check).
 **Verdict:**
 **Checked by:**

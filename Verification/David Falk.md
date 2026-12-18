@@ -15,9 +15,10 @@ Lint: 0 failures | 1 warning on this node, each a link that answers scripts with
 **Node:** `People/David Falk`
 **Source:** none found
 **What the node says:** no `born` value; the template carries the key.
-**What is open:** the birth year. No Tier A or B source states it.
+**What is open:** his birth year. The Library of Congress record has no date.
 **What would settle it:** a library authority record or a published biography that gives it.
 **Needs:** Falk, birth year
 **Tried:** 2026-12-18, refresh-node: Hendrickson author page (no dates); GND (no record); Liverpool thesis record (no dates).
+2026-12-18, clear-queue: Library of Congress name authority no2026136500 read in full (Egyptologist, Ph.D. Liverpool, lives in Vancouver, no date; the other Falk records are different people); GND search (no match).
 **Verdict:**
 **Checked by:**

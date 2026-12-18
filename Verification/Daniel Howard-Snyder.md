@@ -15,9 +15,10 @@ Lint: 0 failures | 0 warnings on this node
 **Node:** `People/Daniel Howard-Snyder`
 **Source:** none found
 **What the node says:** no `born` value; the template carries the key.
-**What is open:** the birth year. No Tier A or B source states it.
+**What is open:** his birth year. No Tier A or B source states it.
 **What would settle it:** a library authority record or a published biography that gives it.
 **Needs:** Howard-Snyder, birth year
 **Tried:** 2026-12-18, refresh-node: WWU department page (no dates); GND (no dates); LC n95045076 (no dates).
+2026-12-18, clear-queue: Library of Congress n95045076 (source note from the 1996 CIP title page, no birth date); Library of Congress suggest search (same record, no dates).
 **Verdict:**
 **Checked by:**

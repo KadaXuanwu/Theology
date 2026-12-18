@@ -1,6 +1,7 @@
 ---
 type: person
 kind: philosopher
+born: 27 June 1970
 location: Saint Louis University
 status: sourced
 tags:
@@ -22,5 +23,5 @@ C. P. Ragland is a philosopher at Saint Louis University, where he chairs the de
 None found in print.
 
 
-[^slu-ragland]: Saint Louis University, ["Scott Ragland"](https://www.slu.edu/arts-and-sciences/philosophy/faculty/ragland-scott.php), department page. He publishes as C. P. Ragland.
+[^slu-ragland]: Saint Louis University, ["Scott Ragland"](https://www.slu.edu/arts-and-sciences/philosophy/faculty/ragland-scott.php), department page. He publishes as C. P. Ragland. The birth date is from the Library of Congress [name authority record](https://id.loc.gov/authorities/names/n00102731.html), n00102731.
 [^iep-hell]: C. P. Ragland, ["Hell"](https://iep.utm.edu/hell/), *Internet Encyclopedia of Philosophy*.

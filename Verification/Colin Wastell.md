@@ -10,14 +10,14 @@ Lint: 0 failures | 0 warnings on this node
 ---
 
 ### V1. Birth year
-**Status:** open
+**Status:** confirmed
 **Kind:** metadata
 **Node:** `People/Colin Wastell`
 **Source:** none found
 **What the node says:** no `born` value; the template carries the key.
-**What is open:** the birth year. No Tier A or B source states it.
+**What is open:** nothing
 **What would settle it:** a library authority record or a published biography that gives it.
-**Needs:** Wastell, birth year
 **Tried:** 2026-12-18, refresh-node: The Conversation profile (no dates); hbz record of the 2005 book (no dates).
-**Verdict:**
-**Checked by:**
+2026-12-18, clear-queue: Library of Congress name authority n2001093374 read in full (b. 12-13-53); GND 1146395663 read in full (dateOfBirth 1953).
+**Verdict:** Library of Congress name authority n2001093374 ("Wastell, Colin, 1953-") gives 13 December 1953 in its 670, from the publisher's CIP data sheet of *Interventions and Techniques* (2002), not from Wikipedia. The same note names Colin A. Wastell, Ph.D., MAPS, of Sydney, which fits the node's psychologist. GND 1146395663 gives 1953 and links the record. The node now carries `born: 13 December 1953` and cites the record in the [^conversation-wastell] footnote.
+**Checked by:** clear-queue run, 2026-12-18 (pipeline, not a human)

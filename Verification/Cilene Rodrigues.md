@@ -15,9 +15,10 @@ Lint: 0 failures | 0 warnings on this node
 **Node:** `People/Cilene Rodrigues`
 **Source:** none found
 **What the node says:** no `born` value; the template carries the key.
-**What is open:** the birth year. No Tier A or B source states it.
+**What is open:** her birth year. No Tier A or B source states it.
 **What would settle it:** a library authority record or a published biography that gives it.
 **Needs:** Rodrigues, birth year
 **Tried:** 2026-12-18, refresh-node: PUC-Rio programme page (no dates); her 2004 dissertation (no dates); Crossref records (no dates).
+2026-12-18, clear-queue: Library of Congress name authority search (no matching heading); GND via lobid (0 hits); Crossref (PUC-Rio, ORCID 0000-0001-5324-7486, no dates).
 **Verdict:**
 **Checked by:**
