@@ -19,5 +19,6 @@ Lint: 0 failures | 3 warnings on this node, each a publisher DOI that answers sc
 **What would settle it:** the article read in full, searched for a first person statement of belief or unbelief; its volume, issue and pages once it is in an issue.
 **Needs:** Effingham 2026, Simulations All the Way Up
 **Tried:** 2026-12-18, source-node: Crossref and OpenAlex (record and abstract; CC BY, no pages); Wiley full text, PDF and ePDF (Cloudflare challenge, dropped); Birmingham's research portal (bot check, dropped); PhilArchive (403); Semantic Scholar (points back to the DOI only); his website (no copy).
+**Tried:** 2026-12-18, clear-queue: OpenAlex locations (the DOI only, no PDF); Europe PMC, Zenodo and Internet Archive full text (no hit); his CV and publications page (list it as forthcoming, and a York seminar talk of the same title on 15 November 2023; no copy); PhilPapers, PhilArchive, CORE and Google Scholar (403, dropped). Not yet tried: the web fetch tool on the Wiley full text.
 **Verdict:**
 **Checked by:**

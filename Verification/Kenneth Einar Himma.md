@@ -19,6 +19,7 @@ Lint: 0 failures | 4 warnings on this node, each a link that answers scripts wit
 **What would settle it:** the article read in full.
 **Needs:** Himma 2003, Eternally Incorrigible
 **Tried:** 2026-12-18, source-node: Crossref and the Cambridge Core abstract page (abstract only); OpenAlex, Unpaywall and Semantic Scholar (no open copy); PhilPapers and CORE (bot check, dropped); Wayback capture of his University of Washington CV, 24 January 2003 (lists the paper as forthcoming, links no copy).
+**Tried:** 2026-12-18, clear-queue: OpenAlex title search (the Cambridge copy only, closed); Internet Archive full text for "Eternally incorrigible" and "continuing-sin response" (the 2003 volume index and citing books only; no scan of issue 39/1).
 **Verdict:**
 **Checked by:**
 
@@ -34,6 +35,7 @@ Lint: 0 failures | 4 warnings on this node, each a link that answers scripts wit
 **What would settle it:** the article read in full, searched for any first person statement of belief or unbelief.
 **Needs:** Himma 2006, Christian Faith Without Belief
 **Tried:** 2026-12-18, source-node: Crossref and the Asbury Seminary landing page (record); the open PDF at place.asburyseminary.edu (Cloudflare challenge, dropped); OpenAlex (abstract, reassembled from its word index, not used).
+**Tried:** 2026-12-18, clear-queue: OpenAlex best open location, the Asbury PDF (Cloudflare challenge, dropped); Internet Archive full text (citing books only); the Internet Archive scan of *Faith and Philosophy* 23/1 (access restricted, not opened).
 **Verdict:**
 **Checked by:**
 
@@ -45,9 +47,10 @@ Lint: 0 failures | 4 warnings on this node, each a link that answers scripts wit
 **Node:** `People/Kenneth Einar Himma`
 **Source:** University of Zagreb staff pages
 **What the node says:** he is a philosopher of law at the University of Zagreb.
-**What is open:** the post and the faculty. The affiliation "University of Zagreb" is printed in *The Nature of Authority* (Cambridge, 2024) and in *Problema* 20 (2026). Crossref's record for *Coercion and the Nature of Law* (2020) gives "Continuing Guest Professor, University of Zagreb". No University of Zagreb page that opened names him.
+**What is open:** his post. The faculty is printed as "University of Zagreb Faculty of Law, Croatia" in his author line in *Anali Pravnog fakulteta u Beogradu* 74/3 (2026), 381–408. The post title "Continuing Guest Professor, University of Zagreb" appears only in Crossref's affiliation field for *Coercion and the Nature of Law* (2020). No University of Zagreb page that opened names him.
 **What would settle it:** a University of Zagreb page, or a recent publication's author note, giving his post and faculty.
 **Needs:** a University of Zagreb staff page
 **Tried:** 2026-12-18, source-node: pravo.unizg.hr staff, guest professor and visiting scholar pages (guest professor pages 404, the others do not name him); Cambridge Core page of *The Nature of Authority* and the *Problema* article (affiliation only); Crossref record for the 2020 book (post title in the affiliation field).
-**Verdict:**
-**Checked by:**
+**Tried:** 2026-12-18, clear-queue: pravo.unizg.hr and ffzg.unizg.hr searches (no hit); CROSBI and CroRIS (no usable result); OpenAlex author record (lists Zagreb, an index field only); Revus 54 (2024) article pages (no affiliation printed); *Anali Pravnog fakulteta u Beogradu* 74/3 (2026), <https://anali.rs/practical-authority-will-imposition-and-the-society-of-angels/?lang=en>, author line read on the page ("University of Zagreb Faculty of Law, Croatia"); Crossref's record for the same article gives a different affiliation, the University of Surrey's Institute of Advanced Studies.
+**Verdict:** The faculty is confirmed from the *Anali* author line, read on the journal's page by the arbiter, not a cold checker. The node says only "at the University of Zagreb", which this and the 2024 and 2026 affiliations carry. The post stays open.
+**Checked by:** clear-queue run, 2026-12-18 (pipeline, not a human)
