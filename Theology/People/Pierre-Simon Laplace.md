@@ -4,26 +4,27 @@ kind: mathematician
 born: 23 March 1749, Beaumont-en-Auge
 died: 5 March 1827, Paris
 location: the École Militaire, the Académie des Sciences and the Bureau des Longitudes, Paris
-status: sourced-stale
+status: sourced
 tags:
   - astronomy
   - gaps
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
-Pierre-Simon Laplace was a French mathematician and astronomer whose work on the stability of the solar system closed the gap Newton had filled with occasional divine repair. He also wrote the standard early treatment of probability.[^mactutor-laplace][^britannica-laplace]
+Pierre-Simon Laplace was a French mathematician and astronomer whose work on the stability of the solar system closed the gap [[Isaac Newton|Newton]] had filled with occasional divine repair. He also put the theory of mathematical probability on a sound footing.[^mactutor-laplace][^faye-1896]
 
 # Work
-- *Exposition du système du monde* (1796).[^britannica-laplace]
-- *Traité de mécanique céleste*, five volumes (1798 to 1827).[^britannica-laplace]
-- *Théorie analytique des probabilités* (1812).[^britannica-laplace]
+- *Exposition du système du monde* (1796).[^mactutor-laplace]
+- *Traité de mécanique céleste*, five volumes (1799 to 1825).[^mactutor-laplace][^laplace-1825]
+- *Théorie analytique des probabilités* (1812).[^mactutor-laplace]
 
 # Stated Position
-None found in print, and the famous line about having no need of that hypothesis is reported speech he never wrote. Hervé Faye argued that what Laplace rejected was Newton's occasional divine correction of the planets rather than God.[^faye-1884]
+None found in print, and the famous line about having no need of that hypothesis is reported speech he never wrote. [[Hervé Faye]] argued that what Laplace rejected was Newton's occasional divine correction of the planets rather than God.[^faye-1896]
 
 
-[^mactutor-laplace]: ["Pierre-Simon Laplace"](https://mathshistory.st-andrews.ac.uk/Biographies/Laplace/), MacTutor History of Mathematics Archive.
-[^britannica-laplace]: ["Pierre-Simon, marquis de Laplace"](https://www.britannica.com/biography/Pierre-Simon-marquis-de-Laplace), *Encyclopaedia Britannica*.
-[^faye-1884]: Hervé Faye, *Sur l'origine du monde* (Gauthier-Villars, 1884), 109–111.
+[^mactutor-laplace]: J. J. O'Connor and E. F. Robertson, ["Pierre-Simon Laplace"](https://mathshistory.st-andrews.ac.uk/Biographies/Laplace/), MacTutor History of Mathematics Archive, updated January 1999.
+[^laplace-1825]: Pierre-Simon Laplace, *Traité de mécanique céleste*, vol. 5 (Bachelier, 1825); scan, <https://archive.org/details/dli.ernet.493093>.
+[^faye-1896]: Hervé Faye, *Sur l'origine du monde: théories cosmogoniques des anciens et des modernes*, 3rd ed. (Gauthier-Villars et fils, 1896), 130–132; scan, <https://archive.org/details/surlorginedumon00fayegoog>.
