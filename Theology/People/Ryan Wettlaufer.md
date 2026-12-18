@@ -9,7 +9,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Ryan Wettlaufer is a Canadian New Testament scholar who works on conjectural emendation in the text of the New Testament.[^wettlaufer-2013][^gnd-wettlaufer] In 2012 he was Lecturer of New Testament at St. Michael's College in the University of Toronto.[^wettlaufer-2012]

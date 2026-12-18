@@ -9,7 +9,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Nicholas J. Healy Jr. is associate professor of philosophy and culture at the Pontifical John Paul II Institute in Washington, and an editor of *Communio*.[^jpii-healy][^communio-healy][^healy-2015] The vault cites his answer to [[Ralph Martin]] on what Vatican II teaches about the salvation of those who have not heard the gospel.[^healy-2015]

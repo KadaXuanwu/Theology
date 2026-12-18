@@ -8,7 +8,6 @@ tags:
   - old-testament
 sourced-with:
   - Claude Opus 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Hallvard Hagelia is a scholar of the Old Testament who has been professor at Ansgar College and Theological Seminary in Kristiansand.[^gnd-hagelia] His book *The Dan Debate* surveys the scholarship on the Tel Dan inscription.[^hagelia-2009]

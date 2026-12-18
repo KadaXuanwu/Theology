@@ -9,7 +9,6 @@ tags:
   - old-testament
 sourced-with:
   - Claude Opus 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Philip R. Davies was a British biblical scholar and emeritus professor of biblical studies at the University of Sheffield.[^gnd-davies] He disputed the reading "House of David" on the Tel Dan inscription.[^hagelia-2009]

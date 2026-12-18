@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Sonnet 5.5
   - Claude Opus 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Faustus Socinus (Fausto Sozzini) was an Italian antitrinitarian theologian who left Siena to avoid the Inquisition and became the recognised leader of the Polish Minor Church.[^biagioni-dbi] He rejected the doctrine of [[Satisfaction|satisfaction]], holding that Christ saves by showing the way to eternal life and by rising from the dead.[^biagioni-dbi][^socinus-servatore]

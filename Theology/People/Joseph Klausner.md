@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Joseph Klausner was a Jewish historian, literary critic and Zionist who held chairs in Hebrew literature and then in Second Temple history at the Hebrew University of Jerusalem.[^ej-klausner] His *Jesus of Nazareth*, first published in Hebrew, read Jesus within the Judaism of his time.[^ej-klausner]

@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Publius Cornelius Tacitus was a Roman historian, consul in 97 and later [[Proconsul|proconsul]] of Asia under Trajan.[^klebs-1897][^gudeman-1900] In *Annals* 15.44 he reports that Christus, from whom the Christians took their name, was executed by the [[Procurator|procurator]] Pontius Pilate in the reign of Tiberius.[^andresen-1913][^tacitus-annals]

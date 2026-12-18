@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Peter L. Berger was an Austrian-born sociologist of religion who spent his later career at Boston University, where he directed its Institute on Culture, Religion and World Affairs.[^barlow-2017][^pfadenhauer-2017] The vault cites him, through [[Stephen Bullivant]], for the account in *The Sacred Canopy* of how a religious world stays plausible through social structures that take it for granted.[^bullivant-2011]

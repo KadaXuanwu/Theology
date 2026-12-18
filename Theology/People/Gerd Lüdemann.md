@@ -12,7 +12,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Gerd Lüdemann was a German Protestant scholar who taught New Testament at the University of Göttingen.[^gnd-luedemann][^bverfg-2008] After he publicly renounced the Christian faith, the university assigned him the subject history and literature of early Christianity, outside the courses that train future theologians.[^bverfg-2008]

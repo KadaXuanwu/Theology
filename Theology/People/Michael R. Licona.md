@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Michael R. Licona is a New Testament scholar who teaches at Houston Christian University and founded the ministry Risen Jesus.[^risen-jesus][^gnd-licona] His doctoral thesis at the University of Pretoria weighs the historicity of the resurrection of Jesus by the methods of historiography.[^licona-2008]

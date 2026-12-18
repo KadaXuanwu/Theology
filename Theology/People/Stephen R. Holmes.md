@@ -8,7 +8,6 @@ tags:
 sourced-with:
   - Claude Sonnet 5.5
   - Claude Opus 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Stephen R. Holmes is a systematic and historical theologian and Senior Lecturer in Theology at the University of St Andrews.[^st-andrews] His research covers the history of the Reformed and Baptist traditions and the doctrine of God, and in 2005 he published a defence of penal substitution.[^st-andrews][^holmes-2005]

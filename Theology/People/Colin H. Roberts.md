@@ -12,7 +12,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Colin H. Roberts was a papyrologist who identified and published Papyrus P52, a fragment of the Fourth Gospel held in the John Rylands Library.[^rylands-p52] He was a Fellow of St John's College, Oxford, and Secretary to the Delegates of Oxford University Press.[^roberts-1936][^who-was-who][^dnb-1996]

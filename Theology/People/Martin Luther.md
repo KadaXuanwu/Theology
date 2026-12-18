@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Sonnet 5.5
   - Claude Opus 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Martin Luther was a German Augustinian monk and professor of the Bible at Wittenberg whose attack on indulgences began the Protestant Reformation.[^stern-leppin-sep]

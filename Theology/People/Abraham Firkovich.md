@@ -10,7 +10,6 @@ tags:
   - hebrew-bible
 sourced-with:
   - Claude Opus 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Abraham Firkovich was a [[Karaite]] scholar who collected manuscripts in Jerusalem, the Caucasus and Egypt, most of which went to what is now the National Library of Russia.[^je-1903][^khan-2020] He was accused of forging notes in many biblical codices of his first collection and backdating tombstones, which the library says made later scholars unjustifiably wary of the whole collection.[^nlr-history]

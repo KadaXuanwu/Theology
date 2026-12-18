@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 James G. Crossley is a biblical scholar whose books study the historical Jesus and the origins of Christianity.[^gnd-crossley][^hbz-crossley-why][^hbz-crossley-chaos] He has been Professor of Bible, Culture and Politics at the University of Sheffield and is Research Professor at MF Oslo.[^gnd-crossley][^crossley-2024]

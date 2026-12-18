@@ -11,7 +11,6 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Charles-François Dupuis was a French professor of rhetoric at the Collège de Lisieux and of humanity at the Collège de France, who studied astronomy and sat in the National Convention.[^eb-1911] In *Origine de tous les cultes* and its abridgment he traced the fables of the ancients to astronomy, and Christianity to the worship of nature and the sun.[^eb-1911][^dupuis-1798]

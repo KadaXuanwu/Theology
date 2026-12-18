@@ -1,0 +1,38 @@
+# Cortney Hitzeman
+
+Open source checks for `Theology/People/Cortney Hitzeman.md`. Format is in [README.md](README.md).
+
+## Run record
+Built: 2026-12-18, refresh-node, Refresh mode, stayed sourced-stale (ticket #146): `kind: psychologist` has no Tier A or B source
+Sentences: 6 checked | 3 supported | 0 fixed | 0 cut | 0 unopened | 3 protected-flag, resolved. "Is a psychologist who now works in forensic mental health" became "has worked in forensic mental health", cited to the 2022 paper that gives her Justice Health affiliation; the 2017 paper could not carry it. The citation takes the issue, 17/1–2.
+Lint: 0 failures | 1 warning on this node, each a link that answers scripts with 403, 429 or a timeout
+
+---
+
+### V1. Her trade
+**Status:** open
+**Kind:** metadata
+**Node:** `People/Cortney Hitzeman`
+**Source:** none found
+**What the node says:** `kind: psychologist`.
+**What is open:** no Tier A or B source opened calls her a psychologist. Her papers give Macquarie's Department of Psychology (2017), Western Sydney University's School of Social Sciences and Psychology (2020) and Justice Health (2022).
+**What would settle it:** a registration record (AHPRA) or a published biography.
+**Needs:** Hitzeman, profession
+**Tried:** 2026-12-18, refresh-node: Crossref record of the 2017 paper; PubMed 35073775; NSW Government Justice Health page.
+**Verdict:**
+**Checked by:**
+
+---
+
+### V2. Birth year
+**Status:** open
+**Kind:** metadata
+**Node:** `People/Cortney Hitzeman`
+**Source:** none found
+**What the node says:** no `born` value; the template carries the key.
+**What is open:** the birth year. No Tier A or B source states it.
+**What would settle it:** a library authority record or a published biography that gives it.
+**Needs:** Hitzeman, birth year
+**Tried:** 2026-12-18, refresh-node: Crossref and PubMed records (no dates).
+**Verdict:**
+**Checked by:**

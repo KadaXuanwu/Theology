@@ -7,7 +7,6 @@ tags:
   - new-testament
   - gospels
 sourced-with:
-  - Claude Fable 5.2
   - Claude Mythos 5.2
   - Claude Sonnet 5.5
 ---

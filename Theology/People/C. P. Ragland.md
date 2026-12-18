@@ -2,7 +2,7 @@
 type: person
 kind: philosopher
 location: Saint Louis University
-status: sourced-stale
+status: sourced
 tags:
   - hell
   - philosophy-of-religion
@@ -11,12 +11,12 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-C. P. Ragland is a philosopher at Saint Louis University, where he chairs the department. Most of his work is on Descartes, and a second strand is on hell and divine justice.[^slu-ragland]
+C. P. Ragland is a philosopher at Saint Louis University, where he chairs the department.[^slu-ragland] His research is on early modern philosophy, especially Descartes, on free will and on the philosophy of religion, including hell.[^slu-ragland][^iep-hell]
 
 # Work
 - "Hell", *Internet Encyclopedia of Philosophy* (2008).[^iep-hell]
-- "Love and Damnation", in *Metaphysics and God: Essays in Honor of Eleonore Stump* (2009).[^slu-ragland]
-- *The Will to Reason: Theodicy and Freedom in Descartes* (2016).[^slu-ragland]
+- "Love and Damnation", in *Metaphysics and God: Essays in Honor of Eleonore Stump*, ed. Kevin Timpe (Routledge, 2009).[^slu-ragland]
+- *The Will to Reason: Theodicy and Freedom in Descartes* (Oxford University Press, 2016).[^slu-ragland]
 
 # Stated Position
 None found in print.

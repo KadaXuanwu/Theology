@@ -8,7 +8,6 @@ tags: []
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Maarten Boudry is a philosopher of science and the first to hold the Etienne Vermeersch Chair of Critical Thinking at Ghent University. He has published on pseudoscience, cultural evolution, conspiracy theories, science and religion, and reasoning fallacies, several times with [[Johan Braeckman]] and [[Stefaan Blancke]].[^boudry-bio][^boudry-2010][^boudry-2011][^boudry-2012]

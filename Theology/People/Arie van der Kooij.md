@@ -9,7 +9,6 @@ tags:
   - textual-criticism
 sourced-with:
   - Claude Opus 5.5
-  - Claude Fable 5.2
 ---
 # Description
 Arie van der Kooij is a Dutch Old Testament scholar who works on textual criticism, the Septuagint and biblical interpretation.[^leiden-kooij][^gnd-kooij] He is professor emeritus at Leiden University.[^leiden-kooij]
