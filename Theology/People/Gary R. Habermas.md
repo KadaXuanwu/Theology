@@ -8,9 +8,13 @@ tags:
   - resurrection
   - historicity
   - apologetics
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
-Gary R. Habermas is a philosopher of religion and Distinguished Research Professor at Liberty University in Lynchburg, Virginia.[^habermas-cv][^gnd-habermas] He writes on the historical case for the resurrection of Jesus, and in 2005 surveyed what critical scholars had published on it since 1975.[^habermas-2005]
+Gary R. Habermas is a philosopher of religion and Distinguished Research Professor at Liberty University in Lynchburg, Virginia.[^habermas-cv][^gnd-habermas] He writes on the historical case for the resurrection of Jesus, and has surveyed what critical scholars have published on it since 1975.[^habermas-2005]
 
 # Work
 - *The Historical Jesus: Ancient Evidence for the Life of Christ* (College Press, 1996).[^habermas-cv]
@@ -25,7 +29,7 @@ In *The Thomas Factor* he writes of "questioning seriously my faith for many yea
 
 [^habermas-cv]: Gary R. Habermas, ["Curriculum Vita: Gary R. Habermas"](https://www.garyhabermas.com/habermas_resume.htm), *garyhabermas.com*.
 [^gnd-habermas]: Deutsche Nationalbibliothek, [GND record for Gary R. Habermas](https://lobid.org/gnd/1046880403).
-[^habermas-2005]: Gary R. Habermas, ["Resurrection Research from 1975 to the Present: What are Critical Scholars Saying?"](https://doi.org/10.1177/1476869005058192), *Journal for the Study of the Historical Jesus* 3/2 (2005), 135–153.
+[^habermas-2005]: Gary R. Habermas, ["Resurrection Research from 1975 to the Present: What are Critical Scholars Saying?"](https://doi.org/10.1177/1476869005058192), *Journal for the Study of the Historical Jesus* 3/2 (2005), 135–153; author's copy, <https://www.garyhabermas.com/articles/J_Study_Historical_Jesus_3-2_2005/J_Study_Historical_Jesus_3-2_2005.htm>.
 [^ia-case]: Internet Archive, [record for *The Case for the Resurrection of Jesus* (Kregel, 2004)](https://archive.org/details/caseforresurrect0000habe).
 [^hbz-habermas-1]: hbz union catalogue, [record for *On the Resurrection*, vol. 1 (B&H, 2024)](https://lobid.org/resources/99377524028606441).
 [^hbz-habermas-2]: hbz union catalogue, [record for *On the Resurrection*, vol. 2 (B&H, 2024)](https://lobid.org/resources/99377525246706441).
