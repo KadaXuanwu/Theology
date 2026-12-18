@@ -15,7 +15,7 @@ sourced-with:
   - Claude Fable 5.2
 ---
 # Description
-Gerd Lüdemann was a German Protestant scholar who taught New Testament at the University of Göttingen.[^gnd-luedemann][^bverfg-2008] After he publicly renounced the Christian faith, without formally leaving the Protestant church, the university assigned him the subject history and literature of early Christianity instead, outside the courses that train future theologians.[^bverfg-2008]
+Gerd Lüdemann was a German Protestant scholar who taught New Testament at the University of Göttingen.[^gnd-luedemann][^bverfg-2008] After he publicly renounced the Christian faith, the university assigned him the subject history and literature of early Christianity, outside the courses that train future theologians.[^bverfg-2008]
 
 # Work
 - *Die Auferstehung Jesu: Historie, Erfahrung, Theologie* (Vandenhoeck & Ruprecht, Göttingen, 1994); in English as *The Resurrection of Jesus: History, Experience, Theology* (SCM Press, 1994).[^hbz-auferstehung][^ia-resurrection-jesus]
@@ -27,7 +27,7 @@ Gerd Lüdemann was a German Protestant scholar who taught New Testament at the U
 In a letter to Jesus in *Der große Betrug*, posted as an excerpt on his homepage, he writes: "Du warst nicht ohne Sünde und bist nicht Gottes Sohn" ("You were not without sin and are not the Son of God"). The letter says that the resurrection of Jesus "gar nicht stattfand, sondern nur ein frommer Wunsch war" ("did not take place at all, but was only a pious wish").[^luedemann-1998] The English renderings are the vault's.
 
 [^gnd-luedemann]: Deutsche Nationalbibliothek, [GND record for Gerd Lüdemann](https://lobid.org/gnd/119239787).
-[^bverfg-2008]: Bundesverfassungsgericht, [Beschluss des Ersten Senats vom 28. Oktober 2008, 1 BvR 462/06](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2008/10/rs20081028_1bvr046206.html), paras. 1–8.
+[^bverfg-2008]: Bundesverfassungsgericht, [Beschluss des Ersten Senats vom 28. Oktober 2008, 1 BvR 462/06](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2008/10/rs20081028_1bvr046206.html), paras. 1–8. The decision names the complainant only as "Prof. Dr. L ..." and cites *Der große Betrug* as his own account (para. 7).
 [^hbz-auferstehung]: hbz union catalogue, [record for *Die Auferstehung Jesu* (Vandenhoeck & Ruprecht, 1994)](https://lobid.org/resources/990023417040206441).
 [^ia-resurrection-jesus]: Internet Archive, [record for *The Resurrection of Jesus* (SCM Press, 1994)](https://archive.org/details/resurrectionofje0000ldem).
 [^hbz-betrug]: hbz union catalogue, [record for *Der große Betrug* (zu Klampen, 1998)](https://lobid.org/resources/990033268010206441).
