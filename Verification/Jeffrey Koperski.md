@@ -1,0 +1,23 @@
+# Jeffrey Koperski
+
+Open source checks for `Theology/People/Jeffrey Koperski.md`. Format is in [README.md](README.md).
+
+## Run record
+Built: 2026-12-18, refresh-node, Refresh mode, stayed sourced-stale (ticket #149): the SEP revision date on the Work line is out of date and belongs to ticket #150
+Sentences: 8 checked | 5 supported | 0 fixed | 0 cut | 0 unopened | 3 protected-flag, all re-sourced to the publishers' pages. The 2019 date of the Routledge book became 2020, the copyright year Routledge prints.
+Lint: LINT_PLACEHOLDER
+
+---
+
+### V1. Birth year
+**Status:** open
+**Kind:** metadata
+**Node:** `People/Jeffrey Koperski`
+**Source:** A name authority or biography giving his birth year
+**What the node says:** `born` is absent.
+**What is open:** LoC n2014058261 and GND 1030382646 carry no date; GND gives only "ca. 20./21. Jh".
+**What would settle it:** A biography or authority record with his birth year.
+**Needs:** Koperski, birth year
+**Tried:** 2026-12-18, refresh-node: SVSU directory, GND, LoC authority, SEP author note.
+**Verdict:**
+**Checked by:**
