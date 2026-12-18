@@ -4,13 +4,14 @@ kind: historian
 born: 1928, London
 died: 17 May 2013
 location: the Open University
-status: sourced-stale
+status: sourced
 tags:
   - history-of-science
   - conflict-thesis
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Colin A. Russell was a historian of science who founded and led the Open University's department of history of science and technology.[^faraday-russell][^dexter-russell] He wrote the chapter on the conflict of science and religion that opens Ferngren's *Science and Religion*.[^russell-ferngren]
