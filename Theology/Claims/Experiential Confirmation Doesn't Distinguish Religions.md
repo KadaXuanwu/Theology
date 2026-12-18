@@ -28,7 +28,7 @@ The *Stanford Encyclopedia of Philosophy* counts diversity as one of "the two mo
 - Alston's own answer holds equally for the rival. He wrote that it holds "pari passu" for the other internally validated religious practices. Each practitioner may be justified "despite not being able to show that it is epistemically superior to the competition" (p. 445).[^alston-1988]
 
 # Carries
-- An appeal to the witness of the Spirit, as in [[Obedience Comes Before Evidence]], gives a person deciding between the evangelical witness and the Latter-day Saint testimony no reason by itself to prefer either.
+- An appeal to the Spirit's witness, like Craig's, gives a person choosing between the evangelical witness and the Latter-day Saint testimony no reason by itself to prefer either.
 - Alston advised believers to move the choice onto other ground, to "search for common ground on which to adjudicate the crucial differences between the world religions" (p. 446).[^alston-1988]
 - Comparing what the experiences report gives conflicting results. A 2003 reply to Hick argues that theism keeps more of the data than Hick's pluralism, but grants that a "common core" "does not settle the debates between religions" (pp. 164–166).[^kwan-2003] A 2026 paper argues that, if the mystics are peers, non-personal accounts such as [[Brahman]] come out of the disagreement ahead of personal ones (p. 70).[^vaneyghen-cavallarin-2026]
 
