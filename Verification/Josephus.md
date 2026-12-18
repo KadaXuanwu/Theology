@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Josephus.md`. Format is in [README.md](R
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 13 checked | 7 supported | 1 fixed | 0 cut | 2 unopened | 3 protected-flag. The death place, the death-date sentence, the War's book count and dates and the Against Apion line were removed for lack of an opened source.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 0 warnings on this node
 
 ### V1. Place of death
 **Status:** open

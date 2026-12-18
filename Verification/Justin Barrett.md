@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Justin Barrett.md`. Format is in [README
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 9 checked | 7 supported | 1 fixed | 0 cut | 0 unopened | 1 protected-flag. The sentence on Oxford and Fuller was removed for lack of an opened source; the Born Believers line now cites a review of the book.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 1 warnings on this node, each a source link that answers scripts with an error code: https://id.loc.gov/authorities/names/n2003116582.html answers 403
 
 ### V1. Oxford and Fuller posts
 **Status:** open

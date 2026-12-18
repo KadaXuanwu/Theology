@@ -5,7 +5,7 @@ Open source checks for `Theology/People/John Hick.md`. Format is in [README.md](
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 11 checked | 8 supported | 1 fixed | 0 cut | 0 unopened | 2 protected-flag. The place of death (Birmingham) was removed because no source gives it.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 1 warnings on this node, each a source link that answers scripts with an error code: https://id.loc.gov/authorities/names/n80025939.html answers 403
 
 ### V1. Place of death
 **Status:** open

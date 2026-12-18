@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Jerry Walls.md`. Format is in [README.md
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 12 checked | 4 supported | 1 fixed | 0 cut | 0 unopened | 7 protected-flag. The retirement year, the university's current name, Kentucky and the sentence calling the trilogy the standard analytic treatment were removed for lack of a source; the Purgatory year became 2012.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 1 warnings on this node, each a source link that answers scripts with an error code: https://id.loc.gov/authorities/names/n86036241.html answers 403
 
 ### V1. Retirement year
 **Status:** open

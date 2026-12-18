@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Joshua L. Rasmussen.md`. Format is in [R
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 10 checked | 4 supported | 2 fixed | 0 cut | 0 unopened | 4 protected-flag. The Waco location, the claim about arguments from contingency and the hbz catalogue links were replaced from sources opened; the birth date was added from the Library of Congress record.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 3 warnings on this node, each a source link that answers scripts with an error code: https://philosophy.artsandsciences.baylor.edu/person/dr-joshua-rasmussen answers 403; https://id.loc.gov/authorities/names/no2010173013.html answers 403; https://doi.org/10.1093/oso/9780198746898.001.0001 answers 403
 
 ### V1. Present post at Baylor
 **Status:** open

@@ -5,7 +5,7 @@ Open source checks for `Theology/People/Jonathan Kvanvig.md`. Format is in [READ
 ## Run record
 Built: 2026-12-18, refresh-node, Refresh mode, to sourced (ticket #149)
 Sentences: 10 checked | 5 supported | 1 fixed | 0 cut | 1 unopened | 3 protected-flag. The birth date was cut back to the year, the Missouri post and the sentence calling *The Problem of Hell* the analytic statement of a defensible doctrine of hell were removed, and the unopened CV footnote was dropped.
-Lint: LINT_PLACEHOLDER
+Lint: 0 failures | 1 warnings on this node, each a source link that answers scripts with an error code: https://id.loc.gov/authorities/names/n85290211.html answers 403
 
 ### V1. Curriculum vitae
 **Status:** open
