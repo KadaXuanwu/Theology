@@ -62,7 +62,7 @@ In Query 31 of the *Opticks* [[Isaac Newton|Newton]] called it "unphilosophical 
 [^robison-1804]: John Robison, *Elements of Mechanical Philosophy*, vol. 1 (Archibald Constable, 1804), 434–435.
 [^paley-1802]: William Paley, *Natural Theology* (Wilks and Taylor, 1802), ch. III.
 [^darwin-1859]: Charles Darwin, *On the Origin of Species* (John Murray, 1859), 186–188.
-[^sep-teleological]: Del Ratzsch and Jeffrey Koperski, "Teleological Arguments for God's Existence", *Stanford Encyclopedia of Philosophy*, substantive revision 5 April 2023.
+[^sep-teleological]: Del Ratzsch and Jeffrey Koperski, ["Teleological Arguments for God's Existence"](https://plato.stanford.edu/archives/sum2023/entries/teleological-arguments/), *Stanford Encyclopedia of Philosophy* (Summer 2023 Edition), revised 5 April 2023.
 [^kelemen-2013]: Deborah Kelemen, Joshua Rottman and Rebecca Seston, ["Professional Physical Scientists Display Tenacious Teleological Tendencies: Purpose-Based Reasoning as a Cognitive Default"](https://doi.org/10.1037/a0030399), *Journal of Experimental Psychology: General* 142/4 (2013), 1074–1083; copy, <https://www.bu.edu/cdl/files/2013/12/KelemenRottmanSeston_JEPG_Professional-Scientists_2012-2.pdf>.
 [^de-barra-2025]: Mícheál de Barra et al., "Mysterious illnesses have supernatural and ritualistic cures: Evidence from 3,655 century-old Irish folk cures", *Proceedings of the National Academy of Sciences* 122/49 (2025), e2511006122.
 [^barrett-2007]: Justin L. Barrett, "Cognitive Science of Religion: What Is It and Why Is It?", *Religion Compass* 1/6 (2007), 768–786.

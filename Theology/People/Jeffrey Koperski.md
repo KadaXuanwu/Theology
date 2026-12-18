@@ -26,4 +26,4 @@ None found in print.
 [^gnd-koperski]: Deutsche Nationalbibliothek, Gemeinsame Normdatei, [1030382646](https://lobid.org/gnd/1030382646).
 [^wiley-koperski]: Wiley, ["The Physics of Theism: God, Physics, and the Philosophy of Science"](https://www.wiley.com/en-us/The+Physics+of+Theism%3A+God%2C+Physics%2C+and+the+Philosophy+of+Science-p-9781118932810), publisher's page.
 [^routledge-koperski]: Routledge, ["Divine Action, Determinism, and the Laws of Nature"](https://www.routledge.com/Divine-Action-Determinism-and-the-Laws-of-Nature/Koperski/p/book/9781032083117), publisher's page.
-[^sep-teleological]: Del Ratzsch and Jeffrey Koperski, ["Teleological Arguments for God's Existence"](https://plato.stanford.edu/entries/teleological-arguments/), *Stanford Encyclopedia of Philosophy*, substantive revision 5 April 2023.
+[^sep-teleological]: Del Ratzsch and Jeffrey Koperski, ["Teleological Arguments for God's Existence"](https://plato.stanford.edu/archives/sum2023/entries/teleological-arguments/), *Stanford Encyclopedia of Philosophy* (Summer 2023 Edition), revised 5 April 2023.
