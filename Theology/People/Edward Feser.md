@@ -10,6 +10,7 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Edward Feser is a philosopher at Pasadena City College who argues for [[Classical theism|classical theism]] in the Aristotelian and Thomist line, against the new atheism and against theistic personalism.[^feser-about][^gnd-feser][^feser-2012a]

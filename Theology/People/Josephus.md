@@ -2,28 +2,32 @@
 type: person
 kind: historian
 born: AD 37 or 38, Jerusalem
-died: c. AD 100, Rome
+died: c. AD 100
 location: Jerusalem, Galilee and Rome
-status: sourced-stale
+status: sourced
 tags:
   - antiquity
   - sources
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
-Flavius Josephus was a Jewish priest who commanded in Galilee during the revolt, surrendered to the Romans and wrote his histories in Rome under imperial patronage. The *Antiquities* carries the two passages about Jesus that the vault's material on non-Christian sources turns on.[^britannica-josephus]
+Flavius Josephus was a Jewish priest who commanded in Galilee during the revolt, surrendered to the Romans and wrote his histories in Rome under imperial patronage.[^josephus-life-galilee][^gnd-josephus] The *Antiquities* carries the two passages about Jesus that the vault's material on non-Christian sources turns on.[^josephus-ant-jesus]
 
 # Work
-- *The Jewish War*, in seven books (75 to 79).[^britannica-josephus]
-- *The Antiquities of the Jews* (93).[^britannica-josephus]
+- *The Jewish War*.[^josephus-war]
+- *The Antiquities of the Jews* (93).[^josephus-ant-date]
 - *The Life*, his autobiography.[^josephus-life]
-- *Against Apion*.[^britannica-josephus]
 
 # Stated Position
-He says of himself that at nineteen he began to conduct himself by the rules of the Pharisees.[^josephus-life] The death date is soft: nothing securely attests it, and his last datable work is from 93 or 94.
+He says of himself that at nineteen he began to conduct himself by the rules of the Pharisees.[^josephus-life]
 
 
-[^britannica-josephus]: ["Flavius Josephus"](https://www.britannica.com/biography/Flavius-Josephus), *Encyclopaedia Britannica*.
-[^josephus-life]: Josephus, [*The Life*](https://www.sacred-texts.com/jud/josephus/autobiog.htm) 2, in the Whiston translation.
+[^josephus-war]: Josephus, *The Jewish War* 3.8.4 and 3.8.8, in the Whiston translation, [Perseus](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0148).
+[^gnd-josephus]: Deutsche Nationalbibliothek, [Gemeinsame Normdatei 118640003](https://lobid.org/gnd/118640003), "Josephus, Flavius": born 37, Jerusalem; died 100; active in Rome.
+[^josephus-life-galilee]: Josephus, *The Life* 7, 65 and 76, and *The Jewish War* 3.8.4 and 3.8.8, in the Whiston translation, Perseus, [*Life*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0150) and [*War*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0148).
+[^josephus-ant-jesus]: Josephus, *Antiquities* 18.63–64 and 20.200, in the Whiston translation, [Perseus](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0146).
+[^josephus-ant-date]: Josephus, *Antiquities* 20.267, in the Whiston translation, [Perseus](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0146).
+[^josephus-life]: Josephus, *The Life* 2, in the Whiston translation, [Perseus](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0150).

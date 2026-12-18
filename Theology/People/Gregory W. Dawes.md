@@ -10,6 +10,7 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Gregory W. Dawes is an emeritus professor at the University of Otago, where he held a joint appointment in philosophy and religion.[^otago-dawes] He defends a naturalism that is provisional and a posteriori, and keeps it apart from the procedural requirement that explanations in history and the sciences appeal to publicly accessible evidence.[^ijpr-naturalism][^gnd-dawes]

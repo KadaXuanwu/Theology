@@ -9,6 +9,7 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Erkki V. R. Kojonen is a theologian at the University of Helsinki who works on design arguments and on how much the god of the gaps objection actually reaches.[^esssat-kojonen][^kojonen-2016] He also edits Areiopagi.fi, a Finnish web journal on science and religion.[^esssat-kojonen]

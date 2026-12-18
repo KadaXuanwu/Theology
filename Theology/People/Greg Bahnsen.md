@@ -11,6 +11,7 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Greg Bahnsen was a Reformed apologist and minister in the Orthodox Presbyterian Church who taught at Reformed Theological Seminary.[^opc-bahnsen][^lc-bahnsen] He defended presuppositional apologetics, the argument that Christianity has to be true for anything to be provable at all.[^opc-bahnsen]

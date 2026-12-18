@@ -10,6 +10,7 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Evan Fales is a philosopher, emeritus at the University of Iowa, who works on causation, epistemology and religious experience. He has published several critiques of [[Alvin Plantinga|Plantinga]]'s [[Reformed epistemology|reformed epistemology]], among them a critical discussion of *Warranted Christian Belief* in *Noûs* (2003).[^iowa-fales][^loc-fales]

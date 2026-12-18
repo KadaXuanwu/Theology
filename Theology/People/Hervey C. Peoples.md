@@ -9,6 +9,7 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Hervey C. Peoples is a molecular geneticist and evolutionary anthropologist who worked at Cambridge with [[Frank W. Marlowe]].[^lc-peoples][^peoples-site][^peoples-2016] She is lead author of a survey of religion across 33 forager societies.[^peoples-2016]

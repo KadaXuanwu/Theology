@@ -10,6 +10,7 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Frank Keil is a psychologist at Yale who works on how concepts develop and on how much of an explanation people believe they hold. He taught at Cornell before moving to Yale.[^yale-keil][^yale-news-keil][^loc-keil]

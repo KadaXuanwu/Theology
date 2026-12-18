@@ -10,6 +10,7 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Herman Philipse is a philosopher, emeritus at Utrecht, who held a chair at Leiden from 1985 to 2003.[^utrecht-philipse][^leiden-philipse]

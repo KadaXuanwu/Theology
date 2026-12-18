@@ -11,6 +11,7 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Hervé Faye was a French astronomer who worked under Arago at the Paris Observatory, held the chair of astronomy at the École polytechnique and presided over the Bureau des longitudes. His *Sur l'origine du monde* is where the [[Pierre-Simon Laplace|Laplace]] and Napoleon anecdote is denied.[^bnf-faye][^newadvent-faye][^faye-1884]

@@ -11,6 +11,7 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Gottfried Wilhelm Leibniz was a philosopher and mathematician who spent the rest of his life serving the court at Hanover as librarian and then historian.[^sep-leibniz] His correspondence with [[Samuel Clarke]] is where he attacks [[Isaac Newton|Newton]]'s picture of a world God must wind and tune like a watch.[^sep-clarke][^gnd-leibniz]

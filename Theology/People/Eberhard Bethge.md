@@ -11,6 +11,7 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Eberhard Bethge was a German theologian, one of the first ordinands under [[Dietrich Bonhoeffer|Bonhoeffer]] at Finkenwalde, and the friend the prison letters were written to. He edited and published them, and wrote Bonhoeffer's biography.[^dewiki-bethge][^gnd-bethge][^feil-2011][^huber-2000]

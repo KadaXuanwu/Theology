@@ -11,6 +11,7 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Frank W. Marlowe was an anthropologist who spent years in the field with the Hadza of Tanzania. Beyond the Hadza, he ran systematic cross-cultural comparisons of hunter gatherer societies.[^marlowe-memoriam]

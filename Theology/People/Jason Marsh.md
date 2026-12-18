@@ -9,6 +9,7 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Jason Marsh is a philosopher at St Olaf College who works on divine hiddenness, the cognitive science of religion and bioethics.[^stolaf-marsh] He replied to [[Stephen Maitzen|Maitzen]]'s demographic argument, and has since argued that the long human prehistory before theistic belief arose supports naturalism over theism.[^marsh-2008][^marsh-2013]

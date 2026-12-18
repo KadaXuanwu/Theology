@@ -10,6 +10,7 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 J. L. Schellenberg is a philosopher at Mount Saint Vincent University in Halifax.[^lc-schellenberg] The hiddenness argument is his, and its later form turns on [[Non-resistant non-belief|non-resistant non-belief]].[^schellenberg-site][^sep-hiddenness]

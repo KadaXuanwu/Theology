@@ -11,6 +11,7 @@ tags:
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Isaac Newton was Lucasian Professor of Mathematics at Cambridge, then Warden and Master of the Royal Mint, and president of the Royal Society from 1703.[^sep-newton] Query 31 of his *Opticks* says the planets' irregularities may grow "till this System wants a Reformation", a view [[Gottfried Wilhelm Leibniz|Leibniz]] attacked as making God tune an imperfect machine.[^newton-opticks][^yenter-clarke] His tomb gives his death as 20 March 1726 in Old Style dating, which modern dating puts in 1727, and his birth date is likewise Old Style.[^abbey-newton][^sep-newton]
