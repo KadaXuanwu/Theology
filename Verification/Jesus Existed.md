@@ -24,50 +24,53 @@ Process: to keep the run inside its budget, the clear-queue step ran inline by t
 ---
 
 ### V1. Carrier on Antiquities 20.200
-**Status:** open
+**Status:** partial
 **Kind:** content
 **Node:** `Claims/Jesus Existed`
 **Source:** Richard Carrier, "Origen, Eusebius, and the Accidental Interpolation in Josephus, *Jewish Antiquities* 20.200", *Journal of Early Christian Studies* 20/4 (2012), 489–514
 **What the node says:** Carrier argues that "who was called Christ" is "probably an accidental interpolation or scribal emendation", the James there being the brother of a high priest also called Jesus, from what Origen, Eusebius and Hegesippus report.
-**What is open:** the article's argument; only the Crossref abstract was read, and the quoted words are from it.
+**What is open:** the article's own wording and argument at pp. 489–514. Carrier's later post confirms only what he says he argued. The reprint in his collection *Hitler Homer Bible Christ* was not opened.
 **What would settle it:** the article, pp. 489–514.
 **Needs:** Carrier 2012, Accidental Interpolation in Josephus
 **Tried:** 2026-12-12, source-node: Crossref record and abstract; Project MUSE is paywalled; no open copy found by the steelman researcher or the verifier.
 2026-12-12, clear-queue (inline): no route beyond the run's own was tried; left open.
-**Verdict:**
-**Checked by:**
+2026-12-18, clear-queue: OpenAlex, closed, no repository copy; richardcarrier.info site search, no copy of the article, posts cite it and its reprint; Carrier's post of 6 January 2026 replying to Schmidt (archives/39541), read in full as raw text; archives/34662 and 17488, citations only; web search and CORE not reached from this run.
+**Verdict:** Carrier's own post "T.C. Schmidt on James in Josephus: Apologetics vs. History" (richardcarrier.info, 6 January 2026), section "My Case in Sum", confirms that he argues what the node gives him: "called Christ" is a marginal note added after Origen and by the time of Eusebius, and the story was first about "the brother of another Jesus, the son of Damneus". He rests it on Origen mistaking Hegesippus's story for Josephus. The post now says "beyond any reasonable doubt" where the 2012 abstract says "probably"; the node quotes the 2012 wording and stands.
+**Checked by:** clear-queue run, 2026-12-18 (pipeline, not a human)
 
 ---
 
 ### V2. Carrier on Tacitus, Annals 15.44
-**Status:** open
+**Status:** partial
 **Kind:** content
 **Node:** `Claims/Jesus Existed`
 **Source:** Richard Carrier, "The Prospect of a Christian Interpolation in Tacitus, Annals 15.44", *Vigiliae Christianae* 68/3 (2014), 264–283
 **What the node says:** Carrier argues that the sentence on Christ "should be considered suspect".
-**What is open:** the article's argument; only the abstract was read.
+**What is open:** the article's own wording and argument at pp. 264–283; "should be considered suspect" is confirmed from the abstract only.
 **What would settle it:** the article, pp. 264–283.
-**Needs:** Carrier 2014, Christian Interpolation in Tacitus
+**Needs:** Carrier 2014, The Prospect of a Christian Interpolation
 **Tried:** 2026-12-12, source-node: Crossref record and abstract; Brill is paywalled.
 2026-12-12, clear-queue (inline): no route beyond the run's own was tried; left open.
-**Verdict:**
-**Checked by:**
+2026-12-18, clear-queue: OpenAlex, closed, no repository copy; richardcarrier.info site search, no copy, posts cite the article and its reprint in *Hitler Homer Bible Christ*; Carrier's post of 30 November 2023 on Margaret Williams (archives/26243), read in full as raw text; web search, CORE and Semantic Scholar not reached from this run.
+**Verdict:** Carrier's own post "Margaret Williams on Early Classical Authors on Jesus" (richardcarrier.info, 30 November 2023), section "Tacitus", confirms that he argues for a single sentence fragment in *Annals* 15.44 being "a marginal gloss", calls it "the suspect line", and says the silence of other sources "clinches the case for interpolation". This fits the node's "suspect" and goes further. The post cites the argument by its reprint, not the journal pages.
+**Checked by:** clear-queue run, 2026-12-18 (pipeline, not a human)
 
 ---
 
 ### V3. Gullotta's review of Carrier
-**Status:** open
+**Status:** partial
 **Kind:** content
 **Node:** `Claims/Jesus Existed`
 **Source:** Daniel N. Gullotta, "On Richard Carrier's Doubts", *Journal for the Study of the Historical Jesus* 15/2–3 (2017), 310–346
 **What the node says:** the article calls Carrier's case "problematic and unpersuasive".
-**What is open:** the article's argument; only the abstract was read.
+**What is open:** the article's argument in its own words beyond the abstract, pp. 310–346, including its point that James was Jesus's relative and not a generic Christian, which the node does not report.
 **What would settle it:** the article, pp. 310–346.
 **Needs:** Gullotta 2017, On Richard Carrier's Doubts
 **Tried:** 2026-12-12, source-node: Crossref record and abstract; Brill answered 403.
 2026-12-12, clear-queue (inline): no route beyond the run's own was tried; left open.
-**Verdict:**
-**Checked by:**
+2026-12-18, clear-queue: OpenAlex, closed, no repository copy; Semantic Scholar, no open PDF; CORE API, a redirect page, nothing read; Crossref, abstract; Carrier's reply of 16 December 2017 (richardcarrier.info/archives/13573), read in full as raw text, quotes the article in part; no independent citing work found; web search and Gullotta's own page not reached from this run.
+**Verdict:** The Crossref abstract carries the node's words: "While Carrier's hypothesis is problematic and unpersuasive". Crossref gives JSHJ 15, issue 2–3, pp. 310–346, as cited. Carrier's reply is one report, from the author under review, and does not contain the phrase. It quotes the article's six points, of which the fourth disputes "his claim that James, the brother of the Lord, was not a relative of Jesus".
+**Checked by:** clear-queue run, 2026-12-18 (pipeline, not a human)
 
 ---
 
@@ -82,6 +85,7 @@ Process: to keep the run inside its budget, the clear-queue step ran inline by t
 **Needs:** Gathercole 2018, Historical and Human Existence of Jesus in Paul's Letters
 **Tried:** 2026-12-12, source-node: Crossref record; OpenAlex lists it closed with no repository copy; Brill answered 403; the Cambridge repository answered 503.
 2026-12-12, clear-queue (inline): no route beyond the run's own was tried; left open.
+2026-12-18, clear-queue: Crossref and OpenAlex, closed, no repository copy; Cambridge Apollo search, OAI and API answered 503 three times that day; CORE, abstract only, which says nothing on the two verses or the title reading; Semantic Scholar, no open PDF; Gathercole's faculty page, no repository link; Internet Archive full-text search, no hits; web search not reached from this run.
 **Verdict:**
 **Checked by:**
 
@@ -93,45 +97,47 @@ Process: to keep the run inside its budget, the clear-queue step ran inline by t
 **Node:** `Claims/Jesus Existed`
 **Source:** T. C. Schmidt, *Josephus and Jesus: New Evidence for the One Called Christ* (Oxford University Press, 2025)
 **What the node says:** a 2025 Oxford study argues that Josephus knew people who had attended the trials of Jesus's apostles.
-**What is open:** the book's argument, including its reply to Carrier on Antiquities 20.200; only the abstract was read. Crossref gives the book a CC BY-NC-ND 4.0 licence, so an open copy should exist.
+**What is open:** the book's argument, including its reply to Carrier on Antiquities 20.200; only the abstract was read. The two parts that bear on the node are chapter 6, "Identifying the 'First Men among Us'", pp. 159–197, and appendix 2, "James the Brother of Jesus: Antiquities 20.200", pp. 231–248 (Crossref chapter records). The open access PDF is at OAPEN, <https://library.oapen.org/bitstream/20.500.12657/109937/1/9780192866783.pdf>, behind a bot check.
 **What would settle it:** the open access edition, its chapters on the informants and on 20.200.
 **Needs:** Schmidt 2025, Josephus and Jesus
 **Tried:** 2026-12-12, source-node: Crossref record with the licence; OUP Academic answered a Cloudflare check, not passed; the OAPEN and DOAB APIs answered 403.
 2026-12-12, clear-queue (inline): no route beyond the run's own was tried; left open.
+2026-12-18, clear-queue: Crossref, no link array, 19 chapter DOIs with pages; OUP chapter PDF, Cloudflare check; OpenAlex, an OAPEN location, CC BY-NC-ND; OAPEN OAI record, read, gives the PDF and text files; the handle page and both files answered a bot check; OAPEN REST answered 403; DOAB REST 403; Google Books 429 and a captcha; Internet Archive full-text search, two user uploads of the whole book, not opened.
 **Verdict:**
 **Checked by:**
 
 ---
 
 ### V6. Carrier's reading of "brother of the Lord"
-**Status:** open
+**Status:** pending
 **Kind:** lead
 **Node:** `Claims/Jesus Existed`
 **Source:** Richard Carrier, *On the Historicity of Jesus: Why We Might Have Reason for Doubt* (Sheffield Phoenix Press, 2014)
 **What the node says:** Carrier holds that "brother of the Lord" means any baptised Christian. This is cited from his own 2017 post, read in full, not from the book.
-**What is open:** the book's full argument on the two verses, which the post only sums up.
+**What is open:** the node's sentence in Disputed By, which states Carrier's reading more firmly than his post and leaves out that he counts the verses for historicity; it is named for `refresh-node`. The book's own argument on the two verses, OHJ ch. 11.10 by the post's pointer, is still unread.
 **What would settle it:** the book's treatment of Galatians 1:19 and 1 Corinthians 9:5.
 **Needs:** Carrier 2014, On the Historicity of Jesus
 **Tried:** 2026-12-12, source-node: hbz record and Petterson's review (read in full; it does not discuss the verse); the book is in copyright with no open copy.
 2026-12-12, clear-queue (inline): no route beyond the run's own was tried; left open.
-**Verdict:**
-**Checked by:**
+2026-12-18, clear-queue: Internet Archive full-text search, hits only in other books and a user upload of the whole book, not opened; Crossref, two reviews, *Journal of Religious History* 2014 closed, Relegere 2015 already read; Google Books 429 and a captcha; Carrier's post of 16 December 2017 (archives/13573), section "Did Jesus Have Actual Brothers?", read in full as raw text.
+**Verdict:** Carrier's post "On the Historicity of Jesus: The Daniel Gullotta Review" (richardcarrier.info, 16 December 2017), section "Did Jesus Have Actual Brothers?", has the node's quoted words verbatim. It does not have him hold flatly that the phrase means any baptised Christian. He writes that it "may have been the name the Christians were then using for themselves", "a term for rank-and-file Christians", that "The data are insufficient to tell. It's ambiguous", that this is "the best evidence there is for historicity", and "I assign it 2:1 in favor of historicity". Change for the node, not yet made, in Disputed By: "On Paul, Carrier holds that "brother of the Lord" means any baptised Christian, since Paul "explicitly says all baptized Christians are brothers of the Lord (Romans 8:29)".[^carrier-2017]" becomes "On Paul, Carrier argues that "brother of the Lord" may have been "a term for rank-and-file Christians", since Paul "explicitly says all baptized Christians are brothers of the Lord (Romans 8:29)".[^carrier-2017] He grants that the data are "insufficient to tell", and still counts the verses "2:1 in favor of historicity".[^carrier-2017]"
+**Checked by:** clear-queue run, 2026-12-18 (pipeline, not a human)
 
 ---
 
 ### V7. Furneaux's date for the Annals
-**Status:** partial
+**Status:** corrected
 **Kind:** page
 **Node:** `Claims/Jesus Existed`
 **Source:** Henry Furneaux (ed.), *The Annals of Tacitus*, vol. 1, *Books I–VI* (Clarendon Press, 1884), Introduction
 **What the node says:** the edition dates the completion of the *Annals* to 115 or 116 from internal evidence.
-**What is open:** the page. The verifier read the sentence in the Introduction, at about pp. 4–5 of the scan, and did not pin the page.
+**What is open:** nothing
 **What would settle it:** the scan's page for "A.D. 115 or 116".
-**Needs:** Furneaux 1884, The Annals of Tacitus
 **Tried:** 2026-12-12, source-node: Internet Archive public domain scan read; wording confirmed, page not pinned.
 2026-12-12, clear-queue (inline): no route beyond the run's own was tried; left partial.
-**Verdict:** The wording is confirmed in the Introduction of the 1884 scan.
-**Checked by:** clear-queue run, 2026-12-12 (pipeline, not a human)
+2026-12-18, clear-queue: Internet Archive item pcorneliitacitia01taci_0, the OCR text, the page number map and the page image of leaf 22, read.
+**Verdict:** Both sentences stand on printed p. 4 of the Introduction, running head "4 INTRODUCTION.", in the public domain scan; its title page reads 1884, though the item's catalogue date says 1896. The page says the date of completion "rests on internal evidence" and that the *Annals* "must have been completed ... A.D. 115 or 116". The footnote now reads "(Clarendon Press, 1884), Introduction, 4."
+**Checked by:** clear-queue run, 2026-12-18 (pipeline, not a human)
 
 ---
 
