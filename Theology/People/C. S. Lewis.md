@@ -4,25 +4,28 @@ kind: literary scholar
 born: 29 November 1898, Belfast
 died: 22 November 1963, Oxford
 location: Magdalen College, Oxford, and Magdalene College, Cambridge
-status: sourced-stale
+status: sourced
 tags:
   - apologetics
   - hell
 sourced-with:
   - Claude Opus 5.5
   - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
-C. S. Lewis was a scholar of medieval and renaissance literature who taught at Oxford for nearly thirty years and then held the Cambridge chair in the subject. He is the most read Christian apologist of the twentieth century, and the source of the reading of hell as a door locked from the inside.[^cslewis-chronology]
+C. S. Lewis was a scholar of medieval and renaissance literature who taught at Oxford for nearly thirty years and then held the Cambridge chair in the subject.[^heck-chronology][^magdalen-lewis] His theology, most notably *The Screwtape Letters* and *Mere Christianity*, established his reputation, and in *The Problem of Pain* he held that "the doors of hell are locked on the inside".[^magdalen-lewis][^talbott-sep]
 
 # Work
-- *The Problem of Pain* (1940).[^cslewis-chronology]
-- *The Great Divorce* (1945).[^cslewis-chronology]
-- *Miracles* (1947).[^cslewis-chronology]
-- *Surprised by Joy* (1955).[^cslewis-chronology]
+- *The Problem of Pain* (1940).[^heck-chronology]
+- *The Great Divorce* (1945).[^heck-chronology]
+- *Miracles* (1947).[^heck-chronology]
+- *Surprised by Joy* (1955).[^heck-chronology]
 
 # Stated Position
-He turned to theism in 1929 and to Christianity in 1931, and tells the story himself in *Surprised by Joy*.[^cslewis-chronology]
+In *Surprised by Joy* he writes: "In the Trinity Term of 1929 I gave in, and admitted that God was God". Later research dates that turn to July 1930. He became a Christian on 28 September 1931.[^heck-chronology]
 
 
-[^cslewis-chronology]: C. S. Lewis Foundation, [chronology of his life](https://www.cslewis.org/resource/chronocsl/).
+[^heck-chronology]: Joel Heck, ["Chronologically Lewis"](http://www.joelheck.com/chronologically-lewis.php), Dr. Norbert Feinendegen edition, 19 November 2026.
+[^magdalen-lewis]: Magdalen College, Oxford, ["C. S. Lewis at Magdalen College"](https://www.magd.ox.ac.uk/c-s-lewis/), 21 November 2013.
+[^talbott-sep]: Thomas Talbott, ["Heaven and Hell in Christian Thought"](https://plato.stanford.edu/entries/heaven-hell/), *Stanford Encyclopedia of Philosophy*, revised 10 May 2025.
