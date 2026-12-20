@@ -10,15 +10,15 @@ Best source: main A, academic (Bergmann 2024, read in full, for the reply to the
 Continental: Godet (1883) and Meyer (1884) read in full in English translation. Modern continental work not checked this run.
 Newest academic source: 2024 (Bergmann, read in full)
 Sentences: 16 checked | 8 supported | 6 fixed | 0 cut | 0 unopened | 2 protected-flag. One cold verifier checked the new and changed sentences and ran the whole node passes; the sentences that passed on 2026-12-12 were not re-checked against their sources. The fixes: the Great Divorce quotation had joined "may will" to "a day when you can do that no longer", where "that" is repenting, and now says so; Bergmann answers the dilemma rather than pressing it, and his first horn is "better than all non-Christians"; "Lewis answers" became "Lewis holds"; the Lewis footnote cites ch. 9 only; Plummer is cited as the 10th edition read, and Meyer under his 1884 copyright with the 1889 printing read. The two protected-flags were two Limits sentences the writer had cut for length (the door sayings commentary line and the line on 2 Thessalonians, Walls and Swinburne); both are back. On the verifier's inference check, Romans 1:24 and Luke 16 moved from Based On to Limits: no source read ties Romans 1:24 to hell, and the critical commentary read on Luke 16 rejects the impenitent reading. After the verifier the arbiter trimmed five new sentences by a word or two to hold the cap, without changing what they claim.
-Effort: less on the main case, as before. Inside the new bullet the objection is stated through the philosopher who answers it; the authors Bergmann names for the wider challenge (Hick, Kitcher, Schellenberg, Goldberg) are not in the node (V13).
+Effort: less on the main case, as before. Inside the new bullet the objection is stated through the philosopher who answers it; no opponent's own statement of it was read; the authors Bergmann names in his first note (Hick, Kitcher, Schellenberg, Goldberg) write on disagreement and pluralism (V13).
 Rulings: not run. The ticket named the additions, and none bears on the crux or displaces Talbott's dilemma as the strong counter; the direct counter to the trajectory version, Talbott's note on a "bad character", was added to his bullet.
 Crux: The claim turns on what keeps a person in hell after death.
 Strong counter: Talbott's: no one could freely reject God forever, since a fully informed choice would be too irrational to be free and an uninformed one rejects only a caricature.
 Points: none, the node has no points list.
-Lint: LINTRESULT
+Lint: 0 failures | 2 warnings on this node, the same two as before: the Oxford University Press DOIs for Kvanvig 2011 and Manis 2019 answer 403 to a script (Crossref confirms both). The body is 2000 words of prose, the cap, with no sentence over 30 words.
 Failing balance rules: 3 (part: the defenders' own Tier A work on the choice model is still reached through Talbott). 4 (four confessional sources, none counter). 6 and 7 (the exegesis rests on commentaries of 1883 to 1914; modern commentaries on Romans 1:24 and Luke 16 were not reached, V10 and V11, and Limits names only the 2 Thessalonians and door sayings gaps, for want of words).
 Scope: "monument to freedom", which the ticket names, is not in *The Great Divorce* (Faded Page text searched); the nearest passage is the ch. 13 speech on Freedom and Time, which the node does not use. The book says its afterlife is "solely an imaginative supposal" and leaves open when the choice is sealed ("Do not fash yourself with such questions", ch. 9), so the node cites it for the trajectory only. Keller's trajectory line in *The Reason for God* (2008) was seen as a snippet and left out under the ticket's decision. *Mere Christianity* and *The Last Battle* (Emeth) were reached only as snippets and are not used. A Lange reading of Luke 16:24 as lasting arrogance is known only through Plummer, who rejects it; devotional books carry it (Tier C, not used). The body is at 2000 words; the earlier proposal to split Talbott's dilemma into a claim of its own stands and would make room for the objection's proponents and modern commentary.
-Process: the three researchers ran on Sonnet 5.5; the verifier and the main session, which wrote the additions, on Opus 5.5; both consulted an advisor that answered as Fable 5.2. Served models read from the subagent transcripts. No person or term node was created: Bergmann and Lewis have nodes, and the commentators are named only in footnotes.
+Process: the three researchers ran on Sonnet 5.5; the verifier and the main session, which wrote the additions, on Opus 5.5; both consulted an advisor that answered as Fable 5.2. Served models read from the subagent transcripts. No person or term node was created: Bergmann and Lewis have nodes, and the commentators are named only in footnotes. clear-queue ran one finder on Sonnet 5.5 over V10 to V13; it found snippets and abstracts only, so no checker was run and all four stay open.
 
 ## Earlier run record (2026-12-12)
 Built: 2026-12-12, source-node, Source mode
@@ -165,7 +165,7 @@ Process: the librarian, the researchers, the skeptic, the three verifiers and th
 **What is open:** whether modern critical commentaries read the handing over the same way, and whether any ties it to judgment after death or to a hell people choose
 **What would settle it:** the notes on Romans 1:24 in two or more of these, read in full
 **Needs:** Moo 1996, The Epistle to the Romans
-**Tried:** 2026-12-20, refresh-node run: Sanday and Headlam 1896, Godet 1883 and Meyer 1889 read in full (public domain scans); about 20 searches for a scholarly source tying Romans 1:24 to hell as self-chosen found only popular books (Tier C); the modern commentaries above not reached; a Gaventa article in *Australian Biblical Review* (2005) seen in one citing book's snippet, no Crossref record.
+**Tried:** 2026-12-20, refresh-node run: Sanday and Headlam 1896, Godet 1883 and Meyer 1889 read in full (public domain scans); about 20 searches for a scholarly source tying Romans 1:24 to hell as self-chosen found only popular books (Tier C); the modern commentaries above not reached; a Gaventa article in *Australian Biblical Review* (2005) seen in one citing book's snippet, no Crossref record. 2026-12-20, clear-queue: Internet Archive full-text search in the lending scans of Fitzmyer 1993, Dunn 1988, Cranfield 1975 and Jewett 2007 (snippets, no pages: Fitzmyer, Dunn and Cranfield read the handing over as God's punishment, Jewett partly as release from God's control; none ties it to judgment after death); Kim 2021, *Zeitschrift für die neutestamentliche Wissenschaft* 112/1 (abstract only); Moo 1996 not found. Snippets do not confirm what an author argues, so the entry stays open; no checker was run.
 **Verdict:**
 **Checked by:**
 
@@ -178,7 +178,7 @@ Process: the librarian, the researchers, the skeptic, the three verifiers and th
 **What is open:** whether modern commentaries read the rich man as still impenitent, how they read the fixed chasm (v. 26), and whether they take the parable to describe the afterlife at all
 **What would settle it:** the notes on Luke 16:24–31 in two or more of these, read in full
 **Needs:** Bauckham 1991, The Rich Man and Lazarus
-**Tried:** 2026-12-20, refresh-node run: Plummer, 10th ed. 1914, read in full; Papaioannou, *Places of Punishment in the Synoptic Gospels* (Durham PhD thesis, 2004), read in full (the parable "cannot" be meant to reveal the afterlife in detail, p. 155; the rich man accepts his fate, p. 157); Bauckham 1991 abstract only (Crossref); the modern commentaries not reached; the impenitent reading found only in devotional books (snippets, Tier C) and as Lange's view, which Plummer reports and rejects.
+**Tried:** 2026-12-20, refresh-node run: Plummer, 10th ed. 1914, read in full; Papaioannou, *Places of Punishment in the Synoptic Gospels* (Durham PhD thesis, 2004), read in full (the parable "cannot" be meant to reveal the afterlife in detail, p. 155; the rich man accepts his fate, p. 157); Bauckham 1991 abstract only (Crossref); the modern commentaries not reached; the impenitent reading found only in devotional books (snippets, Tier C) and as Lange's view, which Plummer reports and rejects. 2026-12-20, clear-queue: Internet Archive full-text search in Bauckham's 1998 reprint (*The Fate of the Dead*) and Fitzmyer 1985 (snippets, no pages: Bauckham appears to deny that the parable offers a revelation of the afterlife; Fitzmyer calls the chasm unbridgeable; neither snippet says whether the rich man is impenitent); Marshall, Bock and Green not reached. No checker was run.
 **Verdict:**
 **Checked by:**
 
@@ -191,7 +191,7 @@ Process: the librarian, the researchers, the skeptic, the three verifiers and th
 **What is open:** what a scholar of the choice model makes of the book's trajectory, and whether he reads it as sealed at death
 **What would settle it:** the chapter read in full
 **Needs:** Walls 2010, The Great Divorce
-**Tried:** 2026-12-20, refresh-node run: Crossref (record); Cambridge Core (not opened); no open copy found. Stump 1986 (*Canadian Journal of Philosophy* 16/2, 181–198) also reached as a record only.
+**Tried:** 2026-12-20, refresh-node run: Crossref (record); Cambridge Core (not opened); no open copy found. Stump 1986 (*Canadian Journal of Philosophy* 16/2, 181–198) also reached as a record only. 2026-12-20, clear-queue: Internet Archive full-text search (snippets only, from a user upload of the 2013 online edition, not read through); Cambridge Core (not opened). No checker was run.
 **Verdict:**
 **Checked by:**
 
@@ -199,11 +199,11 @@ Process: the librarian, the researchers, the skeptic, the three verifiers and th
 **Status:** open
 **Kind:** lead
 **Node:** `Claims/Hell Is Self-Chosen Separation`
-**Source:** the works Bergmann 2024 (n. 1, p. 2) names for the challenge from admirable non-Christians: Hick (1997), Kitcher (2014), Schellenberg (2007), Goldberg (2014); and Jerry L. Walls, *Heaven, Hell, and Purgatory* (Brazos, 2015)
+**Source:** the works Bergmann 2024 (n. 1, p. 2) names for the wider challenge from admirable disagreers, which are about disagreement and pluralism: Hick (1997), Kitcher (2014), Schellenberg (2007), Goldberg (2014); and Jerry L. Walls, *Heaven, Hell, and Purgatory* (Brazos, 2015)
 **What the node says:** Disputed By: virtuous non-Christians are a hard case for the claim; Bergmann answers a dilemma they raise; Lewis holds that niceness "is God's gift".
-**What is open:** the objection in its proponents' own words, aimed at a hell people choose, and Walls's answer from postmortem choice
+**What is open:** a statement of the objection from moral virtue in an opponent's own words, aimed at a hell people choose, and Walls's answer from postmortem choice
 **What would settle it:** one proponent's statement read in full, and Walls 2015 on those who never had a fair chance
 **Needs:** Walls 2015, Heaven, Hell, and Purgatory
-**Tried:** 2026-12-20, refresh-node run: Bergmann 2024 read in full; Lewis, *Beyond Personality* (1945) and *Christian Behaviour* (1944) read in Digital Library of India scans; Adams 1993, Walls 1992 and 2015, Kinghorn 2019 (abstract only), Hodges 2010 and King 2021 not opened; PhilPapers and two university PDFs answered with bot checks.
+**Tried:** 2026-12-20, refresh-node run: Bergmann 2024 read in full; Lewis, *Beyond Personality* (1945) and *Christian Behaviour* (1944) read in Digital Library of India scans; Adams 1993, Walls 1992 and 2015, Kinghorn 2019 (abstract only), Hodges 2010 and King 2021 not opened; PhilPapers and two university PDFs answered with bot checks. 2026-12-20, clear-queue: Bergmann's n. 1 names works on disagreement and religious pluralism, not a moral objection to a chosen hell; Hick's text answered with a bot check (dropped); Walls 2015 reached as lending scan snippets only (he takes up those with little or no opportunity and Craig's Molinist answer). No checker was run.
 **Verdict:**
 **Checked by:**
