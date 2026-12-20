@@ -1,0 +1,25 @@
+---
+type: person
+kind: philosopher
+born: 21 February 1921, Baltimore
+died: 24 November 2002, Lexington, Massachusetts
+location: Harvard University, Massachusetts Institute of Technology, Cornell University
+status: sourced
+tags:
+  - public-square
+---
+# Description
+John Rawls was an American political philosopher who developed justice as fairness and political liberalism.[^wenar-sep][^loc-rawls] His work gave the idea of [[Public reason|public reason]] its modern form.[^quong-sep]
+
+# Work
+- *A Theory of Justice* (Harvard University Press, 1971).[^wenar-sep]
+- *Political Liberalism* (Columbia University Press, 1993).[^wenar-sep]
+- *The Law of Peoples* (Harvard University Press, 1999), which includes the essay "The Idea of Public Reason Revisited".[^wenar-sep][^rawls-1999]
+
+# Stated Position
+In "The Idea of Public Reason Revisited" he writes that comprehensive doctrines, "religious or nonreligious, may be introduced in public political discussion at any time, provided that in due course proper political reasons" are presented that support whatever the doctrines are said to support.[^rawls-1999]
+
+[^wenar-sep]: Leif Wenar, ["John Rawls"](https://plato.stanford.edu/entries/rawls/), *Stanford Encyclopedia of Philosophy*, revised 3 September 2025.
+[^loc-rawls]: Library of Congress, ["Rawls, John, 1921-2002"](https://id.loc.gov/authorities/names/n78081060.html), name authority record n78081060, for the dates and places of birth and death.
+[^quong-sep]: Jonathan Quong, ["Public Reason"](https://plato.stanford.edu/entries/public-reason/), *Stanford Encyclopedia of Philosophy*, revised 20 April 2022.
+[^rawls-1999]: John Rawls, "The Idea of Public Reason Revisited", in *The Law of Peoples* (Harvard University Press, 1999).
