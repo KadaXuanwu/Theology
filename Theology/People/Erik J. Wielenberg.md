@@ -5,6 +5,9 @@ location: DePauw University, Indiana
 status: sourced
 tags:
   - philosophy-of-religion
+sourced-with:
+  - Claude Sonnet 5.5
+  - Claude Opus 5.5
 ---
 # Description
 Erik J. Wielenberg is a philosopher at DePauw University who writes on ethics, atheism and meaning in life.[^wielenberg-2026] He argues that moral truths can be objective without God.[^craig-2020]

@@ -5,6 +5,9 @@ location: New York University
 status: sourced
 tags:
   - philosophy-of-religion
+sourced-with:
+  - Claude Sonnet 5.5
+  - Claude Opus 5.5
 ---
 # Description
 Sharon Street is a philosopher at New York University who works in metaethics.[^street-2006] She argues that evolutionary considerations count against realism about value and defends a constructivist alternative.[^street-2008]
