@@ -18,21 +18,21 @@ Points: 3 carried | 0 not carried, each with correction. 1: "pointless evil" is 
 Lint: 0 failures | 0 warnings on this node after three long sentences were split. The body is 1832 words of prose, past the 1500 where a split is proposed; the PR proposes two claims.
 Failing balance rules: 4 (one confessional source, Keller, which the points require, and no counter advocacy source; none is needed). The verifier also flagged point 3's parallel in ordinary life as answered without being stated from a source (see Effort).
 Scope: not carried, for want of an opened source or of words: cruciform responses (Moltmann known only from secondary snippets, Bonhoeffer's wording not fixed in a checked edition); Southgate and Dougherty on animal suffering (abstracts only); Lactantius and Glei on the attribution to Epicurus; Koistinen and Maitzen on how the field views the defence and sceptical theism; Murray's *Nature Red in Tooth and Claw*; Irenaeus IV.37–39. Each has an entry in the run's claim lists. Epicurus is named only inside Hume's quotation, so no person node was made for him.
-Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher and the person and term researchers ran on Sonnet 5.5; the theologian on Fable 5.2; both rulings, the writer, the verifier and the main session on Opus 5.5. Subagents consulted an advisor tool that answered as Fable 5.2. Served models were read from the subagent transcripts. People nodes created: Timothy Keller, Stephen J. Wykstra, Paul Draper. Glossary entries created: Problem of evil, Theodicy, Soul making, Horrendous evil, Hypothesis of indifference.
+Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher and the person and term researchers ran on Sonnet 5.5; the theologian on Fable 5.2; both rulings, the writer, the verifier and the main session on Opus 5.5. Subagents consulted an advisor tool that answered as Fable 5.2. Served models were read from the subagent transcripts. People nodes created: Timothy Keller, Stephen J. Wykstra, Paul Draper. Glossary entries created: Problem of evil, Theodicy, Soul making, Horrendous evil, Hypothesis of indifference. clear-queue ran one finder on Sonnet 5.5 over V1 to V14 and one cold checker on Opus 5.5 over the two it found in full: V1 confirmed (a third-party transcription of Mackie 1955), V14 confirmed (the PsyArXiv preprint, with the node brought to its "positive trend" and "prospective studies" wording); the other twelve stay open, with snippets, abstracts or nothing (Tried lines). Many routes were shut that day: Google Books and OpenAlex quotas, PhilPapers and PhilArchive 403.
 
 ---
 
 ### V1. Mackie 1955, the two added premises
-**Status:** open
+**Status:** confirmed
 **Kind:** content
 **Node:** `Arguments Against/Evil and Suffering Count Against a Good God`
 **Source:** J. L. Mackie, "Evil and Omnipotence", *Mind* 64/254 (1955), 200–212
 **What the node says:** Description: the contradiction needs two added premises, that a good being removes evil as far as it can and that an all powerful being faces no limits.
-**What is open:** the paraphrase was checked only against Internet Archive full-text snippets (a user upload of the article, and Weisberger 1999), which read "a good thing always eliminates evil as far as it can, and that there are no limits to what an omnipotent thing can do"
+**What is open:** nothing
 **What would settle it:** the article read in full, with the page
-**Tried:** 2026-12-20, source-node run (cold verifier): Beebe's IEP entry read in full (it quotes p. 200 only); Internet Archive full-text search, snippets only.
-**Verdict:** open
-**Checked by:** source-node run, 2026-12-20 (pipeline, not a human)
+**Tried:** 2026-12-20, source-node run (cold verifier): Beebe's IEP entry read in full (it quotes p. 200 only); Internet Archive full-text search, snippets only. 2026-12-20, clear-queue: ditext.com transcription of the article (header Mind 64/254, 1955, 200–212, page breaks marked), read in full; the Oxford Academic PDF answered 403.
+**Verdict:** The two added principles stand in the ditext.com transcription across pp. 200–201 by its page markers: "These additional principles are that good is opposed to evil, in such a way that a good thing always eliminates evil as far as it can, and that there are no limits to what an omnipotent thing can do." The node's paraphrase matches, and "positively irrational" is on p. 200. The transcription is a third-party copy, not the Mind printing.
+**Checked by:** clear-queue run, 2026-12-20 (pipeline, not a human)
 
 ### V2. Mackie 1982, p. 154, the antecedent of "this defence"
 **Status:** open
@@ -42,9 +42,10 @@ Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher
 **What the node says:** Description: in 1982 Mackie wrote that, the free will defence being "formally possible", theism's central doctrines are not shown "logically inconsistent with one another".
 **What is open:** the quotation is read through Beebe's IEP entry; Mackie's own sentence opens on "this defence", and a snippet of the lending scan places it in section (f) "The Free Will Defence, continued", which supports the reading but does not show the antecedent
 **What would settle it:** p. 154 read with the paragraph before it
-**Tried:** 2026-12-20, source-node run (cold verifier): IEP read in full; Internet Archive full-text search of the lending scan, snippets only.
-**Verdict:** open
-**Checked by:** source-node run, 2026-12-20 (pipeline, not a human)
+**Needs:** Mackie 1982, The Miracle of Theism
+**Tried:** 2026-12-20, source-node run (cold verifier): IEP read in full; Internet Archive full-text search of the lending scan, snippets only. 2026-12-20, clear-queue: Internet Archive full-text search of the cited printing, snippets only, no page visible; Google Books stopped at a bot check and its API quota, not passed.
+**Verdict:**
+**Checked by:**
 
 ### V3. Plantinga, Warranted Christian Belief, the tent passage
 **Status:** open
@@ -54,9 +55,10 @@ Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher
 **What the node says:** Countered By: seeing no St. Bernard in a tent, "[i]t is then probable that there is no St. Bernard in my tent"; seeing no noseeums, "this time it is not particularly probable that there are no noseeums in my tent".
 **What is open:** the wording was seen only in Internet Archive full-text snippets; the page is not confirmed (Keller's note gives pp. 466–67); the phrase "very small midges" was dropped because no snippet showed it
 **What would settle it:** the passage read in a full copy, with its page
-**Tried:** 2026-12-20, source-node run (cold verifier): Internet Archive full-text search, snippets only; CCEL's text of the book stopped at a bot check, not passed.
-**Verdict:** open
-**Checked by:** source-node run, 2026-12-20 (pipeline, not a human)
+**Needs:** Plantinga 2000, Warranted Christian Belief
+**Tried:** 2026-12-20, source-node run (cold verifier): Internet Archive full-text search, snippets only; CCEL's text of the book stopped at a bot check, not passed. 2026-12-20, clear-queue: Internet Archive full-text search of the cited printing, snippets only, no page visible; Google Books stopped at a bot check and its API quota, not passed.
+**Verdict:**
+**Checked by:**
 
 ### V4. Keller, The Reason for God, ch. 2
 **Status:** open
@@ -66,9 +68,10 @@ Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher
 **What the node says:** Countered By: Keller calls the inference "the fallacy at the heart of this argument", credits the illustration to Plantinga, says the argument assumes good reasons "would be accessible" to us and asks "why should that be the case?"; he reads Joseph as one whose "character was refined and strengthened by his trials". The person node gives the same illustration.
 **What is open:** the wording is exact in Internet Archive full-text snippets of lending scans; context and pages come from snippets and the index only
 **What would settle it:** chapter 2 and the Joseph passage read in a legitimate copy
-**Tried:** 2026-12-20, source-node run (cold verifier): Internet Archive full-text search, snippets only; the Penguin Random House sample read in full, which holds the introduction and contents but not chapter 2.
-**Verdict:** open
-**Checked by:** source-node run, 2026-12-20 (pipeline, not a human)
+**Needs:** Keller 2008, The Reason for God
+**Tried:** 2026-12-20, source-node run (cold verifier): Internet Archive full-text search, snippets only; the Penguin Random House sample read in full, which holds the introduction and contents but not chapter 2. 2026-12-20, clear-queue: Internet Archive full-text search of the cited printing, snippets only, no page visible; Google Books stopped at a bot check and its API quota, not passed.
+**Verdict:**
+**Checked by:**
 
 ### V5. Keller, Walking with God through Pain and Suffering
 **Status:** open
@@ -78,9 +81,10 @@ Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher
 **What the node says:** Work: the book treats the story of Joseph and his brothers, and Genesis 50:20.
 **What is open:** snippets only; whether this book also reads Joseph as character formation is unconfirmed, so neither node says it
 **What would settle it:** the Joseph chapter read in a legitimate copy
-**Tried:** 2026-12-20, source-node run (cold verifier): Internet Archive full-text search, snippets only (person researcher).
-**Verdict:** open
-**Checked by:** source-node run, 2026-12-20 (pipeline, not a human)
+**Needs:** Keller 2013, Walking with God through Pain and Suffering
+**Tried:** 2026-12-20, source-node run (cold verifier): Internet Archive full-text search, snippets only (person researcher). 2026-12-20, clear-queue: Internet Archive full-text search, nothing beyond the run's snippets; Google Books stopped at a bot check and its API quota, not passed.
+**Verdict:**
+**Checked by:**
 
 ### V6. Wykstra 1984, the CORNEA wording
 **Status:** open
@@ -90,9 +94,10 @@ Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher
 **What the node says:** Work: the CORNEA principle in quotation.
 **What is open:** the quotation is joined from three Internet Archive snippets of reprints and citing books
 **What would settle it:** the paper, or a reprint, read in full
-**Tried:** 2026-12-20, source-node run (cold verifier): Springer page (paywall); Internet Archive full-text search, snippets only (person researcher).
-**Verdict:** open
-**Checked by:** source-node run, 2026-12-20 (pipeline, not a human)
+**Needs:** Wykstra 1984, The Humean Obstacle to Evidential Arguments from Suffering
+**Tried:** 2026-12-20, source-node run (cold verifier): Springer page (paywall); Internet Archive full-text search, snippets only (person researcher). 2026-12-20, clear-queue: Internet Archive full-text search, snippets of reprints and citing books only; Springer page, paywall; PhilPapers and PhilArchive answered 403.
+**Verdict:**
+**Checked by:**
 
 ### V7. Wenham, Genesis 16–50
 **Status:** open
@@ -102,9 +107,10 @@ Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher
 **What the node says:** Countered By: "a story of divine providence summed up in 50:20".
 **What is open:** snippet only (the scan reads "It is a story of divine providence summed up in 50:20"); the page was not seen
 **What would settle it:** the page read in a full copy
-**Tried:** 2026-12-20, source-node run (cold verifier): Internet Archive full-text search, snippets only.
-**Verdict:** open
-**Checked by:** source-node run, 2026-12-20 (pipeline, not a human)
+**Needs:** Wenham 1994, Genesis 16–50
+**Tried:** 2026-12-20, source-node run (cold verifier): Internet Archive full-text search, snippets only. 2026-12-20, clear-queue: Internet Archive full-text search of the cited printing, snippets only, no page visible; Google Books stopped at a bot check and its API quota, not passed.
+**Verdict:**
+**Checked by:**
 
 ### V8. Hick, Evil and the God of Love, "vale of soul-making"
 **Status:** open
@@ -114,9 +120,10 @@ Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher
 **What the node says:** Countered By: Hick's account calls the world a "vale of soul-making".
 **What is open:** snippet only; the next sentence on Hick rests on Tooley's SEP entry, read in full, which quotes the 1977 second edition, pp. 255–256
 **What would settle it:** the phrase located with its page in either edition
-**Tried:** 2026-12-20, source-node run (cold verifier): Internet Archive full-text search, snippets only; Tooley's SEP entry read in full.
-**Verdict:** open
-**Checked by:** source-node run, 2026-12-20 (pipeline, not a human)
+**Needs:** Hick 1966, Evil and the God of Love
+**Tried:** 2026-12-20, source-node run (cold verifier): Internet Archive full-text search, snippets only; Tooley's SEP entry read in full. 2026-12-20, clear-queue: Internet Archive full-text search of Hick's own scans did not surface the phrase; Google Books stopped at a bot check and its API quota, not passed.
+**Verdict:**
+**Checked by:**
 
 ### V9. Howard-Snyder 2013
 **Status:** open
@@ -126,9 +133,10 @@ Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher
 **What the node says:** Countered By: Mackie's version failed but, "contrary to current mythology", the free will defence did not establish it.
 **What is open:** abstract only (OpenAlex)
 **What would settle it:** the chapter, or an author manuscript, read in full
-**Tried:** 2026-12-20, source-node run (cold verifier): OpenAlex abstract; the Wiley page stopped at a bot check, not passed; Internet Archive search, nothing.
-**Verdict:** open
-**Checked by:** source-node run, 2026-12-20 (pipeline, not a human)
+**Needs:** Howard-Snyder 2013, The Logical Problem of Evil
+**Tried:** 2026-12-20, source-node run (cold verifier): OpenAlex abstract; the Wiley page stopped at a bot check, not passed; Internet Archive search, nothing. 2026-12-20, clear-queue: Howard-Snyder's Western Washington University page answered 403; PhilPapers and PhilArchive answered 403; OpenAlex daily budget used up; nothing found.
+**Verdict:**
+**Checked by:**
 
 ### V10. Sterba 2019
 **Status:** open
@@ -138,9 +146,10 @@ Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher
 **What the node says:** Countered By: a 2019 book revives a logical argument from the amount of evil.
 **What is open:** the publisher's description only
 **What would settle it:** the book's introduction read
-**Tried:** 2026-12-20, source-node run (cold verifier): Springer page (description only).
-**Verdict:** open
-**Checked by:** source-node run, 2026-12-20 (pipeline, not a human)
+**Needs:** Sterba 2019, Is a Good God Logically Possible?
+**Tried:** 2026-12-20, source-node run (cold verifier): Springer page (description only). 2026-12-20, clear-queue: SpringerLink: not open access, abstract and description only. Lead not read: Feser 2021 in Religions (CC BY) discusses the book; MDPI answered 403.
+**Verdict:**
+**Checked by:**
 
 ### V11. Draper 2025, chs. 4 and 8, and Draper 1989
 **Status:** open
@@ -150,9 +159,10 @@ Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher
 **What the node says:** Limits: Draper grants that sceptical theism "seriously challenges" arguments like Rowe's and argues it cannot refute his own; he holds that core theism has "a very low intrinsic probability". The person node quotes the book's abstract. Description and Based On give the 1989 argument as Tooley's SEP entry reports it.
 **What is open:** the 2025 book was seen as chapter abstracts only, and the 1989 paper only through Tooley's SEP entry, so Draper's form and the crux rest on Tier B carriers
 **What would settle it:** ch. 8 and the 1989 paper read in full
-**Tried:** 2026-12-20, source-node run (cold verifier): Crossref and OUP chapter abstracts; academic.oup.com stopped at a bot check, not passed; JSTOR not tried (subscription).
-**Verdict:** open
-**Checked by:** source-node run, 2026-12-20 (pipeline, not a human)
+**Needs:** Draper 2025, Atheism and the Problem of Evil
+**Tried:** 2026-12-20, source-node run (cold verifier): Crossref and OUP chapter abstracts; academic.oup.com stopped at a bot check, not passed; JSTOR not tried (subscription). 2026-12-20, clear-queue: nothing found; OUP stopped at a bot check, not passed; Google Books stopped at a bot check and its API quota, not passed.
+**Verdict:**
+**Checked by:**
 
 ### V12. Swinburne 2004
 **Status:** open
@@ -162,9 +172,10 @@ Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher
 **What the node says:** Limits: theism is "a very simple hypothesis" whose probability evil does not "significantly diminish".
 **What is open:** the publisher's abstract only
 **What would settle it:** the passages read with their pages
-**Tried:** 2026-12-20, source-node run (cold verifier): OUP abstract.
-**Verdict:** open
-**Checked by:** source-node run, 2026-12-20 (pipeline, not a human)
+**Needs:** Swinburne 2004, The Existence of God
+**Tried:** 2026-12-20, source-node run (cold verifier): OUP abstract. 2026-12-20, clear-queue: Internet Archive full-text search confirms "a very simple hypothesis" in a snippet, not "significantly diminish"; no page visible; Google Books stopped at a bot check and its API quota, not passed.
+**Verdict:**
+**Checked by:**
 
 ### V13. Frazier et al. 2009
 **Status:** open
@@ -174,18 +185,19 @@ Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher
 **What the node says:** Limits: the Posttraumatic Growth Inventory "does not appear to measure actual pre- to posttrauma change".
 **What is open:** abstract only, where the wording is verbatim
 **What would settle it:** the article read in full
-**Tried:** 2026-12-20, source-node run (cold verifier): PubMed abstract.
-**Verdict:** open
-**Checked by:** source-node run, 2026-12-20 (pipeline, not a human)
+**Needs:** Frazier 2009, Does Self-Reported Posttraumatic Growth Reflect Genuine Positive Change?
+**Tried:** 2026-12-20, source-node run (cold verifier): PubMed abstract. 2026-12-20, clear-queue: nothing found: no author or institutional copy surfaced; web search engines refuse a script; PhilPapers answered 403.
+**Verdict:**
+**Checked by:**
 
 ### V14. Mangelsdorf, Eid and Luhmann 2019
-**Status:** open
+**Status:** confirmed
 **Kind:** content
 **Node:** `Arguments Against/Evil and Suffering Count Against a Good God`
 **Source:** Judith Mangelsdorf, Michael Eid and Maike Luhmann, "Does Growth Require Suffering? A Systematic Review and Meta-Analysis on Genuine Posttraumatic and Postecstatic Growth", *Psychological Bulletin* 145/3 (2019), 302–338
 **What the node says:** Limits: 122 longitudinal studies; gains after good and bad events alike; in most studies with control groups the groups "did not significantly differ".
-**What is open:** abstract only
+**What is open:** nothing
 **What would settle it:** the article read in full
-**Tried:** 2026-12-20, source-node run (cold verifier): PubMed abstract; Crossref.
-**Verdict:** open
-**Checked by:** source-node run, 2026-12-20 (pipeline, not a human)
+**Tried:** 2026-12-20, source-node run (cold verifier): PubMed abstract; Crossref. 2026-12-20, clear-queue: PsyArXiv preprint (doi 10.31234/osf.io/vkys2, marked in press for Psychological Bulletin), read in full; PubMed abstract of the version of record.
+**Verdict:** The abstract of both the preprint and the version of record reports 122 longitudinal studies, "a positive trend" for self esteem, positive relationships and mastery "in prospective studies after both positive and negative events", and that "In the majority of studies with control groups, results did not significantly differ between event and control group". The preprint's control group section (pp. 55–56) agrees. The node now says "in prospective studies" and "a positive trend". Journal pages not read.
+**Checked by:** clear-queue run, 2026-12-20 (pipeline, not a human)
