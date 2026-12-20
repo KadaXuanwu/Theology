@@ -17,6 +17,7 @@ C. S. Lewis was a scholar of medieval and renaissance literature who taught at O
 
 # Work
 - *The Problem of Pain* (1940).[^heck-chronology]
+- *Beyond Personality: The Christian Idea of God* (1944).[^heck-chronology]
 - *The Great Divorce* (1945).[^heck-chronology]
 - *Miracles* (1947).[^heck-chronology]
 - *Surprised by Joy* (1955).[^heck-chronology]
