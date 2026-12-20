@@ -13,7 +13,7 @@ Rulings: crux held in substance (ruling 1: whether a necessarily good God is a l
 Crux: The argument stands or falls on whether a necessarily good God explains objective moral facts better than the views that keep them without God.
 Strong counter: Moral realism without God, joined to Wielenberg's charge that Craig's divine command theory posits unexplained necessary connections of its own.
 Points: 4 carried | 0 not carried. Points 2 and 4 are carried as what Keller writes, at snippet access, with their limits beside them. Point 3 is carried from Plantinga's lecture notes, which say "nontheistic", not "secular evolutionary"; the "we just evolved" wording is Keller's bracket.
-Lint: LINTRESULT
+Lint: 0 failures | no length or sentence warnings on the node, the two people or the three terms; 14 link warnings where publishers and the Wayback Machine refuse the checker (403, 503, 429), all URLs opened by hand or by Crossref during the run
 Failing balance rules: rule 4 (three confessional sources, no counter advocacy; the counter rests on academic sources); rule 5 (continental scholarship not checked). The academic share sits at exactly half, and two of the academic citations (Wielenberg 2014, the Philosophia Christi exchange) are cited at record level for where the debate was published.
 Debate models: opening cards Claude Sonnet 5.5 (for) and Claude Fable 5.2 (against); the response round ran both on Claude Sonnet 5.5 to stay within the run's budget. No second cold verifier ran on the arbiter's fixes, and the two person nodes and three terms had no cold verifier.
 
