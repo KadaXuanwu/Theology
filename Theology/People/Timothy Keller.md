@@ -9,6 +9,7 @@ tags:
   - apologetics
   - evil
 sourced-with:
+  - Claude Fable 5.2
   - Claude Sonnet 5.5
 ---
 # Description
