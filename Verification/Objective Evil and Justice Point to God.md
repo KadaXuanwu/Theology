@@ -27,6 +27,7 @@ Debate models: opening cards Claude Sonnet 5.5 (for) and Claude Fable 5.2 (again
 **What would settle it:** Chapters 2 and 9 of the 2008 Dutton printing, read in full, with pages.
 **Needs:** Keller 2008, The Reason for God
 **Tried:** 2026-12-20, source-node: publisher excerpt (Introduction only); Internet Archive full-text search of the lending scan (snippets); Google Books (no preview reached).
+2026-12-20, clear-queue: Internet Archive full-text search of the 2008 scans (snippet hits only); no open copy.
 **Verdict:**
 **Checked by:**
 
@@ -40,6 +41,7 @@ Debate models: opening cards Claude Sonnet 5.5 (for) and Claude Fable 5.2 (again
 **What would settle it:** The essay in the 1993 volume, with the page.
 **Needs:** Plantinga 1993, A Christian Life Partly Lived
 **Tried:** 2026-12-20, source-node: Internet Archive full-text search (no hit in the volume); quotations in Keller 2008 and third-party books.
+2026-12-20, clear-queue: Internet Archive full-text search (no hit in the 1993 volume); no open copy found.
 **Verdict:**
 **Checked by:**
 
@@ -53,6 +55,7 @@ Debate models: opening cards Claude Sonnet 5.5 (for) and Claude Fable 5.2 (again
 **What would settle it:** The full article.
 **Needs:** Plantinga 2010, Naturalism, Theism, Obligation and Supervenience
 **Tried:** 2026-12-20, source-node: OpenAlex abstract; publisher PDF refused (403).
+2026-12-20, clear-queue: Asbury repository PDF located, blocked by a Cloudflare challenge, not read.
 **Verdict:**
 **Checked by:**
 
@@ -66,6 +69,7 @@ Debate models: opening cards Claude Sonnet 5.5 (for) and Claude Fable 5.2 (again
 **What would settle it:** The full article.
 **Needs:** Wielenberg 2009, In Defense of Non-Natural, Non-Theistic Moral Realism
 **Tried:** 2026-12-20, source-node: OpenAlex abstract; publisher and PhilArchive copies refused plain requests.
+2026-12-20, clear-queue: Asbury repository PDF located, blocked by a Cloudflare challenge, not read.
 **Verdict:**
 **Checked by:**
 
@@ -79,18 +83,19 @@ Debate models: opening cards Claude Sonnet 5.5 (for) and Claude Fable 5.2 (again
 **What would settle it:** The book's chapters 1 and 2 and the three exchange papers.
 **Needs:** Wielenberg 2014, Robust Ethics
 **Tried:** 2026-12-20, source-node: Crossref records; OUP and Philosophia Christi pages refused (403).
+2026-12-20, clear-queue: not worked by the finder within the run budget.
 **Verdict:**
 **Checked by:**
 
 ### V6. Editor and pages of the printed Two Dozen arguments
-**Status:** open
+**Status:** confirmed
 **Kind:** metadata
 **Node:** `Arguments For/Objective Evil and Justice Point to God`
 **Source:** Alvin Plantinga, "Appendix: Two Dozen (or so) Theistic Arguments", in *Alvin Plantinga*, ed. Deane-Peter Baker (Cambridge University Press, 2007), 203–228.
 **What the node says:** The node quotes the lecture notes, read in full in the Wayback copy, and cites the 2007 printing as the version of record.
-**What is open:** The editor's name and the page range come from a researcher's record and were not confirmed against Crossref or the publisher.
+**What is open:** nothing
 **What would settle it:** The Cambridge Core record for the chapter.
-**Needs:** Baker 2007, Alvin Plantinga
 **Tried:** 2026-12-20, source-node: Crossref query on the chapter DOI returned no editor field.
-**Verdict:**
-**Checked by:**
+2026-12-20, clear-queue: Crossref book record 10.1017/CBO9780511611247 gives editor Deane-Peter Baker; chapter record 10.1017/CBO9780511611247.010 gives the title and pages 203–228.
+**Verdict:** Crossref confirms the footnote: editor Deane-Peter Baker (book record), title "Appendix: Two Dozen (or so) Theistic Arguments" and pages 203–228 (chapter record).
+**Checked by:** clear-queue run, 2026-12-20 (pipeline, not a human)
