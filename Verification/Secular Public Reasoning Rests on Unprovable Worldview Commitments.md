@@ -18,7 +18,7 @@ Points: 1 carried (point 4, attributed to Keller) | 3 carried in part (point 1 w
 Lint: 0 failures | warnings on the node: two Wiley DOIs and the four LC authority links answer 403 to the link checker (live pages); two sentences over 30 words were split.
 Failing balance rules: rule 4 (advocacy from one camp only: Keller, confessional, attributed and carrying no fact alone); rule 3 in part (the main case's best Tier A book sources were unopened, so both sides rest at full on the encyclopedia).
 Access note: seven law review entries were first read through Wayback captures of repository PDFs whose live address answers with a bot check. That route is forbidden; the entries were set to access none and nothing in the node rests on them.
-People and terms: John Rawls, Robert Audi, Stephen L. Carter, Michael J. Perry, Jonathan Quong, Public reason and Functional definition of religion written in this run by one research agent; no cold verifier pass on them (see V12 to V14).
+People and terms: John Rawls, Robert Audi, Stephen L. Carter, Michael J. Perry, Jonathan Quong, Public reason and Functional definition of religion written in this run by one research agent; one cold verifier pass over them after the node was built (see V12 to V14).
 clear-queue: not run on these entries in this run, for want of budget. The Tried lines below are this run's own attempts.
 
 ---
@@ -176,6 +176,7 @@ clear-queue: not run on these entries in this run, for want of budget. The Tried
 **What would settle it:** the three books at the quoted passages.
 **Needs:** a verifier pass
 **Tried:** 2026-12-20, source-node person agent: Internet Archive full-text search (lawofpeoples0000john, democraticauthor0000audi, cultureofdisbel000cart).
+**Tried:** 2026-12-20, source-node cold verifier: Rawls's proviso matched word for word in Yilmaz 2014 (OAPEN, open access), which quotes Rawls 1997, p. 777; the node now reads "reasonable comprehensive doctrines" and "non-religious" as there. Audi's sentence was not whole in one snippet, so it is now two quotes, each whole in one snippet. Carter's sentence sits whole in one snippet. Pages still open.
 **Verdict:**
 **Checked by:**
 
@@ -198,9 +199,9 @@ clear-queue: not run on these entries in this run, for want of budget. The Tried
 **Node:** `People/John Rawls`, `People/Robert Audi`, `People/Stephen L. Carter`, `People/Michael J. Perry`, `People/Jonathan Quong`, `Glossary/Public reason`, `Glossary/Functional definition of religion`
 **Source:** the seven nodes as written
 **What the node says:** dates, posts, works and definitions, each footnoted to an authority file, a faculty page or a signed SEP entry, read in full by the agent that wrote them.
-**What is open:** no second agent checked them cold.
+**What is open:** a cold verifier passed the dates (LC authority records opened as JSON), posts, definitions and quotations and fixed three lines. Not confirmed: the publishers and years of Audi's 2000 and 2011 books, Quong's 2020 book year, that *The Law of Peoples* reprints the 1997 essay, and "principle of secular rationale" as Audi's own name for it.
 **What would settle it:** one cold verifier pass over the seven nodes.
 **Needs:** a verifier pass
-**Tried:** 2026-12-20, source-node: not run, for want of budget.
+**Tried:** 2026-12-20, source-node: one cold verifier pass (Sonnet 5.5), about 14 checks.
 **Verdict:**
 **Checked by:**
