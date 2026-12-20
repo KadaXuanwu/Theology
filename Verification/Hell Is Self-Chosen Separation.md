@@ -3,6 +3,24 @@
 Open source checks for `Theology/Claims/Hell Is Self-Chosen Separation.md`. Format is in [README.md](README.md).
 
 ## Run record
+Built: 2026-12-20, refresh-node, Refresh mode (ticket #157: a scoped expansion of a sourced node, run under refresh-node with source-node's verification standard), stays sourced
+Fields: scholarship (Lewis and the character trajectory), text (Romans 1:24, Luke 16:19–31), philosophy of religion with steelman (the virtuous nonbeliever objection). No librarian and no further domain fields: the ticket named the gaps. FIELDS TOUCHED named biblical studies, systematic theology and moral psychology. The first two sit inside the text and philosophy lists; for the third (whether outward virtue and pride sit together) no source measures it, so none was commissioned.
+Sources: 31 total | academic 16 | neutral-secondary 11 | confessional 4 | counter 0 | academic share 52%
+Best source: main A, academic (Bergmann 2024, read in full, for the reply to the new objection; the rest as in the record below) | counter A, academic (Talbott 2001 and 2004, author typescripts read in full)
+Continental: Godet (1883) and Meyer (1884) read in full in English translation. Modern continental work not checked this run.
+Newest academic source: 2024 (Bergmann, read in full)
+Sentences: 16 checked | 8 supported | 6 fixed | 0 cut | 0 unopened | 2 protected-flag. One cold verifier checked the new and changed sentences and ran the whole node passes; the sentences that passed on 2026-12-12 were not re-checked against their sources. The fixes: the Great Divorce quotation had joined "may will" to "a day when you can do that no longer", where "that" is repenting, and now says so; Bergmann answers the dilemma rather than pressing it, and his first horn is "better than all non-Christians"; "Lewis answers" became "Lewis holds"; the Lewis footnote cites ch. 9 only; Plummer is cited as the 10th edition read, and Meyer under his 1884 copyright with the 1889 printing read. The two protected-flags were two Limits sentences the writer had cut for length (the door sayings commentary line and the line on 2 Thessalonians, Walls and Swinburne); both are back. On the verifier's inference check, Romans 1:24 and Luke 16 moved from Based On to Limits: no source read ties Romans 1:24 to hell, and the critical commentary read on Luke 16 rejects the impenitent reading. After the verifier the arbiter trimmed five new sentences by a word or two to hold the cap, without changing what they claim.
+Effort: less on the main case, as before. Inside the new bullet the objection is stated through the philosopher who answers it; the authors Bergmann names for the wider challenge (Hick, Kitcher, Schellenberg, Goldberg) are not in the node (V13).
+Rulings: not run. The ticket named the additions, and none bears on the crux or displaces Talbott's dilemma as the strong counter; the direct counter to the trajectory version, Talbott's note on a "bad character", was added to his bullet.
+Crux: The claim turns on what keeps a person in hell after death.
+Strong counter: Talbott's: no one could freely reject God forever, since a fully informed choice would be too irrational to be free and an uninformed one rejects only a caricature.
+Points: none, the node has no points list.
+Lint: LINTRESULT
+Failing balance rules: 3 (part: the defenders' own Tier A work on the choice model is still reached through Talbott). 4 (four confessional sources, none counter). 6 and 7 (the exegesis rests on commentaries of 1883 to 1914; modern commentaries on Romans 1:24 and Luke 16 were not reached, V10 and V11, and Limits names only the 2 Thessalonians and door sayings gaps, for want of words).
+Scope: "monument to freedom", which the ticket names, is not in *The Great Divorce* (Faded Page text searched); the nearest passage is the ch. 13 speech on Freedom and Time, which the node does not use. The book says its afterlife is "solely an imaginative supposal" and leaves open when the choice is sealed ("Do not fash yourself with such questions", ch. 9), so the node cites it for the trajectory only. Keller's trajectory line in *The Reason for God* (2008) was seen as a snippet and left out under the ticket's decision. *Mere Christianity* and *The Last Battle* (Emeth) were reached only as snippets and are not used. A Lange reading of Luke 16:24 as lasting arrogance is known only through Plummer, who rejects it; devotional books carry it (Tier C, not used). The body is at 2000 words; the earlier proposal to split Talbott's dilemma into a claim of its own stands and would make room for the objection's proponents and modern commentary.
+Process: the three researchers ran on Sonnet 5.5; the verifier and the main session, which wrote the additions, on Opus 5.5; both consulted an advisor that answered as Fable 5.2. Served models read from the subagent transcripts. No person or term node was created: Bergmann and Lewis have nodes, and the commentators are named only in footnotes.
+
+## Earlier run record (2026-12-12)
 Built: 2026-12-12, source-node, Source mode
 Fields: text, material, scholarship, steelman, philosophy, church history and historical theology; psychology added after FIELDS TOUCHED (cognitive science of religion and psychology). Other fields named under FIELDS TOUCHED (lexicography, Septuagint studies, systematic theology, text criticism) sit inside the text, scholarship and history scopes, and no further field was commissioned. Nothing from the material or psychology lists reached the node: the material list found nothing that bears on separation or choice, and the psychology list studies earthly life, which the claim is not about.
 Sources: 25 total | academic 12 | neutral-secondary 9 (three signed encyclopedia entries by academics: Talbott SEP, Kvanvig SEP, Ragland IEP; primary texts in translation: Irenaeus, Origen, Aquinas, Augustine, Lewis; Bible translations) | confessional 4 (Catechism, 1999 papal audience, 1910 Catholic Encyclopedia, Westminster Confession) | counter 0 | academic share 48% (12 of 25; 60% if the three signed encyclopedia entries are counted as academic, as the writer did)
@@ -137,3 +155,55 @@ Process: the librarian, the researchers, the skeptic, the three verifiers and th
 **Tried:** 2026-12-12, source-node run: Crossref (chapter record, 179–200); OUP (403); Internet Archive full-text search (snippets confirm the phrases stand in the 1989 printing, no context); Talbott's SEP entry (full). 2026-12-12, clear-queue: Internet Archive full-text search on the library scan responsibilityat0000swin (chained snippets; a user upload of the book also matched and was not used). The node had quoted the sentence as Talbott gives it, "we shall never [again] desire or seek what we have missed"; it now quotes the printed words and cites Swinburne 1989.
 **Verdict:** The printed sentence reads "once our will is fixed for bad, we shall never desire or seek to get what we have missed" (snippet of the 1989 printing); Talbott's quotation adds "[again]" and drops "to get". The node now quotes the printing, with "writes", not "holds", until the context is read, cites Swinburne 1989, and keeps Talbott's SEP entry for his use of the line.
 **Checked by:** clear-queue run, 2026-12-12 (pipeline, not a human)
+
+### V10. Modern commentaries on Romans 1:24
+**Status:** open
+**Kind:** lead
+**Node:** `Claims/Hell Is Self-Chosen Separation`
+**Source:** C. E. B. Cranfield, *Romans* 1, International Critical Commentary (T&T Clark, 1975); James D. G. Dunn, *Romans 1–8*, Word Biblical Commentary 38A (Word, 1988); Joseph A. Fitzmyer, *Romans*, Anchor Bible 33 (Doubleday, 1993); Douglas J. Moo, *The Epistle to the Romans*, NICNT (Eerdmans, 1996); Robert Jewett, *Romans*, Hermeneia (Fortress, 2007)
+**What the node says:** Limits: in Romans 1:24 God "gave them over" (παρέδωκεν); 19th century commentaries read it as punishment, not bare permission (Godet 1883, Meyer 1884).
+**What is open:** whether modern critical commentaries read the handing over the same way, and whether any ties it to judgment after death or to a hell people choose
+**What would settle it:** the notes on Romans 1:24 in two or more of these, read in full
+**Needs:** Moo 1996, The Epistle to the Romans
+**Tried:** 2026-12-20, refresh-node run: Sanday and Headlam 1896, Godet 1883 and Meyer 1889 read in full (public domain scans); about 20 searches for a scholarly source tying Romans 1:24 to hell as self-chosen found only popular books (Tier C); the modern commentaries above not reached; a Gaventa article in *Australian Biblical Review* (2005) seen in one citing book's snippet, no Crossref record.
+**Verdict:**
+**Checked by:**
+
+### V11. Modern commentaries on Luke 16:19–31
+**Status:** open
+**Kind:** lead
+**Node:** `Claims/Hell Is Self-Chosen Separation`
+**Source:** Richard Bauckham, "The Rich Man and Lazarus: The Parable and the Parallels", *New Testament Studies* 37/2 (1991), 225–246; I. Howard Marshall, *The Gospel of Luke*, NIGTC (Paternoster, 1978); Joseph A. Fitzmyer, *The Gospel According to Luke X–XXIV*, Anchor Bible 28A (Doubleday, 1985); Darrell L. Bock, *Luke 9:51–24:53*, BECNT (Baker, 1996); Joel B. Green, *The Gospel of Luke*, NICNT (Eerdmans, 1997)
+**What the node says:** Limits: in Luke 16:19–31 the rich man still asks for Lazarus, but an 1896 commentary finds him "so humbled by his pain" (Plummer).
+**What is open:** whether modern commentaries read the rich man as still impenitent, how they read the fixed chasm (v. 26), and whether they take the parable to describe the afterlife at all
+**What would settle it:** the notes on Luke 16:24–31 in two or more of these, read in full
+**Needs:** Bauckham 1991, The Rich Man and Lazarus
+**Tried:** 2026-12-20, refresh-node run: Plummer, 10th ed. 1914, read in full; Papaioannou, *Places of Punishment in the Synoptic Gospels* (Durham PhD thesis, 2004), read in full (the parable "cannot" be meant to reveal the afterlife in detail, p. 155; the rich man accepts his fate, p. 157); Bauckham 1991 abstract only (Crossref); the modern commentaries not reached; the impenitent reading found only in devotional books (snippets, Tier C) and as Lange's view, which Plummer reports and rejects.
+**Verdict:**
+**Checked by:**
+
+### V12. Walls on The Great Divorce
+**Status:** open
+**Kind:** lead
+**Node:** `Claims/Hell Is Self-Chosen Separation`
+**Source:** Jerry L. Walls, "*The Great Divorce*", in Robert MacSwain and Michael Ward, eds., *The Cambridge Companion to C. S. Lewis* (Cambridge University Press, 2010), 251–264
+**What the node says:** Origins: Lewis's *The Great Divorce* gives the trajectory account in a dream whose afterlife he calls "solely an imaginative supposal".
+**What is open:** what a scholar of the choice model makes of the book's trajectory, and whether he reads it as sealed at death
+**What would settle it:** the chapter read in full
+**Needs:** Walls 2010, The Great Divorce
+**Tried:** 2026-12-20, refresh-node run: Crossref (record); Cambridge Core (not opened); no open copy found. Stump 1986 (*Canadian Journal of Philosophy* 16/2, 181–198) also reached as a record only.
+**Verdict:**
+**Checked by:**
+
+### V13. Who presses the virtuous nonbeliever objection
+**Status:** open
+**Kind:** lead
+**Node:** `Claims/Hell Is Self-Chosen Separation`
+**Source:** the works Bergmann 2024 (n. 1, p. 2) names for the challenge from admirable non-Christians: Hick (1997), Kitcher (2014), Schellenberg (2007), Goldberg (2014); and Jerry L. Walls, *Heaven, Hell, and Purgatory* (Brazos, 2015)
+**What the node says:** Disputed By: virtuous non-Christians are a hard case for the claim; Bergmann answers a dilemma they raise; Lewis holds that niceness "is God's gift".
+**What is open:** the objection in its proponents' own words, aimed at a hell people choose, and Walls's answer from postmortem choice
+**What would settle it:** one proponent's statement read in full, and Walls 2015 on those who never had a fair chance
+**Needs:** Walls 2015, Heaven, Hell, and Purgatory
+**Tried:** 2026-12-20, refresh-node run: Bergmann 2024 read in full; Lewis, *Beyond Personality* (1945) and *Christian Behaviour* (1944) read in Digital Library of India scans; Adams 1993, Walls 1992 and 2015, Kinghorn 2019 (abstract only), Hodges 2010 and King 2021 not opened; PhilPapers and two university PDFs answered with bot checks.
+**Verdict:**
+**Checked by:**
