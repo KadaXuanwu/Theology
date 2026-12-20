@@ -19,6 +19,6 @@ Michael J. Perry is a legal scholar and Woodruff Professor of Law Emeritus at Em
 - *Under God? Religious Faith and Liberal Democracy* (Cambridge University Press, 2003).[^emory-perry]
 
 # Stated Position
-None found in print on the truth of Christianity. His books argue what role religious arguments may play in political debate.[^emory-perry]
+None found in print on the question.
 
 [^emory-perry]: Emory University School of Law, ["Michael J. Perry"](https://law.emory.edu/faculty/faculty-emeritus/perry-profile.html), faculty profile. The birth year is from the Library of Congress [name authority record](https://id.loc.gov/authorities/names/n82051386.html), n82051386.
