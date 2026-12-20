@@ -15,7 +15,7 @@ Rulings: crux held in both orders | strong counter held in both orders. Both pla
 Crux: The argument turns on whether the record of natural explanations replacing supernatural ones counts against a single reported act of God such as the resurrection, or only against supernatural explanations of things that recur.
 Strong counter: Moving from the success of methodological naturalism to the denial of miracles is a philosophical step, not a scientific finding, and everything then depends on the details of specific cases (Plantinga; McGrew and Larmer).
 Points: 7 carried in part | 2 not carried. Not carried as worded: the streetlight analogy (Plantinga's own sentence in *Warranted Christian Belief*, 2000, seen only as snippets and apparently aimed at historical biblical criticism; CCEL's copy answers a bot check); "circular" (the conflict writers read argue an evidential bridge, not an entailment); Christian Smith on the warfare model (nothing read ties his thesis to it); McGrath and Berger on scientists' unbelief (no such text found); Gould against Dawkins and the 1992 "equally compatible with atheism" line (secondary relays only); Nagel (his 2006 review and *Mind and Cosmos* not read); Keller's "poetic song" (he calls Genesis 1 "exalted prose narrative"); Psalms as poetry; Keller on Matthew 28:17 and miracles as "foretastes" (not found, snippet only).
-Lint: see the delivery; `npm run check` run before the commit.
+Lint: 0 failures | 0 warnings on the node at about 1950 words after three long sentences were split. Five links answer 429 or 403 to the link checker (Wayback rate limits, DOI bot checks), not dead. On the new nodes, only Gould's Wayback copy (429) and Collins's LC record (403).
 Failing balance rules: 1 holds at 55% only on generous venue calls. 8: the 2018 genetics paper is attributed by venue, not by author name, to avoid a person node the budget could not carry. 4 is cleared by counting *The God Delusion* as counter register.
 People and terms: Richard Dawkins, Daniel Dennett, Sam Harris, Stephen Jay Gould, John Macquarrie, Francis S. Collins, Ian Barbour and James H. Leuba written, and the glossary entries Methodological naturalism and Philosophical naturalism (82 checked | 82 supported | 0 fixed | 0 cut | 0 unopened). Dennett's place of death, Leuba's places of birth and death, and Collins's birthplace were not found in a citable source and are left out.
 
@@ -31,6 +31,7 @@ People and terms: Richard Dawkins, Daniel Dennett, Sam Harris, Stephen Jay Gould
 **What would settle it:** The section on miracle in the 1977 SCM or Scribner printing, read with its page.
 **Needs:** Macquarrie 1977, Principles of Christian Theology
 **Tried:** 2026-12-20, source-node: Internet Archive full-text search (snippets in citing books and one snippet in the 1977 printing, no page); no open copy; the lending scan was not borrowed.
+2026-12-20, clear-queue: Internet Archive full-text search (the same citing books only); no open copy or page found; nothing for a checker to open.
 **Verdict:**
 **Checked by:**
 
@@ -44,6 +45,7 @@ People and terms: Richard Dawkins, Daniel Dennett, Sam Harris, Stephen Jay Gould
 **What would settle it:** The passage in chapter 2 or 3 of the 2006 printing, with its page.
 **Needs:** Dawkins 2006, The God Delusion
 **Tried:** 2026-12-20, source-node: Internet Archive full-text search of the 2006 and 2007 printings (snippets with the wording, no page); Google Books API quota exhausted.
+2026-12-20, clear-queue: Google Books feed (records for the 2008 and 2009 printings only, no snippet inside the volume); Internet Archive full-text search (no new hit); nothing for a checker to open.
 **Verdict:**
 **Checked by:**
 
@@ -57,5 +59,6 @@ People and terms: Richard Dawkins, Daniel Dennett, Sam Harris, Stephen Jay Gould
 **What would settle it:** The one-page *Nature* correspondence, read in full.
 **Needs:** Larson and Witham 1998, Leading scientists still reject God
 **Tried:** 2026-12-20, source-node: nature.com (standfirst and references only, body paywalled); Crossref (metadata); Internet Archive full-text search (citing works only).
+2026-12-20, clear-queue: OpenAlex (record, one-page item at 313); nature.com and the 1999 *Scientific American* follow-up (paywalled, no figures in page text); no open copy; nothing for a checker to open.
 **Verdict:**
 **Checked by:**
