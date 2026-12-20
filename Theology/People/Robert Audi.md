@@ -6,6 +6,9 @@ location: University of Notre Dame
 status: sourced
 tags:
   - public-square
+sourced-with:
+  - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Robert Audi is a philosopher whose work covers ethics and political philosophy, epistemology, the philosophy of mind and action, and the philosophy of religion.[^nd-audi] He is known for the principle of secular rationale, a proposed limit on the reasons citizens should rely on when they support coercive laws.[^audi-2011]

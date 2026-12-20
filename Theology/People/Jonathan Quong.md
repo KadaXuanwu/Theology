@@ -5,6 +5,9 @@ location: University of Southern California
 status: sourced
 tags:
   - public-square
+sourced-with:
+  - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Jonathan Quong is a philosopher and Professor of Philosophy and Law at the University of Southern California.[^usc-quong] He writes on political liberalism and [[Public reason|public reason]], and wrote the *Stanford Encyclopedia of Philosophy* entry on the topic.[^usc-quong]

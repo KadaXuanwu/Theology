@@ -6,6 +6,9 @@ location: Yale Law School
 status: sourced
 tags:
   - public-square
+sourced-with:
+  - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 Stephen L. Carter is a legal scholar who has taught at Yale Law School since 1982.[^yale-carter] He writes on law and religion, including the place of religious conviction in politics.[^yale-carter]

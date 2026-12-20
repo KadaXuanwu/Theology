@@ -7,6 +7,9 @@ location: Harvard University, Massachusetts Institute of Technology, Cornell Uni
 status: sourced
 tags:
   - public-square
+sourced-with:
+  - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
 John Rawls was an American political philosopher who developed justice as fairness and political liberalism.[^wenar-sep][^loc-rawls] His work gave the idea of [[Public reason|public reason]] its modern form.[^quong-sep]
