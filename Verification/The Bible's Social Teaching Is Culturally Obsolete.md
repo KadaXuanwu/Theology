@@ -9,7 +9,7 @@ Sources: 34 total | academic 17 on the verifier's strict venue count | counter 0
 Best source: main A, academic (Kirchschlaeger 2016, read in full) | counter A, academic (Couey and Schipper 2022 and Carson 2018, read in full); the canonical reading's theory rests on Webb 2003 (confessional, read in full)
 Continental: checked. German: Schermaier 2023 and Gamauf 2023 (Bonn, open access, read in full and cited), Berges 2025 (abstract), Kessler's review of Chirichigno, Alföldy and Herrmann-Otto by catalogue record only. French: Dubois's review of Harrill 1995 (Persée), Grenouilleau 2021 by record only. Italian: Ramelli's review of Epp, read in full and cited. Klein 1988 not reached.
 Newest academic source: 2025 (Berges, abstract)
-Sentences: 62 checked | 33 supported | 27 fixed | 2 cut | 0 unopened | 0 protected-flag. One cold verifier over the whole node. All fixes applied; the two cuts (a Bible footnote attached to the wrong word, and "no Roman source states a usual term", which the cited study contradicts with Cicero) were removed. The arbiter's replacement sentences reuse sources the verifier read in full; they had no second cold pass.
+Sentences: 62 checked | 33 supported | 27 fixed | 2 cut | 0 unopened | 0 protected-flag. One cold verifier over the whole node. About a dozen of the fixes were snippet or abstract rulings, queued here rather than changed; the rest were applied; the two cuts (a Bible footnote attached to the wrong word, and "no Roman source states a usual term", which the cited study contradicts with Cicero) were removed. The arbiter's replacement sentences reuse sources the verifier read in full; they had no second cold pass. clear-queue was not run on these entries; each Tried line is this run's own attempt.
 Effort: less on the counter at verification. Keller's Roman reply was rebutted with qualifiers dropped. Restored from the same sources: Alföldy's "or at most between thirty and forty", Koops's defence of early freedom for a class of slaves, Cicero's six years, Schermaier on transatlantic comparison. Carson 2018 added to the strong counter.
 Rulings: crux held in both orders | strong counter held in both orders. Debaters on two models (Sonnet 5.5 FOR, Opus 5.5 AGAINST).
 Crux: The argument turns on where the standard that corrected the slave texts came from: the Bible's own texts, such as Deuteronomy 23:15–16 and Exodus 21:16, or the reader.
@@ -40,7 +40,7 @@ People and terms: William J. Webb, Wayne Grudem, Gregory of Nyssa, Frederick Dou
 **Node:** `Arguments Against/The Bible's Social Teaching Is Culturally Obsolete`
 **Source:** Molly Oshatz, *Slavery and Sin: The Fight against Slavery and the Rise of Liberal Protestantism* (Oxford University Press, 2011).
 **What the node says:** Antislavery Protestants could not show from "the letter of the Bible" that slavery was sin in itself, and turned to principles unfolding through history. The crux names it as a work that would settle the historical half.
-**What is open:** Only the OUP abstract was read; it matches the sentence closely. The book's argument and pages are unread.
+**What is open:** Only the OUP abstract was read; it matches the sentence closely. The year is Crossref's print date, not yet checked against the copyright page. The book's argument and pages are unread.
 **What would settle it:** The book's introduction and conclusion.
 **Needs:** Oshatz 2011, Slavery and Sin
 **Tried:** 2026-12-21, source-node: OUP abstract read; Crossref gives published-print 2011; the New England Quarterly review seen only as a snippet; no open review found.
@@ -73,16 +73,16 @@ People and terms: William J. Webb, Wayne Grudem, Gregory of Nyssa, Frederick Dou
 **Verdict:**
 **Checked by:**
 
-### V5. Six articles and a book read at abstract only
+### V5. Hart 2001, abstract only
 **Status:** open
 **Kind:** content
 **Node:** `Arguments Against/The Bible's Social Teaching Is Culturally Obsolete`
-**Source:** Hart, *Scottish Journal of Theology* 54/1 (2001), 51–69; Scheidel, *Journal of Roman Studies* 87 (1997), 156–169; Burer and Wallace, *New Testament Studies* 47/1 (2001), 76–91; Niccum, *New Testament Studies* 43/2 (1997), 242–255; Morriston, *Religious Studies* 45/3 (2009), 249–267; Berges, *Justice and Righteousness in the Old Testament* (De Gruyter, 2025).
-**What the node says:** One non load bearing sentence each: Gregory of Nyssa's homily unmatched in antiquity; birth the largest source of Roman slaves; "well known to the apostles"; no manuscript omits 1 Corinthians 14:34–35; each answer in divine command ethics faces serious objections; slaves "almost completely left out".
-**What is open:** Each sentence matches the abstract or first page, which the verifier read. The bodies are unread.
-**What would settle it:** Each article or book in full.
+**Source:** David Bentley Hart, "The 'Whole Humanity': Gregory of Nyssa's Critique of Slavery in Light of His Eschatology", *Scottish Journal of Theology* 54/1 (2001), 51–69.
+**What the node says:** Gregory of Nyssa's homily condemns slavery with a force unmatched in antiquity, though "the question of abolition was simply never raised".
+**What is open:** The sentence matches the abstract or first page, which the verifier read. The body is unread.
+**What would settle it:** The work in full.
 **Needs:** Hart 2001, The Whole Humanity
-**Tried:** 2026-12-21, source-node: publisher pages and OpenAlex abstracts read for all six; Cambridge Core and De Gruyter bodies paywalled; no open copy in OpenAlex.
+**Tried:** 2026-12-21, source-node: publisher page and OpenAlex abstract read; body paywalled; no open copy in OpenAlex.
 **Verdict:**
 **Checked by:**
 
@@ -122,5 +122,70 @@ People and terms: William J. Webb, Wayne Grudem, Gregory of Nyssa, Frederick Dou
 **What would settle it:** A cold verifier pass over the seven nodes.
 **Needs:** a verifier pass
 **Tried:** 2026-12-21, source-node: written by one researcher; the run's budget left no second pass.
+**Verdict:**
+**Checked by:**
+
+### V9. Scheidel 1997, abstract only
+**Status:** open
+**Kind:** content
+**Node:** `Arguments Against/The Bible's Social Teaching Is Culturally Obsolete`
+**Source:** Walter Scheidel, "Quantifying the Sources of Slaves in the Early Roman Empire", *Journal of Roman Studies* 87 (1997), 156–169.
+**What the node says:** On one demographic model, birth supplied more Roman slaves than war, child exposure and the slave trade together.
+**What is open:** The sentence matches the abstract or first page, which the verifier read. The body is unread.
+**What would settle it:** The work in full.
+**Needs:** Scheidel 1997, Quantifying the Sources of Slaves
+**Tried:** 2026-12-21, source-node: publisher page and OpenAlex abstract read; body paywalled; no open copy in OpenAlex.
+**Verdict:**
+**Checked by:**
+
+### V10. Burer and Wallace 2001, abstract only
+**Status:** open
+**Kind:** content
+**Node:** `Arguments Against/The Bible's Social Teaching Is Culturally Obsolete`
+**Source:** Michael H. Burer and Daniel B. Wallace, "Was Junia Really an Apostle? A Re-examination of Rom 16.7", *New Testament Studies* 47/1 (2001), 76–91.
+**What the node says:** Another study takes the phrase to mean "well known to the apostles".
+**What is open:** The sentence matches the abstract or first page, which the verifier read. The body is unread.
+**What would settle it:** The work in full.
+**Needs:** Burer 2001, Was Junia Really an Apostle
+**Tried:** 2026-12-21, source-node: publisher page and OpenAlex abstract read; body paywalled; no open copy in OpenAlex.
+**Verdict:**
+**Checked by:**
+
+### V11. Niccum 1997, abstract only
+**Status:** open
+**Kind:** content
+**Node:** `Arguments Against/The Bible's Social Teaching Is Culturally Obsolete`
+**Source:** Curt Niccum, "The Voice of the Manuscripts on the Silence of Women: The External Evidence for 1 Cor 14.34–5", *New Testament Studies* 43/2 (1997), 242–255.
+**What the node says:** A study of the manuscripts notes that none omits the verses.
+**What is open:** The sentence matches the abstract or first page, which the verifier read. The body is unread.
+**What would settle it:** The work in full.
+**Needs:** Niccum 1997, The Voice of the Manuscripts
+**Tried:** 2026-12-21, source-node: publisher page and OpenAlex abstract read; body paywalled; no open copy in OpenAlex.
+**Verdict:**
+**Checked by:**
+
+### V12. Morriston 2009, abstract only
+**Status:** open
+**Kind:** content
+**Node:** `Arguments Against/The Bible's Social Teaching Is Culturally Obsolete`
+**Source:** Wesley Morriston, "What if God commanded something terrible? A worry for divine-command meta-ethics", *Religious Studies* 45/3 (2009), 249–267.
+**What the node says:** Each standard answer in divine command ethics faces serious objections.
+**What is open:** The sentence matches the abstract or first page, which the verifier read. The body is unread.
+**What would settle it:** The work in full.
+**Needs:** Morriston 2009, What if God Commanded Something Terrible
+**Tried:** 2026-12-21, source-node: publisher page and OpenAlex abstract read; body paywalled; no open copy in OpenAlex.
+**Verdict:**
+**Checked by:**
+
+### V13. Berges 2025, abstract only
+**Status:** open
+**Kind:** content
+**Node:** `Arguments Against/The Bible's Social Teaching Is Culturally Obsolete`
+**Source:** Ulrich Berges, *Justice and Righteousness in the Old Testament: Reflecting on Slavery in the Hebrew Bible* (De Gruyter, 2025).
+**What the node says:** Slaves are "almost completely left out" of the justice the Hebrew Bible demands for the poor.
+**What is open:** The sentence matches the abstract or first page, which the verifier read. The body is unread.
+**What would settle it:** The work in full.
+**Needs:** Berges 2025, Justice and Righteousness in the Old Testament
+**Tried:** 2026-12-21, source-node: De Gruyter page and OpenAlex abstract read; body paywalled; no open copy in OpenAlex.
 **Verdict:**
 **Checked by:**
