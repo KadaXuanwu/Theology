@@ -1,6 +1,6 @@
 ---
 type: claim
-status: stub
+status: sourced
 tags:
   - exclusivity
   - ethics
@@ -10,26 +10,75 @@ points:
   - Include Timothy Keller's use of salvation by grace: because Christian acceptance before God depends on Christ's work rather than personal moral superiority or religious attainment, believers have no theological basis for arrogance and should expect to meet outsiders who are kinder and wiser than themselves.
   - Include Timothy Keller's reframing that since every worldview carries exclusive foundational commitments, beliefs should be tested by whether their core doctrines produce humility, love and peacemaking toward those who disagree.
   - Check the historical claim that during severe urban epidemics in the early Roman Empire, early Christians paired strict exclusive monotheism with costly care for non Christian sick and dying residents at personal risk, alongside wider inclusion of the poor and women.
+sourced-with:
+  - Claude Opus 5.5
+  - Claude Sonnet 5.5
 ---
 # Description
-Orthodox Christian doctrines undercut moral superiority toward outsiders rather than producing it. Because Christian teaching holds that every human bears God's image and that believers are accepted by grace rather than moral achievement, exclusive Christian belief gives internal grounds for humility, respect and costly service toward people of other views.
+Christian teaching that every human bears God's image, and that salvation is an unearned gift, gives believers reason not to rank outsiders below themselves by nature or moral standing. Read with Jesus's command to love enemies, it also gives a duty of costly care toward outsiders. [[Timothy Keller]] makes both moves in *The Reason for God*.[^keller-2008]
 
 # Origins
-- Classical Christian teachings on the image of God, universal human sinfulness and salvation by grace, applied by Timothy Keller as an answer to the charge that exclusive religious truth claims inevitably produce arrogance and oppression.
-- Historical arguments about early Christian social ethics and care for the sick during Roman urban plagues (check ancient accounts such as Dionysius of Alexandria and modern historians such as Rodney Stark).
+In *The Reason for God*, Keller writes that "all human beings are made in the image of God, capable of goodness and wisdom". "The Biblical doctrine of the universal image of God", he goes on, leads Christians "to expect nonbelievers will be better than any of their mistaken beliefs could make them". The doctrine of "universal sinfulness also leads Christians to expect believers will be worse in practice than their orthodox beliefs should make them". He asks which "set of unavoidably exclusive beliefs will lead us to humble, peace-loving behavior". Elsewhere he writes: "If we are saved by sheer grace we can only become grateful, willing servants of God and of everyone around us."[^keller-2008]
+
+[[John Calvin]] wrote that we are "not to look to what men in themselves deserve, but to attend to the image of God, which exists in all" (*Institutes* III.7.6). Quoting 1 Corinthians 4:7, he finds "true meekness" in "a humble opinion of yourself and respect for others" (III.7.4).[^calvin-institutes] The Second Vatican Council, the Catholic bishops' assembly of 1962 to 1965, ties the image to conduct in *Nostra Aetate*. "We cannot truly call on God, the Father of all", it says, "if we refuse to treat in a brotherly way any man, created as he is in the image of God."[^nostra-aetate]
 
 # Based On
-- Biblical teaching that all humans are made in God's image and capable of goodness and wisdom, paired with universal human sinfulness.
-- The Christian doctrine of salvation by grace through Christ's work rather than moral performance or religious attainment.
-- Historical record of early Christian care during urban epidemics and social inclusion across class, ethnicity and gender in the Graeco Roman world.
+- [Genesis 1:26–27](https://www.biblegateway.com/passage/?search=Genesis%201:26-27&version=NIV) says God created mankind "in his own image". [Genesis 9:6](https://www.biblegateway.com/passage/?search=Genesis%209:6&version=NIV) grounds the penalty for shedding human blood in it, and [James 3:9](https://www.biblegateway.com/passage/?search=James%203:9&version=NIV) sets cursing "human beings" against praising God. The *Stanford Encyclopedia of Philosophy* lists creation "in the image of God" among the candidate grounds of human dignity.[^debes-sep]
+- The grace texts rule out pride in one's own standing. [Ephesians 2:8–9](https://www.biblegateway.com/passage/?search=Ephesians%202:8-9&version=NIV) says salvation is "not by works, so that no one can boast". [[Paul the Apostle|Paul]] asks in [1 Corinthians 4:7](https://www.biblegateway.com/passage/?search=1%20Corinthians%204:7&version=NIV) what a person has "that you did not receive". Jesus aims [Luke 18:9–14](https://www.biblegateway.com/passage/?search=Luke%2018:9-14&version=NIV) at those who "looked down on everyone else".
+- [Matthew 5:43–48](https://www.biblegateway.com/passage/?search=Matthew%205:43-48&version=NIV) grounds love of enemies in God's sun rising "on the evil and the good". [Galatians 6:10](https://www.biblegateway.com/passage/?search=Galatians%206:10&version=NIV) says to "do good to all people, especially to those who belong to the family of believers."
+- Keller's question assumes that every view of religious diversity is exclusive. [[Gavin D'Costa]] argued that "pluralism must always logically be a form of exclusivism", leaving "no high-ground in the pluralist position".[^dcosta-1996] [[Alvin Plantinga]] set out to show that "exclusivism need not involve either epistemic or moral failure".[^plantinga-1995] [[Secular Public Reasoning Rests on Unprovable Worldview Commitments]] carries Keller's wider claim that every public worldview rests on commitments it cannot prove.
+- [[Eusebius]] preserves the letter [[Dionysius of Alexandria]] wrote in the plague of about 259.[^harnack-1908] "The most of our brethren", Dionysius writes, "visited the sick fearlessly" and "died with them". The heathen "deserted those who began to be sick" (7.22.7–10).[^eusebius-he7]
+- At Carthage, the Life of [[Cyprian]] by his deacon has the bishop say there was "nothing wonderful in our cherishing our own people only". God, he said, shows kindness "not only to His people, but to aliens also" (ch. 9). Good was then done "to all men, not to those only who are of the household of faith" (ch. 10).[^pontius-vita]
+- Another epidemic broke out in 312–313.[^ferngren-2009] Eusebius reports that Christians buried "multitudes who had no one to care for them" and gave bread to the hungry "throughout the entire city" (9.8.14).[^eusebius-he9]
+- A 1908 history of the early mission reads Pontius and Eusebius 9.8 as showing that "in a great calamity" Christians "did extend their aid to non-Christians". It adds that "church-funds were indeed for the use of the brethren alone" (p. 162).[^harnack-1908] [[Rodney Stark]] writes that "our sources testify that some pagans were nursed by Christians".[^stark-1996]
+- For "many in the general populace", [[Larry W. Hurtado]] writes, the city gods were "guardians against such risks as plague, fire, or other disasters".[^hurtado-2016]
 
+- The Second Vatican Council's *Dignitatis Humanae* (1965) holds that "no one is to be forced to act in a manner contrary to his own beliefs". It grounds this in dignity "as this dignity is known through the revealed word of God and by reason itself" (§2).[^dignitatis-humanae] In 1994 the Evangelical Lutheran Church in America rejected Luther's "violent invective". It called anti-Semitism "a contradiction and an affront to the Gospel".[^elca-1994]
 # Carries
-- Answers the claim that exclusive Christian truth claims necessarily breed contempt, arrogance or violence toward outsiders.
-- Reframes the debate over exclusivity around which foundational worldview commitments best promote love and peace toward people who differ.
+- It answers the charge that exclusive Christian belief requires contempt for outsiders: contempt by nature or merit breaks the image and grace doctrines. It does not show that the doctrines prevent such contempt.
 
 # Disputed By
-- Critics point to historical persecution, religious wars, forced conversions and institutional abuses carried out by Christians as evidence that Christian exclusivity has frequently failed to prevent oppression in practice.
+- The strong objection is that the doctrines did not stop those who taught them. [[Augustine]] defended coercing the [[Donatism|Donatists]], and called it love. "It is better with severity to love, than with gentleness to deceive", he wrote. "Let us by all means love even our enemies", he went on, citing the sun that rises "on the evil and on the good" (Letter 93.4). "The thing to be considered when any one is coerced", he wrote, "is not the mere fact of the coercion, but the nature of that to which he is coerced". Through fear the coerced person "renounces his hostile prejudices, or is compelled to examine truth" (Letter 93.16). In Letter 185.24 he asks what else "Compel them to come in" can mean.[^augustine-letters] He justified coercion "with a thoroughness and coherence", a 1964 study finds.[^brown-1964]
+- [[Martin Luther]], in *On the Jews and Their Lies* (1543), urged Christians "to set fire to their synagogues or schools", "so that God might see that we are Christians".[^luther-1543]
+- Judging traditions by their fruits, [[John Hick]] finds these "seem to me to be found more or less equally within each of the great traditions".[^hick-1995] Calling [[Religious pluralism|pluralism]] exclusive, he replied to D'Costa, "obscure[s] clear and useful distinctions by confused and confusing ones".[^hick-1997]
 
 # Limits
-- Doctrinal resources for humility show what Christian teaching entails in principle, not that Christians consistently live up to it in history.
-- Showing that exclusive beliefs can motivate sacrificial care does not by itself show those beliefs are true.
+- In Letters 93 and 185 Augustine rests coercion on whether what a person is compelled to is true. In 93.4 he calls it love of enemies, quoting Matthew 5:45.[^augustine-letters] The claim that believers have no theological basis for arrogance holds only if nature and merit are a believer's only possible grounds, and no source read here argues that. A published argument that nature and merit are a believer's only grounds for ranking others would settle it. *Dignitatis Humanae* grounds freedom from coercion "not in the subjective disposition of the person, but in his very nature" (§2).[^dignitatis-humanae] Whether that develops or reverses Augustine is not settled here.
+- No study was found, on the routes searched, that measures belief in grace or the image of God against attitudes to outsiders. In five studies, Christian orthodoxy "tended not to be correlated with prejudice", while fundamentalism was linked with it.[^altemeyer-1992] A later review reports a study in which religious and non-religious people each showed prejudice toward groups seen as unlike them, the two effects "similar in size".[^brandt-2020] A study measuring how firmly believers hold these doctrines, with commitment held fixed, against how they treat people of other faiths would settle it.
+- No modern historian read for this node draws the inference from Augustine and Luther to the doctrines themselves.
+- The image texts limit killing and cursing and name no duty toward outsiders. Galatians 6:10 puts believers first, and Calvin keeps the rule "more carefully observed" toward "the household of faith" (III.7.6).[^calvin-institutes] That the image of God gave rise to the modern idea of human dignity is "usually misleading if not false", the dignity entry holds.[^debes-sep]
+- The grace texts address the hearer's own standing, and none says outsiders will be kinder or wiser.
+- "Early Roman Empire" fits the record loosely. The Antonine plague began in the mid-160s.[^harper-2015] The care texts here are from the third century and from 312–313.
+- Dionysius's carers "held fast to each other" (7.22.7).[^eusebius-he7] Care for non-Christian sick rests on one line of a eulogy, that good was done "to all men", and on historians who read it as nursing. Eusebius 9.8 names burial and bread, not nursing or risk, and its recipients are non-Christian only by implication. Every account is Christian. They show exclusive worship beside costly care, not that the care came from the exclusivity.
+- A letter of the emperor [[Julian the Apostate|Julian]] says the "impious Galilaeans support not only their own poor but ours as well".[^julian-letter] It is not about plague, and it has been argued to be a fifth century Christian forgery and defended as genuine.[^vannuffelen-2002][^bouffartigue-2005]
+- [[Justin Martyr]]'s account of church relief names "orphans and widows" and "the strangers sojourning among us" (*First Apology* 67). It does not say whether non-Christians received it.[^justin-apology] A Roman governor's letter reports two slave women "called deaconesses", questioned under torture.[^pliny-letters]
+- Source checks still open on this node are tracked in the repo under `Verification/`.
+
+[^keller-2008]: Timothy Keller, *The Reason for God: Belief in an Age of Skepticism* (Dutton, 2008).
+[^calvin-institutes]: John Calvin, [*Institutes of the Christian Religion*](https://archive.org/details/institutesofreli02calvuoft), trans. Henry Beveridge (Calvin Translation Society, 1845), III.7.4 and III.7.6.
+[^nostra-aetate]: Second Vatican Council, [*Nostra Aetate*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html) 5 (1965).
+[^debes-sep]: Remy Debes, ["Dignity"](https://plato.stanford.edu/entries/dignity/), *Stanford Encyclopedia of Philosophy*, 18 February 2023.
+[^dcosta-1996]: Gavin D'Costa, ["The Impossibility of a Pluralist View of Religions"](https://doi.org/10.1017/S0034412500024240), *Religious Studies* 32/2 (1996), 223–232.
+[^plantinga-1995]: Alvin Plantinga, ["Pluralism: A Defense of Religious Exclusivism"](https://doi.org/10.7591/9781501744839-010), in *The Rationality of Belief and the Plurality of Faith: Essays in Honor of William P. Alston*, ed. Thomas D. Senor (Cornell University Press, 1995), 191–215.
+[^eusebius-he7]: Eusebius, [*Church History*](https://www.newadvent.org/fathers/250107.htm) 7.22.7–10, trans. Arthur Cushman McGiffert.
+[^eusebius-he9]: Eusebius, [*Church History*](https://www.newadvent.org/fathers/250109.htm) 9.8.13–14, trans. Arthur Cushman McGiffert.
+[^pontius-vita]: Pontius, [*Life and Passion of Cyprian*](https://www.newadvent.org/fathers/0505.htm) 9–10, trans. Robert Ernest Wallis, *Ante-Nicene Fathers*, vol. 5 (Christian Literature Publishing, 1886).
+[^ferngren-2009]: Gary B. Ferngren, *Medicine and Health Care in Early Christianity* (Johns Hopkins University Press, 2009).
+[^harnack-1908]: Adolf Harnack, [*The Mission and Expansion of Christianity in the First Three Centuries*](https://archive.org/details/missionexpansion01harnuoft), vol. 1, trans. James Moffatt, 2nd edn (Williams and Norgate, 1908), 162, 171–174.
+[^stark-1996]: Rodney Stark, *The Rise of Christianity: A Sociologist Reconsiders History* (Princeton University Press, 1996).
+[^hurtado-2016]: Larry W. Hurtado, *Destroyer of the Gods: Early Christian Distinctiveness in the Roman World* (Baylor University Press, 2016).
+[^justin-apology]: Justin Martyr, [*First Apology*](https://www.newadvent.org/fathers/0126.htm) 67, trans. Marcus Dods and George Reith.
+[^augustine-letters]: Augustine, Letters [93](https://www.newadvent.org/fathers/1102093.htm).4, 93.16 and [185](https://www.newadvent.org/fathers/1102185.htm).24.
+[^brown-1964]: P. R. L. Brown, ["St. Augustine's Attitude to Religious Coercion"](https://doi.org/10.2307/298656), *Journal of Roman Studies* 54 (1964), 107–116.
+[^luther-1543]: Martin Luther, "On the Jews and Their Lies" (1543), in *Luther's Works*, vol. 47 (Fortress Press, 1971), 268–293; copy, <https://www.jewishvirtuallibrary.org/martin-luther-quot-the-jews-and-their-lies-quot>.
+[^dignitatis-humanae]: Second Vatican Council, [*Dignitatis Humanae*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html) 2 (1965).
+[^elca-1994]: Evangelical Lutheran Church in America, ["Declaration of the Evangelical Lutheran Church in America to the Jewish Community"](https://www.jewishvirtuallibrary.org/declaration-of-the-evangelical-lutheran-church-in-america-to-the-jewish-community), 18 April 1994.
+[^hick-1995]: John Hick, "A Pluralist View", in *More Than One Way? Four Views on Salvation in a Pluralistic World*, ed. Dennis Okholm and Timothy Phillips (Zondervan, 1995).
+[^hick-1997]: John Hick, ["The Possibility of Religious Pluralism: A Reply to Gavin D'Costa"](https://doi.org/10.1017/S0034412597003867), *Religious Studies* 33/2 (1997), 161–166.
+[^altemeyer-1992]: Bob Altemeyer and Bruce Hunsberger, ["Authoritarianism, Religious Fundamentalism, Quest, and Prejudice"](https://doi.org/10.1207/s15327582ijpr0202_5), *International Journal for the Psychology of Religion* 2/2 (1992), 113–133.
+[^brandt-2020]: Mark J. Brandt and Jarret T. Crawford, ["Worldview Conflict and Prejudice"](https://doi.org/10.1016/bs.aesp.2019.09.002), *Advances in Experimental Social Psychology* 61 (2020), 1–66; copy, <https://repository.tilburguniversity.edu/bitstreams/c1735665-211c-493e-9a42-ce2c510de71b/download>.
+[^harper-2015]: Kyle Harper, ["Pandemics and passages to late antiquity: rethinking the plague of c.249–270 described by Cyprian"](https://doi.org/10.1017/S1047759415002470), *Journal of Roman Archaeology* 28 (2015), 223–260.
+[^julian-letter]: Julian, Letter 22, "To Arsacius, High-priest of Galatia", in [*The Works of the Emperor Julian*](https://archive.org/details/worksofemperorju0003wilm), vol. 3, trans. Wilmer Cave Wright, Loeb Classical Library (Heinemann, 1923).
+[^vannuffelen-2002]: Peter Van Nuffelen, ["Deux fausses lettres de Julien l'Apostat (la Lettre aux Juifs, Ep. 51 [Wright], et la Lettre à Arsacius, Ep. 84 [Bidez])"](https://doi.org/10.1163/15700720260190776), *Vigiliae Christianae* 56/2 (2002), 131–150.
+[^pliny-letters]: Pliny the Younger, [*Letters*](https://www.thelatinlibrary.com/pliny.ep10.html) 10.96.8; English, <https://sourcebooks.fordham.edu/halsall/source/pliny1.asp>.
+[^bouffartigue-2005]: Jean Bouffartigue, ["L'authenticité de la Lettre 84 de l'empereur Julien"](https://doi.org/10.3917/phil.792.0231), *Revue de philologie* 79/2 (2005), 231–242.
