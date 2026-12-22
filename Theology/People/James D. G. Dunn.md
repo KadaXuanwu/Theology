@@ -1,7 +1,7 @@
 ---
 type: person
 kind: biblical scholar
-born: 21 October 1939, Solihull
+born: 21 October 1939, Birmingham
 died: 26 June 2020
 location: University of Durham
 status: sourced
