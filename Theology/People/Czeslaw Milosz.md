@@ -21,7 +21,7 @@ Czesław Miłosz was a Polish poet and essayist who received the Nobel Prize in 
 - His Nobel lecture of 8 December 1980, which refers to "the most incomprehensible quality of God-created things, namely being".[^nobel-lecture]
 
 # Stated Position
-In "Discreet Charm of Nihilism" he writes that "All great religions—Christianity, Buddhism, Judaism, Islam—have a vision of man as judged after death", and that "A true opium for the people is a belief in nothingness after death—the huge solace of thinking that for our betrayals, greed, cowardice, murders we are not going to be judged."[^milosz-1998] The text read does not state his own belief about the truth of Christianity or the existence of hell, so none is claimed here.
+In "Discreet Charm of Nihilism" he writes that all great religions "have a vision of man as judged after death", naming Christianity, Buddhism, Judaism and Islam. "A true opium for the people is a belief in nothingness after death", he writes, "the huge solace of thinking that for our betrayals, greed, cowardice, murders we are not going to be judged."[^milosz-1998] The text read does not state his own belief about the truth of Christianity or the existence of hell, so none is claimed here.
 
 [^nobel-facts]: ["Czesław Miłosz – Facts"](https://www.nobelprize.org/prizes/literature/1980/milosz/facts/), NobelPrize.org.
 [^nobel-bio]: Czesław Miłosz, ["Biographical"](https://www.nobelprize.org/prizes/literature/1980/milosz/biographical/), NobelPrize.org.
