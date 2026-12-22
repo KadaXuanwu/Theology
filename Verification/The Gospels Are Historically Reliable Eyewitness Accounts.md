@@ -15,7 +15,7 @@ Rulings: crux held in both orders | strong counter held in both orders. Debaters
 Crux: The argument stands or falls on whether eyewitnesses still controlled the stories when the Gospels were written, and did not only start them.
 Strong counter: Eyewitness memory cannot secure the Gospels even if eyewitnesses stand behind them (Crook 2014).
 Points: 6 carried | 0 not carried. Corrected in the node: the dates in point 2 are Keller's; no hostile witness is named in Acts 26:26 (2); that Mark names the sons as sources is Bauckham's inference, and the appeal to check with witnesses is Keller's reading of Paul (3); the reading of Mark 14:71 as cursing Jesus is Keller's, and Mark 7:19 touches the food dispute (4); the cushion and the 153 fish are Keller's examples, and John 8:6 is in a passage the earliest copies lack (5); Vansina limits his own distinction (6).
-Lint: LINTLINE
+Lint: 0 failures | 4 warnings on the node, all links that refused the automated check (403); none is dead and none was changed
 Failing balance rules: 4, in form. Keller is the only advocacy source, no counter-advocacy one is cited, and every use of him is attributed.
 People and terms: Papias, Jan Vansina, Zeba Crook, James D. G. Dunn, Erich Auerbach, Quintilian, and the glossary entries Criterion of embarrassment, Form criticism and Gnosticism, each checked by a separate cold verifier on Sonnet 5.5. One dead link, one page range and three weak citations were fixed. Auerbach's facts and Dunn's book rest on snippets and library records.
 Models: Claude Fable 5.2 is on the node's list because it answered as an adviser inside three of the researchers' runs. It wrote and ruled on nothing.
