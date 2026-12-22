@@ -10,7 +10,7 @@ Rulings: not run on this node, nothing in the research bore on its thesis
 Crux: the same premise as before
 Strong counter: the same as before, now carried by the claim
 Points: 3 carried, points 2 and 3 by a sentence and a link each
-Length: about 1330 words of prose, from 1832
+Length: about 1360 words of prose, from 1832
 
 ## Run record
 Built: 2026-12-20, source-node, Source mode (ticket #162; the owner paused the run after Phase 1 and it resumed the same day from the scratch files)
