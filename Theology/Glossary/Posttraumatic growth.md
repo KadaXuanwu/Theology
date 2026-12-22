@@ -3,6 +3,9 @@ type: term
 kind: psychology
 status: sourced
 tags: []
+sourced-with:
+  - Claude Opus 5.6
+  - Claude Sonnet 5.5
 ---
 # Description
 Posttraumatic growth "typically refers to enduring positive psychological change experienced as a result of adversity, trauma, or highly challenging life circumstances", in the words of a 2021 review.[^jayawickreme-2021] The review notes that most studies use cross-sectional designs that "potentially reflect post-hoc reconstruction of change rather than actual change".[^jayawickreme-2021]

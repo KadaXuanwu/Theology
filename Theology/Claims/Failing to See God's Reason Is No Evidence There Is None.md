@@ -6,9 +6,13 @@ tags:
   - suffering
   - epistemology
 points: []
+sourced-with:
+  - Claude Opus 5.6
+  - Claude Sonnet 5.5
+  - Claude Fable 5.2
 ---
 # Description
-Not seeing God's reason for permitting an evil does not by itself show there probably is none, because we have no good ground for thinking we would see it. "No evidence" here means no good reason to conclude that there is none. In the strict sense, where evidence is anything that raises a probability, [[Michael J. Almeida|Michael Almeida]] and [[Graham Oppy]] argue that the failure is weak evidence.[^almeida-oppy-2003]
+Not seeing God's reason for permitting an evil does not by itself show there probably is none, because we have no good ground for thinking we would see it. "No evidence" here means no good reason to conclude that there is none. In the strict sense, where evidence is anything that raises a probability, [[Michael J. Almeida|Michael Almeida]] and [[Graham Oppy]] argue that the failure is at least weak evidence.[^almeida-oppy-2003]
 
 A failed search makes a thing's absence likelier than not only where the thing would probably have been found, as [[Daniel Howard-Snyder]] and [[Michael Bergmann]] hold.[^howard-snyder-bergmann-2004] We would probably have found God's reason if the goods and evils we know were a fair sample, or if God would probably have told us. Bergmann holds that we have no good reason to think the sample fair (p. 279). He does not say it is unfair (p. 284).[^bergmann-2001] Whether God would have told us is disputed. So the step from "we see none" to "there is none" lacks support. That does not show that a reason exists.
 
@@ -18,7 +22,7 @@ A failed search makes a thing's absence likelier than not only where the thing w
 - [[Stephen J. Wykstra]] had replied in 1984, to Rowe's earlier version, with [[CORNEA]]. One may say "It appears that p" only if it is reasonable to believe one would probably notice a difference were p false (p. 85). God's wisdom is to ours, he suggests, "roughly as an adult human's is to a one-month old infant's". Such an infant, he says, is unlikely to discern most of its parents' purposes (p. 88).[^wykstra-1984]
 - He also drew a stronger conclusion on a different question: the world's suffering "isn't even weak evidence" against theism (p. 74).[^wykstra-1984] Two later papers report that he withdrew this in 1996.[^almeida-oppy-2003][^benton-2016]
 - Bergmann's first thesis, from 2001: "We have no good reason for thinking that the possible goods we know of are representative of the possible goods there are". Two more say the same of evils and of how goods and evils connect (p. 279).[^bergmann-2001] The view is called [[Sceptical theism|sceptical theism]].
-- Looking into a tent and seeing no St. Bernard, [[Alvin Plantinga]] writes, "[i]t is then probable that there is no St. Bernard in my tent". Seeing no "noseeums", "this time it is not particularly probable that there are no noseeums in my tent".[^plantinga-2000] The word "noseeum" in this literature is Wykstra's, after an insect normally too small to be seen.[^howard-snyder-bergmann-2004][^perrine-sep]
+- Looking into a tent and seeing no St. Bernard, [[Alvin Plantinga]] writes, "[i]t is then probable that there is no St. Bernard in my tent". Seeing no "noseeums", "this time it is not particularly probable that there are no noseeums in my tent" (p. 466).[^plantinga-2000] The word "noseeum" in this literature is Wykstra's, after an insect normally too small to be seen.[^howard-snyder-bergmann-2004][^perrine-sep]
 - [[Timothy Keller]] repeats the tent in a popular book and calls the inference "the fallacy at the heart of this argument". It assumes, he says, that good reasons for evil "would be accessible" to us.[^keller-2008]
 
 # Based On

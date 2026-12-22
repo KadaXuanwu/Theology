@@ -3,6 +3,16 @@
 Open source checks for `Theology/Arguments Against/Evil and Suffering Count Against a Good God.md`. Format is in [README.md](README.md).
 
 ## Run record
+Built: 2026-12-22, refresh-node, Refresh mode, on a node already `sourced` (ticket #174): kept `sourced`
+Scope: the text on sceptical theism and on character formation moved to two new claims, `Claims/Failing to See God's Reason Is No Evidence There Is None` and `Claims/Suffering Can Form Character`, each with its own record. Countered By bullets 2 to 6 became two bullets, Limits bullets 1 and 2 became one, and Limits bullets 6 and 7 became one. Outside those, one clause in Related and two links changed. The research and the debate ran on the claims, not on this node.
+Sentences: every changed sentence checked cold on Opus 5.6 | 4 fixed, and the crux bullet now says what would settle Rowe's step as well as Draper's
+Rulings: not run on this node, nothing in the research bore on its thesis
+Crux: the same premise as before
+Strong counter: the same as before, now carried by the claim
+Points: 3 carried, points 2 and 3 by a sentence and a link each
+Length: about 1330 words of prose, from 1832
+
+## Run record
 Built: 2026-12-20, source-node, Source mode (ticket #162; the owner paused the run after Phase 1 and it resumed the same day from the scratch files)
 Fields: text, scholarship, steelman, philosophy, church history and historical theology, evolutionary biology (animal suffering), psychology (post-traumatic growth). No material researcher: the node makes no claim about an artefact.
 Sources: 33 total | academic 26 | neutral-secondary 6 (Beebe IEP; Tooley, Perrine and Trestman SEP; Philosophy Bites; Augustine in translation; Trakakis IEP and Hasker NDPR are carriers read in full with no footnote key of their own) | confessional 1 (Keller) | counter 0 | academic share 79%. Of the 26 academic sources, 8 were read in full (Mackie 1955 and Mangelsdorf 2019 through clear-queue), 10 through a carrier read in full and 8 at snippet or abstract.
@@ -48,17 +58,16 @@ Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher
 **Checked by:**
 
 ### V3. Plantinga, Warranted Christian Belief, the tent passage
-**Status:** open
+**Status:** corrected
 **Kind:** content
 **Node:** `Arguments Against/Evil and Suffering Count Against a Good God`
 **Source:** Alvin Plantinga, *Warranted Christian Belief* (Oxford University Press, 2000)
 **What the node says:** Countered By: seeing no St. Bernard in a tent, "[i]t is then probable that there is no St. Bernard in my tent"; seeing no noseeums, "this time it is not particularly probable that there are no noseeums in my tent".
-**What is open:** the wording was seen only in Internet Archive full-text snippets; the page is not confirmed (Keller's note gives pp. 466–67); the phrase "very small midges" was dropped because no snippet showed it
+**What is open:** nothing
 **What would settle it:** the passage read in a full copy, with its page
-**Needs:** Plantinga 2000, Warranted Christian Belief
 **Tried:** 2026-12-20, source-node run (cold verifier): Internet Archive full-text search, snippets only; CCEL's text of the book stopped at a bot check, not passed. 2026-12-20, clear-queue: Internet Archive full-text search of the cited printing, snippets only, no page visible; Google Books stopped at a bot check and its API quota, not passed.
-**Verdict:**
-**Checked by:**
+**Verdict:** Nothing in the node rests on it now. The tent passage moved to the claim on failing to see God's reason, whose file carries it as V1.
+**Checked by:** refresh-node run, 2026-12-22 (pipeline, not a human)
 
 ### V4. Keller, The Reason for God, ch. 2
 **Status:** open
@@ -100,30 +109,28 @@ Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher
 **Checked by:**
 
 ### V7. Wenham, Genesis 16–50
-**Status:** open
+**Status:** corrected
 **Kind:** content
 **Node:** `Arguments Against/Evil and Suffering Count Against a Good God`
 **Source:** Gordon J. Wenham, *Genesis 16–50*, Word Biblical Commentary 2 (Word Books, 1994)
 **What the node says:** Countered By: "a story of divine providence summed up in 50:20".
-**What is open:** snippet only (the scan reads "It is a story of divine providence summed up in 50:20"); the page was not seen
+**What is open:** nothing
 **What would settle it:** the page read in a full copy
-**Needs:** Wenham 1994, Genesis 16–50
 **Tried:** 2026-12-20, source-node run (cold verifier): Internet Archive full-text search, snippets only. 2026-12-20, clear-queue: Internet Archive full-text search of the cited printing, snippets only, no page visible; Google Books stopped at a bot check and its API quota, not passed.
-**Verdict:**
-**Checked by:**
+**Verdict:** Nothing in the node rests on it now. The line on the Joseph story as one of providence was dropped with the bullet it stood in.
+**Checked by:** refresh-node run, 2026-12-22 (pipeline, not a human)
 
 ### V8. Hick, Evil and the God of Love, "vale of soul-making"
-**Status:** open
+**Status:** corrected
 **Kind:** content
 **Node:** `Arguments Against/Evil and Suffering Count Against a Good God`
 **Source:** John Hick, *Evil and the God of Love* (Macmillan, 1966)
 **What the node says:** Countered By: Hick's account calls the world a "vale of soul-making".
-**What is open:** snippet only; the next sentence on Hick rests on Tooley's SEP entry, read in full, which quotes the 1977 second edition, pp. 255–256
+**What is open:** nothing
 **What would settle it:** the phrase located with its page in either edition
-**Needs:** Hick 1966, Evil and the God of Love
 **Tried:** 2026-12-20, source-node run (cold verifier): Internet Archive full-text search, snippets only; Tooley's SEP entry read in full. 2026-12-20, clear-queue: Internet Archive full-text search of Hick's own scans did not surface the phrase; Google Books stopped at a bot check and its API quota, not passed.
-**Verdict:**
-**Checked by:**
+**Verdict:** Nothing in the node rests on it now. Hick moved to the claim on suffering and character, whose file carries him as V1.
+**Checked by:** refresh-node run, 2026-12-22 (pipeline, not a human)
 
 ### V9. Howard-Snyder 2013
 **Status:** open
@@ -178,17 +185,16 @@ Process: the seven Phase 1 researchers, the skeptic, the NEEDS SOURCE researcher
 **Checked by:**
 
 ### V13. Frazier et al. 2009
-**Status:** open
+**Status:** corrected
 **Kind:** content
 **Node:** `Arguments Against/Evil and Suffering Count Against a Good God`
 **Source:** Patricia Frazier et al., "Does Self-Reported Posttraumatic Growth Reflect Genuine Positive Change?", *Psychological Science* 20/7 (2009), 912–919
 **What the node says:** Limits: the Posttraumatic Growth Inventory "does not appear to measure actual pre- to posttrauma change".
-**What is open:** abstract only, where the wording is verbatim
+**What is open:** nothing
 **What would settle it:** the article read in full
-**Needs:** Frazier 2009, Does Self-Reported Posttraumatic Growth Reflect Genuine Positive Change?
 **Tried:** 2026-12-20, source-node run (cold verifier): PubMed abstract. 2026-12-20, clear-queue: nothing found: no author or institutional copy surfaced; web search engines refuse a script; PhilPapers answered 403.
-**Verdict:**
-**Checked by:**
+**Verdict:** Nothing in the node rests on it now. The study moved to the claim on suffering and character, whose file carries it as V4.
+**Checked by:** refresh-node run, 2026-12-22 (pipeline, not a human)
 
 ### V14. Mangelsdorf, Eid and Luhmann 2019
 **Status:** confirmed

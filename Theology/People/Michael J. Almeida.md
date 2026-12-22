@@ -8,6 +8,9 @@ tags:
   - philosophy-of-religion
   - evil
 points: []
+sourced-with:
+  - Claude Opus 5.6
+  - Claude Sonnet 5.5
 ---
 # Description
 Michael J. Almeida is a professor of philosophy at the University of Texas at San Antonio.[^utsa-almeida] He works on the metaphysics of perfect beings and, with [[Graham Oppy]], on evidential arguments from evil and [[Sceptical theism|sceptical theism]].[^almeida-2008][^almeida-2003]

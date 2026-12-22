@@ -8,6 +8,9 @@ tags:
   - philosophy-of-religion
   - suffering
 points: []
+sourced-with:
+  - Claude Opus 5.6
+  - Claude Sonnet 5.5
 ---
 # Description
 Michael S. Brady is Professor of Philosophy at the University of Glasgow, where his main research is in the philosophy of emotion.[^gla-brady] His work on the value of suffering includes a project on [[Posttraumatic growth|post-traumatic growth]].[^gla-brady]
