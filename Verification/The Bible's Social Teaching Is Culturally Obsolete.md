@@ -17,7 +17,7 @@ Strong counter: Scripture's authority lies in the canon read as a whole, not in 
 Points: 2 carried in full (1, 5) | 3 carried in part (2, 3, 4). Point 2: Keller's own figures "ten to fifteen years" and "by one's thirties" were not found in his text or any source opened; his reply is carried in the words the snippets show, then what the historians say. Point 3: the Mark 14:62, Peter and Anglo Saxon comparison and the future generations claim were not found in Keller's text; only his "regressive" line is carried. Point 4: carried as reasoning, not attributed to Keller, whose wording was not found.
 Lint: 0 failures | 0 warnings on the node and the seven new nodes (offline run). Full run with link check below.
 Failing balance rules: 1 is borderline (exactly 50% on the strict count); 3 in part (the canonical reading's theory rests on a confessional source; Hays 1996 and Webb 2001 not reached); 4 flagged (advocacy cited is confessional only: Keller, Danvers, Ordinatio Sacerdotalis, Westminster, Webb).
-People and terms: William J. Webb, Wayne Grudem, Gregory of Nyssa, Frederick Douglass, and the glossary entries Household code, Complementarianism, Egalitarianism, written by one researcher from sources read in full, with no cold verifier pass (V8). Complementarianism and Egalitarianism are defined from the movements' own statements, since no signed reference work was readable.
+People and terms: William J. Webb, Wayne Grudem, Gregory of Nyssa, Frederick Douglass, and the glossary entries Household code, Complementarianism, Egalitarianism, written by one researcher from sources read in full, with no cold verifier pass in this run. The pass was made on 22 December 2026 (V8), and Complementarianism and Egalitarianism were then defined from signed dictionaries (V14).
 
 ---
 
@@ -113,17 +113,17 @@ People and terms: William J. Webb, Wayne Grudem, Gregory of Nyssa, Frederick Dou
 **Checked by:**
 
 ### V8. The people and terms built with this node
-**Status:** open
+**Status:** corrected
 **Kind:** unchecked
 **Node:** `People/William J. Webb`, `People/Wayne Grudem`, `People/Gregory of Nyssa`, `People/Frederick Douglass`, `Glossary/Household code`, `Glossary/Complementarianism`, `Glossary/Egalitarianism`
 **Source:** As cited in each node.
 **What the node says:** Each node's facts and quotations.
-**What is open:** The researcher who wrote them read each source in full and checked quotations against raw text, but no cold verifier passed over them. Gregory of Nyssa's homily is quoted in Hall's translation through a 2024 *New Blackfriars* article.
+**What is open:** nothing
 **What would settle it:** A cold verifier pass over the seven nodes.
-**Needs:** a verifier pass
 **Tried:** 2026-12-21, source-node: written by one researcher; the run's budget left no second pass.
-**Verdict:**
-**Checked by:**
+2026-12-22, source-node verifier, two cold runs: every source cited opened again and every quotation checked against raw text. 87 sentences: 52 supported, 33 fixed, 2 cut, 0 unopened. The two terms were rewritten from signed dictionaries first; what is left on those is V14.
+**Verdict:** Seven nodes corrected. Webb: "it just is not there" stands on p. 332, not 333; the p. 36 quotation dropped, since Webb's sentence opens with "If" and its use for women is Grudem's. Grudem: "does not take this approach" had been attached to the wrong approach, and it is principles, not the instructions to slaves, that lead to abolition; the post at Phoenix Seminary is now in the past tense, since Biola University acquired the seminary on 25 August 2026; the culturally relative exceptions he allows added. Gregory: "a sermon against owning human beings" changed to "condemns the owning of human beings", with the pride reading of Moriarty and Wickham added; dates now c. 335 to c. 394 (Library of Congress), not "after 385 or 386"; the closing sentence on what he never stated cut. Douglass: a quotation had dropped the words "to apply". Household code: two of the four passages set no duties for masters; the 2024 revision date removed, since the page prints only 9 August 2018. Birth years sourced from library authority records.
+**Checked by:** source-node verifier, ruled on by the run for ticket 190, 22 December 2026 (pipeline, not a human)
 
 ### V9. Scheidel 1997, abstract only
 **Status:** open
@@ -189,3 +189,16 @@ People and terms: William J. Webb, Wayne Grudem, Gregory of Nyssa, Frederick Dou
 **Tried:** 2026-12-21, source-node: De Gruyter page and OpenAlex abstract read; body paywalled; no open copy in OpenAlex.
 **Verdict:**
 **Checked by:**
+
+### V14. The two dictionaries behind Complementarianism and Egalitarianism
+**Status:** partial
+**Kind:** copy
+**Node:** `Glossary/Complementarianism`, `Glossary/Egalitarianism`
+**Source:** Gregg R. Allison, *The Baker Compact Dictionary of Theological Terms* (Baker Books, 2016), the entries "Complementarianism" and "Egalitarianism"; Lucy Peppiatt, "Women", in *Dictionary of Paul and His Letters*, 2nd ed. (IVP Academic, 2023), 1126–1136.
+**What the node says:** Allison's two definitions, and Peppiatt's account of whom evangelicals give each label to.
+**What is open:** The wording is confirmed in both editions, but only through search snippets of the e-books. Allison's two entries were read whole, headword to headword, from overlapping snippets. Of Peppiatt's article only the passage on the labels was read, so its exact page is unknown. The one source found for her signature and the page range gives "L. Peppiatt"; "Lucy" is matched from the book of hers the article cites.
+**What would settle it:** Pages 1126–1136 of the second edition, and Allison's two entries in a printed copy.
+**Needs:** Peppiatt 2023, Women
+**Tried:** 2026-12-22, ticket 190 run: Google Books feed read phrase by phrase, by the writer and again by a cold verifier, with the same text; Google Books pages answered a bot check; IVP and Britannica pages answered 403; no publisher excerpt of Allison found; Harmon's review of the dictionary (Journal of Biblical and Theological Studies 10.1) read in full for the signature, the pages and Peppiatt's position; Library of Congress record 22834926 for the edition and editors. Roger Olson, *The Westminster Handbook to Evangelical Theology* (2004), 311–313, has a signed article on both terms, seen in snippets only and not cited.
+**Verdict:** The quoted wording stands in both editions. Peppiatt argues for the egalitarian reading, and both nodes say so.
+**Checked by:** source-node verifier, ruled on by the run for ticket 190, 22 December 2026 (pipeline, not a human)
