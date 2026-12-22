@@ -20,21 +20,22 @@ Failing balance rules: rule 4 (advocacy from one camp only: Keller, confessional
 Access note: seven law review entries were first read through Wayback captures of repository PDFs whose live address answers with a bot check. That route is forbidden; the entries were set to access none and nothing in the node rests on them.
 People and terms: John Rawls, Robert Audi, Stephen L. Carter, Michael J. Perry, Jonathan Quong, Public reason and Functional definition of religion written in this run by one research agent; one cold verifier pass over them after the node was built (see V12 to V14).
 clear-queue: not run on these entries in this run, for want of budget. The Tried lines below are this run's own attempts.
+clear-queue, 2026-12-22: all 14 entries worked by three finders, one cold checker and cold verifiers for V11 and V14: 7 closed, 7 partial, 0 open. The p. 777 above, taken from Yilmaz 2014, was wrong. The Crux line above is the ruling of the first run; the node now words it as what decides whether the claim tells against leaving religious reasons out. Glossary entries added and linked: Comprehensive doctrine, Integrity objection, Convergence model.
 
 ---
 
 ### V1. Keller, chapter and pages for the public square passage
-**Status:** partial
+**Status:** corrected
 **Kind:** page
 **Node:** `Claims/Secular Public Reasoning Rests on Unprovable Worldview Commitments`
 **Source:** Timothy Keller, *The Reason for God* (Dutton, 2008), ch. 1, pp. 13–16
 **What the node says:** Keller makes the claim in chapter 1 (pp. 13–16); the Rawls and Audi line, Ms. A and Ms. B, "article of faith", the Zen Buddhism definition and the "conversation stoppers" reply.
-**What is open:** every quotation is confirmed as wording in Internet Archive full-text snippets of the 2008 printing; the chapter number and the pages are not. A page break inside the Rawls sentence makes p. 13 likely.
+**What is open:** nothing
 **What would settle it:** the 2008 Dutton printing at chapter 1.
-**Needs:** Keller 2008, The Reason for God
 **Tried:** 2026-12-20, source-node: Internet Archive full-text search (reasonforgodbeli0000kell), all quotations matched; page map not available for a lending scan.
-**Verdict:**
-**Checked by:**
+**Tried:** 2026-12-22, clear-queue: the Google Books search feed answered with the 2008 US printing (_KqYeOcXiq4C), its snippets ending in the printed foot of each page; Internet Archive full-text search gave the chapter title and its first page, 3, and no page for the passage; the Google Books page itself, the Google Books API and a search engine answered with a bot check or a quota error and were dropped.
+**Verdict:** the passage runs over pp. 13 to 17, each page read from its printed foot: Rawls and Audi on p. 13, "excluded from public discourse" on p. 14, Zen Buddhism and the "master narrative" on p. 15, "conversation stoppers" on p. 16, "rocks or trees" and "a religious stance" on p. 17. The node said pp. 13–16 and now says pp. 13–17. Snippets of the cited printing, not a full read of the chapter.
+**Checked by:** clear-queue run, 2026-12-22 (pipeline, not a human)
 
 ### V2. Carter's own words
 **Status:** partial
@@ -42,12 +43,13 @@ clear-queue: not run on these entries in this run, for want of budget. The Tried
 **Node:** `Claims/Secular Public Reasoning Rests on Unprovable Worldview Commitments`
 **Source:** Stephen L. Carter, *The Culture of Disbelief* (Basic Books, 1993)
 **What the node says:** religion treated as "just another hobby: something quiet, something private, something trivial"; a believer made to "split off a part of her self"; quoting Perry on having to "bracket" convictions; against any rule that would "force the religiously devout to bracket their religious selves before they may enter into politics".
-**What is open:** the "hobby" wording was matched only in later books quoting Carter; the "bracket their religious selves" line was matched in a snippet that may sit on p. 255, its subject unseen. No page is confirmed.
+**What is open:** the book was not read in context. The page of the "bracket their religious selves" line, p. 255, rests on two works that cite it, not on the printed page.
 **What would settle it:** the 1993 printing, ch. "God as a Hobby" and p. 255.
 **Needs:** Carter 1993, The Culture of Disbelief
 **Tried:** 2026-12-20, source-node: Internet Archive full-text search (cultureofdisbel000cart, OCR double spaced), Henderson's *Culture Shift* and other quoters; four searches for "has modified his theory" found nothing, so that sentence was removed.
-**Verdict:**
-**Checked by:**
+**Tried:** 2026-12-22, clear-queue: Google Books search feed on the 1993 printing (z6rXAAAAMAAJ) and on works that quote it; Internet Archive full-text search matched the "hobby" and "split off" lines in the 1993 printing.
+**Verdict:** "just another hobby" is on p. 22 and "split off a part of her self" on p. 56, both by the printed foot of the 1993 printing, letter for letter. Two works put "bracket their religious selves" on p. 255; one of them, Peach 2002, reports it as Carter's reason for denying that the Establishment Clause rules out religiously motivated laws. The node said he argued "against any rule" that would do this; it now gives that narrower setting, and all three pages.
+**Checked by:** clear-queue run, 2026-12-22 (pipeline, not a human)
 
 ### V3. Rorty's 1994 essay
 **Status:** partial
@@ -55,25 +57,27 @@ clear-queue: not run on these entries in this run, for want of budget. The Tried
 **Node:** `Claims/Secular Public Reasoning Rests on Unprovable Worldview Commitments`
 **Source:** Richard Rorty, "Religion as Conversation-stopper", *Common Knowledge* 3/1 (1994), 1–6; reprint, *Philosophy and Social Hope* (Penguin, 1999), 168–174
 **What the node says:** the essay granted that "Carter is right" about one way to end a conversation, and wanted voices claiming to be "God's, or reason's, or science's" to be "put on a par with everybody else's".
-**What is open:** wording matched in snippets of the reprint and in quoters; the essay was not read whole, and the reprint pages 168–174 rest on the contents page only. The SEP dates the essay 1995; the reprint's credit line gives Spring 1994.
+**What is open:** the essay was not read whole, so what it argues rests on snippets.
 **What would settle it:** the *Common Knowledge* issue or the Penguin reprint.
 **Needs:** Rorty 1994, Religion as Conversation-stopper
 **Tried:** 2026-12-20, source-node: Internet Archive full-text search of *Philosophy and Social Hope* and *The Rorty Reader*; OpenAlex record (1994, vol. 3, no. 1).
-**Verdict:**
-**Checked by:**
+**Tried:** 2026-12-22, clear-queue: Google Books search feed on the 1994 journal volume (RmYiAQAAMAAJ), the 1999 reprint (mCLXAAAAMAAJ) and works that quote them; Crossref has no record of the essay; no open copy found.
+**Verdict:** the quoted words stand in the 1994 volume and the 1999 reprint. The "on a par" line is on p. 172 of the reprint (three citing works) and p. 4 of the journal (two). Six works give the journal pages as 1–6, spring 1994, and eight give the reprint as 168–174; the 1995 date in the Stanford Encyclopedia is the outlier. The node now also states the essay's thesis, that "religion needs to be privatized", which Keller answers.
+**Checked by:** clear-queue run, 2026-12-22 (pipeline, not a human)
 
 ### V4. Rorty 2003, what he softened
-**Status:** open
+**Status:** partial
 **Kind:** content
 **Node:** `Claims/Secular Public Reasoning Rests on Unprovable Worldview Commitments`
 **Source:** Richard Rorty, "Religion in the Public Square: A Reconsideration", *Journal of Religious Ethics* 31/1 (2003), 141–149
 **What the node says:** its author later softened his call to keep religion private.
-**What is open:** carried by the SEP's remark that Rorty "softened his approach on this issue"; the article itself was not read.
+**What is open:** the article in Rorty's own words. One later author doubts how much he changed.
 **What would settle it:** the article.
 **Needs:** Rorty 2003, Religion in the Public Square
 **Tried:** 2026-12-20, source-node: Crossref record (metadata confirmed); Wiley page behind a bot check.
-**Verdict:**
-**Checked by:**
+**Tried:** 2026-12-22, clear-queue: Wiley answered 403 and Semantic Scholar lists the article as closed; the Georgetown repository record in OpenAlex answered 404; Google Books search feed on works that quote the article.
+**Verdict:** the Stanford Encyclopedia entry on religion and political theory, section 3.2, read in full, says Rorty "softened his approach on this issue" and cites this article, which carries the node's sentence second hand. Quoted by others, he calls his reply to Carter "hasty and insufficiently thoughtful" (p. 141) and offers a "more cautious" version.
+**Checked by:** clear-queue run, 2026-12-22 (pipeline, not a human)
 
 ### V5. Greenawalt on Perry's change of view
 **Status:** partial
@@ -81,12 +85,13 @@ clear-queue: not run on these entries in this run, for want of budget. The Tried
 **Node:** `Claims/Secular Public Reasoning Rests on Unprovable Worldview Commitments`
 **Source:** Kent Greenawalt, *Private Consciences and Public Reasons* (Oxford University Press, 1995)
 **What the node says:** the book reports that Perry had abandoned his "middle ground exclusivist ideal".
-**What is open:** wording confirmed in a snippet ("Perry, in a recent essay, abandons his 'middle ground exclusivist ideal.'"); page not confirmed.
+**What is open:** the page.
 **What would settle it:** the 1995 printing.
 **Needs:** Greenawalt 1995, Private Consciences and Public Reasons
 **Tried:** 2026-12-20, source-node: Internet Archive full-text search.
-**Verdict:**
-**Checked by:**
+**Tried:** 2026-12-22, clear-queue: Google Books search feed on two records of the 1995 book and on works that cite it; Internet Archive full-text search. No snippet or citing work gave the page.
+**Verdict:** the wording stands in the 1995 printing, under the heading "Perry's Response", at note 45 of its chapter. Perry's own words agree, by snippet: "we should reject even any middle-ground exclusivist ideal and instead accept the inclusivist ideal".
+**Checked by:** clear-queue run, 2026-12-22 (pipeline, not a human)
 
 ### V6. Audi's principle in his own book
 **Status:** partial
@@ -94,12 +99,13 @@ clear-queue: not run on these entries in this run, for want of budget. The Tried
 **Node:** `Claims/Secular Public Reasoning Rests on Unprovable Worldview Commitments`
 **Source:** Robert Audi, *Religious Commitment and Secular Reason* (Cambridge University Press, 2000)
 **What the node says:** Audi asks citizens not to support a restrictive law unless they have, and will offer, "adequate secular reason" for it.
-**What is open:** the wording "unless one has, and is willing to offer, adequate secular reason for this advocacy or support" is matched in a snippet of the 2000 book; page not confirmed. Whether a secular comprehensive doctrine passes his test is not settled (the node says so in Limits).
+**What is open:** the passage was not read in the book in context.
 **What would settle it:** the book, pp. 86 and 103 as other authors cite them.
 **Needs:** Audi 2000, Religious Commitment and Secular Reason
 **Tried:** 2026-12-20, source-node: Internet Archive full-text search (religiouscommitm0000audi_z5d2); SEP "Religion and Political Theory" at full for the rule's shape.
-**Verdict:**
-**Checked by:**
+**Tried:** 2026-12-22, clear-queue: Google Books search feed on the 2000 printing (4d8N2SjEiD0C) and on works that cite it; the Stanford Encyclopedia entry and Habermas 2006 read in full for the rule's shape.
+**Verdict:** the principle is on p. 86, by the printed head of that page and ten citing works, Audi's own later books among them. The node now gives the page. Page 103, which the encyclopedia cites, is a different passage. The node no longer calls it unsettled whether a secular worldview passes the test: the encyclopedia says the required reason may rest on utilitarianism, and Rawls calls Audi's definition "ambiguous" on the point.
+**Checked by:** clear-queue run, 2026-12-22 (pipeline, not a human)
 
 ### V7. Rawls, Political Liberalism and the 1997 essay in his own text
 **Status:** partial
@@ -107,101 +113,103 @@ clear-queue: not run on these entries in this run, for want of budget. The Tried
 **Node:** `Claims/Secular Public Reasoning Rests on Unprovable Worldview Commitments`
 **Source:** John Rawls, *Political Liberalism*, paperback edition (Columbia University Press, 1996), 224–225; "The Idea of Public Reason Revisited", *University of Chicago Law Review* 64/3 (1997), 765–807
 **What the node says:** "plain truths now widely accepted, or available, to citizens generally" and science "when these are not controversial"; the proviso (p. 777); secular reason defined as "reasoning in terms of comprehensive nonreligious doctrines" and not counted as public reason.
-**What is open:** the proviso is read in full as Yilmaz 2014 quotes it; "plain truths" at full through the SEP; "when these are not controversial" and the secular reason definition at snippet only. The 1993 first edition, which Keller cites, was not checked for a stricter exclusion; the 1996 index lists "inclusive view seems correct, 247f."
+**What is open:** neither text was read whole in Rawls's own pages; the wording rests on snippets of the printings and on works that quote them.
 **What would settle it:** the 1997 article and the 1993 first edition, Lecture VI.
 **Needs:** Rawls 1997, The Idea of Public Reason Revisited
 **Tried:** 2026-12-20, source-node: Chicago Unbound PDF behind a bot check (not bypassed); Internet Archive full-text search of *The Law of Peoples* and of *Political Liberalism*; Yilmaz 2014 (OAPEN, open access) read in full.
-**Verdict:**
-**Checked by:**
+**Tried:** 2026-12-22, clear-queue: Chicago Unbound answered 403 again and was dropped; Google Books search feed on a reprint that keeps the law review's own page heads (81ZRAQAAIAAJ), on *The Law of Peoples* and on citing works; Habermas 2006 read in full for its notes on Rawls.
+**Verdict:** the node's p. 777 was wrong and now reads pp. 783–784, by the printed heads of the reprint, ten citing works and Habermas 2006, note 17. The definition of secular reason is on p. 775. "When these are not controversial" is on p. 224 and "plain truths" on p. 225, as the node has it. The first edition's rule was narrower than the later one: Habermas, note 17, calls the 1997 rule "a revision of the more narrowly formulated principle", and the encyclopedia, section 6, says Rawls's position "has shifted". The node said this was not settled and now says so.
+**Checked by:** clear-queue run, 2026-12-22 (pipeline, not a human)
 
 ### V8. Quong 2011 and Eberle 2002, the crux in their own words
-**Status:** open
+**Status:** partial
 **Kind:** content
 **Node:** `Claims/Secular Public Reasoning Rests on Unprovable Worldview Commitments`
 **Source:** Jonathan Quong, *Liberalism without Perfection* (Oxford University Press, 2011), 192–220; Christopher Eberle, *Religious Conviction in Liberal Politics* (Cambridge University Press, 2002), 255–260
 **What the node says:** the common ground reply and the accessibility objection, both as Quong's encyclopedia entry reports them.
-**What is open:** neither book was opened; the page ranges are the SEP's. Crossref dates Quong's book December 2010; the imprint year is unchecked.
+**What is open:** both arguments in the books' own words.
 **What would settle it:** both books at the cited pages.
 **Needs:** Quong 2011, Liberalism without Perfection
 **Tried:** 2026-12-20, source-node: Internet Archive full-text search (section heading 7.2 of Quong only); Crossref.
-**Verdict:**
-**Checked by:**
+**Tried:** 2026-12-22, clear-queue: Google Books search feed (Quong's index, Eberle's contents page, citing works); hbz union catalogue; Notre Dame Philosophical Reviews answered 403; OpenAlex found no open copy or review; Quong's open access replies to critics of 2014 read, which do not restate the argument.
+**Verdict:** both page ranges fit the books: Quong's index gives "reasonable disagreement about justice" at 192–220, and Eberle's contents page puts "Public Accessibility" at 255 with the next section at 260. The imprint years, 2011 and 2002, are confirmed by catalogue records. The encyclopedia entry that reports both arguments was written by Quong himself.
+**Checked by:** clear-queue run, 2026-12-22 (pipeline, not a human)
 
 ### V9. Berger on definitions of religion
-**Status:** partial
+**Status:** corrected
 **Kind:** copy
 **Node:** `Claims/Secular Public Reasoning Rests on Unprovable Worldview Commitments`
 **Source:** Peter L. Berger, *The Sacred Canopy* (Doubleday, 1967), 175; "Some Second Thoughts on Substantive versus Functional Definitions of Religion", *JSSR* 13/2 (1974), 125–133; both as quoted in Titus Hjelm, *Peter L. Berger on Religion* (Routledge, 2024), 30–33
 **What the node says:** definitions are only "more useful or less so"; functional definitions dissolve religion by "defining it out of all specificity".
-**What is open:** both phrases matched in snippets (several *Sacred Canopy* scans; a 1986 textbook quoting the 1974 article). Hjelm 2024 and the 1974 article were not opened; p. 175, the 1974 end page and Hjelm's subtitle are unconfirmed.
+**What is open:** nothing
 **What would settle it:** the 1974 article, or Hjelm 2024 at pp. 30–33.
-**Needs:** Berger 1974, Some Second Thoughts
 **Tried:** 2026-12-20, source-node: Internet Archive full-text search; Crossref (start page 125 only).
-**Verdict:**
-**Checked by:**
+**Tried:** 2026-12-22, clear-queue: Hjelm 2024 is open access at OAPEN (20.500.12657/109536) and was read at pp. 30 and 33; Crossref record; citing works for the 1974 page range.
+**Verdict:** Hjelm p. 30 quotes Berger 1967, p. 175, and p. 33 quotes Berger 1974, pp. 128–129, both letter for letter as the node has them. The page range 125–133 stands in Hjelm's bibliography and seven other works. The footnotes now give the exact pages and link the open copy.
+**Checked by:** clear-queue run, 2026-12-22 (pipeline, not a human)
 
 ### V10. Habermas 2006 in his own text
-**Status:** partial
+**Status:** corrected
 **Kind:** copy
 **Node:** `Claims/Secular Public Reasoning Rests on Unprovable Worldview Commitments`
 **Source:** Jürgen Habermas, "Religion in the Public Sphere", *European Journal of Philosophy* 14/1 (2006), 1–25
 **What the node says:** many religious citizens could not make "such an artificial division within their own minds without jeopardizing their existence as pious persons"; the strict demand falls on politicians and officials.
-**What is open:** read in full as Yilmaz 2014, p. 94, quotes it, which the footnote names; the article's own page is unconfirmed (p. 8 by one report).
+**What is open:** nothing
 **What would settle it:** the article.
-**Needs:** Habermas 2006, Religion in the Public Sphere
 **Tried:** 2026-12-20, source-node: Crossref record; Wiley page behind a bot check; Yilmaz 2014 read in full.
-**Verdict:**
-**Checked by:**
+**Tried:** 2026-12-22, clear-queue: OpenAlex listed a copy harvested by CiteSeerX from a law school course page that is now gone; CiteSeerX's own retired address forwards to the archived file, which is the published article with its page heads, pp. 1–25. Read in full.
+**Verdict:** the quoted sentence is on p. 8, letter for letter. The strict demand, pp. 8–9, falls on politicians, on "anyone who holds a public office or is a candidate for such". The node now names the candidates, gives the pages and cites the article alone, no longer through Yilmaz 2014.
+**Checked by:** clear-queue run, 2026-12-22 (pipeline, not a human)
 
 ### V11. Arbiter rewrites not re-checked
-**Status:** open
+**Status:** corrected
 **Kind:** unchecked
 **Node:** `Claims/Secular Public Reasoning Rests on Unprovable Worldview Commitments`
 **Source:** the node as it stands
 **What the node says:** the sentences the arbiter rewrote after the two verifier passes, chiefly the Description's respect sentence (Eberle and Cuneo SEP), the Carter and Rorty paragraphs in Origins, and the Limits lines on Audi, Rorty and the 1991 critique.
-**What is open:** each rewrite follows a verifier's stated fix, but no cold pass read the result.
+**What is open:** nothing
 **What would settle it:** one cold verifier pass over those sentences.
-**Needs:** a verifier pass
 **Tried:** 2026-12-20, source-node: not re-run, for want of budget.
-**Verdict:**
-**Checked by:**
+**Tried:** 2026-12-22, clear-queue: one cold verifier pass over the Description, Origins and Limits and every sentence that links the three new terms; a second cold pass over the sentences changed after it.
+**Verdict:** fifteen sentences did not say quite what their source says, and each is rewritten. The main ones: the Description made the limit on religious reasons a minority view, where the encyclopedia calls it the standard one, and gave one author's reply to defenders of public reason in general; Origins had Keller judge Ms. B by scientific proof alone, where he first says she failed Rawls's own test; three lines in Limits called something unsettled that the node's own sources speak to (Audi's test, the 1993 edition, the 1994 essay). The crux line now says what the open question bears on: whether the claim tells against leaving religious reasons out, not whether the claim is true. The second pass found two of the rewritten sentences too strong, on Rawls's "later texts" and on what makes secular materialism a religion, and both are reworded as it asked.
+**Checked by:** clear-queue run, 2026-12-22 (pipeline, not a human)
 
 ### V12. Person nodes: Stated Position quotes at snippet
-**Status:** partial
+**Status:** corrected
 **Kind:** page
 **Node:** `People/John Rawls`, `People/Robert Audi`, `People/Stephen L. Carter`
 **Source:** Rawls, *The Law of Peoples* (Harvard University Press, 1999); Audi, *Democratic Authority and the Separation of Church and State* (Oxford University Press, 2011); Carter, *The Culture of Disbelief* (Basic Books, 1993)
 **What the node says:** each Stated Position quotes the author's own words.
-**What is open:** each quote was assembled from overlapping Internet Archive snippets; no page, and no cold verifier read them.
+**What is open:** nothing
 **What would settle it:** the three books at the quoted passages.
-**Needs:** a verifier pass
 **Tried:** 2026-12-20, source-node person agent: Internet Archive full-text search (lawofpeoples0000john, democraticauthor0000audi, cultureofdisbel000cart).
 **Tried:** 2026-12-20, source-node cold verifier: Rawls's proviso matched word for word in Yilmaz 2014 (OAPEN, open access), which quotes Rawls 1997, p. 777; the node now reads "reasonable comprehensive doctrines" and "non-religious" as there. Audi's sentence was not whole in one snippet, so it is now two quotes, each whole in one snippet. Carter's sentence sits whole in one snippet. Pages still open.
-**Verdict:**
-**Checked by:**
+**Tried:** 2026-12-22, clear-queue: Google Books search feed on the three books and on works that cite them; Internet Archive full-text search.
+**Verdict:** Rawls's sentence is on p. 152 of *The Law of Peoples* and reads "nonreligious", not "non-religious"; the node is corrected and now keeps his "sufficient". Audi's runs over pp. 65–66 and Carter's is on p. 10, both letter for letter. All three nodes now give the page. Snippets of the printings, with the printed head or foot for Rawls and Carter and six citing works for Audi.
+**Checked by:** clear-queue run, 2026-12-22 (pipeline, not a human)
 
 ### V13. Perry's birth year
-**Status:** partial
+**Status:** confirmed
 **Kind:** metadata
 **Node:** `People/Michael J. Perry`
 **Source:** Library of Congress name authority n82051386
 **What the node says:** born 1945.
-**What is open:** the authority record was matched to this Perry by its Emory Law and "Lawyers" tags; the match is not confirmed by a second source.
+**What is open:** nothing
 **What would settle it:** a biography or obituary stating the year.
-**Needs:** a verifier pass
 **Tried:** 2026-12-20, source-node person agent: LC authority file; Emory Law profile (no birth date).
-**Verdict:**
-**Checked by:**
+**Tried:** 2026-12-22, clear-queue: Library of Congress record n82051386 read as JSON; Deutsche Nationalbibliothek record GND 137427220; Emory Law profile.
+**Verdict:** born 6 December 1945 in Louisville, Kentucky. The Library of Congress takes the date from the directory of American law teachers, which adds his 1973 Columbia degree; the German record gives the same date with his four law schools, and Emory's profile the same degree and home town. The node now gives the full date and place.
+**Checked by:** clear-queue run, 2026-12-22 (pipeline, not a human)
 
 ### V14. People and terms without a cold verifier
-**Status:** open
+**Status:** corrected
 **Kind:** unchecked
 **Node:** `People/John Rawls`, `People/Robert Audi`, `People/Stephen L. Carter`, `People/Michael J. Perry`, `People/Jonathan Quong`, `Glossary/Public reason`, `Glossary/Functional definition of religion`
 **Source:** the seven nodes as written
 **What the node says:** dates, posts, works and definitions, each footnoted to an authority file, a faculty page or a signed SEP entry, read in full by the agent that wrote them.
-**What is open:** a cold verifier passed the dates (LC authority records opened as JSON), posts, definitions and quotations and fixed three lines. Not confirmed: the publishers and years of Audi's 2000 and 2011 books, Quong's 2020 book year, that *The Law of Peoples* reprints the 1997 essay, and "principle of secular rationale" as Audi's own name for it.
+**What is open:** nothing
 **What would settle it:** one cold verifier pass over the seven nodes.
-**Needs:** a verifier pass
 **Tried:** 2026-12-20, source-node: one cold verifier pass (Sonnet 5.5), about 14 checks.
-**Verdict:**
-**Checked by:**
+**Tried:** 2026-12-22, clear-queue: one cold verifier pass over the seven nodes, each checked against the page it cites, a library catalogue or an authority record.
+**Verdict:** the two terms and most facts passed. Corrected: Perry and Quong were each said to have no stated position in print, and both do, in open access articles of 2009 and 2014, now quoted; the sentence on what Audi's principle asks; the publishers of Carter's 1998 and 2000 books; one clause in Public reason. Settled: *The Law of Peoples* prints the 1997 essay at pp. 129–180 (scanned contents page); "principle of secular rationale" is Audi's own name for it, in his 1997, 2000 and 2011 books; Audi 2000 by its copyright page, Audi 2011 and both Quong books by catalogue records and the authors' own pages.
+**Checked by:** clear-queue run, 2026-12-22 (pipeline, not a human)
