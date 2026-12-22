@@ -18,6 +18,8 @@ Points: 8 carried | 0 not carried. Point 5: the link to brutality and the two re
 Lint: 0 failures | 0 warnings on the node and the eleven new nodes
 Failing balance rules: 4 (advocacy cited is confessional only; the points name most of it).
 Slips: two researchers fetched PDFs from MDPI's file host after mdpi.com refused curl. One deleted them unread. Of the other's two articles, Craig 2023 was replaced by the copy on his own site and Kinghorn 2023 is not cited. A verifier's first request for the scan of Lewis's book reached its full text address, returned only page furniture, and was deleted unread.
+People and terms: Miroslav Volf, Czeslaw Milosz, Rebecca Pippert, Robert Bellah, David Bentley Hart, Lactantius, John Stott, Jean-Jacques Rousseau, and the glossary entries Christian universalism, Annihilationism and Gehenna, written by separate researchers, then checked by a third cold verifier. Sentences: 102 checked | 82 supported | 17 fixed | 1 cut | 2 unopened; every fix was applied and the cut and unopened lines removed. About ten of the supported sentences rest on snippets, most of them on Pippert and Stott (V5, V6).
+clear-queue: one agent worked V1 and V3 to V8 along the free routes, with no cold checker after it. It corrected the title in V8 and found the page for "tentatively" in V5; no entry closed.
 
 ---
 

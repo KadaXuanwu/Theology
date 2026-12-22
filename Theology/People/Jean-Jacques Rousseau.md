@@ -2,7 +2,7 @@
 type: person
 kind: philosopher
 born: 28 June 1712, Geneva
-died: 3 July 1778
+died: 2 July 1778, Ermenonville
 location: Paris, Geneva, Staffordshire
 status: sourced
 tags:
@@ -13,7 +13,7 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-Jean-Jacques Rousseau was a Genevan philosopher of the French Enlightenment who wrote on political theory, education and the origins of inequality.[^delaney-iep] His books on politics and education were condemned for what they said about religion.[^delaney-iep]
+Jean-Jacques Rousseau was a Genevan philosopher of the Enlightenment who wrote on political theory, education and the origins of inequality.[^delaney-iep] His books on politics and education were condemned for what they said about religion.[^delaney-iep]
 
 # Work
 - *The Social Contract* (1762), his political treatise.[^delaney-iep] Book IV, chapter 8, "Civil Religion", sorts religion into the religion of man, the religion of the citizen and the religion of the priest, and proposes a civil profession of faith fixed by the sovereign.[^rousseau-sc]
@@ -28,7 +28,7 @@ On Christianity he distinguishes the religion of the Gospel from the Christianit
 
 On intolerance he holds that "It is impossible to live at peace with those we regard as damned; to love them would be to hate God who punishes them". He adds that whoever says "Outside the Church is no salvation" ought to be driven from the State, unless the State is the Church.[^rousseau-sc]
 
-In the *Emile* the priest who speaks the Savoyard creed says of hell: "All the same I find it hard to believe that they will be condemned to everlasting torments." He also asks "What need to seek a hell in the future life? It is here in the breast of the wicked."[^rousseau-emile] These are the words of a character in a book that Rousseau published under his own name, and this note gives no ruling on how far they are his own.
+In the *Emile* the priest who speaks the Savoyard creed says of hell: "All the same I find it hard to believe that they will be condemned to everlasting torments." He also asks "What need to seek a hell in the future life? It is here in the breast of the wicked."[^rousseau-emile] These are the words of a character. After the speech the book says it was transcribed "not as a rule for the sentiments we should adopt in matters of religion, but as an example of the way in which we may reason with our pupil".[^rousseau-emile]
 
 [^delaney-iep]: James J. Delaney, ["Rousseau, Jean-Jacques"](https://iep.utm.edu/rousseau/), *Internet Encyclopedia of Philosophy*.
 [^bertram-2023]: Christopher Bertram, ["Jean Jacques Rousseau"](https://plato.stanford.edu/entries/rousseau/), *Stanford Encyclopedia of Philosophy*, revised 21 April 2023.
