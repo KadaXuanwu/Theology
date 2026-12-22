@@ -94,7 +94,7 @@ A stronger form takes [[Personal autonomy|autonomy]] as self creation and is con
 [^salinas-2019]: Jorge Salinas Mengual, ["Influencia histórica del liberalismo en el magisterio pontificio decimonónico sobre libertad religiosa: ¿continuidad o ruptura con el Vaticano II?"](https://vergentis.ucam.edu/index.php/vergentis/en/article/download/143/116/327), *Vergentis* 8 (2019), 293–321.
 [^catechism]: *Catechism of the Catholic Church*, [§1733](https://www.vatican.va/archive/ENG0015/__P5N.HTM).
 [^kirchschlaeger-2014]: Peter G. Kirchschlaeger, ["The relation between freedom, love, Spirit and flesh in Galatians 5:13"](https://doi.org/10.4314/actat.v33i2S.7), *Acta Theologica* Supplementum 19 (2014), 130–142; copy, <https://journals.ufs.ac.za/index.php/at/article/download/2650/2578>.
-[^lewis-abolition]: C. S. Lewis, *The Abolition of Man* (Oxford University Press, 1943), ch. 3.
+[^lewis-abolition]: C. S. Lewis, *The Abolition of Man* (1943; Macmillan, 1947), ch. 3, p. 91.
 [^freud-1927]: Sigmund Freud, [*Die Zukunft einer Illusion*](https://projekt-gutenberg.org/authors/sigmund-freud/books/die-zukunft-einer-illusion/chapter/6) (Internationaler Psychoanalytischer Verlag, 1927), ch. 6.
 [^taylor-1984]: Charles Taylor, ["Foucault on Freedom and Truth"](https://doi.org/10.1177/0090591784012002002), *Political Theory* 12/2 (1984), 152–183; reprint, *Studies in Humanities and Social Sciences* 2/2 (1996), 3–30, <http://journal.iias.ac.in/ojs/index.php/shss/article/view/666>.
 [^koopman-2021]: Colin Koopman, ["Critique in Truth: Bernard Harcourt's *Critique & Praxis*"](https://doi.org/10.22439/fs.vi30.6266), *Foucault Studies* 30 (2021), 106–112.
