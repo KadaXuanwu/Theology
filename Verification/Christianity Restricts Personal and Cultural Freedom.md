@@ -53,7 +53,7 @@ clear-queue: one finder worked V1 to V6 and one cold checker ruled on all but V4
 **Checked by:** clear-queue run, 2026-12-22 (pipeline, not a human)
 
 ### V3. Sanneh on secularism and local cultures
-**Status:** open
+**Status:** partial
 **Kind:** content
 **Node:** `Arguments Against/Christianity Restricts Personal and Cultural Freedom`
 **Source:** Lamin Sanneh, as reported in Timothy Keller, *The Reason for God* (Dutton, 2008), ch. 3; probably *Whose Religion Is Christianity? The Gospel Beyond the West* (Eerdmans, 2003).
