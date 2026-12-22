@@ -20,7 +20,7 @@ John Rawls was an American political philosopher who developed justice as fairne
 - *The Law of Peoples* (Harvard University Press, 1999), which includes the essay "The Idea of Public Reason Revisited".[^wenar-sep][^rawls-1999]
 
 # Stated Position
-In "The Idea of Public Reason Revisited" he writes that reasonable comprehensive doctrines, "religious or non-religious, may be introduced in public political discussion at any time, provided that in due course proper political reasons" are presented that support whatever the doctrines are said to support.[^rawls-1999]
+In "The Idea of Public Reason Revisited" he writes that reasonable [[Comprehensive doctrine|comprehensive doctrines]], "religious or non-religious, may be introduced in public political discussion at any time, provided that in due course proper political reasons" are presented that support whatever the doctrines are said to support.[^rawls-1999]
 
 [^wenar-sep]: Leif Wenar, ["John Rawls"](https://plato.stanford.edu/entries/rawls/), *Stanford Encyclopedia of Philosophy*, revised 3 September 2025.
 [^loc-rawls]: Library of Congress, ["Rawls, John, 1921-2002"](https://id.loc.gov/authorities/names/n78081060.html), name authority record n78081060, for the dates and places of birth and death.
