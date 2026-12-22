@@ -15,7 +15,7 @@ Rulings: crux held in both orders | strong counter held in both orders. Debaters
 Crux: Whether someone who knows that equally informed and sincere people disagree needs a reason for their own religion that people of the others could also accept. The rulings had "a reason that does not already assume it is true"; the verifier found that the source of the rule asks for more, and the node follows the source.
 Strong counter: A belief is not arbitrary just because informed people reject it, as the belief that racism is wrong shows, and if Christian belief is true the Christian is better placed (Plantinga 1997, 296–298).
 Points: 8 carried | 0 not carried. Corrected in the node: "equally valid" is, for Hick, about effect on people, and the charge against holding the belief as such is Wilfred Cantwell Smith's (1); Keller's words are "all-loving Spirit", and "non-theistic" is called inaccurate for early Buddhism (2); Newbigin's argument is in print by 1969 and has two horns, and Hick offers the picture as a hypothesis (3); Plantinga leaves open what follows from birthplace (4); the reply on ethnocentrism is Keller's alone and does not meet Hick's 1997 text (5); the self-defeat reply does not reach the view that nobody is justified (6); religion persists but younger cohorts are less religious in most countries studied (7); Keller's question tests conduct, not truth (8).
-Lint: LINTLINE
+Lint: `npm run check` passes, 0 failures across 700 notes. The refused links are in the pull request.
 Failing balance rules: 1 on the strict count, 42 per cent academic. 4 in form: Keller and Newbigin are named in the points, every use is attributed, and no counter-advocacy source is cited.
 Not found: a published reply to Plantinga's racism case that could be opened. Feldman 2003, Pittard 2014 and Vavova 2014 were reached only as abstracts and are not cited.
 People and terms: Lesslie Newbigin, Wilfred Cantwell Smith, and the glossary entries Peer disagreement, Religious exclusivism, Religious inclusivism and Secularisation thesis, checked by separate cold verifiers on Sonnet 5.5.
@@ -81,14 +81,13 @@ clear-queue: one finder worked V1 to V7 and one cold checker ruled on V5 and V7.
 **Checked by:**
 
 ### V5. Berger's 1997 interview, p. 974
-**Status:** verified
+**Status:** confirmed
 **Kind:** content
 **Node:** `Arguments Against/No One Religion Can Claim Exclusive Truth`
 **Source:** Peter L. Berger, "Epistemological Modesty: An Interview with Peter Berger", *The Christian Century* 114/30 (29 October 1997), 972–978, at 974.
 **What the node says:** He called his own 1960s writing on secularisation "a mistake".
 **What is open:** Nothing on the wording. The web text has no page breaks, so p. 974 rests on works that cite it.
 **What would settle it:** The interview.
-**Needs:** Berger 1997, Epistemological Modesty
 **Tried:** 2026-12-22, source-node: Google Books feed snippets of citing works; the journal's own index for the page range.
 **Tried:** 2026-12-22, clear-queue: the full interview on religion-online.org, posted with the magazine's permission.
 **Verdict:** Confirmed in the full text: "what I and most other sociologists of religion wrote in the 1960s about secularization was a mistake". Two citing works give p. 974 for these words. The footnote now links the interview.
