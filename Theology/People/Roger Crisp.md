@@ -11,7 +11,7 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-Roger Crisp is a moral philosopher and emeritus professor at the University of Oxford, where he was a fellow and tutor of St Anne's College.[^oxford-crisp] He has written on well-being, on the history of utilitarian ethics and on moral luck.[^crisp-2006][^crisp-2015][^crisp-2017]
+Roger Crisp is a moral philosopher and emeritus professor at the University of Oxford, where he became a fellow of St Anne's College in 1991.[^oxford-crisp] He has written on well-being, on the history of utilitarian ethics and on moral luck.[^crisp-2006][^crisp-2015][^crisp-2017]
 
 # Work
 - *Reasons and the Good* (2006).[^crisp-2006]

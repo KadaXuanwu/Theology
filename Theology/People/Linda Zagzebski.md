@@ -19,9 +19,9 @@ Linda Trinkaus Zagzebski is a philosopher and professor emerita at the Universit
 - *Divine Motivation Theory* (2004).[^zagzebski-2004]
 
 # Stated Position
-None found in the sources checked.
+Her publisher says the ethical theory in *Divine Motivation Theory* has "a particular theological, indeed Christian, foundation".[^zagzebski-2004] No statement of her own faith was found in the sources checked.
 
 [^ou-zagzebski]: University of Oklahoma, ["Linda Zagzebski"](https://www.ou.edu/cas/philosophy/people/faculty/linda-zagzebski), faculty page.
 [^zagzebski-1994]: Linda Trinkaus Zagzebski, ["Religious Luck"](https://doi.org/10.5840/faithphil199411349), *Faith and Philosophy* 11/3 (1994), 397–413.
 [^zagzebski-1996]: Linda Trinkaus Zagzebski, *Virtues of the Mind* (Cambridge University Press, 1996).
-[^zagzebski-2004]: Linda Trinkaus Zagzebski, *Divine Motivation Theory* (Cambridge University Press, 2004).
+[^zagzebski-2004]: Linda Trinkaus Zagzebski, [*Divine Motivation Theory*](https://doi.org/10.1017/cbo9780511606823) (Cambridge University Press, 2004).

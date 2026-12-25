@@ -19,7 +19,7 @@ Galen Strawson is a philosopher and professor at the University of Texas at Aust
 - "Luck Swallows Everything" (1998).[^strawson-1998]
 
 # Stated Position
-On responsibility: "Whatever the nature of the agent-self, it is ultimately a matter of luck."[^strawson-1998] On Christianity, none found in the sources checked.
+On responsibility: "One cannot be ultimately responsible for one's character or mental nature in any way at all."[^strawson-1998] On Christianity, none found in the sources checked.
 
 [^ut-strawson]: University of Texas at Austin, College of Liberal Arts, ["Galen Strawson"](https://liberalarts.utexas.edu/philosophy/faculty/gs24429), faculty page.
 [^strawson-1994]: Galen Strawson, ["The Impossibility of Moral Responsibility"](https://doi.org/10.1007/bf00989879), *Philosophical Studies* 75/1–2 (1994), 5–24.
