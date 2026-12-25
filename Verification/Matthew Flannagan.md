@@ -43,5 +43,6 @@ Lint: 0 failures | 3 warnings on this node, each a source link that answers scri
 **What would settle it:** a faculty page or authority record naming his discipline.
 **Needs:** Flannagan, discipline
 **Tried:** 2026-12-18, refresh-node: ORCID, his site, Crossref record of the 2023 *Religions* paper.
+2026-12-25, refresh-node: Crossref author search (his papers; no affiliation or bio fields on the Springer, EJPR, OUP or Philosophia Christi records); Cambridge Core pages of his two *Think* articles (open, no author note); Springer pages of his 2021 and 2026 *Sophia* papers (503); MDPI *Religions* pages (403); Bloomsbury (403); OUP chapter PDF (403); CORE download of the EJPR 2021 paper (403); PhilPapers and PhilArchive (403); EJPR site (JavaScript shell, no text); Baker and B&H publisher pages (no author page found); Library of Congress name suggest (0 hits). No faculty page or authority record naming his discipline was reached.
 **Verdict:**
 **Checked by:**

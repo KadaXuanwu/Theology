@@ -10,14 +10,13 @@ Lint: 0 failures | 2 warnings on this node, each a source link that answers scri
 ---
 
 ### V1. His self-description in The Fire That Consumes
-**Status:** open
+**Status:** corrected
 **Kind:** content
 **Node:** `People/Edward Fudge`
 **Source:** Edward William Fudge, *The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment*, 3rd ed. (Cascade Books, 2011); also the 1982 printing (Verdict Publications).
-**What the node says:** in *The Fire That Consumes* he describes himself as a theist, a Christian and an evangelical who takes Scripture to be the word of God written, without error in anything it teaches.
-**What is open:** the page, and every word after "persuaded that Scripture is the". Internet Archive snippets of both printings read "I am a theist, a Christian and an evangelical, persuaded that Scripture is the ..."; "word of God written, without error in anything it teaches" was not found even as a phrase. If the full wording is not there, the sentence should be cut back to the confirmed phrase.
-**What would settle it:** the passage read in either printing, with its page.
-**Needs:** Fudge 2011, The Fire That Consumes
+**What the node says:** writing on his own site about biblical inerrancy, he said the Evangelical Theological Society's creedal statement, "which I regularly sign," requires a commitment to "inerrancy," and that he is "quite comfortable" with the word on Packer's definition.
+**What is open:** nothing
 **Tried:** 2026-12-18, refresh-node: Internet Archive full text search of firethatconsumes0000fudg (1982) and firethatconsumes0003fudg (2011), snippets only, both lending restricted, and a second search inside both returned "Item not available"; Fudge's excerpt of the third edition (excerptTFTC3.pdf) does not contain the passage.
-**Verdict:**
-**Checked by:**
+2026-12-25, refresh-node: the book passage was still not available in full (no open sample or excerpt found). Instead read in full his own post "Bible Inerrancy" (https://edwardfudge.com/2012/02/bible-inerrancy/, WordPress REST API, post text, site date 25 February 2012) and "Evangelicals" (https://edwardfudge.com/2012/03/evangelicals/). The first gives the quoted wording. The old sentence ("a theist, a Christian and an evangelical ... without error in anything it teaches") was replaced, because only its first words were ever seen.
+**Verdict:** The old sentence is not confirmed and is removed. The node now quotes his own site post, read in full and checked against the raw text. It states his position on inerrancy only as he words it there.
+**Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)

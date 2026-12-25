@@ -2,7 +2,7 @@
 type: person
 kind: anthropologist
 born: 1941
-location: Fordham University, New York
+location: Fordham University, Lincoln Center
 status: sourced-stale
 tags:
   - anthropology
@@ -12,16 +12,19 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-Stewart Guthrie is an anthropologist, emeritus at Fordham University. *Faces in the Clouds* is the case that religion is a by-product of anthropomorphism, the habit of reading human agency into the world.[^fordham-guthrie][^loc-guthrie]
+Stewart Guthrie is an anthropologist and professor emeritus at Fordham University, whose research covers the theory of religion, anthropomorphism and animism. In *Faces in the Clouds* he argues that religion is best understood as systematic anthropomorphism, the attribution of human characteristics to non-human things or events.[^fordham-guthrie][^guthrie-1993]
 
 # Work
-- "A Cognitive Theory of Religion", *Current Anthropology* (1980).[^fordham-guthrie]
-- *A Japanese New Religion: Risshō Kōsei-kai in a Mountain Hamlet* (1988).[^loc-guthrie]
-- *Faces in the Clouds: A New Theory of Religion* (1993).[^fordham-guthrie]
+- "A Cognitive Theory of Religion", *Current Anthropology* 21/2 (1980), 181–203.[^guthrie-1980]
+- *A Japanese New Religion: Risshō Kōsei-kai in a Mountain Hamlet* (1988).[^guthrie-1988]
+- *Faces in the Clouds: A New Theory of Religion* (1993).[^guthrie-1993]
 
 # Stated Position
 None found in print.
 
 
-[^fordham-guthrie]: Fordham University, ["Stewart E. Guthrie"](http://web.archive.org/web/20260515082804/https://www.fordham.edu/academics/departments/sociology-and-anthropology/faculty/emeritusemerita-faculty/stewart-e-guthrie/), emeritus faculty page, archived May 2026.
+[^fordham-guthrie]: Fordham University, ["Stewart E. Guthrie"](https://www.fordham.edu/academics/departments/sociology-and-anthropology/faculty/emeritusemerita-faculty/stewart-e-guthrie/), emeritus faculty page.
 [^loc-guthrie]: Library of Congress name authority n85347838, "Guthrie, Stewart, 1941–".
+[^guthrie-1980]: Stewart Guthrie et al., ["A Cognitive Theory of Religion [and Comments and Reply]"](https://doi.org/10.1086/202429), *Current Anthropology* 21/2 (1980), 181–203.
+[^guthrie-1988]: Stewart E. Guthrie, *A Japanese New Religion: Risshō Kōsei-kai in a Mountain Hamlet* (Center for Japanese Studies, University of Michigan, 1988); [Internet Archive catalogue record](https://archive.org/details/japanesenewrelig0000guth).
+[^guthrie-1993]: Stewart Elliott Guthrie, *Faces in the Clouds: A New Theory of Religion* (Oxford University Press, 1993); [record](https://doi.org/10.1093/oso/9780195069013.001.0001).

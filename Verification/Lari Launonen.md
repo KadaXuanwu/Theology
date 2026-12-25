@@ -21,17 +21,16 @@ Lint: 0 failures | 0 warnings on this node
 **Checked by:**
 
 ### V2. Kind
-**Status:** open
+**Status:** corrected
 **Kind:** content
 **Node:** `People/Lari Launonen`
-**Source:** a Tier A or B source stating Launonen's field
-**What the node says:** `kind: philosopher`
-**What is open:** no source opened states his trade. He publishes in *Religious Studies* and *Zygon* from a faculty of theology; "philosopher" is inferred from that.
-**What would settle it:** the University of Helsinki research portal entry or the thesis abstract.
-**Needs:** Launonen 2022, Natural Religion in Science and Theology
+**Source:** Lari Launonen, "Reformoitu idea luonnollisesta jumalatiedosta ja kognitiivinen uskonnontutkimus", *Teologinen Aikakauskirja* 130/4 (2025), 379–395, https://doi.org/10.62442/ta.161888
+**What the node says:** `kind: researcher`; the Description calls him a doctor of theology and a postdoctoral researcher at the University of Helsinki.
+**What is open:** nothing.
 **Tried:** 2026-12-18, refresh-node: Helsinki research portal (Cloudflare challenge), Launonen 2025 article (affiliation only), Crossref and OpenAlex (no field).
-**Verdict:**
-**Checked by:**
+2026-12-25, refresh-node: Crossref author search (lists his open access papers; no field); journal.fi record of the 2025 *Teologinen Aikakauskirja* article, open access PDF read in full (CC BY-NC 4.0). Its author note reads "TT Lari Launonen työskentelee tutkijatohtorina Helsingin yliopiston kasvatustieteellisessä tiedekunnassa", that is Doctor of Theology, postdoctoral researcher, Faculty of Educational Sciences, University of Helsinki, December 2025. It names no philosophy post. The European Journal for Philosophy of Religion page (JavaScript shell, no text), Brill (403) and Taylor & Francis (403) were not opened.
+**Verdict:** The source gives his degree (theology) and his post (postdoctoral researcher), not philosophy. `kind` changed from `philosopher` to `researcher` and the Description rewritten to say what the note says. The Faculty of Theology wording was dropped, since the 2025 note places him in the Faculty of Educational Sciences; the node now names the university only.
+**Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
 
 ### V3. Birth year
 **Status:** open

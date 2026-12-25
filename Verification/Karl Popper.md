@@ -30,5 +30,6 @@ Lint: 0 failures | 0 warnings on this node
 **What would settle it:** the reprint in *After the Open Society*, or the *Skeptic* article.
 **Needs:** Popper 2008, After the Open Society
 **Tried:** 2026-12-18, refresh-node: SEP, lobid GND, Crossref (article not indexed), skeptic.com direct URLs (no Popper text), Internet Archive full text search (snippets only, in-copyright scan).
+2026-12-25, refresh-node: skeptic.com (two guessed reading room addresses 404; site search page 404; sitemap-posts and sitemap-pages list no Popper or Zerin address, so the article is not on the current site); Crossref (the 2008 reprint chapter is not indexed under that title, and no open full text link); Internet Archive advanced search (no open copy of the interview); OpenAlex full text search (daily budget exhausted, not usable); Google Books API (quota exceeded); Tanner Lectures site (Popper's 1978 lecture page returned only other lectures, nothing from Popper on religion). No lawful open copy of the interview, and no open text of his own on religion, was read in full. Node left as is.
 **Verdict:**
 **Checked by:**

@@ -21,7 +21,7 @@ Edward Fudge was a theologian and lawyer who made the case for conditional immor
 - *Hell: A Final Word* (2012).[^chronicle-fudge][^fudge-site]
 
 # Stated Position
-In *The Fire That Consumes* he describes himself as a theist, a Christian and an evangelical who takes Scripture to be the word of God written, without error in anything it teaches.[^fudge-2011]
+Writing on his own site about biblical inerrancy, he said the creedal statement of the Evangelical Theological Society, "which I regularly sign," requires a commitment to "inerrancy." He added: "I personally am quite comfortable using the word 'inerrancy,' if we may take Dr. Packer's definition," which he quoted as "whatever the biblical authors intended to communicate is ultimately true."[^fudge-inerrancy]
 
 
 [^loc-fudge]: Library of Congress Name Authority File, "Fudge, Edward, 1944–2017", [n82099132](https://id.loc.gov/authorities/names/n82099132.html).
@@ -29,4 +29,4 @@ In *The Fire That Consumes* he describes himself as a theist, a Christian and an
 [^fudge-site]: Edward Fudge Ministries, ["Hell: A Final Word"](https://edwardfudge.com/written-ministry/books/hell-a-final-word/).
 [^fudge-fire]: Edward Fudge Ministries, ["The Fire That Consumes"](https://edwardfudge.com/written-ministry/books/the-fire-that-consumes/).
 [^loc-tv]: Edward William Fudge and Robert A. Peterson, *Two Views of Hell: A Biblical and Theological Dialogue* (InterVarsity Press, 2000); [Library of Congress record](https://id.loc.gov/resources/instances/11902430.html).
-[^fudge-2011]: Edward William Fudge, *The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment*, 3rd ed. (Cascade Books, 2011).
+[^fudge-inerrancy]: Edward Fudge, ["Bible Inerrancy"](https://edwardfudge.com/2012/02/bible-inerrancy/), edwardfudge.com, posted 25 February 2012.

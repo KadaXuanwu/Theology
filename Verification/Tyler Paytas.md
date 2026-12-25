@@ -1,0 +1,57 @@
+# Tyler Paytas
+
+Open source checks for `Theology/People/Tyler Paytas.md`. Format is in [README.md](README.md).
+
+---
+
+### V1. Birth year
+**Status:** open
+**Kind:** metadata
+**Node:** `People/Tyler Paytas`
+**Source:** a Tier A or B record giving his birth year
+**What the node says:** Nothing. `born` is left out.
+**What is open:** No source read gives a birth year or a birthplace.
+**What would settle it:** An authority or publisher biography that prints one.
+**Needs:** a verifier pass
+**Tried:** 2026-12-25, refresh-node: his own CV (tylerpaytas.com/cv.html) and home page, no birth year, only degree years from 2003; Library of Congress name authority n2020016487 via id.loc.gov JSON, label "Paytas, Tyler", no birth date or occupation.
+**Verdict:**
+**Checked by:**
+
+### V2. Current post at Australian Catholic University, university page blocked
+**Status:** open
+**Kind:** page
+**Node:** `People/Tyler Paytas`
+**Source:** Australian Catholic University staff page for Tyler Paytas
+**What the node says:** `location: Australian Catholic University`, and that he is a philosopher there.
+**What is open:** His own CV lists "Senior Lecturer, School of Arts and Humanities, Australian Catholic University, 2021-" with no end year, and his home page says "As a lecturer in Western Civilisation at ACU". Neither is dated, so the university's own page was not read to confirm he holds the post now.
+**What would settle it:** The ACU staff page, or a dated university listing.
+**Needs:** a verifier pass
+**Tried:** 2026-12-25, refresh-node: https://www.acu.edu.au/about-acu/our-people/staff/tyler-paytas answered 403 with a bot check, left unopened; tylerpaytas.com/cv.html and the home page opened in full, undated.
+**Verdict:**
+**Checked by:**
+
+### V3. Book years from the copyright pages
+**Status:** open
+**Kind:** metadata
+**Node:** `People/Tyler Paytas`
+**Source:** Tyler Paytas and Nicholas Baima, *Plato's Pragmatism* (Routledge, 2021); Tyler Paytas and Tim Henning, eds., *Kantian and Sidgwickian Ethics* (Routledge, 2020)
+**What the node says:** Plato's Pragmatism is 2021 and Kantian and Sidgwickian Ethics is 2020.
+**What is open:** The years come from his CV (2021 and 2020). Crossref dates Plato's Pragmatism to 8 December 2020 (DOI 10.4324/9781003137726) and Kantian and Sidgwickian Ethics to 10 June 2020 (DOI 10.4324/9781351016995). The copyright pages were not seen, so 2021 may be the imprint year of a late 2020 release.
+**What would settle it:** The copyright page or the Routledge catalogue record of each book.
+**Needs:** Paytas 2021, Plato's Pragmatism
+**Tried:** 2026-12-25, refresh-node: Crossref records read in full; Routledge catalogue URL tried for each book, the first returned a different book's page and the second no date; Google Books API answered 429 quota exceeded.
+**Verdict:**
+**Checked by:**
+
+### V4. Stated position, only two pages of his own searched
+**Status:** open
+**Kind:** content
+**Node:** `People/Tyler Paytas`
+**Source:** his own published statements on God or hiddenness
+**What the node says:** "None found in print."
+**What is open:** Only his home page and CV were read for a first person statement on his own view of God or religion, and the 2017 and 2019 articles themselves were not opened (the 2017 abstract only, through Crossref).
+**What would settle it:** The introduction or conclusion of either article, or an interview.
+**Needs:** Paytas 2019, Of Providence and Puppet Shows
+**Tried:** 2026-12-25, refresh-node: tylerpaytas.com home and CV opened in full, no such statement; Crossref abstract of the 2017 article read, no abstract deposited for 2019.
+**Verdict:**
+**Checked by:**
