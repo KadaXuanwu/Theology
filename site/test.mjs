@@ -2893,8 +2893,8 @@ console.log("a person's dates are read off the note, not written into it")
   const words = (html) => life(html).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim()
 
   check("the line is on the page", life(page).length > 0, life(page))
-  check("with the dates in it", /Born c\. 1225, Aquino/.test(words(page)), words(page))
-  check("and where they worked", /Paris, Cologne, Rome, Naples/.test(words(page)), words(page))
+  check("with the dates in it", /Born c\. 1225, near Aquino/.test(words(page)), words(page))
+  check("and where they worked", /Paris, Orvieto, Rome, Naples/.test(words(page)), words(page))
 
   // The same three keys on every person, rendered in one shape. Written into
   // the prose instead, they come out in a different order on every note, and
