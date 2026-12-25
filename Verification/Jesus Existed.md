@@ -21,6 +21,12 @@ Cut by the arbiter: the sentence giving Carrier's title reading from his unopene
 Drafted lines dropped or corrected: "the brother of Jesus" and "the disciple Peter" (Paul writes "the Lord's brother" and "Cephas"); the denial "dates from nineteenth century critical scholarship" (Goguel traces it to Volney and Dupuis); "a hostile Roman source" and "an audience able to check it" (unsourced framings); the bullet on The Bible Only Speaks Truth (no researcher returned it); the Early Christian Writings link (Tier C).
 Process: to keep the run inside its budget, the clear-queue step ran inline by the arbiter on this file, without a separate finder and checker; its line on each entry records that no route beyond the run's own was tried. One cold verifier checked the node, and a second checked the two person nodes. The arbiter's edits after verification take the verifier's own wording, except the crux's settling condition and the Josephus sentence in Limits, which are the node's own reasoning and were not verified again. The Ehrman quotation added to Origins was checked by the arbiter in the raw page text.
 
+Two lines of Limits, 2026-12-25 (ticket #201), Verify only mode: the author count for Jesus and Tiberius, and the calendar. The rest of the node was not checked again.
+Sentences: 14 checked | 6 supported | 7 fixed | 0 cut | 0 unopened | 1 protected-flag (a second cold verifier, on the lines as rewritten after the first; five of its seven fixes are for access only and are V9, V11 and V12, the other two were wording and are applied)
+Kept against the first verifier: Sherwin-White, whom it would have cut because he compares how far the accounts agree and not how many there are. The ticket asked for an ancient historian's comparison, so the line keeps him and says what he compared.
+Protected-flag: no source cited makes the claim in the wide form "any other ancient figure"; the book and the post compare Jesus with Tiberius only. The sentence is the author's and stands.
+Replaced: De Caro and others 2021, a passing remark in a paper on Herod's death, by Naumowicz 2024, an article on Dionysius's count that prints his letter in Latin and English. "First proposed" went because Mosshammer 2008 disputes it.
+
 ---
 
 ### V1. Carrier on Antiquities 20.200
@@ -151,3 +157,78 @@ Process: to keep the run inside its budget, the clear-queue step ran inline by t
 **Tried:** 2026-12-13, source-node (ticket #108): Goguel p. 10 and Klausner p. 86 read on the page images; Bauer's *Kritik der evangelischen Geschichte der Synoptiker* vol. 3 (1842) and *Christus und die Caesaren* (1877) read in the Bavarian State Library scans; the NDB and ADB entries read in full.
 **Verdict:** The sentence should give the words to Goguel, for example: "[[Bruno Bauer]] began from the Gospels in 1841, and in Goguel's account came to hold that the person of Jesus was "merely a literary fiction".[^goguel-1926]" Ticket #108 allowed no change to the node beyond the six links, so it was left for a touch-up. 2026-12-18, ticket #136: the sentence now reads as above, giving the words to Goguel; the wording checked again in the Internet Archive text of Goguel 1926, p. 10.
 **Checked by:** source-node run for ticket #108, 2026-12-13 (pipeline, not a human)
+
+---
+
+### V9. The count of 42 and ten in Habermas and Licona
+**Status:** partial
+**Kind:** content
+**Node:** `Claims/Jesus Existed`
+**Source:** Gary R. Habermas and Michael R. Licona, *The Case for the Resurrection of Jesus* (Kregel, 2004), 128 and 233.
+**What the node says:** the book counts 42 authors who mention Jesus within 150 years of his life and ten for Tiberius, and finds "a tie of nine each" among "secular non-Christian sources".
+**What is open:** the two pages read in full, and the page of the "tie of nine each" sentence. Pages 128 and 233 come from the notes of the post by Ferguson and Lowder.
+**What would settle it:** pp. 128 and 233 of the 2004 printing, with the endnote to the "tie of nine each" sentence.
+**Needs:** Habermas and Licona 2004, The Case for the Resurrection of Jesus
+**Tried:** 2026-12-25, source-node (ticket #201): Internet Archive full-text search of the lending scan of the 2004 printing (item caseforresurrect0000habe), snippets that chain into the sentences, no page; the post by Ferguson and Lowder, read in full, for the pages and the lists; Google Books search refused by the run's own permission settings.
+**Verdict:** The wording stands in the 2004 printing. Text: "at least forty-two authors, nine of them secular, mention Jesus within 150 years of his death", "Tiberius is mentioned by ten sources within 150 years of his death", "the number of secular non-Christian sources who mention Jesus and Tiberius within 150 years of their lives, we arrive at a tie of nine each". Outline: "Forty-two authors mention Jesus within 150 years of his life", "Ten authors mention Tiberius Caesar". The title page names both authors.
+**Checked by:** verifier pass, 2026-12-25 (pipeline, not a human)
+
+---
+
+### V10. Licona's own statement on the ratio
+**Status:** open
+**Kind:** content
+**Node:** `Claims/Jesus Existed`
+**Source:** Michael R. Licona, page at <https://www.risenjesus.com/humble-pie>, 2013, as cited in note 28 of the post by Ferguson and Lowder.
+**What the node says:** the post reports that Licona publicly said in 2013 that the 42 to 10 ratio is false, and that he says Habermas was not responsible for that part of the book.
+**What is open:** Licona's own words. The only witness read is the post, one of whose authors he was answering.
+**What would settle it:** the page itself.
+**Needs:** Licona 2013, Humble Pie
+**Tried:** 2026-12-25, source-node (ticket #201): the post by Ferguson and Lowder, read in full, its closing section and notes 1 and 28. The page itself was not read: the run's own permission settings refused the request. Nothing shows that the page is down or closed.
+**Verdict:**
+**Checked by:**
+
+---
+
+### V11. Sherwin-White on Tiberius and the Gospels
+**Status:** partial
+**Kind:** content
+**Node:** `Claims/Jesus Existed`
+**Source:** A. N. Sherwin-White, *Roman Society and Roman Law in the New Testament* (Clarendon Press, 1963), 187–188.
+**What the node says:** he compared how far the accounts of Jesus and Tiberius agree, and held that the divergences among the Gospels are "no worse than the contradictions in the Tiberius material".
+**What is open:** pp. 187 and 188 read in full.
+**What would settle it:** pp. 186 to 192 of the 1963 printing.
+**Needs:** Sherwin-White 1963, Roman Society and Roman Law in the New Testament
+**Tried:** 2026-12-25, source-node (ticket #201): Internet Archive full-text search of the lending scans of the 1963 printing, snippets.
+**Verdict:** The sentence reads "The divergences between the synoptic gospels, or between them and the Fourth Gospel, are no worse than the contradictions in the Tiberius material." It follows the running head "188 Aspects of Roman Citizenship", and the book's index gives "Tiberius Caesar, 116, 187-8". Before it he calls Tiberius "the best-known contemporary of Christ, who like Christ is a well-documented figure", with a reign "known from four sources" that "disagree amongst themselves in the wildest possible fashion".
+**Checked by:** verifier pass, 2026-12-25 (pipeline, not a human)
+
+---
+
+### V12. Mosshammer on where Dionysius got the count
+**Status:** partial
+**Kind:** content
+**Node:** `Claims/Jesus Existed`
+**Source:** Alden A. Mosshammer, *The Easter Computus and the Origins of the Christian Era* (Oxford University Press, 2008).
+**What the node says:** the study argues that Dionysius took the numbering over from an earlier writer, Julius Africanus.
+**What is open:** the argument itself, pp. 339 to 437; only the publisher's abstracts were read. Declercq 2002, "Dionysius Exiguus and the Introduction of the Christian Era", *Sacris Erudiri* 41, 165–246, was not reached either.
+**What would settle it:** Mosshammer's chapters on the Christian era.
+**Needs:** Mosshammer 2008, The Easter Computus and the Origins of the Christian Era
+**Tried:** 2026-12-25, source-node (ticket #201): Crossref, abstracts of the book and of chapter 15; OpenAlex, chapter 15 and Declercq 2002 both closed with no repository copy; Naumowicz 2024, which cites both.
+**Verdict:** The abstract says "Dionysius did not calculate a new date at all. He adopted the Christian era of Julius Africanus", and that it reached him "through the Easter calculations of Alexandria". Naumowicz, p. 86 n. 4, points to Mosshammer 340 and 420–437 for the link with Africanus, and quotes Declercq, p. 237, for a different source, "in all probability the chronicle of Eusebius/Jerome".
+**Checked by:** verifier pass, 2026-12-25 (pipeline, not a human)
+
+---
+
+### V13. The first publication of Mykytiuk's chart
+**Status:** open
+**Kind:** metadata
+**Node:** `Claims/Jesus Existed`
+**Source:** Lawrence Mykytiuk, "30 People in the New Testament Confirmed", Bible History Daily, Biblical Archaeology Society, 9 February 2025.
+**What the node says:** the footnote says "first published 16 August 2017 as "New Testament Political Figures: The Evidence"".
+**What is open:** the first date and the first title. The page says "originally published on September 7, 2017. Updated May 2021", yet carries reader comments from 23 August 2017.
+**What would settle it:** a capture of the page from August or September 2017.
+**Needs:** Mykytiuk 2017, New Testament Political Figures: The Evidence
+**Tried:** 2026-12-25, source-node (ticket #201): the live page, read as raw text. The footnote lies outside the ticket and was left as it is.
+**Verdict:**
+**Checked by:**
