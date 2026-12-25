@@ -3,13 +3,12 @@ type: person
 kind: philosopher
 born: 26 December 1934
 location: the University of Oxford, and the University of Keele
-status: sourced-stale
+status: sourced
 tags:
   - philosophy-of-religion
   - probability
 sourced-with:
-  - Claude Opus 5.5
-  - Claude Sonnet 5.5
+  - Claude Opus 5.6
 ---
 # Description
 Richard Swinburne is a philosopher and emeritus Nolloth Professor of the Philosophy of the Christian Religion at the University of Oxford.[^oxford-swinburne][^loc-swinburne] He writes that he is best known for *The Existence of God*, which sought to restore natural theology with probabilistic arguments from the general features of the world to the existence of God.[^swinburne-autobiography]

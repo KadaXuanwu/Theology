@@ -28,3 +28,18 @@ Lint: 0 failures | 0 warnings on this node
 2026-12-25, refresh-node: Baylor University Press page of *The Schooled Heart* (read in full: assistant professor of philosophy, Honors College, and director of the Institute for Faith and Learning; the press is in Waco, Texas); Google Books feed (a 2021 book prints an endorsement by "Douglas V. Henry, Dean of the Honors College, Baylor University", snippet).
 **Verdict:** The post in the Honors College and the institute are confirmed by the Baylor University Press page. The deanship was taken out of the node.
 **Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
+
+---
+
+### V2. A stated position
+**Status:** open
+**Kind:** lead
+**Node:** `People/Douglas V. Henry`
+**Source:** Douglas V. Henry, "Does Reasonable Nonbelief Exist?", *Faith and Philosophy* 18/1 (2001), 75–92; "Reasonable Doubts about Reasonable Nonbelief", *Faith and Philosophy* 25/3 (2008), 276–289
+**What the node says:** "None found in print."
+**What is open:** whether either paper states his own view of Christianity. Neither was read.
+**What would settle it:** the two papers, free to read at https://place.asburyseminary.edu/faithandphilosophy/vol18/iss1/6/ and https://place.asburyseminary.edu/faithandphilosophy/vol25/iss3/3/, opened in a browser.
+**Needs:** Henry 2001, Does Reasonable Nonbelief Exist?
+**Tried:** 2026-12-25, refresh-node: Asbury record pages opened; the one PDF address tried answered with a bot check.
+**Verdict:**
+**Checked by:**

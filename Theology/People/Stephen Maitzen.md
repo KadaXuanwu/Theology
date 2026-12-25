@@ -2,13 +2,12 @@
 type: person
 kind: philosopher
 location: Acadia University, Wolfville, Nova Scotia
-status: sourced-stale
+status: sourced
 tags:
   - hiddenness
   - atheism
 sourced-with:
-  - Claude Opus 5.5
-  - Claude Sonnet 5.5
+  - Claude Opus 5.6
 ---
 # Description
 Stephen Maitzen is a philosopher, now retired, who was W. G. Clark Professor of Philosophy at Acadia University.[^acadia-maitzen][^loc-maitzen] He argues that naturalistic explanations of the uneven spread of theistic belief around the world seem more promising than theistic ones, and that this spread confounds any explanation of why God allows blameless non-belief.[^maitzen-2006]
@@ -21,7 +20,7 @@ Stephen Maitzen is a philosopher, now retired, who was W. G. Clark Professor of 
 - *Determinism, Death, and Meaning* (2022).[^acadia-cv]
 
 # Stated Position
-"When believers find out I'm an atheist, they occasionally ask me how I keep going if I don't think my life has any ultimate significance. I tell them I'm not alone."[^maitzen-2011]
+"When believers find out I'm an atheist, they occasionally ask me how I keep going if I don't think my life has any ultimate significance. I tell them I'm not alone. I don't think their lives have any ultimate significance either."[^maitzen-2011]
 
 
 [^acadia-maitzen]: Acadia University, ["Dr. Stephen Maitzen"](https://philosophy.acadiau.ca/maitzen.html), Department of Philosophy.

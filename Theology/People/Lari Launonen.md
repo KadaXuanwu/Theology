@@ -2,12 +2,12 @@
 type: person
 kind: theologian
 location: University of Helsinki
-status: sourced-stale
+status: sourced
 tags:
   - cognition
   - nonbelief
 sourced-with:
-  - Claude Opus 5.5
+  - Claude Opus 5.6
   - Claude Sonnet 5.5
 ---
 # Description
@@ -19,7 +19,7 @@ Lari Launonen is a doctor of theology and a postdoctoral researcher at the Unive
 - "Non-belief as self-deception?", *Religious Studies* 61/2 (2025), 263–279.[^launonen-2025]
 
 # Stated Position
-None found in print.
+On whether all non-belief is suppressed knowledge of God, he writes that "the universal suppression thesis seems hopeless", while "strengthening the partial thesis may help respond to claims that God would not allow as much of [[Non-resistant non-belief|non-resistant non-belief]] as there seems to be in the world."[^launonen-2025] No statement of his own on whether Christianity is true was found in print.
 
 
 [^launonen-2025]: Lari Launonen, ["Non-belief as self-deception?"](https://doi.org/10.1017/s0034412524000052), *Religious Studies* 61/2 (2025), 263–279.

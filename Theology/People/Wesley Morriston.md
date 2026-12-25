@@ -2,12 +2,11 @@
 type: person
 kind: philosopher
 location: University of Colorado Boulder
-status: sourced-stale
+status: sourced
 tags:
   - philosophy-of-religion
 sourced-with:
-  - Claude Opus 5.5
-  - Claude Sonnet 5.5
+  - Claude Opus 5.6
 ---
 # Description
 Wesley Morriston is a philosopher of religion and professor emeritus at the University of Colorado Boulder. His research covers arguments for and against the existence of God and the relationship, if any, between God and the foundations of morality.[^colorado-morriston][^morriston-page]
@@ -19,7 +18,7 @@ Wesley Morriston is a philosopher of religion and professor emeritus at the Univ
 - "Endless and Infinite", with Alex Malpass, *The Philosophical Quarterly* 70/281 (2020), 830–849.[^malpass-morriston-2020]
 
 # Stated Position
-None found in print.
+He closes "Did God Command Genocide?" at p. 26 with: "The proper use of those faculties suggests an answer to my title question. No, God did not command genocide."[^morriston-2009] No statement of his own view on the existence of God was found in print.
 
 
 [^colorado-morriston]: University of Colorado Boulder, ["Morriston, Charles Wesley"](https://experts.colorado.edu/display/fisid_105337), CU Experts.

@@ -9,7 +9,7 @@ tags:
   - philosophy-of-science
   - falsification
 sourced-with:
-  - Claude Opus 5.5
+  - Claude Opus 5.6
   - Claude Sonnet 5.5
 ---
 # Description
@@ -26,5 +26,5 @@ In a 1969 interview with Edward Zerin he said: "I don't know whether God exists 
 
 [^sep-popper]: Stephen Thornton, ["Karl Popper"](https://plato.stanford.edu/entries/popper/), *Stanford Encyclopedia of Philosophy*, revised 31 July 2026.
 [^zerin-1998]: Edward Zerin, "Karl Popper on God: The Lost Interview (1969)", *Skeptic* 6/2 (1998), 47–48.
-[^popper-2008]: Karl Popper, *After the Open Society: Selected Social and Political Writings*, ed. Jeremy Shearmur and Piers Norris Turner (Routledge, 2008).
+[^popper-2008]: Karl Popper, "Karl Popper on God: interview with Edward Zerin (1969/1998)", in *After the Open Society: Selected Social and Political Writings*, ed. Jeremy Shearmur and Piers Norris Turner (Routledge, 2008).
 [^gnd-popper]: Deutsche Nationalbibliothek, Gemeinsame Normdatei, [118595830](https://lobid.org/gnd/118595830).

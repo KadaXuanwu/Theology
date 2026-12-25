@@ -1,16 +1,15 @@
 ---
 type: person
 kind: philosopher
-born: c. 1 BCE, Corduba
+born: c. 4 BCE, Corduba
 died: 65 CE, Rome
 location: Rome, and Corsica in exile from 41 to 49 CE
-status: sourced-stale
+status: sourced
 tags:
   - stoicism
   - antiquity
 sourced-with:
-  - Claude Opus 5.5
-  - Claude Sonnet 5.5
+  - Claude Opus 5.6
 ---
 # Description
 Seneca the Younger was a Roman Stoic philosopher, tutor and then adviser to Nero, who ordered his death after the Pisonian conspiracy.[^sep-seneca][^iep-seneca][^gnd-seneca] His *Naturales Quaestiones* is devoted entirely to the branch of ancient philosophy called physics.[^iep-seneca]

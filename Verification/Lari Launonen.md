@@ -8,17 +8,17 @@ Sentences: 9 checked | 3 supported | 3 fixed | 0 cut | 1 unopened | 2 protected-
 Lint: 0 failures | 0 warnings on this node
 
 ### V1. Doctoral thesis record
-**Status:** open
+**Status:** confirmed
 **Kind:** metadata
 **Node:** `People/Lari Launonen`
 **Source:** Lari Launonen, *Natural Religion in Science and Theology*, doctoral thesis, University of Helsinki (2022), HELDA 10138/340199
 **What the node says:** the title, year and university of the thesis.
-**What is open:** no record was reached. The subtitle ("Philosophical and Theological Implications of Cognitive Science of Religion"), the faculty and the year are unconfirmed.
-**What would settle it:** the HELDA record or the thesis title page.
-**Needs:** Launonen 2022, Natural Religion in Science and Theology
+**What is open:** nothing.
+**What would settle it:** settled.
 **Tried:** 2026-12-18, refresh-node: HELDA handle (bot check), Finna API (Cloudflare challenge), OpenAlex and Crossref searches (no record), Launonen 2025 reference list (does not cite it).
-**Verdict:**
-**Checked by:**
+2026-12-25, refresh-node: HELDA's own data endpoint, https://helda.helsinki.fi/server/api/pid/find?id=10138/340199, read in full: title, subtitle "Philosophical and Theological Implications of Cognitive Science of Religion", Faculty of Theology, issued 8 April 2022.
+**Verdict:** The repository record gives the title, the year and the university.
+**Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
 
 ### V2. Kind
 **Status:** corrected

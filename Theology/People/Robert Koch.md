@@ -4,13 +4,12 @@ kind: bacteriologist
 born: 11 December 1843, Clausthal
 died: 27 May 1910, Baden-Baden
 location: the Royal Prussian Institute for Infectious Diseases, Berlin
-status: sourced-stale
+status: sourced
 tags:
   - medicine
   - science
 sourced-with:
-  - Claude Opus 5.5
-  - Claude Sonnet 5.5
+  - Claude Opus 5.6
 ---
 # Description
 Robert Koch was a German physician and bacteriologist who proved that a bacillus causes anthrax, identified the bacteria behind tuberculosis and cholera, and laid down the postulates for showing that a bacterium causes a disease.[^nobel-koch-bio][^rki-koch] He won the Nobel Prize in Physiology or Medicine for his work on tuberculosis.[^nobel-koch]

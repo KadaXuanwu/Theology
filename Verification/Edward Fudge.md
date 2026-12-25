@@ -14,9 +14,24 @@ Lint: 0 failures | 2 warnings on this node, each a source link that answers scri
 **Kind:** content
 **Node:** `People/Edward Fudge`
 **Source:** Edward William Fudge, *The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment*, 3rd ed. (Cascade Books, 2011); also the 1982 printing (Verdict Publications).
-**What the node says:** writing on his own site about biblical inerrancy, he said the Evangelical Theological Society's creedal statement, "which I regularly sign," requires a commitment to "inerrancy," and that he is "quite comfortable" with the word on Packer's definition.
+**What the node says:** it quotes his own site post "Bible Inerrancy" on the word inerrancy, with Packer's definition.
 **What is open:** nothing
 **Tried:** 2026-12-18, refresh-node: Internet Archive full text search of firethatconsumes0000fudg (1982) and firethatconsumes0003fudg (2011), snippets only, both lending restricted, and a second search inside both returned "Item not available"; Fudge's excerpt of the third edition (excerptTFTC3.pdf) does not contain the passage.
 2026-12-25, refresh-node: the book passage was still not available in full (no open sample or excerpt found). Instead read in full his own post "Bible Inerrancy" (https://edwardfudge.com/2012/02/bible-inerrancy/, WordPress REST API, post text, site date 25 February 2012) and "Evangelicals" (https://edwardfudge.com/2012/03/evangelicals/). The first gives the quoted wording. The old sentence ("a theist, a Christian and an evangelical ... without error in anything it teaches") was replaced, because only its first words were ever seen.
 **Verdict:** The old sentence is not confirmed and is removed. The node now quotes his own site post, read in full and checked against the raw text. It states his position on inerrancy only as he words it there.
 **Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
+
+---
+
+### V2. Birthplace
+**Status:** open
+**Kind:** metadata
+**Node:** `People/Edward Fudge`
+**Source:** none found
+**What the node says:** `born: 14 July 1944`, with no place.
+**What is open:** where he was born. His site says he grew up in Athens, Alabama.
+**What would settle it:** an obituary or a biography that names the place.
+**Needs:** Fudge, birthplace
+**Tried:** 2026-12-25, refresh-node: Library of Congress n82099132 and the *Christian Chronicle* obituary (no birthplace); his own site (grew up in Athens, Alabama).
+**Verdict:**
+**Checked by:**

@@ -28,6 +28,6 @@ Open source checks for `Theology/People/Robert Larmer.md`. Format is in [README.
 **What is open:** the copyright page. Crossref and Google Books date the release November 2013; Larmer himself and a review in *Dialogue* 53/4 cite it as 2014.
 **What would settle it:** the copyright page.
 **Needs:** Larmer 2014, The Legitimacy of Miracle
-**Tried:** 2026-12-25, refresh-node: Crossref 10.5040/9781978737112 (2013) and 10.1017/s0012217314000845 (2014); Bloomsbury page (403); Larmer 2026, bibliography (2014).
+**Tried:** 2026-12-25, refresh-node: Crossref 10.5040/9781978737112 (2013) and 10.1017/s0012217314000845 (2014); Bloomsbury page (403); Larmer 2026, bibliography (2014); Library of Congress catalogue ("Lanham : Lexington Books, [2014]"); the SEP entry he co-wrote lists 2013.
 **Verdict:** The author dates it 2014 in his own bibliography, *Studia Philosophiae Christianae* 62/1 (2026).
 **Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)

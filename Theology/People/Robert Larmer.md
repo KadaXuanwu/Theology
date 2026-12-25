@@ -3,13 +3,12 @@ type: person
 kind: philosopher
 born: 1954
 location: University of New Brunswick, Fredericton
-status: sourced-stale
+status: sourced
 tags:
   - miracles
   - gaps
 sourced-with:
-  - Claude Opus 5.5
-  - Claude Sonnet 5.5
+  - Claude Opus 5.6
 ---
 # Description
 Robert Larmer is a philosopher at the University of New Brunswick who works on the concept of miracle and on models of divine agency.[^unb-larmer][^loc-larmer] He argues that God could bring about an event nature would not otherwise produce "not by violating the laws of nature, but by altering the material conditions to which the laws apply".[^larmer-2026]

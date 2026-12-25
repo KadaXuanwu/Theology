@@ -24,7 +24,7 @@ Open source checks for `Theology/People/Wesley Morriston.md`. Format is in [READ
 **Kind:** lead
 **Node:** `People/Wesley Morriston`
 **Source:** his papers
-**What the node says:** "None found in print."
+**What the node says:** it quotes his answer on the conquest commands and says no statement on the existence of God was found.
 **What is open:** whether he states his own view on the existence of God anywhere.
 **What would settle it:** an essay or interview in which he does.
 **Needs:** Morriston, stated position

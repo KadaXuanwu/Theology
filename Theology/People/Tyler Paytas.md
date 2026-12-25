@@ -2,16 +2,16 @@
 type: person
 kind: philosopher
 location: Australian Catholic University
-status: sourced-stale
+status: sourced
 tags:
   - hiddenness
   - free-will
 sourced-with:
-  - Claude Opus 5.5
+  - Claude Opus 5.6
   - Claude Sonnet 5.5
 ---
 # Description
-Tyler Paytas is a philosopher at Australian Catholic University who has published on [[Immanuel Kant|Kant]], Sidgwick, Plato and divine hiddenness.[^paytas-cv][^paytas-home] In a 2017 article he argues from a passage in Kant's second *Critique* that God's revealing himself would preclude the development of virtue, because people would lose the experience of conflict between self-interest and the moral law.[^paytas-2017]
+Tyler Paytas is a philosopher at Australian Catholic University who has published on [[Immanuel Kant|Kant]], Sidgwick, Plato and divine hiddenness.[^paytas-cv][^paytas-home]
 
 # Work
 - "God's Awful Majesty Before Our Eyes: Kant's Moral Justification for Divine Hiddenness", *Kantian Review* 22/1 (2017), 133–157.[^paytas-2017]
@@ -20,7 +20,7 @@ Tyler Paytas is a philosopher at Australian Catholic University who has publishe
 - *Plato's Pragmatism: Rethinking the Relationship between Ethics and Epistemology*, with Nicholas Baima (Routledge, 2021).[^paytas-cv]
 
 # Stated Position
-None found in print.
+On the problem of divine hiddenness, the lack of an explanation for why an all-loving God would not make his existence evident, he writes: "I argue that Kant provides a compelling solution to this problem in an often overlooked passage located near the end of the second *Critique*."[^paytas-2017] No statement of his own on whether God exists was found in print.
 
 
 [^paytas-cv]: Tyler Paytas, ["Curriculum vitae"](https://www.tylerpaytas.com/cv.html), his own site.

@@ -3,16 +3,15 @@ type: person
 kind: philosopher
 born: 1971
 location: Baylor University, Waco, Texas
-status: sourced-stale
+status: sourced
 tags:
   - hiddenness
   - nonbelief
 sourced-with:
-  - Claude Opus 5.5
-  - Claude Sonnet 5.5
+  - Claude Opus 5.6
 ---
 # Description
-Douglas V. Henry is a philosopher in the Honors College of Baylor University, where he has directed the Institute for Faith and Learning.[^baylorpress-henry][^loc-henry] His two papers on reasonable non-belief argue against [[J. L. Schellenberg|Schellenberg]]'s claim that such non-belief exists.[^teeninga-iep][^sep-hiddenness]
+Douglas V. Henry is a philosopher in the Honors College of Baylor University, where he has directed the Institute for Faith and Learning.[^baylorpress-henry][^loc-henry] His two papers on [[Non-resistant non-belief|reasonable non-belief]] argue against [[J. L. Schellenberg|Schellenberg]]'s claim that such non-belief exists.[^teeninga-iep][^sep-hiddenness]
 
 # Work
 - "Does Reasonable Nonbelief Exist?", *Faith and Philosophy* 18/1 (2001), 75–92.[^henry-2001]
@@ -23,8 +22,8 @@ None found in print.
 
 
 [^baylorpress-henry]: Baylor University Press, ["The Schooled Heart"](https://www.baylorpress.com/9781932792942/the-schooled-heart/), publisher's page with a note on the editors.
-[^henry-2001]: Douglas V. Henry, "Does Reasonable Nonbelief Exist?", *Faith and Philosophy* 18/1 (2001), 75–92.
-[^henry-2008]: Douglas V. Henry, "Reasonable Doubts about Reasonable Nonbelief", *Faith and Philosophy* 25/3 (2008), 276–289.
-[^loc-henry]: Library of Congress name authority n2003101178, "Henry, Douglas V.".
+[^henry-2001]: Douglas V. Henry, ["Does Reasonable Nonbelief Exist?"](https://doi.org/10.5840/faithphil200118114), *Faith and Philosophy* 18/1 (2001), 75–92.
+[^henry-2008]: Douglas V. Henry, ["Reasonable Doubts about Reasonable Nonbelief"](https://doi.org/10.5840/faithphil200825327), *Faith and Philosophy* 25/3 (2008), 276–289.
+[^loc-henry]: Library of Congress, ["Henry, Douglas V."](https://id.loc.gov/authorities/names/n2003101178.html), Name Authority File n2003101178.
 [^teeninga-iep]: Luke Teeninga, ["Divine Hiddenness Argument against God's Existence"](https://iep.utm.edu/divine-hiddenness-argument-against-gods-existence/), *Internet Encyclopedia of Philosophy*.
 [^sep-hiddenness]: Daniel Howard-Snyder and Adam Green, ["Hiddenness of God"](https://plato.stanford.edu/entries/divine-hiddenness/), *Stanford Encyclopedia of Philosophy*, revised 8 July 2022.

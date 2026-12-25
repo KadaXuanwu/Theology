@@ -1,14 +1,13 @@
 ---
 type: person
 kind: archaeologist
-location: Discovery Institute, Seattle, and Biola University
-status: sourced-stale
+location: Discovery Institute, Seattle, and Biola University, La Mirada, California
+status: sourced
 tags:
   - archaeology
   - bible
 sourced-with:
-  - Claude Opus 5.5
-  - Claude Sonnet 5.5
+  - Claude Opus 5.6
 ---
 # Description
 Titus Kennedy is a field archaeologist who works on sites and materials of the ancient Near East and the Mediterranean world. He is a research fellow at the Discovery Institute and an adjunct professor at Biola University.[^discovery-kennedy][^gnd-kennedy]

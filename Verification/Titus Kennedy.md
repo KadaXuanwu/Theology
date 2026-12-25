@@ -20,14 +20,30 @@ Open source checks for `Theology/People/Titus Kennedy.md`. Format is in [README.
 ---
 
 ### V2. His post at Biola
-**Status:** open
+**Status:** partial
 **Kind:** metadata
 **Node:** `People/Titus Kennedy`
 **Source:** Discovery Institute, "Titus Kennedy", fellow page
 **What the node says:** he is an adjunct professor at Biola University.
-**What is open:** a page of the university itself. The city, La Mirada, was removed because no page opened gives it.
+**What is open:** a page of the university itself.
 **What would settle it:** a Biola directory page.
 **Needs:** Biola, Kennedy directory page
 **Tried:** 2026-12-25, refresh-node: Biola directory (401); Discovery Institute page (adjunct professor at Biola University); University of South Africa repository (no connection).
+2026-12-25, refresh-node: Crossref 10.3390/rel14060796 and the DOAJ record of the same article: affiliation "Science & Religion Program, Department of Anthropology, Biola University, La Mirada, CA 90639, USA" (2023).
+**Verdict:** His 2023 article places him at Biola in La Mirada; the Discovery Institute page gives the adjunct post.
+**Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
+
+---
+
+### V3. A stated position
+**Status:** open
+**Kind:** content
+**Node:** `People/Titus Kennedy`
+**Source:** his books and the 2023 *Religions* article
+**What the node says:** "None found in print."
+**What is open:** the books and the article were not read for a first person statement.
+**What would settle it:** the introductions of his books.
+**Needs:** Kennedy 2022, Excavating the Evidence for Jesus
+**Tried:** 2026-12-25, refresh-node: Discovery Institute fellow page and four book pages (nothing in his own voice on the question); the article at MDPI (403).
 **Verdict:**
 **Checked by:**

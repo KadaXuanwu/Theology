@@ -20,13 +20,13 @@ Open source checks for `Theology/People/Seneca.md`. Format is in [README.md](REA
 ---
 
 ### V2. Birth year
-**Status:** corrected
+**Status:** confirmed
 **Kind:** metadata
 **Node:** `People/Seneca`
-**Source:** Katja Vogt, "Seneca", *Stanford Encyclopedia of Philosophy*, revised 13 February 2024
-**What the node says:** `born: c. 1 BCE, Corduba`. The old node said c. 4 BCE and cited the same entry.
+**Source:** Robert Wagoner, "Seneca", *Internet Encyclopedia of Philosophy*
+**What the node says:** `born: c. 4 BCE, Corduba`.
 **What is open:** nothing.
 **What would settle it:** settled.
-**Tried:** 2026-12-25, refresh-node: SEP (c. 1 BCE); GND 118613200 (Córdoba, no year).
-**Verdict:** The entry the node cites gives "c. 1 BCE – CE 65", so the node now does too. It is an estimate.
+**Tried:** 2026-12-25, refresh-node: IEP (no earlier than 8 BCE, no later than 1 BCE, most common estimate 4 BCE); SEP (c. 1 BCE); GND 118613200 (Córdoba, no year).
+**Verdict:** An estimate. The node gives the one IEP calls the most common; SEP gives c. 1 BCE.
 **Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)

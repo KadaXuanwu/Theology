@@ -26,3 +26,15 @@ Open source checks for `Theology/People/Stewart Guthrie.md`. Format is in [READM
 **Tried:** 2026-12-25, refresh-node: the faculty page gives "Office: Fordham University, Lincoln Center" and no city; the university's home page places it in New York City.
 **Verdict:** The home page names the city.
 **Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
+
+### V3. Source for born 1941
+**Status:** confirmed
+**Kind:** metadata
+**Node:** `People/Stewart Guthrie`
+**Source:** Library of Congress name authority n85347838, "Guthrie, Stewart, 1941–"
+**What the node says:** `born: 1941`.
+**What is open:** nothing.
+**What would settle it:** settled.
+**Tried:** 2026-12-25, refresh-node: https://id.loc.gov/authorities/names/n85347838.json read in full: heading "Guthrie, Stewart, 1941-", birth date 1941, source note "(b. 4/3/41)".
+**Verdict:** The authority record gives the year.
+**Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)

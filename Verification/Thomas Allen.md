@@ -29,17 +29,17 @@ Open source checks for `Theology/People/Thomas Allen.md`. Format is in [README.m
 **Checked by:**
 
 ### V3. Physician in ordinary to Charles II
-**Status:** partial
+**Status:** confirmed
 **Kind:** content
 **Node:** `People/Thomas Allen`
-**Source:** William Beckett, *Enquiry into the Antiquity and Efficacy of Touching for the King's Evil* (1722), 58, as quoted in the Wellcome Collection record.
-**What the node says:** Nothing now. The earlier Description called him physician in ordinary to Charles II.
-**What is open:** Only the Wellcome note quotes Beckett on this. Munk does not give the title. Beckett and Halkett and Laing were not opened, so the title and the attribution rest on that quotation.
-**What would settle it:** Beckett 1722, p. 58, or a court or College record of the appointment.
-**Needs:** Beckett 1722, Enquiry into Touching for the King's Evil
+**Source:** William Beckett, *A Free and Impartial Enquiry into the Antiquity and Efficacy of Touching for the Cure of the King's Evil* (J. Peele, 1722), 58.
+**What the node says:** Beckett calls him physician in ordinary to Charles II, attributed to Beckett under Work.
+**What is open:** nothing.
+**What would settle it:** settled.
 **Tried:** 2026-12-25, refresh-node: Wellcome catalogue API returned the note in full. Munk, p. 361, does not mention the post. Beckett was not fetched.
-**Verdict:**
-**Checked by:**
+2026-12-25, refresh-node: Beckett 1722, p. 58, read in the Internet Archive copy b30523187: it names Allen as the author and gives the title.
+**Verdict:** Beckett gives the title. Munk, p. 361, does not mention it, so the node attributes it to Beckett.
+**Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
 
 ### V4. David L. Smith 2025 article
 **Status:** corrected

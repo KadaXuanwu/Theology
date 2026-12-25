@@ -29,13 +29,14 @@ Lint: 0 failures | 2 warnings on this node, each a source link that answers scri
 **Kind:** content
 **Node:** `People/Jake O'Connell`
 **Source:** Jake H. O'Connell, "Jesus' Resurrection and Collective Hallucinations", *Tyndale Bulletin* 60/1 (2009), 69–105
-**What the node says:** That he argues collective hallucinations do occur but cannot explain the resurrection appearances, since the Gospels report none of the glorious appearances such hallucinations would also produce.
+**What the node says:** that he argues modern collective visions are very likely collective hallucinations, but that these are an inadequate explanation for the resurrection appearances. It gives no page range; the old node gave 69–105.
 **What is open:** the article body and its first and last pages.
 **What would settle it:** The article itself, with its first and last pages.
 **Needs:** O'Connell 2009, Jesus' Resurrection and Collective Hallucinations
 **Tried:** 2026-12-18, refresh-node: Crossref and OpenAlex abstract and record (no page field); Smith's Qeios papers read in full; tyndalebulletin.org and doi.org answered 403.
 2026-12-25, refresh-node: Crossref record, abstract read in full. It carries the sentence and the quotation under Stated Position.
-**Verdict:** The abstract states the argument the node gives.
+2026-12-25, refresh-node: page range: Crossref, DOAJ and Semantic Scholar records (no pages); tyndalebulletin.org (403); Index Theologicus (browser check); biblicalstudies.org.uk (403); Google Books feed: O'Connell's own 2016 book and Blomberg 2019 both print 69–105 (snippets).
+**Verdict:** The abstract states the argument the node gives. The range 69–105 was taken out because it was seen only in snippets; nothing contradicts it.
 **Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
 
 ---
@@ -60,14 +61,15 @@ Lint: 0 failures | 2 warnings on this node, each a source link that answers scri
 **Status:** partial
 **Kind:** content
 **Node:** `People/Jake O'Connell`
-**Source:** Jake H. O'Connell, *Jesus' Resurrection and Apparitions: A Bayesian Analysis* (Resource Publications, 2016), ISBN 9781498225601
+**Source:** Jake O'Connell, *Jesus' Resurrection and Apparitions: A Bayesian Analysis* (Wipf and Stock, 2016), ISBN 9781498225601
 **What the node says:** the book is listed under Work. Stated Position quotes his 2009 abstract.
 **What is open:** what the book argues, in his own words.
 **What would settle it:** The book, or the publisher's description, to confirm the position and the publication details.
 **Needs:** O'Connell 2016, Jesus' Resurrection and Apparitions
 **Tried:** 2026-12-18, refresh-node: wipfandstock.com product page (429); Smith's paper read in full; Google Books (quota exceeded); Crossref bibliographic search (no record).
 2026-12-25, refresh-node: Wipf and Stock product page (429, three times); Google Books feed: title, subtitle, author, 3 November 2016, ISBN and one line of the publisher's description, "Jake O'Connell argues in favor of the physical resurrection hypothesis" (snippet).
-**Verdict:** Title, author and year are confirmed by the Google Books record.
+2026-12-25, refresh-node: Google Books records of ISBN 9781498225601 and 9781498225595, read in full: Wipf and Stock Publishers, 3 November 2016.
+**Verdict:** Title, author, publisher and year are confirmed by the Google Books records.
 **Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
 
 ---

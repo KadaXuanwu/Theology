@@ -31,7 +31,7 @@ Open source checks for `Theology/People/Tyler Paytas.md`. Format is in [README.m
 **Checked by:**
 
 ### V3. Book years from the copyright pages
-**Status:** open
+**Status:** partial
 **Kind:** metadata
 **Node:** `People/Tyler Paytas`
 **Source:** Tyler Paytas and Nicholas Baima, *Plato's Pragmatism* (Routledge, 2021); Tyler Paytas and Tim Henning, eds., *Kantian and Sidgwickian Ethics* (Routledge, 2020)
@@ -40,18 +40,19 @@ Open source checks for `Theology/People/Tyler Paytas.md`. Format is in [README.m
 **What would settle it:** The copyright page or the Routledge catalogue record of each book.
 **Needs:** Paytas 2021, Plato's Pragmatism
 **Tried:** 2026-12-25, refresh-node: Crossref records read in full; Routledge catalogue URL tried for each book, the first returned a different book's page and the second no date; Google Books API answered 429 quota exceeded.
-**Verdict:**
-**Checked by:**
+2026-12-25, refresh-node: hbz union catalogue record 99371532161306441 (Plato's Pragmatism, dated 2021) and the record of Kantian and Sidgwickian Ethics (2020), read in full.
+**Verdict:** His CV and the catalogue records agree on both years. The copyright pages were not seen.
+**Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
 
 ### V4. Stated position, only two pages of his own searched
-**Status:** open
+**Status:** partial
 **Kind:** content
 **Node:** `People/Tyler Paytas`
 **Source:** his own published statements on God or hiddenness
-**What the node says:** "None found in print."
+**What the node says:** It quotes his 2017 abstract on hiddenness and says no statement on whether God exists was found.
 **What is open:** Only his home page and CV were read for a first person statement on his own view of God or religion, and the 2017 and 2019 articles themselves were not opened (the 2017 abstract only, through Crossref).
 **What would settle it:** The introduction or conclusion of either article, or an interview.
 **Needs:** Paytas 2019, Of Providence and Puppet Shows
 **Tried:** 2026-12-25, refresh-node: tylerpaytas.com home and CV opened in full, no such statement; Crossref abstract of the 2017 article read, no abstract deposited for 2019.
-**Verdict:**
-**Checked by:**
+**Verdict:** The abstract gives his position on hiddenness in his own words. The articles themselves are unread.
+**Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
