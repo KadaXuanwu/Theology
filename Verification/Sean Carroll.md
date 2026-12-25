@@ -24,14 +24,14 @@ Lint: 0 failures | 2 warnings on this node, each a source link that answers scri
 ---
 
 ### V2. Copyright year of Spacetime and Geometry
-**Status:** partial
+**Status:** confirmed
 **Kind:** metadata
 **Node:** `People/Sean Carroll`
 **Source:** Sean M. Carroll, *Spacetime and Geometry: An Introduction to General Relativity* (Addison-Wesley)
 **What the node says:** 2004. The old node said 2003, as his curriculum vitae does.
-**What is open:** the copyright page itself.
+**What is open:** nothing.
 **What would settle it:** the copyright page.
-**Needs:** Carroll 2004, Spacetime and Geometry
 **Tried:** 2026-12-25, refresh-node: his curriculum vitae (2003, Addison-Wesley); Crossref (only the 2019 Cambridge reissue); Library of Congress catalogue record 2004296148 and authority record no2004000828 (c2004).
-**Verdict:** Both Library of Congress records print the copyright year 2004.
-**Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
+2026-12-25, clear-queue: Library of Congress catalogue record of ISBN 0805387323: "c2004", the copyright year.
+**Verdict:** The catalogue record transcribes the copyright year, 2004.
+**Checked by:** clear-queue run, 2026-12-25 (pipeline, not a human)

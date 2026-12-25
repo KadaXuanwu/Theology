@@ -46,5 +46,6 @@ Lint: 0 failures | 0 warnings on this node
 **What would settle it:** a library authority record or the thesis biography.
 **Needs:** Launonen, birth year
 **Tried:** 2026-12-18, refresh-node: lobid GND, Crossref, HELDA, Helsinki portal (Cloudflare challenge).
+2026-12-25, clear-queue: Finnish authority file: "Launonen, Lari, 1982-" is tied to a band and a music school, so it was not taken to be him.
 **Verdict:**
 **Checked by:**

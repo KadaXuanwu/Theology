@@ -19,6 +19,7 @@ Lint: 0 failures | 1 warning on this node, each a source link that answers scrip
 **What would settle it:** a library authority record or a published biography that gives it.
 **Needs:** Kennedy, birth year
 **Tried:** 2026-12-25, refresh-node: GND 1076301797 and Library of Congress no2013035855: neither gives a year.
+2026-12-25, clear-queue: Library of Congress catalogue ("Kennedy, Titus Michael", no year).
 **Verdict:**
 **Checked by:**
 
@@ -35,6 +36,7 @@ Lint: 0 failures | 1 warning on this node, each a source link that answers scrip
 **Needs:** Biola, Kennedy directory page
 **Tried:** 2026-12-25, refresh-node: Biola directory (401); Discovery Institute page (adjunct professor at Biola University); University of South Africa repository (no connection).
 2026-12-25, refresh-node: Crossref 10.3390/rel14060796 and the DOAJ record of the same article: affiliation "Science & Religion Program, Department of Anthropology, Biola University, La Mirada, CA 90639, USA" (2023).
+2026-12-25, clear-queue: Google Books author note of his 2022 book ("adjunct professor at Biola University and a research fellow at Discovery Institute"); Biola directory (401).
 **Verdict:** His 2023 article places him at Biola in La Mirada; the Discovery Institute page gives the adjunct post.
 **Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
 
@@ -50,5 +52,6 @@ Lint: 0 failures | 1 warning on this node, each a source link that answers scrip
 **What would settle it:** the introductions of his books.
 **Needs:** Kennedy 2022, Excavating the Evidence for Jesus
 **Tried:** 2026-12-25, refresh-node: Discovery Institute fellow page and four book pages (nothing in his own voice on the question); the article at MDPI (403).
+2026-12-25, clear-queue: Harvest House site (bot check).
 **Verdict:**
 **Checked by:**

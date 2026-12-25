@@ -23,5 +23,6 @@ Lint: 0 failures | 0 warnings on this node
 **What would settle it:** A biography or authority record with his birth year.
 **Needs:** Koperski, birth year
 **Tried:** 2026-12-18, refresh-node: SVSU directory, GND, LoC authority, SEP author note.
+2026-12-25, clear-queue: his curriculum vitae (archived, the live address is 404): degrees from 1987 to 1997, no birth year.
 **Verdict:**
 **Checked by:**

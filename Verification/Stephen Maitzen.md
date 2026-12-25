@@ -19,5 +19,6 @@ Lint: 0 failures | 3 warnings on this node, each a source link that answers scri
 **What would settle it:** a library authority record or a published biography that gives it.
 **Needs:** Maitzen, birth year
 **Tried:** 2026-12-25, refresh-node: Library of Congress n2021036206, GND 1048539849, Acadia department page and curriculum vitae: none gives a year.
+2026-12-25, clear-queue: Crossref (no dates); Acadia pages tried (404 or 403).
 **Verdict:**
 **Checked by:**

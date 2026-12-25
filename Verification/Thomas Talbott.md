@@ -25,15 +25,15 @@ Lint: 0 failures | 2 warnings on this node, each a source link that answers scri
 ---
 
 ### V2. Year of The Oxford Handbook of Eschatology
-**Status:** partial
+**Status:** confirmed
 **Kind:** metadata
 **Node:** `People/Thomas Talbott`
 **Source:** Jerry L. Walls (ed.), *The Oxford Handbook of Eschatology* (Oxford University Press)
 **What the node says:** 2008.
-**What is open:** the copyright page.
-**What would settle it:** the copyright page.
-**Needs:** Walls 2008, The Oxford Handbook of Eschatology
+**What is open:** nothing.
+**What would settle it:** settled.
 **Tried:** 2026-12-25, refresh-node: his publication list (2007); Crossref (6 December 2007).
 2026-12-25, refresh-node: hbz union catalogue records 990164812000206441 (print) and 99371778244606441 (online), read in full: Oxford University Press, 2008, ed. Jerry L. Walls.
-**Verdict:** Two catalogue records give 2008. Crossref dates the release to 6 December 2007 and his own list says 2007.
-**Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
+2026-12-25, clear-queue: Library of Congress catalogue record of ISBN 9780195170498: "Oxford University Press, c2008", ed. Jerry L. Walls.
+**Verdict:** The catalogue record transcribes the copyright year, 2008. Crossref dates the release to 6 December 2007.
+**Checked by:** clear-queue run, 2026-12-25 (pipeline, not a human)

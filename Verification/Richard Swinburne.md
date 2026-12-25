@@ -10,14 +10,14 @@ Lint: 0 failures | 5 warnings on this node, each a source link that answers scri
 ---
 
 ### V1. The claim that his case is the standard reference point
-**Status:** open
+**Status:** corrected
 **Kind:** lead
 **Node:** `People/Richard Swinburne`
 **Source:** none found
 **What the node says:** nothing; the old Description called his case "the standard reference point for treating God's existence as a hypothesis to be weighed".
-**What is open:** whether a Tier A or B source says so.
+**What is open:** nothing.
 **What would settle it:** a survey article or reference entry that gives his work that standing.
-**Needs:** Swinburne, standing in the field
 **Tried:** 2026-12-25, refresh-node: Oxford faculty page and his own autobiography, both read in full; neither says it. His own words on what he is best known for replaced the sentence.
-**Verdict:**
-**Checked by:**
+2026-12-25, clear-queue: SEP "Philosophy of Religion" (Taliaferro, revised 28 March 2023) 3.1, "the leading advocate of theistic natural theology since the early 1970s"; SEP "Miracles" (McGrew and Larmer, revised 7 May 2024). Neither uses the old wording.
+**Verdict:** Nothing in the node rests on it now. SEP supports his standing in natural theology, not the sentence that was removed.
+**Checked by:** clear-queue run, 2026-12-25 (pipeline, not a human)

@@ -19,6 +19,7 @@ Lint: 0 failures | 2 warnings on this node, each a source link that answers scri
 **What would settle it:** a library authority record or a published biography that gives it.
 **Needs:** Morriston, birth year
 **Tried:** 2026-12-25, refresh-node: GND 1079622632 (PhD Northwestern 1972, no birth year), CU Experts page, his own page: none gives a year. Library of Congress suggest search: no hits.
+2026-12-25, clear-queue: Library of Congress catalogue (no year).
 **Verdict:**
 **Checked by:**
 
@@ -34,5 +35,6 @@ Lint: 0 failures | 2 warnings on this node, each a source link that answers scri
 **What would settle it:** an essay or interview in which he does.
 **Needs:** Morriston, stated position
 **Tried:** 2026-12-25, refresh-node: twelve papers posted on his University of Colorado page, searched for statements about himself: none found.
+2026-12-25, clear-queue: 26 papers on his page: none states his view on the existence of God. On the origin of the universe he writes "My own view is that we simply don't know enough to draw firm conclusions about such matters" (kalam-not.pdf).
 **Verdict:**
 **Checked by:**

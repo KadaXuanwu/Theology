@@ -1,7 +1,7 @@
 ---
 type: person
 kind: theologian
-born: 14 July 1944
+born: 14 July 1944, Alabama
 died: 25 November 2017, Houston
 location: Houston, Texas
 status: sourced

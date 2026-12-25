@@ -12,17 +12,17 @@ Sentences: 9 checked | 5 supported | 2 fixed | 0 cut | 0 unopened | 2 protected-
 Lint: 0 failures | 3 warnings on this node, each a source link that answers scripts with an error code and opens in a browser: https://doi.org/10.5840/philo20121512 answers 403; https://doi.org/10.5840/pc201719228 answers 403; https://doi.org/10.3390/rel14030413 answers 403
 
 ### V1. Book subtitle
-**Status:** open
+**Status:** confirmed
 **Kind:** metadata
 **Node:** `People/Matthew Flannagan`
 **Source:** Paul Copan and Matthew Flannagan, *Did God Really Command Genocide? Coming to Terms with the Justice of God* (2014)
 **What the node says:** The subtitle is "Coming to Terms with the Justice of God", published 2014.
-**What is open:** No title page or catalogue record was opened. "Coming to Terms" is the reading of his own site, ORCID, OpenAlex and eight printed books that cite it as Baker Books, 2014 (seen as snippets). "Coming to Grips" appears only in the header of a review in *Genocide Studies International* 11/2 (2017). Publisher is given as B&H Academic by his site and ORCID and as Baker Books by the citing books.
+**What is open:** nothing.
 **What would settle it:** the title page or a catalogue record of the book.
-**Needs:** Copan and Flannagan 2014, Did God Really Command Genocide
 **Tried:** 2026-12-18, refresh-node: Crossref 10.3138/gsi.11.2.10 (review header says "Grips"), Internet Archive full text search (citing books say "Terms"), ORCID, his site, OpenAlex, Library of Congress (403), hbz and DNB (no record), Google Books API (429).
-**Verdict:**
-**Checked by:**
+2026-12-25, clear-queue: Library of Congress catalogue record of ISBN 9780801016226: "Did God really command genocide? : coming to terms with the justice of God", Baker Books, [2014].
+**Verdict:** The catalogue record gives the subtitle and the year the node gives.
+**Checked by:** clear-queue run, 2026-12-25 (pipeline, not a human)
 
 ### V2. Birth year
 **Status:** open
@@ -34,6 +34,7 @@ Lint: 0 failures | 3 warnings on this node, each a source link that answers scri
 **What would settle it:** a library authority record or a biography.
 **Needs:** Flannagan, birth year
 **Tried:** 2026-12-18, refresh-node: his site, ORCID (education dates only), Crossref, lobid, id.loc.gov search (no date).
+2026-12-25, clear-queue: Library of Congress catalogue (no year).
 **Verdict:**
 **Checked by:**
 

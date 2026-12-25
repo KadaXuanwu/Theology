@@ -19,5 +19,6 @@ Lint: 0 failures | 1 warning on this node, each a source link that answers scrip
 **What would settle it:** the passage read in the biography.
 **Needs:** Brock 1988, Robert Koch
 **Tried:** 2026-12-25, refresh-node: Google Books feed (no match for the phrase); Internet Archive full text search (no result). The sentence was a biographer's judgement with no source and was removed.
+2026-12-25, clear-queue: Internet Archive search inside (item not available). Deutsche Biographie index entry lists his confession as Lutheran, which says nothing on whether religion mattered to him.
 **Verdict:**
 **Checked by:**

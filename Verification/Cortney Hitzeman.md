@@ -31,6 +31,7 @@ Lint: 0 failures | 1 warning on this node, each a link that answers scripts with
 2026-12-18, clear-queue: Library of Congress suggest search (0 hits); GND via lobid (no record); OpenAlex A5033439250 (Justice Health and Forensic Mental Health Network, no profession); Crossref (affiliations only); AHPRA register (interactive search, not tried).
 2026-12-25, refresh-node: Europe PMC record of PMID 35073775 (authors and affiliations, Justice Health and Forensic Mental Health Network, Matraville; no profession; full text not open access); CORE API: the 2017 paper's Macquarie record (Department of Psychology; abstract of 88 students, no author note), the 2020 *Clinical Psychologist* paper's Western Sydney ResearchDirect record (lists "Hitzeman, Cortney (S33160)" as a student-style identifier, host School of Social Sciences and Psychology; abstract on postgraduate clinical psychology trainees; this suggests she was a trainee but states no profession, and full text is not given); Western Sydney ResearchDirect itself (connection failed); Macquarie figshare (empty answer) and Macquarie researcher pages (403); DataCite (no record for her); Wiley, Sage and Brill article pages (403, not opened); AHPRA register page (captcha, stopped). No source states her trade.
 2026-12-25, refresh-node: Crossref affiliation on the 2017 paper (Department of Psychology, Macquarie University). `kind` changed from psychologist to researcher, which her papers carry.
+2026-12-25, clear-queue: Crossref, ORCID and OpenAIRE (affiliations only).
 **Verdict:** Her papers show research from a psychology department; no source gives the profession, so the node no longer claims it.
 **Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
 
@@ -47,5 +48,6 @@ Lint: 0 failures | 1 warning on this node, each a link that answers scripts with
 **Needs:** Hitzeman, birth year
 **Tried:** 2026-12-18, refresh-node: Crossref and PubMed records (no dates).
 2026-12-18, clear-queue: Library of Congress suggest search (0 hits); GND via lobid (no record); OpenAlex (no dates).
+2026-12-25, clear-queue: no new route found.
 **Verdict:**
 **Checked by:**

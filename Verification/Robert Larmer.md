@@ -19,6 +19,7 @@ Lint: 0 failures | 2 warnings on this node, each a source link that answers scri
 **What would settle it:** the article read in full.
 **Needs:** Larmer 2002, Is there anything wrong with 'God of the gaps' reasoning?
 **Tried:** 2026-12-25, refresh-node: Springer page (503); Crossref record (no abstract); theistic.net folder (403). The Description now gives an argument from his 2026 article, read in full.
+2026-12-25, clear-queue: Springer (503); JSTOR (bot check); Semantic Scholar, CORE and OpenAlex (no text).
 **Verdict:**
 **Checked by:**
 
@@ -34,5 +35,6 @@ Lint: 0 failures | 2 warnings on this node, each a source link that answers scri
 **What would settle it:** the copyright page.
 **Needs:** Larmer 2014, The Legitimacy of Miracle
 **Tried:** 2026-12-25, refresh-node: Crossref 10.5040/9781978737112 (2013) and 10.1017/s0012217314000845 (2014); Bloomsbury page (403); Larmer 2026, bibliography (2014); Library of Congress catalogue ("Lanham : Lexington Books, [2014]"); the SEP entry he co-wrote lists 2013.
+2026-12-25, clear-queue: Library of Congress catalogue, two records of ISBN 9780739184219 ("[2014]", a date the cataloguer supplied).
 **Verdict:** The author dates it 2014 in his own bibliography, *Studia Philosophiae Christianae* 62/1 (2026).
 **Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)

@@ -40,24 +40,25 @@ Lint: 0 failures | 2 warnings on this node, each a source link that answers scri
 **Tried:** 2026-12-18, refresh-node: Crossref and OpenAlex abstract and record (no page field); Smith's Qeios papers read in full; tyndalebulletin.org and doi.org answered 403.
 2026-12-25, refresh-node: Crossref record, abstract read in full. It carries the sentence and the quotation under Stated Position.
 2026-12-25, refresh-node: page range: Crossref, DOAJ and Semantic Scholar records (no pages); tyndalebulletin.org (403); Index Theologicus (browser check); biblicalstudies.org.uk (403); Google Books feed: O'Connell's own 2016 book and Blomberg 2019 both print 69–105 (snippets).
+2026-12-25, clear-queue: no new route found.
 **Verdict:** The abstract states the argument the node gives. The range 69–105 was taken out because it was seen only in snippets; nothing contradicts it.
 **Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
 
 ---
 
 ### V3. The post behind `location`
-**Status:** open
+**Status:** corrected
 **Kind:** metadata
 **Node:** `People/Jake O'Connell`
 **Source:** A source stating that he held a post at Assumption College and at the University of Chester
 **What the node says:** nothing; `location` was removed. The old node gave Assumption College, Massachusetts, and the University of Chester.
-**What is open:** Crossref gives an affiliation on a 2009 review (Assumption College, Worcester) and on the 2013 Heythrop article (University of Chester). They do not say he held a post, and he may have been a student.
+**What is open:** nothing.
 **What would settle it:** A faculty page or biography stating his post.
-**Needs:** O'Connell, post held
 **Tried:** 2026-12-18, refresh-node: Crossref affiliations on both papers; OpenAlex raw affiliation ("Worcester, MA, US"); assumption.edu paths (404).
 2026-12-25, refresh-node: GND 1038084660 (no institution); Wipf and Stock page (429). No source ties a post to either institution, so `location` was removed.
-**Verdict:**
-**Checked by:**
+2026-12-25, clear-queue: Google Books author note of his 2016 book: "Jake H. O'Connell is an independent scholar living in MA."
+**Verdict:** His own book names no post at either institution, so `location` stays out.
+**Checked by:** clear-queue run, 2026-12-25 (pipeline, not a human)
 
 ---
 
@@ -73,6 +74,7 @@ Lint: 0 failures | 2 warnings on this node, each a source link that answers scri
 **Tried:** 2026-12-18, refresh-node: wipfandstock.com product page (429); Smith's paper read in full; Google Books (quota exceeded); Crossref bibliographic search (no record).
 2026-12-25, refresh-node: Wipf and Stock product page (429, three times); Google Books feed: title, subtitle, author, 3 November 2016, ISBN and one line of the publisher's description, "Jake O'Connell argues in favor of the physical resurrection hypothesis" (snippet).
 2026-12-25, refresh-node: Google Books records of ISBN 9781498225601 and 9781498225595, read in full: Wipf and Stock Publishers, 3 November 2016.
+2026-12-25, clear-queue: publisher's description on Google Books ("argues in favor of the physical resurrection hypothesis", by Bayes' Theorem).
 **Verdict:** Title, author, publisher and year are confirmed by the Google Books records.
 **Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)
 
@@ -88,5 +90,6 @@ Lint: 0 failures | 2 warnings on this node, each a source link that answers scri
 **What would settle it:** A biography or authority record with his birth year.
 **Needs:** O'Connell, birth year
 **Tried:** 2026-12-18, refresh-node: lobid GND, LoC name search, Crossref.
+2026-12-25, clear-queue: author note of the 2016 book (no year).
 **Verdict:**
 **Checked by:**

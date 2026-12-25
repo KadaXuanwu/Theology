@@ -19,6 +19,7 @@ Lint: 0 failures | 0 warnings on this node
 **What would settle it:** a critical edition of the correspondence.
 **Needs:** Seneca and Paul, critical edition of the letters
 **Tried:** 2026-12-25, refresh-node: SEP and IEP entries read in full: neither mentions the letters. The sentence was removed.
+2026-12-25, clear-queue: Jerome, *De viris illustribus* 12 (the letters "are read by many"); M. R. James 1924, p. 480 (they existed in the fourth century). The critical edition, Bocciolini Palagi 1978, was seen as a record only.
 **Verdict:**
 **Checked by:**
 

@@ -19,20 +19,21 @@ Lint: 0 failures | 0 warnings on this node
 **What would settle it:** a biography that names it.
 **Needs:** Clarke, place of death
 **Tried:** 2026-12-25, refresh-node: SEP (year only); *Dictionary of National Biography* (date only); GND 118669478 (year only).
+2026-12-25, clear-queue: Hoadly's preface to the 1749 *Sermons*, vol. 1 (Internet Archive): taken ill at Serjeants' Inn and "carried home", died 17 May 1729, no place named.
 **Verdict:**
 **Checked by:**
 
 ---
 
 ### V2. "A standard piece of eighteenth century natural theology"
-**Status:** open
+**Status:** corrected
 **Kind:** lead
 **Node:** `People/Samuel Clarke`
 **Source:** none found
 **What the node says:** nothing; the old Description said it of his Boyle Lectures.
-**What is open:** whether a Tier A or B source says so.
+**What is open:** nothing.
 **What would settle it:** a history of natural theology that gives the lectures that standing.
-**Needs:** Clarke, standing of the Boyle Lectures
 **Tried:** 2026-12-25, refresh-node: SEP read in full on the lectures: it says they went through many editions and were crucial to spreading Newton's views, not that they are standard.
-**Verdict:**
-**Checked by:**
+2026-12-25, clear-queue: SEP "Samuel Clarke" (revised 2024): the lectures were "closely watched" and "crucial to spreading Newton's views"; it does not call them standard.
+**Verdict:** Nothing in the node rests on it now. The sentence was removed.
+**Checked by:** clear-queue run, 2026-12-25 (pipeline, not a human)

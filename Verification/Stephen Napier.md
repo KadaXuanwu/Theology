@@ -19,5 +19,6 @@ Lint: 0 failures | 3 warnings on this node, each a source link that answers scri
 **What would settle it:** a library authority record or a published biography that gives it.
 **Needs:** Napier, birth year
 **Tried:** 2026-12-25, refresh-node: Library of Congress no2008132981, GND 1066620180: neither gives a year. The PhilPeople profile and the Villanova faculty page answered 403.
+2026-12-25, clear-queue: Library of Congress authority no2008132981 (doctorate from Saint Louis University, no year of birth).
 **Verdict:**
 **Checked by:**

@@ -10,14 +10,14 @@ Lint: 0 failures | 0 warnings on this node
 ---
 
 ### V1. "The standard reference point"
-**Status:** open
+**Status:** corrected
 **Kind:** lead
 **Node:** `People/William James`
 **Source:** none found
 **What the node says:** nothing; the old Description called the Gifford Lectures "the standard reference point for treating conversion and mysticism as things to be studied rather than settled".
-**What is open:** whether a Tier A or B source says so.
+**What is open:** nothing.
 **What would settle it:** a survey of the psychology of religion that gives the lectures that standing.
-**Needs:** James, standing of the Varieties
 **Tried:** 2026-12-25, refresh-node: SEP and IEP entries read in full: neither says it. The sentence was removed.
-**Verdict:**
-**Checked by:**
+2026-12-25, clear-queue: SEP "Mysticism" (revised 4 September 2026), which says his *Varieties* shaped philosophical interest in mysticism; Google Books snippets that call the book a classic. None uses the old wording.
+**Verdict:** Nothing in the node rests on it now. The sentence was removed.
+**Checked by:** clear-queue run, 2026-12-25 (pipeline, not a human)

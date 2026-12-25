@@ -28,14 +28,15 @@ Lint: 0 failures | 2 warnings on this node, each a source link that answers scri
 ---
 
 ### V2. Birthplace
-**Status:** open
+**Status:** partial
 **Kind:** metadata
 **Node:** `People/Edward Fudge`
 **Source:** none found
-**What the node says:** `born: 14 July 1944`, with no place.
-**What is open:** where he was born. His site says he grew up in Athens, Alabama.
+**What the node says:** `born: 14 July 1944, Alabama`.
+**What is open:** the town.
 **What would settle it:** an obituary or a biography that names the place.
 **Needs:** Fudge, birthplace
 **Tried:** 2026-12-25, refresh-node: Library of Congress n82099132 and the *Christian Chronicle* obituary (no birthplace); his own site (grew up in Athens, Alabama).
-**Verdict:**
-**Checked by:**
+2026-12-25, clear-queue: his own site, "A testimony to God's faithfulness": "born six weeks premature in a rural Alabama clinic in 1944".
+**Verdict:** He gives the state, not the town.
+**Checked by:** clear-queue run, 2026-12-25 (pipeline, not a human)
