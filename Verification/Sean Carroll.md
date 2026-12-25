@@ -2,6 +2,11 @@
 
 Open source checks for `Theology/People/Sean Carroll.md`. Format is in [README.md](README.md).
 
+## Run record
+Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206); researched in the main session, no separate person agent; checked by a cold verifier
+Sentences: 9 checked | 7 supported | 1 fixed | 0 cut | 0 unopened | 1 protected-flag. The "progressively stripped" sentence became a quotation, the birth date and place were added, and Spacetime and Geometry is dated 2004.
+Lint: 0 failures | 2 warnings on this node, each a source link that answers scripts with an error: https://id.loc.gov/authorities/names/no2004000828.html answers 403; https://doi.org/10.1002/9781118241455.ch17 answers 403
+
 ---
 
 ### V1. Day and month of birth

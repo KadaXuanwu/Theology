@@ -3,6 +3,10 @@
 Open source checks for `Theology/People/Douglas V. Henry.md`. Format is in [README.md](README.md).
 
 ## Run record
+Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206); researched in the main session, no separate person agent; checked by a cold verifier
+Sentences: 8 checked | 7 supported | 0 fixed | 0 cut | 1 unopened | 0 protected-flag. The post now rests on the Baylor University Press page and the deanship was removed.
+Lint: 0 failures | 1 warning on this node, each a source link that answers scripts with an error: https://id.loc.gov/authorities/names/n2003101178.html answers 403
+
 Built: 2026-12-18, refresh-node, Refresh mode, stayed sourced-stale (ticket #149): his deanship of the Baylor Honors College and Waco rest on no Tier A or B source; ORCID is self-asserted
 Sentences: retry only, no sentence changed.
 Lint: 0 failures | 0 warnings on this node

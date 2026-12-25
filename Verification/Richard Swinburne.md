@@ -2,6 +2,11 @@
 
 Open source checks for `Theology/People/Richard Swinburne.md`. Format is in [README.md](README.md).
 
+## Run record
+Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206); researched in the main session, no separate person agent; checked by a cold verifier
+Sentences: 11 checked | 11 supported | 0 fixed | 0 cut | 0 unopened | 0 protected-flag. The "standard reference point" framing was replaced by his own words, three works were added, and the birth date rests on the Library of Congress instead of Wikipedia.
+Lint: 0 failures | 5 warnings on this node, each a source link that answers scripts with an error: https://id.loc.gov/authorities/names/n79151444.html answers 403; https://doi.org/10.1093/acprof:oso/9780199271672.001.0001 answers 403; https://doi.org/10.1093/0198248490.001.0001 answers 403; https://doi.org/10.1093/0198237987.001.0001 answers 403; https://doi.org/10.1093/0199257469.001.0001 answers 403
+
 ---
 
 ### V1. The claim that his case is the standard reference point

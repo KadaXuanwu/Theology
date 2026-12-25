@@ -11,7 +11,7 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-Cortney Hitzeman has worked in forensic mental health in New South Wales, where a 2022 paper gives her affiliation as the Justice Health and Forensic Mental Health Network.[^parsons-2022] She is first author of the implicit theism study written at Macquarie University.[^hitzeman-2017]
+Cortney Hitzeman has worked in forensic mental health in New South Wales, where a paper she co-wrote gives her affiliation as the Justice Health and Forensic Mental Health Network.[^parsons-2022] She is first author of the implicit theism study written at Macquarie University.[^hitzeman-2017]
 
 # Work
 - "Are Atheists Implicit Theists?", with [[Colin Wastell]], *Journal of Cognition and Culture* 17/1–2 (2017), 27–50.[^hitzeman-2017]

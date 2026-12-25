@@ -3,6 +3,10 @@
 Open source checks for `Theology/People/Jake O'Connell.md`. Format is in [README.md](README.md).
 
 ## Run record
+Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206); researched in the main session, no separate person agent; checked by a cold verifier
+Sentences: 7 checked | 3 supported | 2 fixed | 0 cut | 0 unopened | 2 protected-flag. Kind became theologian, location and the page range 69–105 were removed, the hallucination sentence follows the abstract, and the 2016 book was added.
+Lint: 0 failures | 1 warning on this node, each a source link that answers scripts with an error: https://doi.org/10.1111/j.1468-2265.2011.00705.x answers 403
+
 Built: 2026-12-18, refresh-node, Refresh mode, stayed sourced-stale (ticket #149): his field, the post behind `location` and the 2016 book are unconfirmed
 Sentences: 8 checked | 2 supported | 1 fixed | 0 cut | 1 unopened | 4 protected-flag. "New Testament scholar" was removed from the Description because no source states his field; the hallucination sentence was corrected to match the abstract of the article.
 Lint: 0 failures | 2 warnings on this node, each a source link that answers scripts with an error code: https://doi.org/10.1177/00145246091200061103 answers 403; https://doi.org/10.1111/j.1468-2265.2011.00705.x answers 403

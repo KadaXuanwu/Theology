@@ -11,7 +11,7 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-Lari Launonen is a doctor of theology and a postdoctoral researcher at the University of Helsinki.[^ta-2025] He works on what the cognitive science of religion does and does not license.[^launonen-2025][^zygon-2021] His 2025 article asks whether the suppression thesis can be defended as a form of self-deception.[^launonen-2025]
+Lari Launonen is a doctor of theology and a postdoctoral researcher at the University of Helsinki.[^ta-2025] He works on what the cognitive science of religion does and does not license, and has asked whether the suppression thesis can be defended as a form of self-deception.[^launonen-2025][^zygon-2021]
 
 # Work
 - "Debunking Arguments Gain Little from Cognitive Science of Religion", *Zygon* 56/2 (2021), 416–433.[^zygon-2021]

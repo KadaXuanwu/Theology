@@ -2,6 +2,11 @@
 
 Open source checks for `Theology/People/Wesley Morriston.md`. Format is in [README.md](README.md).
 
+## Run record
+Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206); researched in the main session, no separate person agent; checked by a cold verifier
+Sentences: 9 checked | 8 supported | 0 fixed | 0 cut | 0 unopened | 1 protected-flag. One article was added and Stated Position quotes his 2009 paper.
+Lint: 0 failures | 2 warnings on this node, each a source link that answers scripts with an error: https://doi.org/10.1007/s11841-011-0261-5 answers 503; https://doi.org/10.1093/pq/pqaa005 answers 403
+
 ---
 
 ### V1. Birth year

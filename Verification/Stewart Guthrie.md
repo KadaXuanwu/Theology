@@ -2,6 +2,11 @@
 
 Open source checks for `Theology/People/Stewart Guthrie.md`. Format is in [README.md](README.md).
 
+## Run record
+Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206)
+Sentences: 8 checked | 7 supported | 1 fixed | 0 cut | 0 unopened | 0 protected-flag. The sentence on Faces in the Clouds now quotes its introduction.
+Lint: 0 failures | 4 warnings on this node, each a source link that answers scripts with an error: https://id.loc.gov/authorities/names/n85347838.html answers 403; https://doi.org/10.1086/202429 answers 403; https://doi.org/10.1093/oso/9780195069013.001.0001 answers 403; https://doi.org/10.1093/oso/9780195069013.003.0001 answers 403
+
 ### V1. Stated position in his own words
 **Status:** open
 **Kind:** lead

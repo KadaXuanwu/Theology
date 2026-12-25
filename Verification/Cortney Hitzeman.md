@@ -3,6 +3,10 @@
 Open source checks for `Theology/People/Cortney Hitzeman.md`. Format is in [README.md](README.md).
 
 ## Run record
+Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206)
+Sentences: 6 checked | 5 supported | 1 fixed | 0 cut | 0 unopened | 0 protected-flag. Kind became researcher.
+Lint: 0 failures | 1 warning on this node, each a source link that answers scripts with an error: https://doi.org/10.1177/10398562211065289 answers 403
+
 Built: 2026-12-18, refresh-node, Refresh mode, stayed sourced-stale (ticket #149): `kind: psychologist` still has no Tier A or B source
 Sentences: retry only, no sentence changed.
 Lint: 0 failures | 1 warnings on this node, each a source link that answers scripts with an error code: https://doi.org/10.1177/10398562211065289 answers 403

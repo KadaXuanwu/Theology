@@ -2,6 +2,11 @@
 
 Open source checks for `Theology/People/Thomas Aquinas.md`. Format is in [README.md](README.md).
 
+## Run record
+Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206); researched in the main session, no separate person agent; checked by a cold verifier
+Sentences: 13 checked | 9 supported | 2 fixed | 0 cut | 0 unopened | 2 protected-flag. Born near Aquino instead of in it; Cologne became Orvieto under location; Stated Position quotes the Summa contra gentiles.
+Lint: 0 failures | 0 warnings on this node
+
 ---
 
 ### V1. Birthplace

@@ -2,6 +2,11 @@
 
 Open source checks for `Theology/People/Seneca.md`. Format is in [README.md](README.md).
 
+## Run record
+Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206); researched in the main session, no separate person agent; checked by a cold verifier
+Sentences: 11 checked | 10 supported | 1 fixed | 0 cut | 0 unopened | 0 protected-flag. The sentence on Christianity and the letters to Paul, which had no footnote, was removed; the English translation was added.
+Lint: 0 failures | 0 warnings on this node
+
 ---
 
 ### V1. The letters between Seneca and Paul

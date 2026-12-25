@@ -3,6 +3,10 @@
 Open source checks for `Theology/People/Jeffrey Koperski.md`. Format is in [README.md](README.md).
 
 ## Run record
+Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206)
+Sentences: 8 checked | 6 supported | 0 fixed | 0 cut | 0 unopened | 2 protected-flag. The SEP line carries the revision of 16 December 2026, and "None found in print" was replaced by a quotation from The Physics of Theism.
+Lint: 0 failures | 0 warnings on this node
+
 Built: 2026-12-18, refresh-node, Refresh mode, stayed sourced-stale (ticket #149): the SEP revision date on the Work line is out of date and belongs to ticket #150
 Sentences: 8 checked | 5 supported | 0 fixed | 0 cut | 0 unopened | 3 protected-flag, all re-sourced to the publishers' pages. The 2019 date of the Routledge book became 2020, the copyright year Routledge prints.
 Lint: 0 failures | 0 warnings on this node

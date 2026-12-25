@@ -2,6 +2,11 @@
 
 Open source checks for `Theology/People/Robert Larmer.md`. Format is in [README.md](README.md).
 
+## Run record
+Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206); researched in the main session, no separate person agent; checked by a cold verifier
+Sentences: 11 checked | 11 supported | 0 fixed | 0 cut | 0 unopened | 0 protected-flag. "None found in print" was replaced by two quotations; two works were added.
+Lint: 0 failures | 2 warnings on this node, each a source link that answers scripts with an error: https://id.loc.gov/authorities/names/nr89010423.html answers 403; https://doi.org/10.1023/A:1020832916983 answers 503
+
 ---
 
 ### V1. Whether a gap could widen

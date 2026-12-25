@@ -2,6 +2,11 @@
 
 Open source checks for `Theology/People/Titus Kennedy.md`. Format is in [README.md](README.md).
 
+## Run record
+Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206); researched in the main session, no separate person agent; checked by a cold verifier
+Sentences: 10 checked | 8 supported | 1 fixed | 0 cut | 0 unopened | 1 protected-flag. Full titles, the 2023 article and the 2026 book were added.
+Lint: 0 failures | 1 warning on this node, each a source link that answers scripts with an error: https://doi.org/10.3390/rel14060796 answers 403
+
 ---
 
 ### V1. Birth year

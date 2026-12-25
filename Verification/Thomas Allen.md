@@ -2,6 +2,11 @@
 
 Open source checks for `Theology/People/Thomas Allen.md`. Format is in [README.md](README.md).
 
+## Run record
+Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206)
+Sentences: 10 checked | 9 supported | 0 fixed | 0 cut | 0 unopened | 1 protected-flag. Stated Position quotes the pamphlet instead of a 2025 article that could not be opened; the royal post is attributed to Beckett.
+Lint: 0 failures | 0 warnings on this node
+
 ### V1. Birth year
 **Status:** open
 **Kind:** metadata

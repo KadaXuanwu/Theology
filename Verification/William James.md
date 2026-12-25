@@ -2,6 +2,11 @@
 
 Open source checks for `Theology/People/William James.md`. Format is in [README.md](README.md).
 
+## Run record
+Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206); researched in the main session, no separate person agent; checked by a cold verifier
+Sentences: 11 checked | 11 supported | 0 fixed | 0 cut | 0 unopened | 0 protected-flag. The "standard reference point" framing and two remarks were removed.
+Lint: 0 failures | 0 warnings on this node
+
 ---
 
 ### V1. "The standard reference point"

@@ -2,6 +2,11 @@
 
 Open source checks for `Theology/People/Samuel Clarke.md`. Format is in [README.md](README.md).
 
+## Run record
+Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206); researched in the main session, no separate person agent; checked by a cold verifier
+Sentences: 10 checked | 10 supported | 0 fixed | 0 cut | 0 unopened | 0 protected-flag. The death place and Caius College were removed, the 1712 book was added, and Stated Position quotes the 1714 pamphlet.
+Lint: 0 failures | 0 warnings on this node
+
 ---
 
 ### V1. Place of death
