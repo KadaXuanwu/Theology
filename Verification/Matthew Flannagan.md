@@ -34,15 +34,16 @@ Lint: 0 failures | 3 warnings on this node, each a source link that answers scri
 **Checked by:**
 
 ### V3. Kind: philosopher or theologian
-**Status:** open
+**Status:** partial
 **Kind:** metadata
 **Node:** `People/Matthew Flannagan`
 **Source:** a Tier A or B source giving his discipline
-**What the node says:** `kind: philosopher`; the Description says "philosopher and theologian".
-**What is open:** His degrees (self-entered on ORCID) are in philosophy (Waikato) and theology (Otago), his site calls him a theologian with proficiency in analytic philosophy, and his 2023 paper lists "Faculty of Philosophy and Theology". No source settles which kind fits better.
+**What the node says:** `kind: theologian`; the Description says "a New Zealand theologian".
+**What is open:** the contributor note read on the page itself.
 **What would settle it:** a faculty page or authority record naming his discipline.
 **Needs:** Flannagan, discipline
 **Tried:** 2026-12-18, refresh-node: ORCID, his site, Crossref record of the 2023 *Religions* paper.
 2026-12-25, refresh-node: Crossref author search (his papers; no affiliation or bio fields on the Springer, EJPR, OUP or Philosophia Christi records); Cambridge Core pages of his two *Think* articles (open, no author note); Springer pages of his 2021 and 2026 *Sophia* papers (503); MDPI *Religions* pages (403); Bloomsbury (403); OUP chapter PDF (403); CORE download of the EJPR 2021 paper (403); PhilPapers and PhilArchive (403); EJPR site (JavaScript shell, no text); Baker and B&H publisher pages (no author page found); Library of Congress name suggest (0 hits). No faculty page or authority record naming his discipline was reached.
-**Verdict:**
-**Checked by:**
+2026-12-25, refresh-node: Google Books feed: the contributor list of Cowan (ed.), *Problems in Value Theory* (Bloomsbury, 2020), reads "Matthew Flannagan (Ph.D., University of Otago) is a New Zealand-based theologian and ethicist. He currently teaches philosophy, theology, ethics, and religious studies" (snippet); his own site, read in full, calls him "a Christian Theologian, Philosopher and Apologist".
+**Verdict:** The contributor note and his own site both name theologian first, so `kind` changed from philosopher.
+**Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)

@@ -1,6 +1,6 @@
 ---
 type: person
-kind: psychologist
+kind: researcher
 location: Justice Health and Forensic Mental Health Network, New South Wales
 status: sourced-stale
 tags:

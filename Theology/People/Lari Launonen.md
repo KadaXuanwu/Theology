@@ -1,6 +1,6 @@
 ---
 type: person
-kind: researcher
+kind: theologian
 location: University of Helsinki
 status: sourced-stale
 tags:

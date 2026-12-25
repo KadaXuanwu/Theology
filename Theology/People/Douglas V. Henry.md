@@ -12,7 +12,7 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-Douglas V. Henry is a philosopher at Baylor University and dean of its Honors College. His two papers on reasonable non-belief argue against [[J. L. Schellenberg|Schellenberg]]'s claim that such non-belief exists.[^baylor-henry][^baylor-phil-henry][^loc-henry][^teeninga-iep][^sep-hiddenness]
+Douglas V. Henry is a philosopher in the Honors College of Baylor University, where he has directed the Institute for Faith and Learning.[^baylorpress-henry][^loc-henry] His two papers on reasonable non-belief argue against [[J. L. Schellenberg|Schellenberg]]'s claim that such non-belief exists.[^teeninga-iep][^sep-hiddenness]
 
 # Work
 - "Does Reasonable Nonbelief Exist?", *Faith and Philosophy* 18/1 (2001), 75–92.[^henry-2001]
@@ -22,8 +22,7 @@ Douglas V. Henry is a philosopher at Baylor University and dean of its Honors Co
 None found in print.
 
 
-[^baylor-henry]: Baylor University, ["Douglas Henry, PhD"](https://honors.baylor.edu/person/douglas-henry-phd), Honors College page.
-[^baylor-phil-henry]: Baylor University, ["Dr Douglas Henry"](https://philosophy.artsandsciences.baylor.edu/person/dr-douglas-henry), philosophy department page.
+[^baylorpress-henry]: Baylor University Press, ["The Schooled Heart"](https://www.baylorpress.com/9781932792942/the-schooled-heart/), publisher's page with a note on the editors.
 [^henry-2001]: Douglas V. Henry, "Does Reasonable Nonbelief Exist?", *Faith and Philosophy* 18/1 (2001), 75–92.
 [^henry-2008]: Douglas V. Henry, "Reasonable Doubts about Reasonable Nonbelief", *Faith and Philosophy* 25/3 (2008), 276–289.
 [^loc-henry]: Library of Congress name authority n2003101178, "Henry, Douglas V.".

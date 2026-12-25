@@ -21,15 +21,16 @@ Lint: 0 failures | 0 warnings on this node
 **Checked by:**
 
 ### V2. Zerin interview wording
-**Status:** open
+**Status:** partial
 **Kind:** content
 **Node:** `People/Karl Popper`
 **Source:** Edward Zerin, "Karl Popper on God: The Lost Interview (1969)", *Skeptic* 6/2 (1998), 47–48; reprinted as "Karl Popper on God: interview with Edward Zerin (1969/1998)" in Karl Popper, *After the Open Society* (Routledge, 2008)
-**What the node says:** In a 1969 interview, kept unpublished in his lifetime, he said he did not know whether God exists and called agnosticism the right position.
-**What is open:** Internet Archive snippets confirm the interview, its 1969/1998 dating and the 2008 reprint, and Rickabaugh and Moreland (2023) give pages 47–48. The wording itself was not read.
+**What the node says:** in a 1969 interview with Edward Zerin he said "I don't know whether God exists or not", that "some forms of atheism are arrogant and ignorant and should be rejected", and that agnosticism, "to admit that we don't know and to search", is "all right".
+**What is open:** the interview read in full, and its page.
 **What would settle it:** the reprint in *After the Open Society*, or the *Skeptic* article.
 **Needs:** Popper 2008, After the Open Society
 **Tried:** 2026-12-18, refresh-node: SEP, lobid GND, Crossref (article not indexed), skeptic.com direct URLs (no Popper text), Internet Archive full text search (snippets only, in-copyright scan).
 2026-12-25, refresh-node: skeptic.com (two guessed reading room addresses 404; site search page 404; sitemap-posts and sitemap-pages list no Popper or Zerin address, so the article is not on the current site); Crossref (the 2008 reprint chapter is not indexed under that title, and no open full text link); Internet Archive advanced search (no open copy of the interview); OpenAlex full text search (daily budget exhausted, not usable); Google Books API (quota exceeded); Tanner Lectures site (Popper's 1978 lecture page returned only other lectures, nothing from Popper on religion). No lawful open copy of the interview, and no open text of his own on religion, was read in full. Node left as is.
-**Verdict:**
-**Checked by:**
+2026-12-25, refresh-node: Google Books feed on *After the Open Society*, Hacohen 2000 and Naraniecki 2014: three printings give the same words, "I don't know whether God exists or not" and "Some forms of atheism are arrogant and ignorant and should be rejected, but agnosticism – to admit that we don't know and to search – is all right" (snippets). Naraniecki's 2010 Griffith thesis, read for Popper on religion, cites the interview at p. 49 of the reprint and does not quote this passage.
+**Verdict:** The old sentence called agnosticism "the right position"; the printed words are "all right", and the node now quotes them. That the interview was to stay unpublished in his lifetime had no source and was removed.
+**Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)

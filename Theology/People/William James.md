@@ -13,18 +13,18 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-William James was a psychologist and philosopher who taught at Harvard for most of his career, first in physiology, then in philosophy and psychology. His Gifford Lectures on religious experience are the standard reference point for treating conversion and mysticism as things to be studied rather than settled.[^sep-james][^iep-james]
+William James was a psychologist and philosopher who taught at Harvard, first physiology, then psychology and philosophy.[^sep-james][^iep-james] He gave the Gifford Lectures on "The Varieties of Religious Experience" in Edinburgh.[^sep-james]
 
 # Work
 - *The Principles of Psychology* (1890).[^sep-james]
 - *The Will to Believe and Other Essays in Popular Philosophy* (1897).[^sep-james]
-- *The Varieties of Religious Experience* (1902).[^james-varieties]
+- *The Varieties of Religious Experience* (1902).[^sep-james][^james-varieties]
 - *Pragmatism* (1907).[^sep-james]
 
 # Stated Position
-In the postscript to *The Varieties of Religious Experience* he sets out his own position, and it goes both ways at once: "Notwithstanding my own inability to accept either popular Christianity or scholastic theism, I suppose that my belief that in communion with the Ideal new force comes into the world, and new departures are made here below, subjects me to being classed among the supernaturalists of the piecemeal or crasser type."[^james-varieties] Quoting either half alone misrepresents him.
+In the postscript to *The Varieties of Religious Experience* he writes: "Notwithstanding my own inability to accept either popular Christianity or scholastic theism, I suppose that my belief that in communion with the Ideal new force comes into the world, and new departures are made here below, subjects me to being classed among the supernaturalists of the piecemeal or crasser type."[^james-varieties]
 
 
-[^sep-james]: ["William James"](https://plato.stanford.edu/entries/james/), *Stanford Encyclopedia of Philosophy*.
-[^iep-james]: ["William James"](https://iep.utm.edu/james-o/), *Internet Encyclopedia of Philosophy*.
+[^sep-james]: Russell Goodman, ["William James"](https://plato.stanford.edu/entries/james/), *Stanford Encyclopedia of Philosophy*, revised 3 November 2021.
+[^iep-james]: Wayne P. Pomerleau, ["William James"](https://iep.utm.edu/james-o/), *Internet Encyclopedia of Philosophy*.
 [^james-varieties]: William James, [*The Varieties of Religious Experience*](https://www.gutenberg.org/cache/epub/621/pg621.txt) (1902), Postscript.

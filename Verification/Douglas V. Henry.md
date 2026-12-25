@@ -14,16 +14,17 @@ Lint: 0 failures | 0 warnings on this node
 ---
 
 ### V1. His post at Baylor is unread
-**Status:** open
+**Status:** partial
 **Kind:** content
 **Node:** `People/Douglas V. Henry`
 **Source:** Baylor University, Honors College and Department of Philosophy pages
-**What the node says:** he is a philosopher at Baylor University and dean of its Honors College; `kind: philosopher`; `location: Baylor University, Waco, Texas`.
-**What is open:** his deanship of the Honors College and Waco. Library records give only a Baylor affiliation, the occupation "Theologe" and the birth year 1971.
+**What the node says:** he is a philosopher in the Honors College of Baylor University, where he has directed the Institute for Faith and Learning; `location: Baylor University, Waco, Texas`.
+**What is open:** the deanship of the Honors College, which the node no longer states. It was seen only in a snippet.
 **What would settle it:** either Baylor page read in a browser, or a Baylor announcement of his appointment as dean.
 **Needs:** Baylor, Henry Honors College page
 **Tried:** 2026-12-18, refresh-node: honors.baylor.edu and philosophy.artsandsciences.baylor.edu (Cloudflare check, not passed); GND 1050795997 (Baylor, Theologe); Crossref records (no affiliation).
 2026-12-18, refresh-node (ticket #149): ORCID 0000-0003-0126-4369 lists Dean, Honors College, Baylor University, Waco TX, with no end date, and Ph.D. and M.A. in philosophy from Vanderbilt, but the record is self-asserted, with no source organisation, and was last modified in 2016, so it is not Tier A or B and does not show the post is current; GND 1050795997 (Baylor, Theologe); Crossref (no affiliation); Baylor University Press site search (no author page); Baker author page (no text served); VIAF (Cloudflare check). A general web search was not run.
 2026-12-18, clear-queue: GND 1050795997 (Baylor, Theologe, born 1971, no deanship or Waco); Library of Congress n2003101178 (CIP title page note, b. 1971, no post); Baylor pages not retried (Cloudflare check recorded earlier); no web search available.
-**Verdict:**
-**Checked by:**
+2026-12-25, refresh-node: Baylor University Press page of *The Schooled Heart* (read in full: assistant professor of philosophy, Honors College, and director of the Institute for Faith and Learning; the press is in Waco, Texas); Google Books feed (a 2021 book prints an endorsement by "Douglas V. Henry, Dean of the Honors College, Baylor University", snippet).
+**Verdict:** The post in the Honors College and the institute are confirmed by the Baylor University Press page. The deanship was taken out of the node.
+**Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)

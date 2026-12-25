@@ -15,11 +15,14 @@ Open source checks for `Theology/People/Stewart Guthrie.md`. Format is in [READM
 **Verdict:**
 **Checked by:**
 
-### V2. Place named "New York" removed
-**Status:** corrected
+### V2. The city in `location`
+**Status:** confirmed
 **Kind:** metadata
 **Node:** `People/Stewart Guthrie`
-**Source:** Fordham University faculty page.
-**Tried:** 2026-12-25, refresh-node: live page answered 200 and was read in full. It gives "Office: Fordham University, Lincoln Center" and no city. Frontmatter now reads "Fordham University, Lincoln Center".
-**Verdict:** Node changed; nothing in it rests on a city now.
-**Checked by:**
+**Source:** Fordham University, faculty page and home page
+**What the node says:** `location: Fordham University, New York`.
+**What is open:** nothing.
+**What would settle it:** settled.
+**Tried:** 2026-12-25, refresh-node: the faculty page gives "Office: Fordham University, Lincoln Center" and no city; the university's home page places it in New York City.
+**Verdict:** The home page names the city.
+**Checked by:** refresh-node run, 2026-12-25 (pipeline, not a human)

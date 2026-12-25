@@ -12,7 +12,7 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-Thomas Allen was a physician, a fellow of Caius College, Cambridge, and of the Royal College of Physicians of London, and physician to Bethlem Hospital. A 1665 pamphlet on the king's touch for the King's Evil is attributed to him.[^munk-allen][^wellcome-allen]
+Thomas Allen was a physician, a fellow of Caius College, Cambridge, and of the Royal College of Physicians of London, and physician to Bethlem Hospital. A pamphlet on the king's touch for the [[Scrofula|King's Evil]] is attributed to him.[^munk-allen][^wellcome-allen]
 
 # Work
 - *Cheirexokē: The Excellency or Handy-work of the Royal Hand* (1665), attributed to him. The Wellcome record notes that the dedicatory epistle is signed "T.A., M.D." and that William Beckett's 1722 *Enquiry* names Allen as its author. It also notes that the British Museum catalogue attributes the work to either Allen or Thomas Harris.[^wellcome-allen][^allen-1665]
