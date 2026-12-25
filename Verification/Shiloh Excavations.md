@@ -13,7 +13,7 @@ Sentences: first check 88 checked | 59 supported | 28 fixed | 1 cut | 0 unopened
 Effort: less on the main case at the first check, less on the counter at the second. Both were answered with material the verifiers named.
 Rulings: not run, evidence note.
 Points: none, the node has no points list.
-Lint: LINT
+Lint: 0 failures on this node. Its warnings are link checks only: the DOI of the 1985 report answers 403 and the OAPEN copy of Greer 2013 timed out. The new line in Archaeology Confirms People and Places in the Bible takes that node to 2041 words, over the limit of 2000.
 Failing balance rules: 4 (nine confessional sources, no counter register source). The nine are the outlets that report the current dig, and several finds are reported nowhere else. The case against rests on academic sources.
 Not done: the search for other finds at Shiloh (V10). The permission check on this machine refused it twice, once as an agent and once inline, and it was not tried another way. The other finds in the node came up in sources read for the ticket's own list.
 Process: the first draft missed the team's own article of June 2026; the first cold verifier found it and it was worked in. The fixes of the second check take the verifier's wording. The arbiter then shortened the note to the word limit, and no third pass read that. The clear-queue step ran with two finders and no checker, since nothing above a snippet or a record was reached. Four person notes were made for the run (Aren M. Maeir, Ofer Gat, Jonathan S. Greer, Uta Zwingenberger), each checked cold.
