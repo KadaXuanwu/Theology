@@ -1,17 +1,17 @@
 ---
 type: person
-kind: philosopher
+kind: theologian
 location: Auckland, New Zealand
-status: sourced-stale
+status: sourced
 tags:
   - divine-command
   - conquest
 sourced-with:
-  - Claude Opus 5.5
+  - Claude Opus 5.6
   - Claude Sonnet 5.5
 ---
 # Description
-Matthew Flannagan is a New Zealand philosopher and theologian who works on divine command ethics and on the conquest texts.[^flannagan-2023] He wrote *Did God Really Command Genocide?* with [[Paul Copan]].[^mandm-flannagan][^orcid-flannagan]
+Matthew Flannagan is a New Zealand theologian who works on [[Divine command theory|divine command]] ethics and on the conquest texts.[^mandm-flannagan][^orcid-flannagan][^flannagan-2023] He wrote *Did God Really Command Genocide?* with [[Paul Copan]].[^mandm-flannagan][^orcid-flannagan]
 
 # Work
 - "Is Ethical Naturalism More Plausible than Supernaturalism? A Reply to Walter Sinnott-Armstrong", *Philo* 15/1 (2012), 19–37.[^flannagan-2012]
