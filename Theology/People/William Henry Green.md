@@ -12,7 +12,7 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-William Henry Green was an American Hebrew scholar who taught at Princeton Theological Seminary from 1851 until his death. He defended the unity of Genesis against the critics of his day and chaired the Old Testament committee of the American revisers of the English Bible.[^eb-green]
+William Henry Green was an American Hebrew scholar who taught at Princeton Theological Seminary from 1851 until his death. He defended the unity of Genesis against the critics of his day and chaired the Old Testament committee of the Anglo-American revision of the English Bible.[^eb-green]
 
 # Work
 - *A Grammar of the Hebrew Language* (1861).[^eb-green]

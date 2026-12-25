@@ -11,7 +11,7 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-Alan Dickin is a geologist at McMaster University who wrote a textbook on dating rocks by their isotopes. He has also written on Genesis 1–11.[^dickin-2018]
+Alan Dickin is a geologist at McMaster University who wrote *Radiogenic Isotope Geology*. He has also written on Genesis 1–11.[^dickin-2018]
 
 # Work
 - *Radiogenic Isotope Geology* (1995; third edition 2018).[^dickin-2018]

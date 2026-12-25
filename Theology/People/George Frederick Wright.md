@@ -1,7 +1,7 @@
 ---
 type: person
 kind: geologist
-born: 22 January 1838, Whitehall, New York
+born: 22 January 1838, near Whitehall, New York
 died: 1921
 location: Oberlin Theological Seminary, Oberlin College
 status: sourced
@@ -15,7 +15,7 @@ sourced-with:
 George Frederick Wright was an American geologist and theologian who taught at Oberlin and worked on the ice age for the United States Geological Survey. From 1892 he held a chair there called the Harmony of Science and Revelation.[^wright-1889][^wright-1916]
 
 # Work
-- *The Ice Age in North America and Its Bearings upon the Antiquity of Man* (1889; third edition 1891). It suggests that glacial floods lie behind the flood traditions of many peoples.[^wright-1889]
+- *The Ice Age in North America and Its Bearings upon the Antiquity of Man* (1889). It suggests that glacial floods lie behind the flood traditions of many peoples.[^wright-1889]
 - *Story of My Life and Work* (1916).[^wright-1916]
 
 # Stated Position

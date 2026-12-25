@@ -13,10 +13,10 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-James Ussher was a Church of Ireland scholar and archbishop of Armagh. His *Annals* dates events from the creation onward by adding up the figures in the Bible.[^dnb-ussher][^ussher-1658]
+James Ussher was a Church of Ireland scholar and archbishop of Armagh. His *Annals* dates events from the creation onward, and for the earliest ages it does so by adding up the figures in the Bible.[^dnb-ussher][^ussher-1658]
 
 # Work
-- *Annales Veteris Testamenti* (1650), with a second part in 1654.[^dnb-ussher]
+- *Annalium Pars Prior* (1650) and *Annalium Pars Posterior* (1654), issued together as *Annales Veteris Testamenti* in 1659.[^dnb-ussher]
 - *The Annals of the World* (1658), the English version. Its margin sets the start of the flood in the year of the world 1656, "The year before Christ" 2349.[^ussher-1658]
 
 # Stated Position
