@@ -29,7 +29,7 @@ Silence as people live it is a second strand, and weaker evidence. To some the r
 
 **Silence as it is lived**
 - Two reference works treat this as a separate problem from the argument for atheism.[^sep-hiddenness][^iep-hiddenness] Schellenberg says his argument could be endorsed even by someone who thought God "would never be experientially present to creatures".[^schellenberg-2017-part2]
-- [[Jean-Baptiste Guillon]] writes about people who seek God, would like to find him, and suffer from what seems to be no response. They are tempted to see their distress as evidence against God (p. 186). He opens with a friend of [[Michael Rea]]'s in tears: "God is supposed to be my heavenly father. So why can't he just whisper 'I love you' once in a while?" (p. 164).[^guillon-2021]
+- [[Jean-Baptiste Guillon]] writes about people who seek God and suffer from what seems to be no response. They are tempted to see their distress as evidence against God (p. 186). He opens with a friend of [[Michael Rea]]'s in tears: "God is supposed to be my heavenly father. So why can't he just whisper 'I love you' once in a while?" (p. 164).[^guillon-2021]
 - In a survey of 425 Catholic priests in one German diocese, 34% said they occasionally feel that their prayers go unanswered, 9% fairly often and 1% regularly.[^bussing-2013]
 - In 50 online accounts by former Christians, 22 voiced dissatisfaction with God. That count covers help that did not come in trouble as well as prayers and requests for a sign that went unanswered.[^wright-2011]
 - In a French-language study, sixteen of twenty people interviewed called their prayer a "dialogue" or "communication" with God unprompted. All twenty brought up his silence.[^mathys-2024]
@@ -48,7 +48,7 @@ Silence as people live it is a second strand, and weaker evidence. To some the r
 - **A relationship can run without belief.** Two thought experiments have an online couple where one only hopes the other exists, and two prisoners tapping on a shared wall. In both, the person is at least aware that someone may be there. Cuneo goes further, on the encyclopedia's account: a person might relate to God while entirely unaware of it.[^iep-hiddenness] Schellenberg answers that a conscious relationship is one "you recognize yourself to be in as opposed to hoping you are in" (p. 64).[^schellenberg-2021-argument] That rests partly on his definition.
 - **Waiting may serve some good.** [[Richard Swinburne]] and [[Michael J. Murray]] appeal to freedom and moral growth, [[Daniel Howard-Snyder]] to better motives, and Dumsday to people helping each other find God. One answer is that these goods can be had inside a relationship, or are worth less than it. Yet reasons that fail singly might still explain hiddenness together. [[Sceptical theism]] adds that people may not be placed to rule out a reason they do not see.[^sep-hiddenness] [[Failing to See God's Reason Is No Evidence There Is None]] makes that case for evils.
 - **The chance may come after death.** One Christian view holds that God will eventually reveal himself fully to every human.[^beilby-2023] The years of silence stay unexplained.
-- **God's love may not be like a parent's.** The abstract of Rea's book says the problem rests on "unwarranted assumptions and expectations about God's love and goodness". This raises the question why God should still be seen as a perfect heavenly parent, which its last four chapters take up.[^rea-2018] Many who hold to [[Classical theism|classical theism]] say God is beyond all human comprehension, and so neither loving nor non-loving.[^sep-hiddenness] A God like that is not the loving one the argument is aimed at.
+- **God's love may not be like a parent's.** The abstract of Rea's book says the problem, taken as an argument against God's existence, rests on "unwarranted assumptions and expectations about God's love and goodness". This raises the question why God should still be seen as a perfect heavenly parent, which its last four chapters take up.[^rea-2018] Many who hold to [[Classical theism|classical theism]] say God is beyond all human comprehension, and so neither loving nor non-loving.[^sep-hiddenness] A God like that is not the loving one the argument is aimed at.
 - **The evidence may be outweighed.** Some people grant that unbelief gives atheism some weight and insist that other things give theism much more.[^sep-hiddenness]
 
 # Limits
@@ -59,7 +59,7 @@ Silence as people live it is a second strand, and weaker evidence. To some the r
 - Source checks still open on this node are tracked in the repo under `Verification/`.
 
 # Related
-- [[Demanding Belief Without the Proof]] is about blame for not believing, whatever becomes of the relationship.
+- [[Demanding Belief Without the Proof]] is about blame for not believing.
 - [[God Takes a Father's Rights but Not His Duties]] asks whether God has a father's duties.
 - [[No Outcome Counts Against It]] bears on the reply from dryness: if silence is as likely without God as with him, it does not support his nearness.
 

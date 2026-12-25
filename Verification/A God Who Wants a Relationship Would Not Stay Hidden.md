@@ -15,50 +15,53 @@ Rulings: crux held in both orders | strong counter held in both orders. One deba
 Crux: The argument stands or falls on one premise: that a loving God would keep a relationship open to every willing person at every time.
 Strong counter: Real love need not be open to everyone at every time (Jeff Jordan).
 Points: none in the frontmatter. The five in ticket 203: 5 carried, two of them in part. "He never replies" is corrected to what people report. That Christianity should not be about guessing whether the Bible is true is not carried, since no source was found that argues it.
-Lint: LINTLINE
+Lint: 0 failures | 0 warnings on the node (1995 words)
 Failing balance rules: none after the fixes. The one source on an atheist site is Schellenberg's own text, cited for his wording.
 Not reached: Balentine, *The Hidden God* (1983), Burnett, *Where Is God?* (2010), and Korpel and de Moor, *The Silent God* (2011), so the node says nothing on how often the Hebrew Bible leaves the hiding unexplained. The church history list stopped early, before Luther, Kierkegaard and the Holocaust literature. The local permission layer refused some requests, and those sources were dropped.
 
 ---
 
 ### V1. Cuneo on admirable love
-**Status:** open
+**Status:** partial
 **Kind:** content
 **Node:** `Arguments Against/A God Who Wants a Relationship Would Not Stay Hidden`
 **Source:** Terence Cuneo, "Another look at divine hiddenness", *Religious Studies* 49/2 (2013), 151–164
 **What the node says:** that two arguments for the claim that God could not admirably love seekers while staying hidden each rest on "an unsatisfactory understanding of the nature of admirable love", from his abstract; and, on the encyclopedia's account, that a person might relate to God while entirely unaware of it.
-**What is open:** The article body: which two arguments he means, and his reasons. Only the abstract was read.
+**What is open:** Which two arguments he means and his reasons. The snippets hint at both. The "entirely unaware" step still rests on the encyclopedia.
 **What would settle it:** the article, or the chapter of the same title in *Ritualized Faith* (Oxford University Press, 2016), 52–65.
 **Needs:** Cuneo 2013, Another Look at Divine Hiddenness
 **Tried:** 2026-12-25, source-node: Crossref gave the record and the abstract; the Cambridge PDF was refused; the *Internet Encyclopedia of Philosophy* read as a citing work.
-**Verdict:**
-**Checked by:**
+2026-12-25, clear-queue: Internet Archive full-text search, no hits; OpenAlex out of its daily budget; Google Books feed, snippets of the 2016 chapter at pp. 59 to 63.
+**Verdict:** The abstract has the quotation word for word, and has him distinguishing two arguments and holding that neither succeeds. Snippets of the reprint in *Ritualized Faith* show wording on being able to take part "just by trying" (p. 59) and on likening God's love to a human parent's (p. 62). They do not show what he concludes from it.
+**Checked by:** clear-queue run, 2026-12-25 (pipeline, not a human)
 
 ### V2. Rea on parent language
-**Status:** open
+**Status:** partial
 **Kind:** content
 **Node:** `Arguments Against/A God Who Wants a Relationship Would Not Stay Hidden`
 **Source:** Michael C. Rea, *The Hiddenness of God* (Oxford University Press, 2018)
 **What the node says:** that the problem rests on "unwarranted assumptions and expectations about God's love and goodness", which raises the question why God should still be seen as a perfect heavenly parent; and the words of a friend, quoted through Guillon.
-**What is open:** The book itself: his argument, and the page of the friend's words. The publisher's abstract and Anderson's review were read.
+**What is open:** Rea's argument in the body of the book, and the Preface page of the friend's words.
 **What would settle it:** the book, chapters 1 and 4 to 9.
 **Needs:** Rea 2018, The Hiddenness of God
 **Tried:** 2026-12-25, source-node: Crossref abstract; Anderson's review in *Notre Dame Philosophical Reviews* read in full; no open copy found.
-**Verdict:**
-**Checked by:**
+2026-12-25, clear-queue: Internet Archive full-text search, no hits; Google Books feed, snippets of the Preface; Crossref abstract read again.
+**Verdict:** The friend's words stand in Rea's Preface as the node quotes them. The abstract has the quoted wording, the question about the heavenly parent and the last four chapters. It limits the claim to the problem taken as an argument against God's existence, and the node now says so.
+**Checked by:** clear-queue run, 2026-12-25 (pipeline, not a human)
 
 ### V3. Mother Teresa's 1979 letter
-**Status:** open
+**Status:** partial
 **Kind:** page
 **Node:** `Arguments Against/A God Who Wants a Relationship Would Not Stay Hidden`
 **Source:** *Mother Teresa: Come Be My Light*, ed. Brian Kolodiejchuk (Doubleday, 2007)
 **What the node says:** that she wrote in September 1979 that "the silence and the emptiness is so great".
-**What is open:** The page of the letter in the book. The wording was read in *TIME*, which the footnote cites as the copy.
+**What is open:** The page of the letter in the 2007 Doubleday printing.
 **What would settle it:** the book, at the letter to Michael van der Peet.
 **Needs:** Kolodiejchuk 2007, Come Be My Light
 **Tried:** 2026-12-25, source-node: *TIME*, 23 August 2007, read in full; the book not opened.
-**Verdict:**
-**Checked by:**
+2026-12-25, clear-queue: Google Books feed: the 2007 edition has no searchable pages; the 2012 Random House e-book has the letter and a cut off endnote; Internet Archive full-text search gave other books only.
+**Verdict:** The 2012 e-book has the wording. Its snippets end with the page heading 288, which may belong to the next page, so no page is given for the 2007 printing. The date 1979 comes from *TIME*.
+**Checked by:** clear-queue run, 2026-12-25 (pipeline, not a human)
 
 ### V4. Schellenberg 2015 on the ground of openness
 **Status:** open
@@ -66,22 +69,24 @@ Not reached: Balentine, *The Hidden God* (1983), Burnett, *Where Is God?* (2010)
 **Node:** `Arguments Against/A God Who Wants a Relationship Would Not Stay Hidden`
 **Source:** J. L. Schellenberg, *The Hiddenness Argument: Philosophy's New Challenge to Belief in God* (Oxford University Press, 2015), 44–45
 **What the node says:** nothing from this book. The crux rests on his 2008 and 2017 texts, where openness is asserted and tied to the love people know.
-**What is open:** Whether the book derives the openness principle from something more basic. If it does, the crux bullet should say so.
+**What is open:** What the passage headed "Reinforcement" offers, and whether it derives openness from something more basic.
 **What would settle it:** the book at pp. 44–45.
 **Needs:** Schellenberg 2015, The Hiddenness Argument
 **Tried:** 2026-12-25, source-node: both 2017 typescripts, the 2021 reprint and the 2021 reply read in full; they point to these pages.
+2026-12-25, clear-queue: Internet Archive full-text search, no hits; Google Books feed, one snippet of the 2015 book with no page. It addresses readers for whom the openness claim "still doesn't seem self-evident", so he goes on to offer them something further.
 **Verdict:**
 **Checked by:**
 
 ### V5. Anderson 2025 on hiddenness as evidence
-**Status:** open
+**Status:** partial
 **Kind:** lead
 **Node:** `Arguments Against/A God Who Wants a Relationship Would Not Stay Hidden`
 **Source:** Charity Anderson, *Divine Hiddenness and Evidence for God* (Oxford University Press, 2025)
 **What the node says:** nothing. The evidential form is carried from the *Stanford Encyclopedia of Philosophy*.
-**What is open:** The book was read as an abstract only. It treats hiddenness as evidence with probability methods, which could sharpen how strong the evidence is.
+**What is open:** The body of the book, including any estimate of how strong the evidence is. The abstracts give none.
 **What would settle it:** the book.
 **Needs:** Anderson 2025, Divine Hiddenness and Evidence for God
 **Tried:** 2026-12-25, source-node: Crossref record and abstract; no open copy found.
-**Verdict:**
-**Checked by:**
+2026-12-25, clear-queue: Crossref abstracts of the book and its six chapters; Google Books partial view only; no review found.
+**Verdict:** The abstracts say theists should be open to hiddenness being evidence against God, and that "theism can be reasonable on our total evidence even in light of hiddenness". That agrees with the reply the node already carries, that the evidence may be outweighed. Nothing in the node changes.
+**Checked by:** clear-queue run, 2026-12-25 (pipeline, not a human)
