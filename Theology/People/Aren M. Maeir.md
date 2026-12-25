@@ -18,6 +18,7 @@ Aren Maeir is an archaeologist at Bar-Ilan University, full professor there sinc
 - *Tell es-Safi/Gath II: Excavations and Studies*, edited with J. Uziel (2020).[^maeir-cv]
 
 # Stated Position
-None found in print.
+On a date for the exodus in the 15th century BC: "This is a position without any basis (at all!), both regarding the very historicity of the Exodus, but primarily due to the fact that all the archaeological and historical evidence relating to the Late Bronze Age in the Land of Israel disproves this."[^maeir-2026]
 
 [^maeir-cv]: Aren M. Maeir, ["CV and Publications"](https://gath.wordpress.com/wp-content/uploads/2024/12/aren-maeir-cv-and-publications_december-2024.pdf), December 2024.
+[^maeir-2026]: Aren M. Maeir, ["No! The Ark of the Covenant, or the Tabernacle, Have NOT Been Found at Shiloh"](https://gath.wordpress.com/2026/07/01/no-the-ark-of-the-covenant-or-the-tabernacle-have-not-been-found-at-shiloh/), Archaeological Projects and Discussions with Aren Maeir, 1 July 2026.
