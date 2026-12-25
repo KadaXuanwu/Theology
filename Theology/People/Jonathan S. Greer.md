@@ -7,6 +7,7 @@ tags:
   - archaeology
   - old-testament
 sourced-with:
+  - Claude Fable 5.2
   - Claude Opus 5.6
   - Claude Sonnet 5.5
 ---
