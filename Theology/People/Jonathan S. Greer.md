@@ -11,7 +11,7 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-Jonathan Greer studies sacrifice and feasting in ancient Israel through the biblical text and animal bones.[^greer-2013] He was at Grand Rapids Theological Seminary when his book on Tel Dan appeared.[^greer-2013]
+Jonathan Greer studies sacrifice and feasting in ancient Israel through the biblical text and animal bones.[^greer-2013] Greer was at Grand Rapids Theological Seminary when the book on Tel Dan appeared.[^greer-2013]
 
 # Work
 - *Dinner at Dan: Biblical and Archaeological Evidence for Sacred Feasts at Iron Age II Tel Dan and Their Significance* (2013).[^greer-2013]

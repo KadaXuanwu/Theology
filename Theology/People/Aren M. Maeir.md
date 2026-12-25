@@ -11,7 +11,7 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-Aren Maeir is an archaeologist at Bar-Ilan University, where he has been full professor since 2010 and head of the Institute of Archaeology since 2019.[^maeir-cv] He has directed the excavation of Tell es-Safi/Gath since 1997 and co-edits the *Israel Exploration Journal*.[^maeir-cv]
+Aren Maeir is an archaeologist at Bar-Ilan University, full professor there since 2010 and head of its Institute of Archaeology since 2019.[^maeir-cv] Maeir has directed the excavation of Tell es-Safi/Gath since 1997 and co-edits the *Israel Exploration Journal*.[^maeir-cv]
 
 # Work
 - *Tell es-Safi/Gath I: Report on the 1996–2005 Seasons*, editor (2012).[^maeir-cv]
