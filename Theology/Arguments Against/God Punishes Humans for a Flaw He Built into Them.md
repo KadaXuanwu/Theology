@@ -44,6 +44,7 @@ In the older forms, from [[Augustine]] and [[Thomas Aquinas|Aquinas]] to the Lut
 - [[God Can't Accept Sin]] the holiness that keeps a sinner from God until the sin is dealt with.
 - [[Demanding Belief Without the Proof]] the same principle applied to belief.
 - [[Condemned for One Honest Mistake]] a penalty without a personal fault.
+- [[God Judges People for What Circumstance Decided]] what differs from person to person, where this node takes what all share.
 - [[The Threat of Hell Compels the People Who Believe It]] the free will reply from the penalty's side.
 - [[No Finite Life Deserves Infinite Punishment]] the size of the penalty.
 - [[The Sacrifice Requirement Is Arbitrary]] the terms of the remedy.
