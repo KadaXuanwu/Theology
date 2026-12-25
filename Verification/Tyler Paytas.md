@@ -4,7 +4,7 @@ Open source checks for `Theology/People/Tyler Paytas.md`. Format is in [README.m
 
 ## Run record
 Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206)
-Sentences: 8 checked | 6 supported | 0 fixed | 0 cut | 1 unopened | 1 protected-flag. The sentence on the 2017 article, read as an abstract only, left the Description; Stated Position quotes the abstract.
+Sentences: 8 checked | 6 supported | 0 fixed | 0 cut | 1 unopened | 1 protected-flag. The sentence on the 2017 article, read as an abstract only, left the Description; Stated Position quotes the abstract. A second cold check passed the interview quotations and fixed the sentence that leads into the abstract.
 Lint: 0 failures | 0 warnings on this node
 
 ---

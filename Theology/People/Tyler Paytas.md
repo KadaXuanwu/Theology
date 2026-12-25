@@ -11,7 +11,7 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-Tyler Paytas is a philosopher at Australian Catholic University who has published on [[Immanuel Kant|Kant]], Sidgwick, Plato and divine hiddenness.[^paytas-cv][^paytas-home]
+Tyler Paytas is a philosopher at Australian Catholic University who has published on [[Immanuel Kant|Kant]], Sidgwick, Plato and divine hiddenness.[^paytas-cv][^paytas-home][^paytas-interview]
 
 # Work
 - "God's Awful Majesty Before Our Eyes: Kant's Moral Justification for Divine Hiddenness", *Kantian Review* 22/1 (2017), 133–157.[^paytas-2017]
@@ -20,7 +20,7 @@ Tyler Paytas is a philosopher at Australian Catholic University who has publishe
 - *Plato's Pragmatism: Rethinking the Relationship between Ethics and Epistemology*, with Nicholas Baima (Routledge, 2021).[^paytas-cv]
 
 # Stated Position
-On the problem of divine hiddenness, the lack of an explanation for why an all-loving God would not make his existence evident, he writes: "I argue that Kant provides a compelling solution to this problem in an often overlooked passage located near the end of the second *Critique*."[^paytas-2017] In a 2026 interview he says that he "had been an atheist/agnostic for most of my life", and that after first reading the *Enchiridion* of Epictetus "I began to adopt Stoicism as my moral and spiritual framework".[^paytas-interview] No statement of his present view on whether God exists was found.
+On the problem of divine hiddenness, which he says "arises from the lack of an explanation for why an all-loving God would choose not to make his existence evident", he writes in the abstract of his 2017 article: "I argue that Kant provides a compelling solution to this problem in an often overlooked passage located near the end of the second *Critique*."[^paytas-2017] In a 2026 interview he says that he "had been an atheist/agnostic for most of my life", and that after first reading the *Enchiridion* of Epictetus "I began to adopt Stoicism as my moral and spiritual framework".[^paytas-interview] No statement of his present view on whether God exists was found.
 
 
 [^paytas-cv]: Tyler Paytas, ["Curriculum vitae"](https://www.tylerpaytas.com/cv.html), his own site.

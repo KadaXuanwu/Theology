@@ -4,7 +4,7 @@ Open source checks for `Theology/People/Edward Fudge.md`. Format is in [README.m
 
 ## Run record
 Built: 2026-12-25, refresh-node, Refresh mode, to sourced (ticket #206)
-Sentences: 12 checked | 7 supported | 4 fixed | 0 cut | 0 unopened | 1 protected-flag. The passage from The Fire That Consumes, seen only in snippets, was replaced by a post on his own site.
+Sentences: 12 checked | 7 supported | 4 fixed | 0 cut | 0 unopened | 1 protected-flag. The passage from The Fire That Consumes, seen only in snippets, was replaced by a post on his own site. A second cold check passed the birthplace Alabama.
 Lint: 0 failures | 2 warnings on this node, each a source link that answers scripts with an error: https://id.loc.gov/authorities/names/n82099132.html answers 403; https://id.loc.gov/resources/instances/11902430.html answers 403
 
 Built: 2026-12-18, refresh-node, Refresh mode, stayed sourced-stale (ticket #149): the Stated Position quotation was read only in snippets, and removing it would change what the node says he holds
