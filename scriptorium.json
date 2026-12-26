@@ -6,7 +6,7 @@
     "complexities": {
         "sourcing": {
             "description": "a node to source (source-node skill): research, verify and write it to sourced",
-            "models": ["claude-opus-5-5@xhigh"],
+            "models": ["claude-opus-5-6@xhigh"],
             "advisor": true,
             "subagents": true
         }
