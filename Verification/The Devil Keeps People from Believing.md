@@ -15,7 +15,7 @@ Rulings: crux held in both orders | strong counter flipped: with the case for th
 Crux: The devil explains why a person did not come to believe only if he stops people who had not already refused.
 Strong counter: The node gives both and says what each is strong against: Chrysostom against the claim itself, Schellenberg's question against its use on hiddenness.
 Points: none in the frontmatter
-Lint: 0 failures | 0 warnings on this node beyond any noted by the link check
+Lint: 0 failures | 3 warnings on the node: the links for Dumsday 2016, Gervais 2021 and Uecker and Ellison 2012 answer 403 to the checker. Crossref has all three records. On Derek R. Brown two more journal links answer 403.
 Failing balance rules: none by count. Rule 3 is met only in part: see the objection from hiddenness under Best source.
 Not reached: Uddin 1999 and the commentaries of Thrall and Furnish on 2 Corinthians 4:4; Garrett 1990, Pagels 1995, Dunnington 2018, Farrar and Williams 2016.
 
