@@ -42,6 +42,7 @@ Where philosophers attach conditions to forgiveness, they fall on the wrongdoer:
 - [[God Is Brutal and Not Merciful]] gives the usual analysis of mercy as leniency toward a deserved penalty.
 - [[The Covenant Changed with Christ]] answers why the animal offerings ended, not why any were required.
 - [[God Punishes Humans for a Flaw He Built into Them]] argues that God built into humans the flaw that leads them to sin.
+- [[The Cross Leaves No One a Debt of Gratitude]] asks whether people owe thanks for a payment that God himself required.
 
 [^peres-2020]: Caio Peres, ["Bloodless 'Atonement': An Exegetical, Ritual, and Theological Analysis of Leviticus 5:11–13"](https://doi.org/10.5508/jhs29566), *Journal of Hebrew Scriptures* 20 (2020), article 6, 1–36.
 [^aquinas-st-iii-46]: Aquinas, [*Summa theologiae*](https://www.newadvent.org/summa/4046.htm) III q.46 a.1 ad 3, a.2 and ad 3, a.3, trans. Fathers of the English Dominican Province (1920).
