@@ -90,3 +90,16 @@ Not reached: Balentine, *The Hidden God* (1983), Burnett, *Where Is God?* (2010)
 2026-12-25, clear-queue: Crossref abstracts of the book and its six chapters; Google Books partial view only; no review found.
 **Verdict:** The abstracts say theists should be open to hiddenness being evidence against God, and that "theism can be reasonable on our total evidence even in light of hiddenness". That agrees with the reply the node already carries, that the evidence may be outweighed. Nothing in the node changes.
 **Checked by:** clear-queue run, 2026-12-25 (pipeline, not a human)
+
+### V6. Dumsday 2016 on fallen angels
+**Status:** partial
+**Kind:** content
+**Node:** `Arguments Against/A God Who Wants a Relationship Would Not Stay Hidden`
+**Source:** Travis Dumsday, "The Problem of Divine Hiddenness: Is the Devil in the Details?", *American Catholic Philosophical Quarterly* 90/3 (2016), 395–413
+**What the node says:** that Christians committed to the reality of fallen angels have "novel responses to the hiddenness problem", and that this is "unlikely to persuade atheists", from his abstract. Added on 2026-12-26 at the author's request, outside a sourcing run.
+**What is open:** Which versions of the reply he tries, which he keeps, and whether he says why God would allow it.
+**What would settle it:** the article.
+**Needs:** Dumsday 2016, The Problem of Divine Hiddenness: Is the Devil in the Details?
+**Tried:** 2026-12-26, by hand: the publisher's page gave the abstract; Semantic Scholar lists no open copy.
+**Verdict:**
+**Checked by:**
