@@ -25,5 +25,5 @@ Abelard holds that God "has more fully bound us to himself by love" through Chri
 
 [^sep-abelard]: Peter King and Andrew Arlig, ["Peter Abelard"](https://plato.stanford.edu/entries/abelard/), *Stanford Encyclopedia of Philosophy*, revised 31 July 2026.
 [^eb-abelard]: ["Abelard, Peter"](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Abelard,_Peter), *Encyclopaedia Britannica*, 11th edn, vol. 1 (1911), which also gives his place of death.
-[^abelard-romans]: Peter Abelard, *Commentary on Romans*, on 3:26, in *A Scholastic Miscellany: Anselm to Ockham*, ed. E. R. Fairweather (Westminster Press, 1956), 283; as quoted in Steven D. Cone, *An Ocean Vast of Blessing* (Wipf and Stock, 2014).
+[^abelard-romans]: Peter Abelard, *Commentary on Romans*, on 3:19–26, in *A Scholastic Miscellany: Anselm to Ockham*, ed. E. R. Fairweather (Westminster Press, 1956), 283; as quoted in Steven D. Cone, *An Ocean Vast of Blessing* (Wipf and Stock, 2014).
 [^storrs-1892]: Latin text in Richard S. Storrs, [*Bernard of Clairvaux*](https://archive.org/details/cu31924029421637) (1892), 316 and 480–481, notes.
