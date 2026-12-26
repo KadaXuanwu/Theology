@@ -15,7 +15,7 @@ Rulings: crux held in both orders | strong counter held in both orders
 Crux: The argument stands or falls on one premise with two halves: God was free not to lay this burden, and the people who carry it did not earn it.
 Strong counter: Whoever deserved punishment can owe more thanks for being spared, because the gift is freer (Aquinas).
 Points: none in the frontmatter. The three in ticket 217: the first carried as to the demand, the second carried as teaching except the word "endless", the third carried only for any one person and marked as the argument's own step.
-Lint: @@LINT@@
+Lint: 0 failures | 1 warning on the node: 2 sentences over 30 words, a count that runs a quotation and the sentence after it together.
 Failing balance rules: 7, no modern academic work on a debt of thanks for the cross could be opened in full, and the node says so. 3 in part: on the cross itself the main case has only a sermon and a polemic. Rule 1 also fails if classic texts are not counted.
 Not reached: Barclay 2015 and deSilva 2017 beyond an introduction, and Harrison on grace in its Greek and Roman setting. The permission layer refused some requests of the text, steelman, gratitude and targeted search researchers, and those were not made again. One request of the gratitude researcher carried a browser user agent, against the brief; by its report nothing came of it, and nothing in the node rests on it.
 
@@ -39,7 +39,7 @@ Not reached: Barclay 2015 and deSilva 2017 beyond an introduction, and Harrison 
 **Kind:** copy
 **Node:** `Arguments Against/The Cross Leaves No One a Debt of Gratitude`
 **Source:** Peter Abelard, *Commentary on Romans*, on 3:26, in *A Scholastic Miscellany*, ed. E. R. Fairweather (Westminster Press, 1956)
-**What the node says:** that Christ "has more fully bound us to himself by love", as quoted in Cone 2014.
+**What the node says:** that God "has more fully bound us to himself by love", as quoted in Cone 2014.
 **What is open:** Fairweather's own page, the full Latin context, and the verse the line comments on.
 **What would settle it:** Fairweather 1956, or Buytaert's Latin text of 1969.
 **Needs:** Fairweather 1956, A Scholastic Miscellany
@@ -95,7 +95,7 @@ Not reached: Barclay 2015 and deSilva 2017 beyond an introduction, and Harrison 
 **What is open:** Whether his reasons carry over to the cross, and whether he would be a stronger modern defender than Swinburne or Plantinga.
 **What would settle it:** the paper.
 **Needs:** Hartman 2022, Gratitude to God for Our Own Moral Goodness
-**Tried:** 2026-12-26, source-node: the journal's page opened and shows no abstract. The PDF answered 403. clear-queue, same day: Semantic Scholar 429, DOAJ no result, the Google Books search feed: only Hartman's own later book, which lists the paper.
+**Tried:** 2026-12-26, source-node: the journal's page opened and shows no abstract. The PDF answered 403. clear-queue, same day: Semantic Scholar 429, DOAJ no result, the Google Books search feed: only Hartman's own later book, which lists the paper. OpenAlex has no record of it.
 **Verdict:**
 **Checked by:**
 
@@ -108,7 +108,7 @@ Not reached: Barclay 2015 and deSilva 2017 beyond an introduction, and Harrison 
 **What is open:** Whether either presses the charge that a rescuer who planned the danger is owed no thanks.
 **What would settle it:** both papers.
 **Needs:** Adams 2008, Plantinga on Felix Culpa
-**Tried:** 2026-12-26, source-node: the journal's pages opened and show no abstract. Both PDFs answered 403. clear-queue, same day: Crossref, which confirms both records and gives Diller's full title and pages; the Google Books search feed: citing works only. Diller's paper is reprinted in *The Problem of Evil: Selected Readings* (University of Notre Dame Press, 2016), 390–410, a second place to look.
+**Tried:** 2026-12-26, source-node: the journal's pages opened and show no abstract. Both PDFs answered 403. clear-queue, same day: Crossref, which confirms both records and gives Diller's full title and pages; the Google Books search feed: citing works only. Diller's paper is reprinted in *The Problem of Evil: Selected Readings* (University of Notre Dame Press, 2016), 390–410, a second place to look. OpenAlex lists only the journal's own copy of Adams, which answers 403.
 **Verdict:**
 **Checked by:**
 
