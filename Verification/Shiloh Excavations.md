@@ -3,19 +3,19 @@
 Open source checks for `Theology/Evidence/Shiloh Excavations.md`. Format is in [README.md](README.md).
 
 ## Run record
-Built: 2026-12-25, source-node, Source mode (ticket #200)
+Built: 2026-12-25, source-node, Source mode (ticket #200). Further finds added 2026-12-26 (ticket #208).
 Fields: material, scholarship with the steelman's scope, and a second reception search for other readings and objections, which the owner asked for. An earlier run of the ticket made the first material pass. FIELDS TOUCHED also named zooarchaeology and radiocarbon dating; neither was commissioned. The arbiter did the librarian's step and wrote the node.
-Sources: 30 total | academic 18 | neutral-secondary 3 | confessional 9 | counter 0 | academic share 60%
+Sources: 33 total | academic 21 | neutral-secondary 3 | confessional 9 | counter 0 | academic share 64%
 Best source: main A, academic (Finkelstein 2013, Adams 2010) | counter A, academic (Finkelstein 2013, Zwingenberger 2001)
 Continental: checked. German: Zwingenberger 2001, read and cited; Bühler 2022, read, not cited; Knittel 2019, snippets. French: Römer 2019 and Finkelstein, Römer and Nicolle 2018, read, not cited.
 Newest academic source: 2026 (Moore, McClinton and Stripling, read in full; Livyatan Ben-Arie and Fleitman Maman)
-Sentences: first check 88 checked | 59 supported | 28 fixed | 1 cut | 0 unopened | 0 protected-flag. Second check, on the sentences new or changed since, 94 checked | 75 supported | 19 fixed | 0 cut | 0 unopened | 0 protected-flag.
+Sentences: first check 88 checked | 59 supported | 28 fixed | 1 cut | 0 unopened | 0 protected-flag. Second check, on the sentences new or changed since, 94 checked | 75 supported | 19 fixed | 0 cut | 0 unopened | 0 protected-flag. Third check, on the sentences new or changed for ticket #208, 34 checked | 27 supported | 7 fixed | 0 cut | 0 unopened | 0 protected-flag.
 Effort: less on the main case at the first check, less on the counter at the second. Both were answered with material the verifiers named.
 Rulings: not run, evidence note.
 Points: none, the node has no points list.
 Lint: 0 failures on this node. Its warnings are link checks only: the DOI of the 1985 report answers 403 and the OAPEN copy of Greer 2013 timed out. The new line in Archaeology Confirms People and Places in the Bible takes that node to 2041 words, over the limit of 2000.
 Failing balance rules: 4 (nine confessional sources, no counter register source). The nine are the outlets that report the current dig, and several finds are reported nowhere else. The case against rests on academic sources.
-Not done: the search for other finds at Shiloh (V10). The permission check on this machine refused it twice, once as an agent and once inline, and it was not tried another way. The other finds in the node came up in sources read for the ticket's own list.
+Not done: the rest of the search for other finds at Shiloh (V10). On 2026-12-26 most of it ran, then the permission check on this machine refused two calls, on the press reports of 2012 and 2013 and on more book searches. No search was made after that, so clear-queue did not run on V10, V12 and V13.
 Process: the first draft missed the team's own article of June 2026; the first cold verifier found it and it was worked in. The fixes of the second check take the verifier's wording. The arbiter then shortened the note to the word limit, and no third pass read that. The clear-queue step ran with two finders and no checker, since nothing above a snippet or a record was reached. Four person notes were made for the run (Aren M. Maeir, Ofer Gat, Jonathan S. Greer, Uta Zwingenberger), each checked cold.
 
 ---
@@ -164,16 +164,17 @@ Process: the first draft missed the team's own article of June 2026; the first c
 ---
 
 ### V10. Other finds at Shiloh
-**Status:** open
+**Status:** partial
 **Kind:** lead
 **Node:** `Evidence/Shiloh Excavations`
 **Source:** the reports of Zeev Yeivin, Hananya Hizmi and Reut Livyatan Ben-Arie on the northern terrace, and the Danish volumes of 1969 and 1985
-**What the node says:** Only the finds that came up in the sources read for the older digs and the dig since 2017.
-**What is open:** A search of the literature for other finds. It was not made: the permission check on this machine refused it twice.
-**What would settle it:** That search.
+**What the node says:** The finds of the Danish digs of 1929 and 1932, of Finkelstein's dig and of the dig since 2017, as the sources read give them, and the rock-cut altar 1.5 km away.
+**What is open:** The finds of the northern platform digs, known only from one mention of a figurine, and any press report of those digs. The Danish volumes of 1969 and 1985 and the finds chapters of the 1993 volume were read only as other works report them.
+**What would settle it:** Yeivin 1992, 95–110; Livyatan Ben-Arie and Hizmi, *Judea and Samaria Research Studies* 23 (2014), 113–130, or its English version, Hizmi and Livyatan Ben-Arie, *Near East Archaeological Society Bulletin* 62 (2017), 35–52.
 **Needs:** Livyatan and Hizmi 2017, Northern Platform Report
 **Tried:** 2026-12-25, source-node: refused, not tried another way. Known from works read: a female figurine from the northern platform, Iron IIA or possibly earlier (Yeivin 1992, 95–110, in Moore, McClinton and Stripling 2026).
 2026-12-26, source-node (ticket #208): one call with three Crossref and two OpenAlex queries on the digs at Tel Shiloh, refused by the permission check on this machine before any query ran; not tried another way.
+2026-12-26, source-node (ticket #208, after the owner allowed the search): Crossref, 20 queries (records of the northern platform reports' neighbours, the northern churches, the Hellenistic destruction layer, the rock-cut altar; one *Hadashot Arkheologiyot* report on Tel Shiloh, the pool of 2013 and 2022, read, with only worn Iron Age sherds); OpenAlex, 4 queries (429); DOAJ (one article, on the Roman and Byzantine cult; its publisher answers 403); Google Books feed, some 45 queries (records of the northern platform reports, snippets on the seals and the stand); Internet Archive full-text search (502). Read on disk for finds: Kjær 1930, the 1932 season in the *Quarterly* of 1934, the 1982 season in the *Israel Exploration Journal*, Zwingenberger 2001, Russell 2009, Adams 2010. Then two calls refused by the permission check, one on press reports of 2012 and 2013 and one on more book searches; not tried another way.
 **Verdict:**
 **Checked by:**
 
@@ -189,5 +190,35 @@ Process: the first draft missed the team's own article of June 2026; the first c
 **What would settle it:** The summary.
 **Needs:** Stripling 2025, Shiloh Fieldwork Summary
 **Tried:** 2026-12-25, source-node: known from the notes of Moore, McClinton and Stripling (2026); not searched for.
+**Verdict:**
+**Checked by:**
+
+---
+
+### V12. The rock-cut altar near Shiloh
+**Status:** open
+**Kind:** content
+**Node:** `Evidence/Shiloh Excavations`
+**Source:** Y. Elitzur and D. Nir-Zevi, "Four-Horned Altar Discovered in Judean Hills", *Biblical Archaeology Review* 30/3 (2004), 35–39; the same authors, "A Rock-Hewn Altar Near Shiloh", *Palestine Exploration Quarterly* 135/1 (2003), 30–36
+**What the node says:** The altar's size, distance from Shiloh, burnt rock and lack of pottery, from Russell 2009, who reports the magazine article.
+**What is open:** The finders' own words, the date they argue for, and the first page of the magazine article: Russell gives 35, another bibliography 34.
+**What would settle it:** Either article.
+**Needs:** Elitzur 2003, A Rock-Hewn Altar Near Shiloh
+**Tried:** 2026-12-26, source-node: publisher's page (bot check, dropped); Crossref (record); Semantic Scholar (no open copy); Google Books feed (snippets of citing works, one of which says that no good pottery dates it); Russell 2009, 101–102, read.
+**Verdict:**
+**Checked by:**
+
+---
+
+### V13. The Danish final volume on the fire
+**Status:** open
+**Kind:** content
+**Node:** `Evidence/Shiloh Excavations`
+**Source:** Marie-Louise Buhl and Svend Holm-Nielsen, *Shiloh: The Danish Excavations at Tall Sailun, Palestine, in 1926, 1929, 1932 and 1963. The Pre-Hellenistic Remains* (National Museum of Denmark, 1969)
+**What the node says:** That the volume put the destruction at the Assyrian conquest and was criticised for it, from Zwingenberger 2001, 153 and 529.
+**What is open:** The volume's own argument, and Yigal Shiloh's review of 1971, which Zwingenberger cites for the criticism.
+**What would settle it:** The volume, 56–59, and the review.
+**Needs:** Buhl 1969, Shiloh Pre-Hellenistic Remains
+**Tried:** 2026-12-26, source-node: Google Books feed (snippets of Day and Schley on Buhl's dating of the jars); Zwingenberger 2001 read.
 **Verdict:**
 **Checked by:**
