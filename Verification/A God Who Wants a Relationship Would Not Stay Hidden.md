@@ -40,13 +40,13 @@ Not reached: Balentine, *The Hidden God* (1983), Burnett, *Where Is God?* (2010)
 **Kind:** content
 **Node:** `Arguments Against/A God Who Wants a Relationship Would Not Stay Hidden`
 **Source:** Michael C. Rea, *The Hiddenness of God* (Oxford University Press, 2018)
-**What the node says:** that the problem rests on "unwarranted assumptions and expectations about God's love and goodness", which raises the question why God should still be seen as a perfect heavenly parent; and the words of a friend, quoted through Guillon.
+**What the node says:** that the problem rests on "unwarranted assumptions and expectations about God's love and goodness"; and the words of a friend, quoted through Guillon.
 **What is open:** Rea's argument in the body of the book, and the Preface page of the friend's words.
 **What would settle it:** the book, chapters 1 and 4 to 9.
 **Needs:** Rea 2018, The Hiddenness of God
 **Tried:** 2026-12-25, source-node: Crossref abstract; Anderson's review in *Notre Dame Philosophical Reviews* read in full; no open copy found.
 2026-12-25, clear-queue: Internet Archive full-text search, no hits; Google Books feed, snippets of the Preface; Crossref abstract read again.
-**Verdict:** The friend's words stand in Rea's Preface as the node quotes them. The abstract has the quoted wording, the question about the heavenly parent and the last four chapters. It limits the claim to the problem taken as an argument against God's existence, and the node now says so.
+**Verdict:** The friend's words stand in Rea's Preface as the node quotes them. The abstract has the quoted wording, the question about the heavenly parent and the last four chapters. It limits the claim to the problem taken as an argument against God's existence, and the node now says so. The sentence on the heavenly parent and the last four chapters was cut for length on 2026-12-26.
 **Checked by:** clear-queue run, 2026-12-25 (pipeline, not a human)
 
 ### V3. Mother Teresa's 1979 letter
