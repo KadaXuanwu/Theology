@@ -39,6 +39,7 @@ The parallel command in [Deuteronomy 7:2](https://www.biblegateway.com/passage/?
 - Source checks still open on this node are tracked in the repo under `Verification/`.
 
 # Related
+- [[God Killed Where He Could Have Changed Hearts]] is about deaths God brings about himself, in the flood and in Egypt.
 - [[Joshua's Conquest Lacks Archaeological Evidence]] carries the archaeology this argument sets aside.
 - [[Condemned for One Honest Mistake]] cites this argument as one route to honest unbelief.
 - [[The Sacrifice Requirement Is Arbitrary]] asks why a just God requires blood before forgiveness.
