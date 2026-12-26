@@ -1,6 +1,6 @@
 {
     "name": "Theology",
-    "plugins": { "claude": {} },
+    "plugins": { "claude": { "allowedTools": ["Bash(curl:*)", "WebFetch", "WebSearch"] } },
     "commands": ["npm"],
     "port": 8773,
     "complexities": {
