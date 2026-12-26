@@ -13,7 +13,7 @@ sourced-with:
   - Claude Sonnet 5.5
 ---
 # Description
-Vincent of Lérins was a monk in southern Gaul in the fifth century.[^ghellinck-1912] His one known book gives a rule for telling the true faith from heresy: hold what has been believed "everywhere, always, by all".[^vincent-commonitorium]
+Vincent of Lérins was a monk in southern Gaul.[^ghellinck-1912] The one surviving book that is certainly his gives a rule for telling the true faith from heresy: hold what has been believed "everywhere, always, by all".[^ghellinck-1912][^vincent-commonitorium]
 
 # Work
 - *Commonitorium* (434), written under the name Peregrinus.[^ghellinck-1912]

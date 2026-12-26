@@ -63,6 +63,7 @@ Silence as people live it is a second strand, and weaker evidence. To some the r
 - [[Demanding Belief Without the Proof]] is about blame for not believing.
 - [[God Takes a Father's Rights but Not His Duties]] asks whether God has a father's duties.
 - [[No Outcome Counts Against It]] bears on the reply from dryness: if silence is as likely without God as with him, it does not support his nearness.
+- [[A Message for Everyone Would Not Be Given to So Few and So Unclearly]] is about how God is said to have spoken, not about whether he is there at all.
 
 [^schellenberg-2021-argument]: J. L. Schellenberg, ["The Hiddenness Argument"](https://doi.org/10.18290/rf21693-4), *Roczniki Filozoficzne* 69/3 (2021), 63–66.
 [^sep-hiddenness]: Daniel Howard-Snyder and Adam Green, ["Hiddenness of God"](https://plato.stanford.edu/entries/divine-hiddenness/), *Stanford Encyclopedia of Philosophy*, revised 8 July 2022.

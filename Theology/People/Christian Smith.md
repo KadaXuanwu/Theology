@@ -1,6 +1,7 @@
 ---
 type: person
 kind: sociologist
+born: 23 October 1960
 location: University of Notre Dame
 status: sourced
 tags:
@@ -15,11 +16,11 @@ sourced-with:
 Christian Smith is a sociologist recorded at the University of Notre Dame.[^gnd-smith] In *The Bible Made Impossible* he attacks one evangelical theory of the Bible, on the ground that sincere readers draw divergent teachings from it.[^frame-smith]
 
 # Work
-- *What Is a Person?* (University of Chicago Press, 2011).[^hbz-person]
+- *What Is a Person?* (University of Chicago Press, paperback edn, 2011).[^hbz-person]
 - *The Bible Made Impossible: Why Biblicism Is Not a Truly Evangelical Reading of Scripture* (Brazos Press, 2011).[^frame-smith]
 
 # Stated Position
-No published statement of his own position on the truth of Christianity was found in the sources read.
+Smith calls himself "an evangelical Catholic" in *The Bible Made Impossible* (p. xiii), as a reviewer quotes him. The reviewer adds that he joined the Roman Catholic Church after completing the book.[^frame-smith]
 
 [^gnd-smith]: ["Smith, Christian"](https://d-nb.info/gnd/128489081), *Gemeinsame Normdatei*, Deutsche Nationalbibliothek, which lists him as professor of sociology there in 2014.
 [^hbz-person]: Record of [*What Is a Person?*](https://lobid.org/resources/990188924360206441), hbz union catalogue.
