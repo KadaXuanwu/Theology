@@ -3124,6 +3124,10 @@ console.log("the lint reads the rules the templates promise")
   const evidence = (desc) => make(sec("evidence", "Evidence"), "evidence", `# Description\n${desc}\n# Shows\nx\n# Limits\nx\n# Source\nx\n`)
   check("a short evidence note is not thin", !lint(evidence("Short.")).warns.some((w) => /under 500/.test(w)), lint(evidence("Short.")).warns.join("; "))
   check("a long one is still long", lint(evidence(Array(2100).fill("word").join(". "))).warns.some((w) => /over 2000/.test(w)))
+  // Related is a list of links that grows with the vault, so it is not counted.
+  const related = (desc, n) => lint(make(S.arg, "argument", argBody(desc).replace("- w", `- ${Array(n).fill("word").join(". ")}`))).warns
+  check("Related does not push a node over", !related(Array(1900).fill("word").join(". "), 300).some((w) => /over 2000/.test(w)))
+  check("nor lift a thin one", related("Short.", 600).some((w) => /under 500/.test(w)))
   check("a long sentence is a warning", lint(make(S.arg, "argument", argBody(Array(40).fill("word").join(" ") + "."))).warns.some((w) => /over 30 words/.test(w)))
   check("and neither is read on a draft", lint(make(S.arg, "argument", argBody("Short."), { fm: { status: "drafted" } })).warns.length === 0)
   check("the lint knows every kind the site has", Object.keys(HEADINGS).length === 5 && Object.keys(MAY_LINK).length === 5)

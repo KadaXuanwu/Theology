@@ -20,13 +20,13 @@ The test is deletion. Take out the paragraph. If the node still carries every fa
 
 ## Length
 
-A `sourced` node's body runs 500 to 2000 words, frontmatter excluded. Around 1000 is where most of them sit, so treat that as the shape of a normal node rather than a limit. Longer is fine when the material earns it. A node that keeps growing is usually two nodes.
+A `sourced` node's body runs 500 to 2000 words, frontmatter and Related excluded. Around 1000 is where most of them sit, so treat that as the shape of a normal node rather than a limit. Longer is fine when the material earns it. A node that keeps growing is usually two nodes.
 
 Nothing is ever added to reach a length. Say what the sources carry, then stop. Past about 1500 words the writer proposes the split instead of writing on.
 
 No section has a share to fill, but a Description that outweighs the rest of the node is usually carrying detail that belongs in Based On or a qualification that belongs in Limits.
 
-Word counts are of prose: frontmatter and the footnote definitions at the foot of the note are excluded. `site/lint.mjs` counts the same way and warns outside the range.
+Word counts are of prose: frontmatter, the Related section and the footnote definitions at the foot of the note are excluded. `site/lint.mjs` counts the same way and warns outside the range. Related is outside the count because it holds only links, each with a short reason. Anything that argues or needs a source goes in a section that is counted.
 
 An evidence note has no lower bound. One inscription or one paper runs as long as what is known about it, and 300 words that carry every item the template lists for its Description is a finished note. The upper bound holds, and so does the split past 1500.
 

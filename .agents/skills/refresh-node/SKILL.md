@@ -189,7 +189,7 @@ Then Phase 5. No debate, no delta lists, no writer: the arbiter edits the node d
 The node goes to `sourced` when all of these hold:
 
 - every factual sentence passed, was fixed from its source, or was re-sourced and passed the re-check, and nothing is left under Phase 5 item 4
-- on an argument or a claim, the body runs 500 to 2000 words of prose; on an argument the verifier's `CRUX` line reads `first bullet`
+- on an argument or a claim, the body runs 500 to 2000 words of prose without Related; on an argument the verifier's `CRUX` line reads `first bullet`
 - on an evidence note, the body runs no more than 2000 words, and the Description carries every item the template lists for its kind, each with a source
 - the balance rules hold or the shortfall is disclosed in the run record, and where the effort verdict is `less effort on the counter` the steelman's list held nothing better
 - every heading is filled, the frontmatter matches the template, the `points` list is unchanged

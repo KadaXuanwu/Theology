@@ -53,7 +53,7 @@ Nothing points upward by hand, because the site fills that direction in. It work
 
 - Every factual sentence carries a source someone else can open.
 - Limits go in the node, not left out. A weak step in an argument is written down as a weak step. On an argument node the first bullet under Limits is the crux, the one premise the argument stands or falls on.
-- A `sourced` node's body runs 500 to 2000 words, and most sit around 1000. A stub, a draft or a person node can be any length.
+- A `sourced` node's body runs 500 to 2000 words, Related not counted, and most sit around 1000. A stub, a draft or a person node can be any length.
 - At least half the sources are academic register. Advocacy publishing never carries a fact on its own.
 - The author's `points` are carried or reported back, never dropped.
 

@@ -66,7 +66,7 @@ Every entry in `Verification/` gets a full attempt before anyone is asked to loo
 - The author's `points`, a list in the frontmatter, are binding. Every one is carried into the body with a source or reported as not carried with the reason. No skill edits the list.
 - A sourcing run writes `sourced-with`, the models it ran on, and the site prints them very small at the foot of the note. Drafting never writes it.
 - The debate is internal. Nothing from it is quoted as a debate in the node.
-- A `sourced` node's body runs 500 to 2000 words, and most sit around 1000. A stub, a draft or a person node can be any length. An evidence note has no lower bound: its Description carries every item the template lists for its kind instead.
+- A `sourced` node's body runs 500 to 2000 words, Related not counted, and most sit around 1000. A stub, a draft or a person node can be any length. An evidence note has no lower bound: its Description carries every item the template lists for its kind instead.
 - At least half the sources are academic register. Advocacy publishing never carries a fact on its own.
 - Gaps are stated plainly instead of padded. A missing counter position is reported, not manufactured.
 - A node never says whether a source was checked. What the pipeline could not confirm goes to `Verification/<Node Title>.md` at the repo root, one entry per open question. `clear-queue` makes a full attempt on each, and what it cannot close stays listed in `Verification/_Gaps.md`. The same file opens with the run record: fields, ledger, the verifier's counts, whether the two rulings agreed, the crux and the strong counter. Short and complete; the cards and claim lists are not kept.

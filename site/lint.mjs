@@ -49,7 +49,8 @@ export const MAY_LINK = {
 }
 
 const STATUSES = ["stub", "drafted", "sourced", "sourced-stale"]
-// Prose words on a sourced node, footnote definitions excluded. People and
+// Prose words on a sourced node, Related and the footnote definitions
+// excluded: a link to a neighbour should not cost the argument words. People and
 // terms have no limit, and an evidence note has no lower one: a single find
 // or paper runs as long as what is known about it.
 export const WORDS = { min: 500, max: 2000 }
@@ -175,8 +176,9 @@ export function lintNote(note, { resolve: resolveTitle, raw }) {
   // Length and sentence length are the pipeline's promises about a sourced
   // node, so they are read there and nowhere else: a stub is the author's
   // notes, a draft is unverified, and stale text predates the rule.
-  const text = plain(parts.flatMap((p) => p.lines).join("\n"))
-  const words = countWords(text)
+  const read = (list) => plain(list.flatMap((p) => p.lines).join("\n"))
+  const text = read(parts)
+  const words = countWords(read(parts.filter((p) => p.heading !== "Related")))
   if (note.status === "sourced" && !["person", "term"].includes(type)) {
     if (words < WORDS.min && type !== "evidence") warns.push(`${words} words of prose, under ${WORDS.min}`)
     if (words > WORDS.max) warns.push(`${words} words of prose, over ${WORDS.max}`)
