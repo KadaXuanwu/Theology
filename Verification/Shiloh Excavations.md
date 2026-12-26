@@ -173,6 +173,7 @@ Process: the first draft missed the team's own article of June 2026; the first c
 **What would settle it:** That search.
 **Needs:** Livyatan and Hizmi 2017, Northern Platform Report
 **Tried:** 2026-12-25, source-node: refused, not tried another way. Known from works read: a female figurine from the northern platform, Iron IIA or possibly earlier (Yeivin 1992, 95–110, in Moore, McClinton and Stripling 2026).
+2026-12-26, source-node (ticket #208): one call with three Crossref and two OpenAlex queries on the digs at Tel Shiloh, refused by the permission check on this machine before any query ran; not tried another way.
 **Verdict:**
 **Checked by:**
 
