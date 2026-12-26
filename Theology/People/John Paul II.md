@@ -20,5 +20,5 @@ John Paul II, born Karol Wojtyła, was a Polish priest and teacher of moral theo
 # Stated Position
 On the devil and the rejection of God: "through the influence of the 'father of lies,' throughout the history of humanity there will be a constant pressure on man to reject God, even to the point of hating him" (section 38).[^dominum-1986]
 
-[^vatican-bio]: Holy See Press Office, ["His Holiness John Paul II: Short Biography"](https://www.vatican.va/news_services/press/documentazione/documents/santopadre_biografie/giovanni_paolo_ii_biografia_breve_en.html), updated 30 June 2005.
+[^vatican-bio]: Holy See Press Office, ["His Holiness John Paul II: Short Biography"](https://www.vatican.va/news_services/press/documentazione/documents/santopadre_biografie/giovanni_paolo_ii_biografia_breve_en.html), updated 30 June 2005. The [GND record](https://lobid.org/gnd/118558064) gives the same dates and names Rome as the place of death.
 [^dominum-1986]: John Paul II, [*Dominum et Vivificantem*](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_18051986_dominum-et-vivificantem.html), 18 May 1986.

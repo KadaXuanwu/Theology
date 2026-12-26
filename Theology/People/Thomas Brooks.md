@@ -1,7 +1,7 @@
 ---
 type: person
 kind: theologian
-born: 1608?
+born: 1608
 died: 27 September 1680
 location: London
 status: sourced
@@ -11,7 +11,7 @@ sourced-with:
 tags: []
 ---
 # Description
-Thomas Brooks was an English Puritan preacher in London who lost his post in the ejections of 1662 and went on preaching in Moorfields.[^dnb-brooks] He wrote on temptation and on assurance.[^dnb-brooks]
+Thomas Brooks was an English Puritan preacher in London who lost his post in the ejections of 1662 and went on preaching in Moorfields.[^dnb-brooks] He wrote on the devices Satan uses to draw people into sin and keep them from Christ.[^brooks-1799]
 
 # Work
 - *Precious Remedies Against Satan's Devices* (1652).[^dnb-brooks]
@@ -21,5 +21,5 @@ Thomas Brooks was an English Puritan preacher in London who lost his post in the
 # Stated Position
 On how Satan holds back a person who would come to Christ: "Dost thou think, saith Satan, that ever Christ will own, receive, or embrace such an unworthy wretch as thou art?" (p. 203).[^brooks-1799]
 
-[^dnb-brooks]: ["Brooks, Thomas (1608?–1680)"](https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Brooks,_Thomas), *Dictionary of National Biography*, vol. 6 (1886).
+[^dnb-brooks]: J. H. Thorpe, ["Brooks, Thomas (1608–1680)"](https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Brooks,_Thomas), *Dictionary of National Biography*, vol. 6 (1886).
 [^brooks-1799]: Thomas Brooks, [*Precious Remedies Against Satan's Devices*](https://archive.org/details/bim_eighteenth-century_precious-remedies-agains_brooks-thomas_1799) (Edward Baines, 1799).

@@ -20,6 +20,6 @@ Friedrich Schleiermacher was a German Protestant theologian and philosopher.[^nd
 # Stated Position
 On the devil: "Die Vorstellung vom Teufel, wie sie sich unter uns ausgebildet hat, ist so haltungslos, daß man eine Ueberzeugung von ihrer Wahrheit niemanden zumuthen kann" (§44, p. 198).[^schleiermacher-1884] In English: the idea of the devil, as it has developed among us, is so unstable that nobody can be asked to be convinced of its truth.
 
-[^ndb-schleiermacher]: ["Schleiermacher, Friedrich Daniel Ernst"](https://www.deutsche-biographie.de/sfz3143.html), *Neue Deutsche Biographie*, vol. 23 (2007).
+[^ndb-schleiermacher]: Gunter Scholtz, ["Schleiermacher, Friedrich Daniel Ernst"](https://www.deutsche-biographie.de/sfz3143.html), *Neue Deutsche Biographie* 23 (2007), 54–57.
 [^sep-schleiermacher]: Michael Forster, ["Friedrich Daniel Ernst Schleiermacher"](https://plato.stanford.edu/entries/schleiermacher/), *Stanford Encyclopedia of Philosophy*, revised 19 May 2022.
 [^schleiermacher-1884]: Friedrich Schleiermacher, [*Der christliche Glaube nach den Grundsätzen der evangelischen Kirche im Zusammenhange dargestellt*](https://archive.org/details/derchristlichegl01schluoft), vol. 1, 6th ed. (Georg Reimer, 1884).
