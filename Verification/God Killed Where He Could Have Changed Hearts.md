@@ -15,7 +15,7 @@ Rulings: crux flipped: with the argument read first, that God had no good enough
 Crux: The argument needs two premises, and which of them it stands or falls on is open. Limits names both and what would settle each.
 Strong counter: It has two parts: God wrongs no one by ending a life, and his reasons can lie beyond us (Aquinas and Calvin, with Murphy as a modern defender of both).
 Points: none in the frontmatter. The one in ticket 215: carried, with "bound to fail" linked to God Punishes Humans for a Flaw He Built into Them.
-Lint: LINT
+Lint: 0 failures | 3 warnings on the node (1987 words): the links for Tooley 2008, Morriston 2012 and Murphy 2017 answer 403 or 503 to the checker. Crossref has all three records.
 Failing balance rules: none. No modern defender of either event was read in full: Murphy writes on the Canaanites.
 Not reached: Shatz 1997, Swinburne 1998, Fretheim 2010, Seibert 2009, Boyd 2017 and Loke 2022. No academic author was found who argues the node's whole claim.
 
