@@ -12,10 +12,10 @@ Newest academic source: 2025
 Sentences: 79 checked | 61 supported | 17 fixed | 1 cut | 0 unopened | 0 protected-flag. Whole node passes added 5 fixes. Re-check of the changed text: 45 checked | 44 supported | 1 cut. People: 40 checked | 32 supported | 8 fixed. The Schellenberg sentences were reworded after the re-check, on the clear-queue checker's ruling.
 Effort: less on the main case. The arbiter then added Paine on language, Maitzen by name, and Blanton's own limit on the sentence quoted for the counter.
 Rulings: crux held in both orders | strong counter held in both orders
-Crux: The argument rests on one premise: that people need to have this message, and to understand it rightly, in this life.
+Crux: The argument stands or falls on one premise: that people need to have this message, and to understand it rightly, in this life.
 Strong counter: God asks of each person only what could fairly be expected in his circumstances (Butler, with Baker-Hytch and *Lumen Gentium* 16).
 Points: none in the frontmatter. The one in ticket 216: carried, except the word "endlessly", because some disputes were settled or narrowed (Acts 15, the *Joint Declaration*).
-Lint: 0 failures | 1 warning on the node: the link for Schellenberg 2024 answers 403 to the checker. Crossref has both records.
+Lint: 0 failures | 2 warnings on the node: the links for the two Schellenberg chapters answer 403 to the checker. Crossref has both records.
 Failing balance rules: 3, register symmetry. The best modern defender of the main case as a whole, Drange, writes on an advocacy site and in an edited book, while the counter has journal articles. Rule 1 also fails if classic texts are not counted.
 Not reached: Grudem 2009, Callahan 1996 and McKim 2001 on the clarity of scripture, and historians of the Reformation on it. The permission layer refused some requests of the scholarship, church history, Jewish studies and philosophy researchers, and those were not made again. No peer reviewed paper was found that states the whole argument.
 
