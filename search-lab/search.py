@@ -4,11 +4,14 @@
     python search.py "you only believe because you were born here" --use debate
     python search.py "who disagrees with this" --page claims/jesus-existed
     python search.py --build        makes the index again from data/labels.json and the notes; only what changed is embedded
+    ... --no-rewrite                the chat's search without the small model that rewrites the message first
     ... --current                   the notes as they are in this checkout, not at the pinned commit
     ... --brief                     the titles and the size only
 
-chat: the prompt for the answering model. debate: the result of the search tool, for one search of the debate chatbot.
-The score of a note is its best passage + its best written question + 0.4 of its keyword score, each on its own scale.
+chat: the prompt for the answering model. A small model rewrites the message first (Haiku, through the `claude` command; without
+it the search goes on with the message alone). debate: the result of the search tool, for one search of the debate chatbot.
+The score of a note is its best passage + its best written question + 0.4 of its keyword score, each on its own scale, added up
+over the message and what the small model wrote.
 """
 
 import argparse
@@ -28,6 +31,7 @@ ap.add_argument("message", nargs="?")
 ap.add_argument("--use", choices=["chat", "debate"], default="chat")
 ap.add_argument("--page")
 ap.add_argument("--build", action="store_true")
+ap.add_argument("--no-rewrite", action="store_true")
 ap.add_argument("--current", action="store_true")
 ap.add_argument("--brief", action="store_true")
 args = ap.parse_args()
@@ -44,6 +48,9 @@ if args.current:
 
 import rank as R
 import send as S
+from transformers.utils import logging
+
+logging.disable_progress_bar()
 
 MODEL = "Qwen/Qwen3-Embedding-0.6B"
 DIMS = 512
@@ -87,24 +94,38 @@ if args.build or new:
 if not args.message:
     sys.exit()
 
-q = {"q": args.message, "history": [], "page": args.page}
-text = C.query_text(q)
-e = R._st(MODEL).encode([text], prompt=R.QUERY_PROMPT[MODEL], normalize_embeddings=True, show_progress_bar=False)[:, :DIMS]
+q = {"q": args.message, "history": [], "page": args.page, "use": args.use}
+wanted = [C.query_text(q)]
+if args.use == "chat" and not args.no_rewrite:
+    import llm
+    from llmsearch import STEPS, shown
+    try:
+        a = llm.call(shown(q), STEPS["rewrite"](), "haiku", "low")
+        x = llm.parse_json(a["text"])
+        wanted += [x["question"], "\n".join(x["queries"]), x["answer"]]
+        print(f"rewritten in {a['ms'] / 1000:.1f} s, {a['in']} tokens in, {a['out']} out:\n  " + "\n  ".join([x["question"], *x["queries"], x["answer"]]), file=sys.stderr)
+    except Exception as e:
+        print(f"not rewritten: {str(e)[:120]}", file=sys.stderr)
+
+e = R._st(MODEL).encode(wanted, prompt=R.QUERY_PROMPT[MODEL], normalize_embeddings=True, show_progress_bar=False)[:, :DIMS]
 bm = R.BM25F(docs, {"title": 4, "tags": 3, "body": 1, "questions": 1, "plain": 1}, k1=2.0, b=0.6)
 t1 = time.time()
 sims = e @ V.T
 p, w = sims[:, :len(ps)], sims[:, len(ps):]
-score = R.norm(R.pool(p, [i for i, _ in ps])) + R.norm(R.pool(w, [i for i, _ in qt])) + 0.4 * R.norm(bm.scores([text]))
+near = R.norm(R.pool(p, [i for i, _ in ps])) + R.norm(R.pool(w, [i for i, _ in qt]))
+score = near.sum(0, keepdims=True) + 0.4 * R.norm(bm.scores(wanted[:1]))
+if len(wanted) > 1:
+    score = score + 0.4 * R.norm(bm.scores([" ".join(wanted[1:])]))
 titles = R.ranked(score)[0]
 print(f"searched in {(time.time() - t1) * 1000:.0f} ms", file=sys.stderr)
 
 if args.use == "chat":
-    r = S.chat_prompt(q, titles, p[0])
+    r = S.chat_prompt(q, titles, p[0], full=True, k=5)
     out = f"{r['system']}\n\n{r['context']}\n\n---\n\n{r['question']}"
     names = r["used"]
 else:
-    names = titles[:8]
-    out = S.debate_result(titles, p[0])
+    names = titles[:5]
+    out = S.debate_result(titles, p[0], k=5, budget=6000)
 if args.brief:
     print("\n".join(f"{i + 1}. {t}" for i, t in enumerate(names)))
 else:
