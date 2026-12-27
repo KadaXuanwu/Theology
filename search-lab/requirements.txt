@@ -1,0 +1,14 @@
+# Python 3.12. torch and torchvision come first, from the index for your graphics card (or the CPU):
+#   uv venv --python 3.12 .venv
+#   uv pip install torch==2.11.0 torchvision --index-url https://download.pytorch.org/whl/cu128
+#   uv pip install -r requirements.txt
+lancedb==0.42.1
+lightgbm==4.7.0
+matplotlib==3.11.2
+model2vec==0.13.0
+numpy==2.5.5
+scikit-learn==1.10.0
+scipy==1.18.1
+sentence-transformers==6.3.0
+snowballstemmer==3.2.1
+transformers==5.27.1

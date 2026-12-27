@@ -1,0 +1,229 @@
+=== round1.py
+chat baseline                                hit@3 0.654  @5 0.705  @8 0.731  recall@8 0.384  ndcg@8 0.453  mrr 0.587
+chat bm25 (title 4, tags 3, k1 2)            hit@3 0.712  @5 0.808  @8 0.840  recall@8 0.510  ndcg@8 0.575  mrr 0.661
+   core notes first                          hit@3 0.679  @5 0.724  @8 0.756  recall@8 0.383  ndcg@8 0.498  mrr 0.636
+chat all-MiniLM-L6-v2                        hit@3 0.712  @5 0.782  @8 0.872  recall@8 0.501  ndcg@8 0.572  mrr 0.667
+   core notes first                          hit@3 0.667  @5 0.756  @8 0.795  recall@8 0.381  ndcg@8 0.496  mrr 0.624
+chat bge-small-en-v1.5                       hit@3 0.795  @5 0.833  @8 0.865  recall@8 0.515  ndcg@8 0.594  mrr 0.716
+   core notes first                          hit@3 0.718  @5 0.763  @8 0.782  recall@8 0.380  ndcg@8 0.500  mrr 0.657
+chat bge-m3                                  hit@3 0.808  @5 0.872  @8 0.897  recall@8 0.562  ndcg@8 0.632  mrr 0.751
+   core notes first                          hit@3 0.712  @5 0.756  @8 0.795  recall@8 0.405  ndcg@8 0.521  mrr 0.657
+chat Qwen3-Embedding-0.6B                    hit@3 0.859  @5 0.891  @8 0.936  recall@8 0.613  ndcg@8 0.683  mrr 0.800
+   core notes first                          hit@3 0.769  @5 0.782  @8 0.821  recall@8 0.430  ndcg@8 0.563  mrr 0.717
+chat harrier-oss-v1-0.6b                     hit@3 0.821  @5 0.865  @8 0.891  recall@8 0.592  ndcg@8 0.657  mrr 0.761
+   core notes first                          hit@3 0.744  @5 0.788  @8 0.808  recall@8 0.419  ndcg@8 0.549  mrr 0.691
+chat embeddinggemma-2                        hit@3 0.814  @5 0.865  @8 0.904  recall@8 0.593  ndcg@8 0.649  mrr 0.776
+   core notes first                          hit@3 0.731  @5 0.776  @8 0.788  recall@8 0.420  ndcg@8 0.526  mrr 0.681
+chat snowflake-arctic-embed-m-v2.0           hit@3 0.840  @5 0.891  @8 0.929  recall@8 0.592  ndcg@8 0.660  mrr 0.781
+   core notes first                          hit@3 0.756  @5 0.801  @8 0.827  recall@8 0.424  ndcg@8 0.546  mrr 0.701
+chat Qwen3-Embedding-4B                      hit@3 0.872  @5 0.910  @8 0.949  recall@8 0.643  ndcg@8 0.736  mrr 0.817
+   core notes first                          hit@3 0.788  @5 0.814  @8 0.833  recall@8 0.453  ndcg@8 0.601  mrr 0.727
+chat sparse doc-v3                           hit@3 0.769  @5 0.821  @8 0.891  recall@8 0.552  ndcg@8 0.610  mrr 0.706
+   core notes first                          hit@3 0.699  @5 0.744  @8 0.801  recall@8 0.398  ndcg@8 0.515  mrr 0.648
+debate baseline                              hit@3 0.566  @5 0.690  @8 0.735  recall@8 0.261  ndcg@8 0.375  mrr 0.436
+debate bm25 (title 4, tags 3, k1 2)          hit@3 0.637  @5 0.717  @8 0.788  recall@8 0.352  ndcg@8 0.462  mrr 0.542
+   core notes first                          hit@3 0.664  @5 0.717  @8 0.761  recall@8 0.303  ndcg@8 0.446  mrr 0.550
+debate all-MiniLM-L6-v2                      hit@3 0.646  @5 0.761  @8 0.841  recall@8 0.407  ndcg@8 0.511  mrr 0.582
+   core notes first                          hit@3 0.717  @5 0.823  @8 0.858  recall@8 0.378  ndcg@8 0.493  mrr 0.610
+debate bge-small-en-v1.5                     hit@3 0.673  @5 0.779  @8 0.823  recall@8 0.350  ndcg@8 0.464  mrr 0.573
+   core notes first                          hit@3 0.664  @5 0.743  @8 0.796  recall@8 0.313  ndcg@8 0.444  mrr 0.561
+debate bge-m3                                hit@3 0.699  @5 0.805  @8 0.832  recall@8 0.362  ndcg@8 0.490  mrr 0.622
+   core notes first                          hit@3 0.664  @5 0.752  @8 0.805  recall@8 0.327  ndcg@8 0.464  mrr 0.593
+debate Qwen3-Embedding-0.6B                  hit@3 0.841  @5 0.858  @8 0.885  recall@8 0.446  ndcg@8 0.583  mrr 0.717
+   core notes first                          hit@3 0.796  @5 0.841  @8 0.858  recall@8 0.391  ndcg@8 0.551  mrr 0.712
+debate harrier-oss-v1-0.6b                   hit@3 0.673  @5 0.743  @8 0.814  recall@8 0.391  ndcg@8 0.507  mrr 0.588
+   core notes first                          hit@3 0.735  @5 0.779  @8 0.832  recall@8 0.345  ndcg@8 0.493  mrr 0.624
+debate embeddinggemma-2                      hit@3 0.664  @5 0.743  @8 0.788  recall@8 0.354  ndcg@8 0.478  mrr 0.570
+   core notes first                          hit@3 0.655  @5 0.752  @8 0.788  recall@8 0.308  ndcg@8 0.453  mrr 0.573
+debate snowflake-arctic-embed-m-v2.0         hit@3 0.743  @5 0.779  @8 0.832  recall@8 0.394  ndcg@8 0.521  mrr 0.617
+   core notes first                          hit@3 0.708  @5 0.752  @8 0.805  recall@8 0.342  ndcg@8 0.487  mrr 0.613
+debate Qwen3-Embedding-4B                    hit@3 0.788  @5 0.885  @8 0.912  recall@8 0.499  ndcg@8 0.637  mrr 0.722
+   core notes first                          hit@3 0.770  @5 0.841  @8 0.876  recall@8 0.412  ndcg@8 0.586  mrr 0.705
+debate sparse doc-v3                         hit@3 0.637  @5 0.708  @8 0.779  recall@8 0.374  ndcg@8 0.484  mrr 0.561
+   core notes first                          hit@3 0.637  @5 0.717  @8 0.805  recall@8 0.329  ndcg@8 0.469  mrr 0.586
+=== round2.py index
+chat   bm25                                  hit@3 0.712  @5 0.808  @8 0.840  recall@8 0.510  ndcg@8 0.575  mrr 0.661
+debate bm25                                  hit@3 0.637  @5 0.717  @8 0.788  recall@8 0.352  ndcg@8 0.462  mrr 0.542
+chat   bm25 + written questions, weight 0.5  hit@3 0.782  @5 0.859  @8 0.872  recall@8 0.570  ndcg@8 0.635  mrr 0.705
+debate bm25 + written questions, weight 0.5  hit@3 0.690  @5 0.770  @8 0.841  recall@8 0.380  ndcg@8 0.507  mrr 0.612
+chat   bm25 + written questions, weight 1    hit@3 0.795  @5 0.853  @8 0.885  recall@8 0.577  ndcg@8 0.644  mrr 0.724
+debate bm25 + written questions, weight 1    hit@3 0.708  @5 0.752  @8 0.858  recall@8 0.399  ndcg@8 0.518  mrr 0.621
+chat   bm25 + written questions, weight 2    hit@3 0.776  @5 0.846  @8 0.885  recall@8 0.576  ndcg@8 0.640  mrr 0.712
+debate bm25 + written questions, weight 2    hit@3 0.681  @5 0.743  @8 0.841  recall@8 0.390  ndcg@8 0.513  mrr 0.627
+chat   bm25 + written questions, message alo hit@3 0.795  @5 0.853  @8 0.885  recall@8 0.550  ndcg@8 0.620  mrr 0.708
+debate bm25 + written questions, message alo hit@3 0.690  @5 0.726  @8 0.823  recall@8 0.388  ndcg@8 0.499  mrr 0.604
+chat   Qwen3-Embedding-0.6B passages         hit@3 0.859  @5 0.891  @8 0.936  recall@8 0.613  ndcg@8 0.683  mrr 0.800
+debate Qwen3-Embedding-0.6B passages         hit@3 0.841  @5 0.858  @8 0.885  recall@8 0.446  ndcg@8 0.583  mrr 0.717
+chat     best three passages                 hit@3 0.814  @5 0.859  @8 0.897  recall@8 0.547  ndcg@8 0.651  mrr 0.793
+debate   best three passages                 hit@3 0.841  @5 0.876  @8 0.894  recall@8 0.436  ndcg@8 0.579  mrr 0.721
+chat     written questions only              hit@3 0.769  @5 0.846  @8 0.885  recall@8 0.579  ndcg@8 0.642  mrr 0.711
+debate   written questions only              hit@3 0.611  @5 0.690  @8 0.743  recall@8 0.391  ndcg@8 0.495  mrr 0.519
+chat     the better of both                  hit@3 0.801  @5 0.885  @8 0.929  recall@8 0.632  ndcg@8 0.689  mrr 0.748
+debate   the better of both                  hit@3 0.681  @5 0.779  @8 0.832  recall@8 0.467  ndcg@8 0.561  mrr 0.615
+chat     sum of both                         hit@3 0.910  @5 0.949  @8 0.974  recall@8 0.692  ndcg@8 0.762  mrr 0.844
+debate   sum of both                         hit@3 0.823  @5 0.885  @8 0.920  recall@8 0.533  ndcg@8 0.657  mrr 0.748
+chat     message alone, sum                  hit@3 0.891  @5 0.923  @8 0.949  recall@8 0.669  ndcg@8 0.739  mrr 0.827
+debate   message alone, sum                  hit@3 0.814  @5 0.867  @8 0.894  recall@8 0.513  ndcg@8 0.637  mrr 0.747
+chat   Qwen3-Embedding-4B passages           hit@3 0.872  @5 0.910  @8 0.949  recall@8 0.643  ndcg@8 0.736  mrr 0.817
+debate Qwen3-Embedding-4B passages           hit@3 0.788  @5 0.885  @8 0.912  recall@8 0.499  ndcg@8 0.637  mrr 0.722
+chat     best three passages                 hit@3 0.865  @5 0.897  @8 0.929  recall@8 0.594  ndcg@8 0.709  mrr 0.826
+debate   best three passages                 hit@3 0.805  @5 0.867  @8 0.912  recall@8 0.461  ndcg@8 0.628  mrr 0.752
+chat     written questions only              hit@3 0.788  @5 0.872  @8 0.904  recall@8 0.614  ndcg@8 0.662  mrr 0.718
+debate   written questions only              hit@3 0.611  @5 0.708  @8 0.779  recall@8 0.438  ndcg@8 0.528  mrr 0.544
+chat     the better of both                  hit@3 0.827  @5 0.904  @8 0.936  recall@8 0.644  ndcg@8 0.697  mrr 0.753
+debate   the better of both                  hit@3 0.637  @5 0.752  @8 0.814  recall@8 0.469  ndcg@8 0.551  mrr 0.573
+chat     sum of both                         hit@3 0.917  @5 0.955  @8 0.962  recall@8 0.711  ndcg@8 0.794  mrr 0.880
+debate   sum of both                         hit@3 0.841  @5 0.885  @8 0.929  recall@8 0.580  ndcg@8 0.706  mrr 0.752
+chat     message alone, sum                  hit@3 0.897  @5 0.949  @8 0.968  recall@8 0.702  ndcg@8 0.783  mrr 0.865
+debate   message alone, sum                  hit@3 0.841  @5 0.885  @8 0.938  recall@8 0.572  ndcg@8 0.698  mrr 0.755
+chat   embeddinggemma-2 passages             hit@3 0.814  @5 0.865  @8 0.904  recall@8 0.593  ndcg@8 0.649  mrr 0.776
+debate embeddinggemma-2 passages             hit@3 0.664  @5 0.743  @8 0.788  recall@8 0.354  ndcg@8 0.478  mrr 0.570
+chat     best three passages                 hit@3 0.795  @5 0.853  @8 0.891  recall@8 0.561  ndcg@8 0.622  mrr 0.749
+debate   best three passages                 hit@3 0.699  @5 0.770  @8 0.805  recall@8 0.353  ndcg@8 0.495  mrr 0.622
+chat     written questions only              hit@3 0.731  @5 0.827  @8 0.897  recall@8 0.572  ndcg@8 0.608  mrr 0.653
+debate   written questions only              hit@3 0.584  @5 0.690  @8 0.779  recall@8 0.384  ndcg@8 0.470  mrr 0.489
+chat     the better of both                  hit@3 0.776  @5 0.853  @8 0.936  recall@8 0.603  ndcg@8 0.635  mrr 0.689
+debate   the better of both                  hit@3 0.611  @5 0.717  @8 0.814  recall@8 0.407  ndcg@8 0.485  mrr 0.519
+chat     sum of both                         hit@3 0.904  @5 0.929  @8 0.968  recall@8 0.680  ndcg@8 0.739  mrr 0.844
+debate   sum of both                         hit@3 0.743  @5 0.814  @8 0.903  recall@8 0.471  ndcg@8 0.603  mrr 0.669
+chat     message alone, sum                  hit@3 0.859  @5 0.897  @8 0.949  recall@8 0.651  ndcg@8 0.704  mrr 0.797
+debate   message alone, sum                  hit@3 0.726  @5 0.779  @8 0.885  recall@8 0.452  ndcg@8 0.575  mrr 0.657
+chat   bge-m3 passages                       hit@3 0.808  @5 0.872  @8 0.897  recall@8 0.562  ndcg@8 0.632  mrr 0.751
+debate bge-m3 passages                       hit@3 0.699  @5 0.805  @8 0.832  recall@8 0.362  ndcg@8 0.490  mrr 0.622
+chat     best three passages                 hit@3 0.814  @5 0.846  @8 0.885  recall@8 0.510  ndcg@8 0.612  mrr 0.755
+debate   best three passages                 hit@3 0.726  @5 0.805  @8 0.858  recall@8 0.352  ndcg@8 0.499  mrr 0.649
+chat     written questions only              hit@3 0.776  @5 0.833  @8 0.865  recall@8 0.541  ndcg@8 0.599  mrr 0.693
+debate   written questions only              hit@3 0.575  @5 0.646  @8 0.743  recall@8 0.338  ndcg@8 0.446  mrr 0.488
+chat     the better of both                  hit@3 0.801  @5 0.865  @8 0.904  recall@8 0.577  ndcg@8 0.629  mrr 0.710
+debate   the better of both                  hit@3 0.655  @5 0.708  @8 0.770  recall@8 0.362  ndcg@8 0.491  mrr 0.566
+chat     sum of both                         hit@3 0.891  @5 0.942  @8 0.962  recall@8 0.651  ndcg@8 0.733  mrr 0.844
+debate   sum of both                         hit@3 0.788  @5 0.841  @8 0.867  recall@8 0.432  ndcg@8 0.593  mrr 0.728
+chat     message alone, sum                  hit@3 0.872  @5 0.917  @8 0.929  recall@8 0.614  ndcg@8 0.706  mrr 0.822
+debate   message alone, sum                  hit@3 0.761  @5 0.814  @8 0.841  recall@8 0.425  ndcg@8 0.573  mrr 0.692
+chat   snowflake-arctic-embed-m-v2.0 passage hit@3 0.840  @5 0.891  @8 0.929  recall@8 0.592  ndcg@8 0.660  mrr 0.781
+debate snowflake-arctic-embed-m-v2.0 passage hit@3 0.743  @5 0.779  @8 0.832  recall@8 0.394  ndcg@8 0.521  mrr 0.617
+chat     best three passages                 hit@3 0.833  @5 0.891  @8 0.923  recall@8 0.551  ndcg@8 0.638  mrr 0.777
+debate   best three passages                 hit@3 0.761  @5 0.788  @8 0.850  recall@8 0.372  ndcg@8 0.529  mrr 0.669
+chat     written questions only              hit@3 0.744  @5 0.827  @8 0.885  recall@8 0.583  ndcg@8 0.633  mrr 0.708
+debate   written questions only              hit@3 0.611  @5 0.708  @8 0.770  recall@8 0.377  ndcg@8 0.493  mrr 0.536
+chat     the better of both                  hit@3 0.865  @5 0.923  @8 0.942  recall@8 0.647  ndcg@8 0.689  mrr 0.772
+debate   the better of both                  hit@3 0.681  @5 0.761  @8 0.841  recall@8 0.439  ndcg@8 0.545  mrr 0.621
+chat     sum of both                         hit@3 0.923  @5 0.936  @8 0.968  recall@8 0.695  ndcg@8 0.745  mrr 0.842
+debate   sum of both                         hit@3 0.788  @5 0.841  @8 0.876  recall@8 0.471  ndcg@8 0.620  mrr 0.718
+chat     message alone, sum                  hit@3 0.917  @5 0.936  @8 0.955  recall@8 0.671  ndcg@8 0.723  mrr 0.832
+debate   message alone, sum                  hit@3 0.788  @5 0.832  @8 0.850  recall@8 0.462  ndcg@8 0.603  mrr 0.714
+=== round3.py mix
+bm25 + questions                               chat @3 0.795 @5 0.853 @8 0.885 ndcg 0.644   debate @3 0.708 @5 0.752 @8 0.858 ndcg 0.518
+qwen 0.6b passages + questions                 chat @3 0.904 @5 0.949 @8 0.974 ndcg 0.762   debate @3 0.805 @5 0.867 @8 0.938 ndcg 0.660
+  questions weigh 0.5                          chat @3 0.910 @5 0.942 @8 0.962 ndcg 0.753   debate @3 0.858 @5 0.894 @8 0.920 ndcg 0.643
+  questions weigh 0.75                         chat @3 0.917 @5 0.949 @8 0.974 ndcg 0.757   debate @3 0.841 @5 0.885 @8 0.929 ndcg 0.656
+  questions weigh 1.5                          chat @3 0.897 @5 0.929 @8 0.968 ndcg 0.755   debate @3 0.770 @5 0.841 @8 0.894 ndcg 0.650
+  rank fusion with bm25+q                      chat @3 0.885 @5 0.936 @8 0.955 ndcg 0.748   debate @3 0.823 @5 0.867 @8 0.903 ndcg 0.646
+  + 0.1 bm25+q                                 chat @3 0.923 @5 0.955 @8 0.987 ndcg 0.768   debate @3 0.823 @5 0.885 @8 0.929 ndcg 0.670
+  + 0.2 bm25+q                                 chat @3 0.929 @5 0.949 @8 0.981 ndcg 0.773   debate @3 0.823 @5 0.894 @8 0.929 ndcg 0.673
+  + 0.4 bm25+q                                 chat @3 0.936 @5 0.949 @8 0.974 ndcg 0.771   debate @3 0.858 @5 0.903 @8 0.947 ndcg 0.677
+  + 0.8 bm25+q                                 chat @3 0.917 @5 0.949 @8 0.968 ndcg 0.768   debate @3 0.796 @5 0.867 @8 0.947 ndcg 0.656
+  + 0.2 bm25+q + 0.2 sparse                    chat @3 0.910 @5 0.962 @8 0.987 ndcg 0.766   debate @3 0.832 @5 0.903 @8 0.929 ndcg 0.674
+rank fusion bm25 + qwen passages               chat @3 0.827 @5 0.878 @8 0.917 ndcg 0.680   debate @3 0.761 @5 0.823 @8 0.912 ndcg 0.575
+rank fusion bm25 + qwen + sparse               chat @3 0.827 @5 0.872 @8 0.910 ndcg 0.679   debate @3 0.761 @5 0.841 @8 0.885 ndcg 0.585
+=== round3.py links
+neighbours either way, 0.2                     chat @3 0.891 @5 0.942 @8 0.974 ndcg 0.765   debate @3 0.788 @5 0.858 @8 0.920 ndcg 0.661
+neighbours either way, 0.5                     chat @3 0.878 @5 0.929 @8 0.968 ndcg 0.751   debate @3 0.752 @5 0.841 @8 0.867 ndcg 0.648
+notes it links, 0.2                            chat @3 0.910 @5 0.955 @8 0.981 ndcg 0.766   debate @3 0.832 @5 0.876 @8 0.929 ndcg 0.662
+notes it links, 0.5                            chat @3 0.910 @5 0.955 @8 0.981 ndcg 0.750   debate @3 0.841 @5 0.894 @8 0.903 ndcg 0.654
+notes that link it, 0.2                        chat @3 0.891 @5 0.936 @8 0.968 ndcg 0.761   debate @3 0.788 @5 0.858 @8 0.920 ndcg 0.655
+notes that link it, 0.5                        chat @3 0.878 @5 0.936 @8 0.968 ndcg 0.751   debate @3 0.770 @5 0.850 @8 0.885 ndcg 0.645
+walk over the links, 0.15                      chat @3 0.904 @5 0.955 @8 0.981 ndcg 0.784   debate @3 0.841 @5 0.885 @8 0.938 ndcg 0.669
+  added to the score                           chat @3 0.897 @5 0.955 @8 0.981 ndcg 0.771   debate @3 0.805 @5 0.876 @8 0.938 ndcg 0.663
+walk over the links, 0.3                       chat @3 0.917 @5 0.955 @8 0.981 ndcg 0.783   debate @3 0.850 @5 0.876 @8 0.938 ndcg 0.669
+  added to the score                           chat @3 0.897 @5 0.949 @8 0.981 ndcg 0.771   debate @3 0.805 @5 0.876 @8 0.938 ndcg 0.665
+walk over the links, 0.5                       chat @3 0.923 @5 0.949 @8 0.981 ndcg 0.778   debate @3 0.832 @5 0.867 @8 0.920 ndcg 0.665
+  added to the score                           chat @3 0.897 @5 0.949 @8 0.981 ndcg 0.771   debate @3 0.805 @5 0.876 @8 0.938 ndcg 0.665
+=== round3.py rerank
+bge-reranker-base                              chat @3 0.795 @5 0.878 @8 0.942 ndcg 0.649   debate @3 0.637 @5 0.735 @8 0.823 ndcg 0.536
+  added to the first score                     chat @3 0.917 @5 0.962 @8 0.968 ndcg 0.759   debate @3 0.796 @5 0.876 @8 0.929 ndcg 0.645
+hs-rerank-1                                    chat @3 0.827 @5 0.904 @8 0.942 ndcg 0.708   debate @3 0.717 @5 0.796 @8 0.876 ndcg 0.602
+  added to the first score                     chat @3 0.917 @5 0.936 @8 0.968 ndcg 0.767   debate @3 0.832 @5 0.858 @8 0.929 ndcg 0.666
+gte-reranker-modernbert-base                   chat @3 0.872 @5 0.929 @8 0.974 ndcg 0.726   debate @3 0.664 @5 0.761 @8 0.858 ndcg 0.590
+  added to the first score                     chat @3 0.923 @5 0.974 @8 0.987 ndcg 0.781   debate @3 0.788 @5 0.850 @8 0.894 ndcg 0.662
+bge-reranker-v2-m3                             chat @3 0.859 @5 0.917 @8 0.974 ndcg 0.703   debate @3 0.699 @5 0.805 @8 0.858 ndcg 0.580
+  added to the first score                     chat @3 0.897 @5 0.974 @8 0.987 ndcg 0.770   debate @3 0.823 @5 0.867 @8 0.929 ndcg 0.657
+=== round3.py late
+GTE-ModernColBERT-v1                           chat @3 0.833 @5 0.891 @8 0.910 ndcg 0.677   debate @3 0.673 @5 0.770 @8 0.823 ndcg 0.515
+  + questions                                  chat @3 0.891 @5 0.923 @8 0.936 ndcg 0.739   debate @3 0.708 @5 0.761 @8 0.832 ndcg 0.585
+  + qwen                                       chat @3 0.910 @5 0.949 @8 0.981 ndcg 0.782   debate @3 0.805 @5 0.850 @8 0.929 ndcg 0.658
+=== round3.py static
+potion-retrieval-32M                           chat @3 0.692 @5 0.795 @8 0.833 ndcg 0.541   debate @3 0.628 @5 0.699 @8 0.770 ndcg 0.429
+  + questions                                  chat @3 0.788 @5 0.827 @8 0.878 ndcg 0.628   debate @3 0.655 @5 0.726 @8 0.796 ndcg 0.511
+  + bm25+q                                     chat @3 0.840 @5 0.904 @8 0.936 ndcg 0.687   debate @3 0.770 @5 0.788 @8 0.850 ndcg 0.593
+potion-base-8M                                 chat @3 0.660 @5 0.756 @8 0.814 ndcg 0.481   debate @3 0.566 @5 0.637 @8 0.699 ndcg 0.376
+  + questions                                  chat @3 0.769 @5 0.840 @8 0.865 ndcg 0.598   debate @3 0.602 @5 0.699 @8 0.735 ndcg 0.469
+  + bm25+q                                     chat @3 0.853 @5 0.904 @8 0.923 ndcg 0.679   debate @3 0.743 @5 0.805 @8 0.823 ndcg 0.565
+=== round6.py
+pick                                           chat @3 0.853 @5 0.872 @8 0.872 ndcg 0.609   debate @3 0.805 @5 0.841 @8 0.841 ndcg 0.590
+  filled up from the vectors                   chat @3 0.885 @5 0.949 @8 0.981 ndcg 0.759   debate @3 0.850 @5 0.903 @8 0.947 ndcg 0.696
+pick-plain                                     chat @3 0.872 @5 0.891 @8 0.897 ndcg 0.615   debate @3 0.858 @5 0.876 @8 0.876 ndcg 0.609
+  filled up from the vectors                   chat @3 0.917 @5 0.949 @8 0.974 ndcg 0.784   debate @3 0.894 @5 0.929 @8 0.965 ndcg 0.743
+label query, strict, ranked by its words       chat @3 0.744 @5 0.769 @8 0.788 ndcg 0.592   debate @3 0.664 @5 0.708 @8 0.770 ndcg 0.496
+label query, soft, ranked by its words         chat @3 0.750 @5 0.782 @8 0.808 ndcg 0.609   debate @3 0.673 @5 0.717 @8 0.805 ndcg 0.513
+label query, soft, ranked by the vectors       chat @3 0.763 @5 0.795 @8 0.821 ndcg 0.634   debate @3 0.708 @5 0.735 @8 0.805 ndcg 0.539
+  vectors + 0.1 label match                    chat @3 0.929 @5 0.949 @8 0.974 ndcg 0.776   debate @3 0.867 @5 0.894 @8 0.956 ndcg 0.685
+  vectors + 0.3 label match                    chat @3 0.929 @5 0.955 @8 0.974 ndcg 0.784   debate @3 0.858 @5 0.929 @8 0.965 ndcg 0.694
+   notes a strict query matches: median 52.0 none for 0.008
+vectors, message rewritten                     chat @3 0.949 @5 0.962 @8 0.968 ndcg 0.801   debate @3 0.850 @5 0.885 @8 0.929 ndcg 0.697
+  expected answer (HyDE)                       chat @3 0.923 @5 0.949 @8 0.974 ndcg 0.807   debate @3 0.823 @5 0.876 @8 0.912 ndcg 0.676
+  message + rewritten                          chat @3 0.949 @5 0.987 @8 0.994 ndcg 0.802   debate @3 0.876 @5 0.903 @8 0.956 ndcg 0.716
+  message + rewritten + expected answer        chat @3 0.968 @5 0.987 @8 0.994 ndcg 0.828   debate @3 0.858 @5 0.894 @8 0.956 ndcg 0.728
+  message + searches                           chat @3 0.955 @5 0.987 @8 0.994 ndcg 0.839   debate @3 0.876 @5 0.912 @8 0.938 ndcg 0.738
+bm25+q, message + rewrite + searches + answer  chat @3 0.904 @5 0.942 @8 0.955 ndcg 0.767   debate @3 0.779 @5 0.867 @8 0.894 ndcg 0.637
+=== round7.py
+all: passages, questions, keywords             chat @3 0.936 @5 0.949 @8 0.974 ndcg 0.771   debate @3 0.858 @5 0.903 @8 0.947 ndcg 0.677
+  without keywords                             chat @3 0.904 @5 0.949 @8 0.974 ndcg 0.762 (-0.010, -0.022 to +0.002)   debate @3 0.805 @5 0.867 @8 0.938 ndcg 0.660 (-0.016, -0.035 to +0.002)
+  without the questions, keywords plain        chat @3 0.840 @5 0.897 @8 0.923 ndcg 0.692 (-0.079, -0.103 to -0.057)   debate @3 0.796 @5 0.876 @8 0.920 ndcg 0.605 (-0.071, -0.093 to -0.049)
+  without the passages                         chat @3 0.872 @5 0.936 @8 0.949 ndcg 0.730 (-0.041, -0.056 to -0.026)   debate @3 0.726 @5 0.770 @8 0.885 ndcg 0.614 (-0.062, -0.085 to -0.040)
+what is written for each note
+  only the plain description                   chat @3 0.853 @5 0.891 @8 0.917 ndcg 0.719 (-0.052, -0.074 to -0.032)   debate @3 0.814 @5 0.894 @8 0.912 ndcg 0.638 (-0.038, -0.057 to -0.020)
+  only the objections and description          chat @3 0.878 @5 0.923 @8 0.942 ndcg 0.739 (-0.032, -0.048 to -0.017)   debate @3 0.841 @5 0.894 @8 0.947 ndcg 0.668 (-0.008, -0.022 to +0.006)
+  the first 3 questions and the description    chat @3 0.891 @5 0.923 @8 0.955 ndcg 0.741 (-0.030, -0.047 to -0.015)   debate @3 0.796 @5 0.894 @8 0.920 ndcg 0.651 (-0.026, -0.043 to -0.008)
+  the first 5 questions and the description    chat @3 0.904 @5 0.923 @8 0.962 ndcg 0.748 (-0.023, -0.039 to -0.008)   debate @3 0.796 @5 0.894 @8 0.929 ndcg 0.655 (-0.022, -0.039 to -0.006)
+  the first 10 questions and the description   chat @3 0.904 @5 0.923 @8 0.955 ndcg 0.750 (-0.021, -0.036 to -0.007)   debate @3 0.823 @5 0.885 @8 0.920 ndcg 0.656 (-0.021, -0.037 to -0.006)
+  all of it written by Haiku                   chat @3 0.897 @5 0.929 @8 0.962 ndcg 0.753 (-0.018, -0.036 to +0.001)   debate @3 0.850 @5 0.894 @8 0.929 ndcg 0.664 (-0.013, -0.031 to +0.005)
+the size of the vectors
+  1024 numbers of 8 bits                       chat @3 0.936 @5 0.949 @8 0.974 ndcg 0.772 (+0.001, -0.001 to +0.002)   debate @3 0.850 @5 0.903 @8 0.947 ndcg 0.677 (+0.001, -0.003 to +0.005)
+  512 numbers of 8 bits                        chat @3 0.917 @5 0.955 @8 0.981 ndcg 0.770 (-0.001, -0.009 to +0.008)   debate @3 0.850 @5 0.920 @8 0.929 ndcg 0.673 (-0.004, -0.017 to +0.010)
+  256 numbers of 8 bits                        chat @3 0.929 @5 0.955 @8 0.968 ndcg 0.755 (-0.016, -0.028 to -0.004)   debate @3 0.805 @5 0.867 @8 0.929 ndcg 0.645 (-0.032, -0.050 to -0.014)
+  128 numbers of 8 bits                        chat @3 0.923 @5 0.929 @8 0.962 ndcg 0.740 (-0.031, -0.046 to -0.016)   debate @3 0.735 @5 0.805 @8 0.858 ndcg 0.601 (-0.075, -0.100 to -0.052)
+ideas
+  mean of the best three questions             chat @3 0.929 @5 0.949 @8 0.974 ndcg 0.773 (+0.002, -0.006 to +0.011)   debate @3 0.867 @5 0.912 @8 0.947 ndcg 0.675 (-0.001, -0.011 to +0.008)
+  message alone and in context, both           chat @3 0.917 @5 0.955 @8 0.987 ndcg 0.772 (+0.001, -0.009 to +0.012)   debate @3 0.876 @5 0.903 @8 0.920 ndcg 0.655 (-0.021, -0.037 to -0.006)
+  + one vector for the whole note              chat @3 0.923 @5 0.955 @8 0.968 ndcg 0.767 (-0.004, -0.013 to +0.005)   debate @3 0.858 @5 0.894 @8 0.938 ndcg 0.669 (-0.007, -0.017 to +0.003)
+  learned mixing                               chat @3 0.923 @5 0.936 @8 0.974 ndcg 0.777 (+0.006, -0.005 to +0.016)   debate @3 0.850 @5 0.903 @8 0.938 ndcg 0.669 (-0.007, -0.019 to +0.004)
+=== round8.py
+recommended without a rewrite                  chat @3 0.936 @5 0.949 @8 0.974 ndcg 0.771   debate @3 0.858 @5 0.903 @8 0.947 ndcg 0.677
+  + clear question                             chat @3 0.949 @5 0.987 @8 0.994 ndcg 0.802 (+0.031, +0.017 to +0.046)   debate @3 0.876 @5 0.903 @8 0.956 ndcg 0.716 (+0.039, +0.020 to +0.059)
+  + drafted answer                             chat @3 0.955 @5 0.981 @8 0.994 ndcg 0.822 (+0.051, +0.035 to +0.067)   debate @3 0.858 @5 0.912 @8 0.956 ndcg 0.721 (+0.045, +0.022 to +0.067)
+  + searches                                   chat @3 0.962 @5 0.987 @8 0.994 ndcg 0.819 (+0.048, +0.031 to +0.066)   debate @3 0.876 @5 0.912 @8 0.938 ndcg 0.729 (+0.052, +0.033 to +0.072)
+  + clear question + drafted answer            chat @3 0.968 @5 0.987 @8 0.994 ndcg 0.828 (+0.057, +0.039 to +0.076)   debate @3 0.858 @5 0.894 @8 0.956 ndcg 0.728 (+0.052, +0.027 to +0.076)
+  + searches, keywords on the searches too     chat @3 0.955 @5 0.987 @8 0.994 ndcg 0.839 (+0.068, +0.050 to +0.087)   debate @3 0.876 @5 0.912 @8 0.938 ndcg 0.738 (+0.061, +0.040 to +0.084)
+  + all three                                  chat @3 0.968 @5 0.987 @8 0.994 ndcg 0.833 (+0.062, +0.042 to +0.084)   debate @3 0.876 @5 0.912 @8 0.947 ndcg 0.730 (+0.054, +0.030 to +0.078)
+  + all three, keywords too                    chat @3 0.968 @5 0.987 @8 0.994 ndcg 0.838 (+0.067, +0.047 to +0.089)   debate @3 0.876 @5 0.920 @8 0.929 ndcg 0.735 (+0.058, +0.033 to +0.084)
+the last + label match                         chat @3 0.955 @5 0.981 @8 1.000 ndcg 0.841 (+0.070, +0.050 to +0.091)   debate @3 0.885 @5 0.929 @8 0.956 ndcg 0.746 (+0.070, +0.045 to +0.095)
+the last, model picks first                    chat @3 0.917 @5 0.962 @8 0.987 ndcg 0.807 (+0.036, +0.008 to +0.065)   debate @3 0.885 @5 0.912 @8 0.956 ndcg 0.758 (+0.081, +0.049 to +0.113)
+without the written questions in the index     chat @3 0.917 @5 0.955 @8 0.968 ndcg 0.784 (+0.013, -0.008 to +0.035)   debate @3 0.858 @5 0.912 @8 0.920 ndcg 0.672 (-0.005, -0.033 to +0.023)
+no vectors: bm25+questions on all texts        chat @3 0.942 @5 0.968 @8 0.974 ndcg 0.808 (+0.037, +0.014 to +0.060)   debate @3 0.841 @5 0.894 @8 0.947 ndcg 0.685 (+0.009, -0.019 to +0.036)
+embeddinggemma-2, + all three, keywords too    chat @3 0.968 @5 0.981 @8 1.000 ndcg 0.823 (+0.052, +0.030 to +0.074)   debate @3 0.823 @5 0.894 @8 0.929 ndcg 0.715 (+0.038, +0.011 to +0.065)
+=== round9.py
+rewritten, vectors                             chat @3 0.968 @5 0.987 @8 0.994 ndcg 0.838   debate @3 0.876 @5 0.920 @8 0.929 ndcg 0.735
+  read again by gte-reranker-modernbert-base   chat @3 0.955 @5 1.000 @8 1.000 ndcg 0.854 (+0.016, +0.003 to +0.029)   debate @3 0.876 @5 0.920 @8 0.947 ndcg 0.735 (+0.000, -0.017 to +0.017)
+  read again by bge-reranker-v2-m3             chat @3 0.968 @5 0.987 @8 0.994 ndcg 0.834 (-0.004, -0.016 to +0.009)   debate @3 0.858 @5 0.894 @8 0.929 ndcg 0.721 (-0.014, -0.031 to +0.003)
+  walk over the links                          chat @3 0.974 @5 0.994 @8 0.994 ndcg 0.851 (+0.013, +0.005 to +0.023)   debate @3 0.876 @5 0.903 @8 0.929 ndcg 0.742 (+0.007, -0.000 to +0.015)
+  the best three notes as a further search     chat @3 0.968 @5 0.981 @8 0.994 ndcg 0.837 (-0.001, -0.004 to +0.001)   debate @3 0.876 @5 0.912 @8 0.929 ndcg 0.733 (-0.001, -0.006 to +0.003)
+  Qwen3 4B vectors                             chat @3 0.955 @5 0.987 @8 0.994 ndcg 0.850 (+0.012, -0.000 to +0.024)   debate @3 0.867 @5 0.903 @8 0.938 ndcg 0.745 (+0.010, -0.009 to +0.030)
+  late interaction added                       chat @3 0.962 @5 0.981 @8 0.987 ndcg 0.846 (+0.008, -0.001 to +0.018)   debate @3 0.885 @5 0.912 @8 0.929 ndcg 0.741 (+0.007, -0.005 to +0.018)
+  one mean vector, 1024 numbers                chat @3 0.962 @5 0.981 @8 1.000 ndcg 0.836 (-0.002, -0.008 to +0.003)   debate @3 0.867 @5 0.903 @8 0.938 ndcg 0.730 (-0.004, -0.013 to +0.005)
+  one mean vector, 512 numbers                 chat @3 0.955 @5 0.962 @8 0.987 ndcg 0.832 (-0.006, -0.012 to +0.000)   debate @3 0.867 @5 0.894 @8 0.947 ndcg 0.727 (-0.007, -0.021 to +0.007)
+  one mean vector, 256 numbers                 chat @3 0.955 @5 0.962 @8 0.987 ndcg 0.814 (-0.024, -0.032 to -0.015)   debate @3 0.858 @5 0.903 @8 0.912 ndcg 0.693 (-0.041, -0.061 to -0.023)
+rewritten by Qwen3 4B, vectors                 chat @3 0.949 @5 0.981 @8 0.987 ndcg 0.792 (-0.046, -0.060 to -0.032)   debate @3 0.823 @5 0.894 @8 0.929 ndcg 0.696 (-0.038, -0.061 to -0.016)
+rewritten by Qwen3 4B, bm25+questions          chat @3 0.891 @5 0.910 @8 0.968 ndcg 0.739 (-0.099, -0.123 to -0.076)   debate @3 0.779 @5 0.850 @8 0.894 ndcg 0.628 (-0.107, -0.140 to -0.075)
+rewritten by Haiku, bm25+questions             chat @3 0.942 @5 0.968 @8 0.974 ndcg 0.808 (-0.030, -0.049 to -0.013)   debate @3 0.841 @5 0.894 @8 0.947 ndcg 0.685 (-0.049, -0.075 to -0.024)
+  no written questions in the index            chat @3 0.910 @5 0.955 @8 0.955 ndcg 0.785 (-0.053, -0.070 to -0.036)   debate @3 0.876 @5 0.912 @8 0.929 ndcg 0.682 (-0.053, -0.071 to -0.034)
