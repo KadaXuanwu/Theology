@@ -6,11 +6,13 @@ import llmsearch as L
 import rank as R
 from methods import QWEN4, mix, rewritten, rewritten_vectors
 from round2 import QWEN, Q, bm25, qs, question_texts
-from round3 import dense, late, row
+from round3 import dense, late
+from round3 import row as plain_row
 
 W = rewritten_vectors()
 one, searches, answer = rewritten()
-row("rewritten, vectors", W)
+FIRST = plain_row("rewritten, vectors", W)
+row = lambda name, s: plain_row(name, s, base=FIRST)
 
 # A reranker reads the clear question
 for m in ("Alibaba-NLP/gte-reranker-modernbert-base", "BAAI/bge-reranker-v2-m3"):
@@ -58,3 +60,4 @@ if r:
     row("rewritten by Qwen3 4B, vectors", mix() + sum(dense(q=x) for x in t) + 0.4 * R.norm(bm25(True, q=joined)))
     row("rewritten by Qwen3 4B, bm25+questions", R.norm(bm25(True)) + sum(R.norm(bm25(True, q=x)) for x in t))
 row("rewritten by Haiku, bm25+questions", R.norm(bm25(True)) + sum(R.norm(bm25(True, q=x)) for x in (one, searches, answer)))
+row("  no written questions in the index", sum(R.norm(R.dense_passages(QWEN, t)) for t in (Q, one, searches, answer)) + 0.4 * R.norm(bm25()) + 0.4 * R.norm(bm25(q=[" ".join(t) for t in zip(one, searches, answer)])))

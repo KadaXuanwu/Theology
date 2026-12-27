@@ -55,3 +55,9 @@ for i, x in enumerate(extra):
                 "theme": x["theme"], "job": f"debate-extra#{i}", "q": x["q"], "history": [], "page": None})
 (DATA / "followups.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 print(len(out), "follow-ups and extra messages")
+
+# Twenty-eight more were added at the end, to the development half only, when the check by title had moved some debate messages to
+# covered and the share without a note had fallen under 15%. They are in data/followups.json: debate-extra-2 by the
+# instruction above with those twelve subjects ruled out (eight of the ten turned out to be covered), debate-extra-3 by
+# a writer who saw the titles of the notes and wrote what none of them deals with, and debate-extra-4 likewise on narrow
+# points only. No held-out number uses them.

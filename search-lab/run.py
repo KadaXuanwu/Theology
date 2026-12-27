@@ -59,7 +59,7 @@ for use in ("chat", "debate", "chat-de", "chat-real"):
     print(f"{'method':34} {'in 3':>5} {'in 5':>5} {'in 8 (95% interval)':>22} {'all notes':>9} {'nDCG@8 (95% interval)':>24} {'nDCG gain on today':>24}")
     for n, r in runs.items():
         rows = E.measure(r, use, split)
-        f = {k: C.interval([x[k] for x in rows]) for k in ("hit3", "hit5", "hit", "recall", "ndcg")}
+        f = {k: (C.share if k.startswith("hit") else C.interval)([x[k] for x in rows]) for k in ("hit3", "hit5", "hit", "recall", "ndcg")}
         gain = C.interval([x["ndcg"] - b["ndcg"] for x, b in zip(rows, base)])
         gh = C.interval([x["hit"] - b["hit"] for x, b in zip(rows, base)])
         out.setdefault(use, {})[n] = {"asks": METHODS[n]["asks"], "n": len(rows), **{k: [round(float(y), 4) for y in v] for k, v in f.items()}, "gain_ndcg": [round(float(y), 4) for y in gain], "gain_hit": [round(float(y), 4) for y in gh]}

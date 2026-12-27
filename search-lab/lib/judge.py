@@ -132,8 +132,9 @@ OUT = DATA / "llm"
 def first():
     """The questions of questions.json, then those of followups.json, which could only be written after the first."""
     pool = json.loads((CACHE / "pool.json").read_text(encoding="utf-8"))
-    for tag, start in (("j1", "cgd"), ("j1f", "f"), ("j1p", "p")):
-        group = [q for q in questions() if q["id"][0] in start]
+    late = lambda q: next((x for x in ("debate-extra-2", "debate-extra-3", "debate-extra-4") if q["job"].startswith(x)), None)
+    for tag, start in (("j1", "cgd"), ("j1f", "f"), ("j1p", "p"), ("j1x", "debate-extra-2"), ("j1y", "debate-extra-3"), ("j1z", "debate-extra-4")):
+        group = [q for q in questions() if (late(q) == start if late(q) else q["id"][0] in start and len(start) < 4)]
         cj, ck = core_jobs(group, pool, tag, 1, "opus")
         rj, rk = ref_jobs(group, pool, tag, 1, "opus")
         save(cj + rj, {**ck, **rk}, "judge-1", pool)

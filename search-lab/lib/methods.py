@@ -103,9 +103,8 @@ for _m, _label in ((M3, "bge-m3"), (ARCTIC, "arctic-m-v2"), (GEMMA, "gemma-2"), 
     METHODS[f"{_label}+questions+bm25"] = {"run": lru_cache(lambda m=_m: R.ranked(mix(m, 8 if "4B" in m else 32))), "asks": "embedding", "idea": "The same plus 0.4 of the keyword score"}
 
 
-@method("links", "embedding", "qwen-0.6b+questions+bm25, then a walk over the links between notes")
-def _():
-    D = mix()
+def walk(D):
+    """A walk over the links between notes, either way, that starts at the best ten: a note linked to several of them rises."""
     A = np.maximum(R.link_matrix(), R.link_matrix().T)
     P = A / np.maximum(A.sum(0, keepdims=True), 1)
     seed = np.exp(D * 1.5)
@@ -114,7 +113,12 @@ def _():
     x = seed.copy()
     for _ in range(30):
         x = 0.7 * seed + 0.3 * x @ P.T
-    return R.ranked(x)
+    return x
+
+
+@method("links", "embedding", "qwen-0.6b+questions+bm25, then a walk over the links between notes")
+def _():
+    return R.ranked(walk(mix()))
 
 
 for _m, _label in (("BAAI/bge-reranker-base", "bge-base"), ("BAAI/bge-reranker-v2-m3", "bge-v2-m3"), ("Alibaba-NLP/gte-reranker-modernbert-base", "gte-modernbert"), ("hindsight-ai/hs-rerank-1", "hs-1")):
@@ -197,6 +201,18 @@ def _():
     e = cut(sum(R.embed(QWEN, t, query=True) for t in (Q, *rewritten())))
     near = lambda items, size: R.norm(R.pool(e @ cut(R.embed(QWEN, [t for _, t in items], max_len=size)).T, [i for i, _ in items]))
     return R.ranked(near(ps, 1024) + near(qt, 256) + 0.1 * R.norm(bm25(True)) + 0.1 * R.norm(bm25(True, q=[" ".join(x) for x in zip(*rewritten())])))
+
+
+@method("rewritten, vectors, links", "embedding and language model", "rewritten, vectors, then the walk over the links between notes")
+def _():
+    return R.ranked(walk(R.norm(rewritten_vectors())))
+
+
+@method("rewritten, vectors, reranked", "embedding, reranker and language model", "The best 20 of rewritten, vectors read again by gte-reranker-modernbert-base with the clear question")
+def _():
+    W = rewritten_vectors()
+    s = R.rerank("Alibaba-NLP/gte-reranker-modernbert-base", rewritten()[0], W, depth=20)
+    return R.ranked(np.where(s > -1e8, R.norm(W) + 0.5 * R.norm(s), -1e9))
 
 
 def _words(j):

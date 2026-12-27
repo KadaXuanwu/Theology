@@ -113,3 +113,10 @@ def interval(values, n=10000, seed=0):
     rng = np.random.default_rng(seed)
     means = v[rng.integers(0, len(v), (n, len(v)))].mean(1)
     return v.mean(), *np.percentile(means, [2.5, 97.5])
+
+
+def share(values, z=1.96):
+    """Mean and 95% interval (Wilson) of a share of questions, which stays honest when all or nearly all of them pass."""
+    n, p = len(values), float(np.mean(values))
+    mid, half = p + z * z / 2 / n, z * np.sqrt(p * (1 - p) / n + z * z / 4 / n / n)
+    return p, (mid - half) / (1 + z * z / n), (mid + half) / (1 + z * z / n)

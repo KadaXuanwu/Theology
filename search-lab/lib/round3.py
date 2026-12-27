@@ -6,19 +6,22 @@ import numpy as np
 
 import evaluate as E
 import rank as R
-from common import CACHE, by_title, by_url, notes, questions
+from common import CACHE, by_title, by_url, interval, notes, questions
 from round2 import QWEN, Q, Qp, bm25, dense_questions, labels, qs, question_texts
 
 T = [n["title"] for n in notes()]
 IDX = {t: i for i, t in enumerate(T)}
 
 
-def row(name, s, ranked=None):
+def row(name, s, ranked=None, base=None):
+    """Prints a method on the development questions, and with `base` (a ranking) its gain in nDCG on that with a 95% interval."""
     r = ranked or R.ranked(s)
     out = []
     for u in ("chat", "debate"):
         m = E.measure(r, u)
         out.append("%s @3 %.3f @5 %.3f @8 %.3f ndcg %.3f" % (u, *[np.mean([x[f] for x in m]) for f in ("hit3", "hit5", "hit", "ndcg")]))
+        if base:
+            out[-1] += " (%+.3f, %+.3f to %+.3f)" % interval([x["ndcg"] - y["ndcg"] for x, y in zip(m, E.measure(base, u))])
     print(f"{name[:46]:46}", "   ".join(out), flush=True)
     return r
 

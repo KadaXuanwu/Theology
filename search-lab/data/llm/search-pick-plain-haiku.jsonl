@@ -708,3 +708,31 @@
 {"id": "p078", "model": "claude-haiku-5-5", "in": 26162, "cached": 25568, "out": 241, "ms": 1859, "turns": 1, "tools": 0, "json": {"notes": [], "people_and_terms": []}}
 {"id": "p079", "model": "claude-haiku-5-5", "in": 26159, "cached": 25568, "out": 237, "ms": 1922, "turns": 1, "tools": 0, "json": {"notes": [], "people_and_terms": []}}
 {"id": "p080", "model": "claude-haiku-5-5", "in": 26143, "cached": 25568, "out": 294, "ms": 2035, "turns": 1, "tools": 0, "json": {"notes": [97], "people_and_terms": []}}
+{"id": "f053", "model": "claude-haiku-5-5", "in": 26210, "cached": 0, "out": 411, "ms": 2791, "turns": 1, "tools": 0, "json": {"notes": [19, 55, 59], "people_and_terms": []}}
+{"id": "f055", "model": "claude-haiku-5-5", "in": 26203, "cached": 25568, "out": 414, "ms": 2711, "turns": 1, "tools": 0, "json": {"notes": [19, 4], "people_and_terms": []}}
+{"id": "f060", "model": "claude-haiku-5-5", "in": 26223, "cached": 25568, "out": 386, "ms": 2738, "turns": 1, "tools": 0, "json": {"notes": [31, 97], "people_and_terms": []}}
+{"id": "f054", "model": "claude-haiku-5-5", "in": 26215, "cached": 25568, "out": 467, "ms": 2951, "turns": 1, "tools": 0, "json": {"notes": [10, 61, 55], "people_and_terms": []}}
+{"id": "f059", "model": "claude-haiku-5-5", "in": 26218, "cached": 25568, "out": 497, "ms": 2905, "turns": 1, "tools": 0, "json": {"notes": [97, 29, 39, 48, 18], "people_and_terms": []}}
+{"id": "f061", "model": "claude-haiku-5-5", "in": 26205, "cached": 25568, "out": 555, "ms": 3803, "turns": 1, "tools": 0, "json": {"notes": [18, 31, 60], "people_and_terms": []}}
+{"id": "f058", "model": "claude-haiku-5-5", "in": 26215, "cached": 25568, "out": 748, "ms": 4031, "turns": 1, "tools": 0, "json": {"notes": [73, 33, 59, 53, 87], "people_and_terms": ["Codex Sinaiticus"]}}
+{"id": "f056", "model": "claude-haiku-5-5", "in": 26223, "cached": 25568, "out": 719, "ms": 4239, "turns": 1, "tools": 0, "json": {"notes": [53, 92], "people_and_terms": []}}
+{"id": "f057", "model": "claude-haiku-5-5", "in": 26216, "cached": 25568, "out": 937, "ms": 5305, "turns": 1, "tools": 0, "json": {"notes": [46, 44, 60], "people_and_terms": ["toll-houses"]}}
+{"id": "f062", "model": "claude-haiku-5-5", "in": 26223, "cached": 25568, "out": 338, "ms": 2396, "turns": 1, "tools": 0, "json": {"notes": [], "people_and_terms": []}}
+{"id": "f063", "model": "claude-haiku-5-5", "in": 26207, "cached": 25568, "out": 481, "ms": 3026, "turns": 1, "tools": 0, "json": {"notes": [43], "people_and_terms": []}}
+{"id": "f071", "model": "claude-haiku-5-5", "in": 26190, "cached": 25568, "out": 214, "ms": 1835, "turns": 1, "tools": 0, "json": {"notes": [], "people_and_terms": []}}
+{"id": "f064", "model": "claude-haiku-5-5", "in": 26198, "cached": 25568, "out": 234, "ms": 1971, "turns": 1, "tools": 0, "json": {"notes": [], "people_and_terms": []}}
+{"id": "f066", "model": "claude-haiku-5-5", "in": 26222, "cached": 25568, "out": 407, "ms": 2702, "turns": 1, "tools": 0, "json": {"notes": [59, 31], "people_and_terms": []}}
+{"id": "f065", "model": "claude-haiku-5-5", "in": 26215, "cached": 25568, "out": 478, "ms": 3035, "turns": 1, "tools": 0, "json": {"notes": [59, 60, 51, 38, 30], "people_and_terms": []}}
+{"id": "f070", "model": "claude-haiku-5-5", "in": 26206, "cached": 25568, "out": 428, "ms": 3178, "turns": 1, "tools": 0, "json": {"notes": [18, 39, 60, 62, 37], "people_and_terms": []}}
+{"id": "f069", "model": "claude-haiku-5-5", "in": 26239, "cached": 25568, "out": 542, "ms": 3432, "turns": 1, "tools": 0, "json": {"notes": [89, 83, 84, 23], "people_and_terms": []}}
+{"id": "f067", "model": "claude-haiku-5-5", "in": 26222, "cached": 25568, "out": 597, "ms": 3751, "turns": 1, "tools": 0, "json": {"notes": [1, 53], "people_and_terms": []}}
+{"id": "f068", "model": "claude-haiku-5-5", "in": 26206, "cached": 25568, "out": 656, "ms": 5089, "turns": 1, "tools": 0, "json": {"notes": [59, 55], "people_and_terms": []}}
+{"id": "f072", "model": "claude-haiku-5-5", "in": 26224, "cached": 25568, "out": 447, "ms": 2964, "turns": 1, "tools": 0, "json": {"notes": [64, 31, 51, 48], "people_and_terms": []}}
+{"id": "f073", "model": "claude-haiku-5-5", "in": 26219, "cached": 25568, "out": 360, "ms": 2482, "turns": 1, "tools": 0, "json": {"notes": [], "people_and_terms": ["Josaphat", "Buddha"]}}
+{"id": "f076", "model": "claude-haiku-5-5", "in": 26220, "cached": 25568, "out": 302, "ms": 2292, "turns": 1, "tools": 0, "json": {"notes": [4, 37, 5], "people_and_terms": []}}
+{"id": "f075", "model": "claude-haiku-5-5", "in": 26236, "cached": 25568, "out": 595, "ms": 3082, "turns": 1, "tools": 0, "json": {"notes": [97, 48], "people_and_terms": ["Padre Pio", "stigmata"]}}
+{"id": "f078", "model": "claude-haiku-5-5", "in": 26229, "cached": 25568, "out": 497, "ms": 3134, "turns": 1, "tools": 0, "json": {"notes": [97, 62], "people_and_terms": []}}
+{"id": "f074", "model": "claude-haiku-5-5", "in": 26215, "cached": 25568, "out": 603, "ms": 3548, "turns": 1, "tools": 0, "json": {"notes": [10, 55, 12, 61], "people_and_terms": ["Jephthah", "Hebrews 11"]}}
+{"id": "f077", "model": "claude-haiku-5-5", "in": 26219, "cached": 25568, "out": 533, "ms": 4052, "turns": 1, "tools": 0, "json": {"notes": [97, 48, 45], "people_and_terms": []}}
+{"id": "f080", "model": "claude-haiku-5-5", "in": 26235, "cached": 25568, "out": 679, "ms": 4216, "turns": 1, "tools": 0, "json": {"notes": [4, 37, 5, 3], "people_and_terms": []}}
+{"id": "f079", "model": "claude-haiku-5-5", "in": 26229, "cached": 25568, "out": 915, "ms": 4770, "turns": 1, "tools": 0, "json": {"notes": [31, 60, 95, 4, 74, 33], "people_and_terms": ["Lorenzo Valla", "Donation of Constantine"]}}
