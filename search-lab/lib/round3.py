@@ -84,7 +84,7 @@ if __name__ == "__main__":
             row(f"walk over the links, {a}", x)
             row(f"  added to the score", D + 0.3 * R.norm(np.log(x + 1e-6)))
     if "rerank" in want:
-        for m in [x for x in want if "/" in x] or ("BAAI/bge-reranker-base", "hindsight-ai/hs-rerank-1", "Alibaba-NLP/gte-reranker-modernbert-base", "BAAI/bge-reranker-v2-m3", "mixedbread-ai/mxbai-rerank-large-v2", "Qwen/Qwen3-Reranker-0.6B"):
+        for m in [x for x in want if "/" in x] or ("BAAI/bge-reranker-base", "hindsight-ai/hs-rerank-1", "Alibaba-NLP/gte-reranker-modernbert-base", "BAAI/bge-reranker-v2-m3", "mixedbread-ai/mxbai-rerank-large-v2"):
             try:
                 s = R.rerank(m, Q, D, depth=20)
             except Exception as e:
@@ -93,7 +93,7 @@ if __name__ == "__main__":
             row(f"{m.split('/')[1]}", s)
             row("  added to the first score", np.where(s > -1e8, R.norm(D) + 0.5 * R.norm(s), -1e9))
     if "late" in want:
-        for m in ("lightonai/GTE-ModernColBERT-v1", "Linkup-Platform/linkup-racine-late"):
+        for m in ("lightonai/GTE-ModernColBERT-v1",):
             p, q = late(m)
             row(m.split("/")[1], p)
             row("  + questions", R.norm(p) + R.norm(q))

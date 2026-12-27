@@ -116,7 +116,7 @@ def _():
     return R.ranked(x)
 
 
-for _m, _label in (("BAAI/bge-reranker-base", "bge-base"), ("BAAI/bge-reranker-v2-m3", "bge-v2-m3"), ("Qwen/Qwen3-Reranker-0.6B", "qwen-0.6b")):
+for _m, _label in (("BAAI/bge-reranker-base", "bge-base"), ("BAAI/bge-reranker-v2-m3", "bge-v2-m3"), ("Alibaba-NLP/gte-reranker-modernbert-base", "gte-modernbert"), ("hindsight-ai/hs-rerank-1", "hs-1")):
     def _f(m=_m):
         s = R.rerank(m, Q, mix(), depth=20)
         return R.ranked(np.where(s > -1e8, R.norm(mix()) + 0.5 * R.norm(s), -1e9))

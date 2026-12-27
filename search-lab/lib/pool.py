@@ -13,7 +13,9 @@ import numpy as np
 import rank as R
 from common import CACHE, notes, query_text, questions
 
-qs = questions()
+file = CACHE / "pool.json"
+pool = json.loads(file.read_text(encoding="utf-8")) if file.exists() else {}
+qs = [q for q in questions() if q["id"] not in pool]
 Q = [query_text(q) for q in qs]
 Qp = [query_text(q, "plain") for q in qs]
 docs = [R.fields(n) for n in notes()]
@@ -33,7 +35,6 @@ print("reranked", flush=True)
 
 base = json.loads((CACHE / "baseline.json").read_text(encoding="utf-8"))
 core = R.core_mask()
-pool = {}
 for i, q in enumerate(qs):
     found = set(base[q["id"]]["sent"])
     for name, m in mats.items():
@@ -42,6 +43,6 @@ for i, q in enumerate(qs):
         found |= {notes()[j]["title"] for j in order[:8] if s[j] > 0 or name == "reranked"}
         found |= {notes()[j]["title"] for j in [j for j in order if core[j]][:8] if s[j] > 0}
     pool[q["id"]] = sorted(found)
-(CACHE / "pool.json").write_text(json.dumps(pool, ensure_ascii=False), encoding="utf-8")
+file.write_text(json.dumps(pool, ensure_ascii=False), encoding="utf-8")
 n = [len(p) for p in pool.values()]
 print(f"{len(pool)} questions, {np.mean(n):.1f} notes each, {max(n)} at most")

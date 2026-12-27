@@ -5,6 +5,7 @@ who does not know which search it was reads every answer against the notes.
     python lib/answers.py judge             the verdicts, data/llm/answers-judged.jsonl
     python lib/answers.py table             the numbers of the report
     ... --run 2 / --run 3                   repeats on a sample of 40 questions
+    ... --run dev                           80 development questions, to choose what is sent
 """
 
 import json
@@ -25,9 +26,12 @@ OUT = DATA / "llm"
 WAYS = {
     "today": "The live chat: eight notes in full and a line for every note",
     "full": "The new ranking, five notes in full and a list of the next twelve",
-    "passages": "The new ranking, six notes as description and best passages, and a list of the next twelve",
-    "keywords": "bm25+questions, sent like `passages`, passages chosen by keywords: nothing to call but the answering model",
+    "full3": "The new ranking, three notes in full and a list of the next twelve",
+    "long": "The new ranking, five notes as description and best passages, up to 6,000 characters each, and the list",
+    "passages": "The new ranking, six notes as description and best passages, up to 2,800 characters each, and the list",
+    "keywords": "bm25+questions, five notes in full and the list: nothing to call but the answering model",
 }
+FINAL = ["today", "full", "full3", "long", "keywords"]  # chosen on 80 development questions, see REPORT.md
 
 
 def passage_keywords():
@@ -49,8 +53,10 @@ def prompts(ids):
         q = qs[i]
         out["today", id] = {**today[id], "used": [by_url()[u]["title"] for u in today[id]["used"]]}
         out["full", id] = S.chat_prompt(q, best[i], vec[i], full=True, k=5)
+        out["full3", id] = S.chat_prompt(q, best[i], vec[i], full=True, k=3)
+        out["long", id] = S.chat_prompt(q, best[i], vec[i] + 0.02 * words[i], k=5, budget=6000)
         out["passages", id] = S.chat_prompt(q, best[i], vec[i] + 0.02 * words[i], k=6)
-        out["keywords", id] = S.chat_prompt(q, plain[i], words[i], k=6)
+        out["keywords", id] = S.chat_prompt(q, plain[i], words[i], full=True, k=5)
     return out
 
 
@@ -62,8 +68,8 @@ def talk(q, asked):
 
 
 def chosen(run, use="chat"):
-    ids = [q["id"] for q in questions() if q["use"] == use and q["split"] == "test"]
-    return ids if run == "1" else sorted(random.Random(5).sample(ids, 40))
+    ids = [q["id"] for q in questions() if q["use"] == use and q["split"] == ("dev" if run == "dev" else "test")]
+    return ids if run == "1" else sorted(random.Random(5).sample(ids, 80 if run == "dev" else 40))
 
 
 def answer(run):
@@ -72,6 +78,8 @@ def answer(run):
     by = {q["id"]: q for q in qs}
     jobs = []
     for (way, id), p in ps.items():
+        if run != "dev" and way not in FINAL:
+            continue
         # The part that is the same for every question goes into the system prompt, where it is cached.
         cut = p["context"].find("## Full text of the most relevant notes") if way == "today" else 0
         jobs.append({"id": f"{way}/{id}", "model": "haiku", "effort": "low", "system": p["system"] + "\n\n" + p["context"][:cut], "prompt": p["context"][cut:] + "\n\n---\n\n" + talk(by[id], p["question"]),
@@ -126,9 +134,9 @@ def verdicts(run="1"):
     return out
 
 
-def table():
+def table(run="1"):
     import re
-    v, res = verdicts(), llm.load(OUT / "answers.jsonl")
+    v, res = verdicts(run), llm.load(OUT / f"answers{'' if run == '1' else '-r' + run}.jsonl")
     ids = sorted({id for _, id in v})
     out = {}
     print(f"{'':10} {'tokens':>7} | covered: right, right or partly, supported, names a right note, wrong note | not covered: says so")
@@ -141,6 +149,8 @@ def table():
                "gain_right": interval([(v[w, i]["right"] == 2) - (v["today", i]["right"] == 2) * 1.0 for i in ids]), "right_all": f(ids, lambda x: x["right"] == 2), "n": [len(c), len(u)]}
         out[w] = {k: ([round(float(y), 4) for y in x] if isinstance(x, (tuple, list)) else round(float(x))) for k, x in row.items()}
         print(w, json.dumps(out[w]))
+    if run != "1":
+        return
     (DATA / "results-answers.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     for run in ("2", "3"):
         vr = verdicts(run)
@@ -151,4 +161,4 @@ def table():
 
 if __name__ == "__main__":
     run = arg("--run", "1")
-    {"answer": lambda: answer(run), "judge": lambda: judge(run), "table": table}[sys.argv[1]]()
+    {"answer": lambda: answer(run), "judge": lambda: judge(run), "table": lambda: table(run)}[sys.ar

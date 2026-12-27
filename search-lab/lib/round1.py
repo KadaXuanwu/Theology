@@ -16,7 +16,7 @@ core = R.core_mask()
 M = {}
 M["bm25 (title 4, tags 3, k1 2)"] = R.BM25F(docs, {"title": 4, "tags": 3, "body": 1}, k1=2.0, b=0.6).scores(Q)
 MODELS = ["sentence-transformers/all-MiniLM-L6-v2", "BAAI/bge-small-en-v1.5", "BAAI/bge-m3", "Qwen/Qwen3-Embedding-0.6B", "microsoft/harrier-oss-v1-0.6b",
-          "google/embeddinggemma-2", "Linkup-Platform/linkup-racine-dense", "Snowflake/snowflake-arctic-embed-m-v2.0", "Qwen/Qwen3-Embedding-4B"]
+          "google/embeddinggemma-2", "Snowflake/snowflake-arctic-embed-m-v2.0", "Qwen/Qwen3-Embedding-4B"]
 for m in MODELS:
     try:
         M[m.split("/")[1]] = R.dense_passages(m, Q, batch=8 if "4B" in m else 32)

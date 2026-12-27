@@ -3,6 +3,7 @@
 Embeddings and scores are kept in .cache/, by the hash of the model and of the texts, so a second run costs nothing.
 """
 
+import json
 import re
 from collections import Counter
 from functools import lru_cache
@@ -228,18 +229,23 @@ def rerank(name, queries, scores, depth=30, text="passages", batch=32):
                 doc = whole(n, 3000)
             pairs.append((query[:1500], doc))
             where.append((q, i))
-    file = CACHE / "emb" / f"rerank-{digest(name, *[a + b for a, b in pairs])}.npy"
-    if file.exists():
-        s = np.load(file)
-    else:
+    file = CACHE / "emb" / f"rerank-{name.replace('/', '_')}.json"  # one score for each pair, so new questions add to it
+    known = json.loads(file.read_text(encoding="utf-8")) if file.exists() else {}
+    keys = [digest(a, b) for a, b in pairs]
+    todo = [i for i, k in enumerate(keys) if k not in known]
+    if todo:
         import torch
         from sentence_transformers import CrossEncoder
         _models.clear()
         torch.cuda.empty_cache()
         m = CrossEncoder(name, device="cuda", cache_folder=str(CACHE / "hf"), max_length=512 if name == "BAAI/bge-reranker-base" else 1024, model_kwargs={"dtype": "float16"})
-        s = np.asarray(m.predict(pairs, batch_size=batch, show_progress_bar=False, activation_fn=torch.nn.Identity()), np.float32)
-        file.parent.mkdir(exist_ok=True)
-        np.save(file, s)
+        for b in range(0, len(todo), 2000):
+            part = todo[b:b + 2000]
+            s = m.predict([pairs[i] for i in part], batch_size=batch, show_progress_bar=False, activation_fn=torch.nn.Identity())
+            known.update({keys[i]: round(float(v), 4) for i, v in zip(part, s)})
+            file.parent.mkdir(exist_ok=True)
+            file.write_text(json.dumps(known), encoding="utf-8")
+    s = [known[k] for k in keys]
     out = np.full_like(scores, -1e9)
     for (q, i), v in zip(where, s):
         out[q, i] = v
