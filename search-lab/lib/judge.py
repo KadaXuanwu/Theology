@@ -75,7 +75,7 @@ def core_jobs(qs, pool, tag, seed, model, batch=BATCH):
             part = qs[b:b + batch]
             asked = "\n\n".join(f"{show(q)}\nCHECK: {', '.join(str(x) for x in sorted(num[t] for t in pool.get(q['id'], []) if t in num)) or 'none proposed'}" for q in part)
             id = f"{tag}-s{s}-{llm_id(part)}"
-            jobs.append({"id": id, "model": model, "effort": "medium", "system": RULES, "prompt": f"# Notes\n\n{text}\n\n# Messages\n\n{asked}\n\nJSON:", "meta": {"qs": [q["id"] for q in part]}})
+            jobs.append({"id": id, "model": model, "effort": "medium", "system": f"{RULES}\n\n# Notes\n\n{text}", "prompt": f"# Messages\n\n{asked}\n\nJSON:", "meta": {"qs": [q["id"] for q in part]}})
             keys[id] = {i: t for t, i in num.items()}
     return jobs, keys
 
@@ -129,12 +129,12 @@ OUT = DATA / "llm"
 
 
 def first():
+    """The questions of questions.json, then those of followups.json, which could only be written after the first."""
     pool = json.loads((CACHE / "pool.json").read_text(encoding="utf-8"))
-    qs = questions()
-    done = json.loads((DATA / "judged-refs.json").read_text(encoding="utf-8")) if (DATA / "judged-refs.json").exists() else {}
-    cj, ck = core_jobs(qs, pool, "j1", 1, "opus")
-    rj, rk = ref_jobs(qs, pool, "j1", 1, "opus")
-    save(cj + rj, {**ck, **rk}, "judge-1", pool)
+    for tag, group in (("j1", [q for q in questions() if q["id"][0] != "f"]), ("j1f", [q for q in questions() if q["id"][0] == "f"])):
+        cj, ck = core_jobs(group, pool, tag, 1, "opus")
+        rj, rk = ref_jobs(group, pool, tag, 1, "opus")
+        save(cj + rj, {**ck, **rk}, "judge-1", pool)
 
 
 def save(jobs, keys, name, pool):

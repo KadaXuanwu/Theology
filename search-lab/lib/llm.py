@@ -7,6 +7,7 @@ and the tool calls of each answer are kept, and `check()` fails if a call used o
 Each result is appended to a .jsonl file the moment it comes in, and a job whose id is in the file is not run again.
 """
 
+import hashlib
 import json
 import re
 import subprocess
@@ -22,7 +23,12 @@ _lock = threading.Lock()
 
 
 def call(prompt, system="You are a careful assistant.", model="opus", effort=None, timeout=900):
-    cmd = ["claude", "-p", "--model", model, "--tools", "", "--system-prompt", system, "--setting-sources", "",
+    # A system prompt is cached between calls and the message is not, so what many calls share belongs in it. It goes
+    # through a file because a command line on Windows holds 32,000 characters.
+    f = WORK / f"system-{hashlib.sha1(system.encode()).hexdigest()[:16]}.txt"
+    if not f.exists():
+        f.write_text(system, encoding="utf-8")
+    cmd = ["claude", "-p", "--model", model, "--tools", "", "--system-prompt-file", str(f), "--setting-sources", "",
            "--strict-mcp-config", "--no-session-persistence", "--output-format", "json"]
     if effort:
         cmd += ["--effort", effort]
@@ -84,8 +90,31 @@ def run(jobs, out, workers=6, parse=False, tries=3, quiet=False):
                 time.sleep(20 * (n + 1))
         raise RuntimeError(f"{job['id']}: {err}")
 
-    with ThreadPoolExecutor(workers) as pool:
-        futures = [pool.submit(one, j) for j in todo]
+    # One call for each long system prompt goes ahead and fills the cache for the others.
+    first, warm = {}, threading.Event()
+    for j in todo:
+        if len(j.get("system", "")) > 20000:
+            first.setdefault(j["system"], j["id"])
+    ahead = [j for j in todo if j["id"] in first.values()]
+    rest = [j for j in todo if j["id"] not in first.values()]
+    left = [len(ahead)]
+
+    def led(job):
+        try:
+            return one(job)
+        finally:
+            with _lock:
+                left[0] -= 1
+                if left[0] == 0:
+                    warm.set()
+
+    def follow(job):
+        if ahead:
+            warm.wait()
+        return one(job)
+
+    with ThreadPoolExecutor(max(workers, len(ahead) + 1)) as pool:
+        futures = [pool.submit(led, j) for j in ahead] + [pool.submit(follow, j) for j in rest]
         for i, f in enumerate(as_completed(futures), 1):
             try:
                 r = f.result()

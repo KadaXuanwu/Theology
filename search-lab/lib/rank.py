@@ -51,38 +51,63 @@ def whole(n, limit=None):
 
 # Keywords
 
+@lru_cache(200000)
+def _tok_cached(text, tok):
+    return tuple(tok(text))
+
+
+_field_cache = {}
+
+
+def _field_matrix(texts, vocab_key, tok):
+    """Counts of every word in one field of every note, as a sparse matrix over a vocabulary shared by all fields."""
+    key = (digest(*texts), tok.__name__)
+    if key not in _field_cache:
+        rows, cols, vals = [], [], []
+        for i, t in enumerate(texts):
+            for w, c in Counter(_tok_cached(t, tok)).items():
+                rows.append(i), cols.append(_vocab.setdefault(w, len(_vocab))), vals.append(c)
+        _field_cache[key] = (rows, cols, vals)
+    return _field_cache[key]
+
+
+_vocab = {}
+
+
 class BM25F:
     """BM25 over weighted fields: the counts are summed over the fields before they are saturated."""
 
-    def __init__(self, docs, weights, k1=1.2, b=0.6, tok=tokens):
-        self.k1, self.tok = k1, tok
-        self.tf, df = [], Counter()
-        lens = {f: np.array([len(tok(d.get(f, ""))) for d in docs], float) for f in weights}
-        avg = {f: max(l.mean(), 1e-9) for f, l in lens.items()}
-        for i, d in enumerate(docs):
-            tf = Counter()
-            for f, w in weights.items():
-                bf = b if f == "body" else 0.3 if b else 0
-                norm = 1 - bf + bf * lens[f][i] / avg[f]
-                for t, c in Counter(tok(d.get(f, ""))).items():
-                    tf[t] += w * c / norm
-            self.tf.append(tf)
-            df.update(tf.keys())
-        N = len(docs)
-        self.idf = {t: np.log(1 + (N - c + 0.5) / (c + 0.5)) for t, c in df.items()}
-        self.post = {}
-        for i, tf in enumerate(self.tf):
-            for t, v in tf.items():
-                self.post.setdefault(t, []).append((i, v * (k1 + 1) / (v + k1)))
-        self.n = N
+    def __init__(self, docs, weights, k1=1.2, b=0.6, b_short=0.3, tok=tokens):
+        from scipy.sparse import csr_matrix
+        self.tok = tok
+        weights = {f: w for f, w in weights.items() if w}
+        parts = {f: _field_matrix([d.get(f, "") for d in docs], None, tok) for f in weights}
+        N, V, total = len(docs), len(_vocab), None
+        for f, w in weights.items():
+            r, c, v = parts[f]
+            m = csr_matrix((np.array(v, np.float32), (r, c)), shape=(N, V))
+            lens = np.asarray(m.sum(1)).ravel()
+            bf = b if f in ("body", "questions") else b_short
+            nrm = 1 - bf + bf * lens / max(lens.mean(), 1e-9)
+            m = m.multiply((w / np.maximum(nrm, 1e-9))[:, None]).tocsr()
+            total = m if total is None else total + m
+        total = total.tocsr()
+        df = np.asarray((total > 0).sum(0)).ravel()
+        self.idf = np.log(1 + (N - df + 0.5) / (df + 0.5))
+        total.data = total.data * (k1 + 1) / (total.data + k1)
+        self.m = total.multiply(self.idf[None, :]).tocsr().T.tocsr()
+        self.V = V
 
-    def scores(self, queries, weigh=None):
-        out = np.zeros((len(queries), self.n), np.float32)
-        for q, text in enumerate(queries):
-            for t, c in Counter(self.tok(text)).items():
-                for i, v in self.post.get(t, ()):
-                    out[q, i] += self.idf[t] * v * (weigh(t) if weigh else 1)
-        return out
+    def scores(self, queries):
+        from scipy.sparse import csr_matrix
+        r, c, v = [], [], []
+        for i, text in enumerate(queries):
+            for w, n in Counter(_tok_cached(text, self.tok)).items():
+                j = _vocab.get(w)
+                if j is not None and j < self.V:
+                    r.append(i), c.append(j), v.append(1.0)
+        q = csr_matrix((v, (r, c)), shape=(len(queries), self.V))
+        return np.asarray((q @ self.m).todense(), np.float32)
 
 
 # Vectors

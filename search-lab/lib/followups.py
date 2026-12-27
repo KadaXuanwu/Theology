@@ -44,5 +44,14 @@ for b in range(0, len(parents), 8):
         out.append({"id": f"f{len(out) + 1:03d}", "split": q["split"], "use": "chat", "kind": "follow-up", "seen": "conversation", "persona": q["persona"],
                     "theme": q["theme"], "job": f"parent {q['id']}", "q": text if isinstance(text, str) else text["q"],
                     "history": q["history"] + [{"role": "user", "text": q["q"]}, {"role": "assistant", "text": answers[q["id"]]["text"]}], "page": None})
+
+# The first judging found the debate set short of messages that the vault does not cover, so twelve more were written, by a
+# writer who was shown nothing.
+extra = llm.run([{"id": "debate-extra", "model": "opus", "effort": "medium", "system": "You write realistic messages that real people would type.",
+                  "prompt": "You argue with a Christian in an online chat about whether Christianity is true. Write 12 messages of one to three sentences. Each presses one narrow point that a general website of arguments for and against Christianity would hardly have an article on: one odd verse, one rite, one doctrine that only some churches hold, one modern movement, one saint's story, one later legend, one other religion's rival claim. No two on one subject. "
+                            'Answer with JSON only: a list of {"q": "...", "theme": "..."}.'}], DATA / "llm" / "followups-raw.jsonl", parse=True)["debate-extra"]["json"]
+for i, x in enumerate(extra):
+    out.append({"id": f"f{len(out) + 1:03d}", "split": "test" if i % 2 else "dev", "use": "debate", "kind": "close but not covered", "seen": "nothing", "persona": "mixed",
+                "theme": x["theme"], "job": f"debate-extra#{i}", "q": x["q"], "history": [], "page": None})
 (DATA / "followups.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
-print(len(out), "follow-ups")
+print(len(out), "follow-ups and extra messages")
