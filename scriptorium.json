@@ -3,6 +3,7 @@
     "plugins": { "claude": { "allowedTools": ["Bash(curl:*)", "WebFetch", "WebSearch"] } },
     "commands": ["npm"],
     "port": 8773,
+    "runCap": 0,
     "complexities": {
         "sourcing": {
             "description": "a node to source (source-node skill): research, verify and write it to sourced",
