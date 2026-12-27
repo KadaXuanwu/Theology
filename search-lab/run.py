@@ -65,4 +65,7 @@ for use in ("chat", "debate", "chat-de", "chat-real"):
         out.setdefault(use, {})[n] = {"asks": METHODS[n]["asks"], "n": len(rows), **{k: [round(float(y), 4) for y in v] for k, v in f.items()}, "gain_ndcg": [round(float(y), 4) for y in gain], "gain_hit": [round(float(y), 4) for y in gh]}
         print(f"{n:34} {f['hit3'][0]:5.2f} {f['hit5'][0]:5.2f} {f['hit'][0]:7.3f} ({f['hit'][1]:.2f} to {f['hit'][2]:.2f}) {f['recall'][0]:9.2f} {f['ndcg'][0]:7.3f} ({f['ndcg'][1]:.2f} to {f['ndcg'][2]:.2f}) {gain[0]:+8.3f} ({gain[1]:+.2f} to {gain[2]:+.2f})")
 if split == "test":
-    (C.DATA / "results-search.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    f = C.DATA / "results-search.json"
+    kept = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    out = {u: {**kept.get(u, {}), **m} for u, m in out.items()}  # without --all, the rows of the language model methods stay
+    f.write_text(json.dumps(out, indent=1), encoding="utf-8")

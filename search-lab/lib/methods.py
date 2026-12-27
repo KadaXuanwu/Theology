@@ -21,6 +21,7 @@ GEMMA = "google/embeddinggemma-2"
 M3 = "BAAI/bge-m3"
 ARCTIC = "Snowflake/snowflake-arctic-embed-m-v2.0"
 QWEN4 = "Qwen/Qwen3-Embedding-4B"
+VOYAGE = "MongoDB/voyage-4-nano"
 METHODS = {}
 
 
@@ -57,7 +58,7 @@ def _():
 
 
 for _m, _label in (("sentence-transformers/all-MiniLM-L6-v2", "vectors MiniLM"), ("BAAI/bge-small-en-v1.5", "vectors bge-small"), (M3, "vectors bge-m3"), (ARCTIC, "vectors arctic-m-v2"),
-                   (GEMMA, "vectors gemma-2"), ("microsoft/harrier-oss-v1-0.6b", "vectors harrier-0.6b"), (QWEN, "vectors qwen-0.6b"), (QWEN4, "vectors qwen-4b")):
+                   (GEMMA, "vectors gemma-2"), (VOYAGE, "vectors voyage-4-nano"), ("microsoft/harrier-oss-v1-0.6b", "vectors harrier-0.6b"), (QWEN, "vectors qwen-0.6b"), (QWEN4, "vectors qwen-4b")):
     METHODS[_label] = {"run": lru_cache(lambda m=_m: passages_only(m, 8 if "4B" in m else 32)), "asks": "embedding", "idea": f"One vector for each passage, best passage counts ({_m})"}
 
 
@@ -97,7 +98,7 @@ def _():
     return R.ranked(R.rrf(bm25(), R.dense_passages(QWEN, Q)))
 
 
-for _m, _label in ((M3, "bge-m3"), (ARCTIC, "arctic-m-v2"), (GEMMA, "gemma-2"), (QWEN, "qwen-0.6b"), (QWEN4, "qwen-4b")):
+for _m, _label in ((M3, "bge-m3"), (ARCTIC, "arctic-m-v2"), (GEMMA, "gemma-2"), (VOYAGE, "voyage-4-nano"), (QWEN, "qwen-0.6b"), (QWEN4, "qwen-4b")):
     METHODS[f"{_label}+questions"] = {"run": lru_cache(lambda m=_m: R.ranked(dense(m, batch=8 if "4B" in m else 32))), "asks": "embedding", "idea": "Best passage plus best written question"}
     METHODS[f"{_label}+questions+bm25"] = {"run": lru_cache(lambda m=_m: R.ranked(mix(m, 8 if "4B" in m else 32))), "asks": "embedding", "idea": "The same plus 0.4 of the keyword score"}
 
@@ -156,11 +157,11 @@ def _():
 
 
 @lru_cache
-def rewritten():
+def rewritten(model="haiku"):
     """What a small model made of the message: one clear question, two to four searches, and the answer it would expect."""
-    r = L.results("rewrite")
+    r = L.results("rewrite", model)
     g = lambda f: [f(r[q["id"]]) if q["id"] in r else q["q"] for q in qs]
-    return g(lambda x: x["question"]), g(lambda x: "\n".join(x["queries"])), g(lambda x: x["answer"])
+    return g(lambda x: x["question"]), g(lambda x: chr(10).join(x["queries"])), g(lambda x: x["answer"])
 
 
 @lru_cache
@@ -169,8 +170,9 @@ def rewritten_words():
 
 
 @lru_cache
-def rewritten_vectors(model=QWEN):
-    return mix(model) + sum(dense(model, q=t) for t in rewritten()) + 0.4 * R.norm(bm25(True, q=[" ".join(x) for x in zip(*rewritten())]))
+def rewritten_vectors(model=QWEN, by="haiku"):
+    t = rewritten(by)
+    return mix(model) + sum(dense(model, q=x) for x in t) + 0.4 * R.norm(bm25(True, q=[" ".join(x) for x in zip(*t)]))
 
 
 @method("rewritten, bm25+questions", "language model", "Haiku rewrites the message as a clear question, searches and a drafted answer; all are searched by bm25+questions, with no vectors")
@@ -181,6 +183,20 @@ def _():
 @method("rewritten, vectors", "embedding and language model", "The same texts, each searched by qwen-0.6b+questions+bm25, scores added")
 def _():
     return R.ranked(rewritten_vectors())
+
+
+@method("rewritten by Qwen3-4B, vectors", "embedding and language model", "The same, but a small open model on this PC does the rewriting")
+def _():
+    return R.ranked(rewritten_vectors(by="open"))
+
+
+@method("rewritten, one short vector", "embedding and language model", "The mean of the four vectors, cut to 512 numbers, so one lookup in the index does")
+def _():
+    cut = lambda m: m[:, :512] / np.linalg.norm(m[:, :512], axis=1, keepdims=True)
+    ps, qt = R.passages(), question_texts()
+    e = cut(sum(R.embed(QWEN, t, query=True) for t in (Q, *rewritten())))
+    near = lambda items, size: R.norm(R.pool(e @ cut(R.embed(QWEN, [t for _, t in items], max_len=size)).T, [i for i, _ in items]))
+    return R.ranked(near(ps, 1024) + near(qt, 256) + 0.1 * R.norm(bm25(True)) + 0.1 * R.norm(bm25(True, q=[" ".join(x) for x in zip(*rewritten())])))
 
 
 def _words(j):

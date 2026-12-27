@@ -134,6 +134,8 @@ QUERY_PROMPT = {
     "Snowflake/snowflake-arctic-embed-m-v2.0": "query: ",
 }
 DTYPE = {"Qwen/Qwen3-Embedding-4B": "float16"}
+# A model that needs its authors' own code is loaded at the one version whose code was read.
+OWN_CODE = {"MongoDB/voyage-4-nano": "587d8d6dcaec029a9779c2098d6af020e4a07c01"}
 
 
 def embed(name, texts, query=False, max_len=1024, batch=32):
@@ -142,6 +144,8 @@ def embed(name, texts, query=False, max_len=1024, batch=32):
     if file.exists():
         return np.load(file)
     kw = {"model_kwargs": {"dtype": DTYPE[name]}} if name in DTYPE else {}
+    if name in OWN_CODE:
+        kw.update(trust_remote_code=True, revision=OWN_CODE[name])
     m = _st(name, **kw)
     if not name.startswith("minishlab"):
         m.max_seq_length = min(max_len, m.max_seq_length or max_len)
