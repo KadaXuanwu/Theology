@@ -155,11 +155,32 @@ def _():
     return listed(L.picked("pick-plain"), R.ranked(mix()))
 
 
-@method("message rewritten", "embedding and language model", "Haiku writes the message as a clear question and drafts an answer; both are searched with the message")
-def _():
+@lru_cache
+def rewritten():
+    """What a small model made of the message: one clear question, two to four searches, and the answer it would expect."""
     r = L.results("rewrite")
-    g = lambda f: [r[q["id"]][f] if q["id"] in r else q["q"] for q in qs]
-    return R.ranked(mix() + dense(q=g("question")) + dense(q=g("answer")))
+    g = lambda f: [f(r[q["id"]]) if q["id"] in r else q["q"] for q in qs]
+    return g(lambda x: x["question"]), g(lambda x: "\n".join(x["queries"])), g(lambda x: x["answer"])
+
+
+@lru_cache
+def rewritten_words():
+    return R.norm(bm25(True)) + sum(R.norm(bm25(True, q=t)) for t in rewritten())
+
+
+@lru_cache
+def rewritten_vectors(model=QWEN):
+    return mix(model) + sum(dense(model, q=t) for t in rewritten()) + 0.4 * R.norm(bm25(True, q=[" ".join(x) for x in zip(*rewritten())]))
+
+
+@method("rewritten, bm25+questions", "language model", "Haiku rewrites the message as a clear question, searches and a drafted answer; all are searched by bm25+questions, with no vectors")
+def _():
+    return R.ranked(rewritten_words())
+
+
+@method("rewritten, vectors", "embedding and language model", "The same texts, each searched by qwen-0.6b+questions+bm25, scores added")
+def _():
+    return R.ranked(rewritten_vectors())
 
 
 def _words(j):

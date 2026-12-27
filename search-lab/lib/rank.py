@@ -217,13 +217,13 @@ def rerank(name, queries, scores, depth=30, text="passages", batch=32):
     for i, t in passages(False):
         ps_by_note.setdefault(i, []).append(t)
     for q, query in enumerate(queries):
-        qt = set(tokens(query))
+        qt = set(_tok_cached(query, tokens))
         for i in top[q]:
             if scores[q, i] <= -1e8:
                 continue
             n = notes()[i]
             if text == "passages":
-                best = sorted(ps_by_note.get(i, []), key=lambda p: -len(qt & set(tokens(p))))[:3]
+                best = sorted(ps_by_note.get(i, []), key=lambda p: -len(qt & set(_tok_cached(p, tokens))))[:3]
                 doc = f"{n['title']}. {n['excerpt']}\n" + "\n".join(b[:700] for b in best)
             else:
                 doc = whole(n, 3000)

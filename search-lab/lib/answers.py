@@ -29,9 +29,11 @@ WAYS = {
     "full3": "The new ranking, three notes in full and a list of the next twelve",
     "long": "The new ranking, five notes as description and best passages, up to 6,000 characters each, and the list",
     "passages": "The new ranking, six notes as description and best passages, up to 2,800 characters each, and the list",
+    "rewrite-words": "Haiku rewrites the message first; bm25+questions on what it wrote, no vectors; five notes in full and the list",
+    "rewrite-vectors": "Haiku rewrites the message first; vectors, questions and keywords on what it wrote; five notes in full and the list",
     "keywords": "bm25+questions, five notes in full and the list: nothing to call but the answering model",
 }
-FINAL = ["today", "full", "full3", "long", "keywords"]  # chosen on 80 development questions, see REPORT.md
+FINAL = ["today", "full", "full3", "keywords", "rewrite-words", "rewrite-vectors"]  # chosen on 80 development questions, see REPORT.md
 
 
 def passage_keywords():
@@ -46,6 +48,7 @@ def prompts(ids):
     words = passage_keywords()
     best = METHODS["qwen-0.6b+questions+bm25"]["run"]()
     plain = METHODS["bm25+questions"]["run"]()
+    rw, rv = METHODS["rewritten, bm25+questions"]["run"](), METHODS["rewritten, vectors"]["run"]()
     asked = "\n".join(json.dumps(q, ensure_ascii=False) for q in qs if q["id"] in ids)
     today = {json.loads(x)["id"]: json.loads(x) for x in subprocess.run(["node", "lib/baseline.mjs", "--prompts"], input=asked, capture_output=True, text=True, encoding="utf-8", cwd=LAB, check=True).stdout.splitlines()}
     for id in ids:
@@ -54,6 +57,8 @@ def prompts(ids):
         out["today", id] = {**today[id], "used": [by_url()[u]["title"] for u in today[id]["used"]]}
         out["full", id] = S.chat_prompt(q, best[i], vec[i], full=True, k=5)
         out["full3", id] = S.chat_prompt(q, best[i], vec[i], full=True, k=3)
+        out["rewrite-words", id] = S.chat_prompt(q, rw[i], words[i], full=True, k=5)
+        out["rewrite-vectors", id] = S.chat_prompt(q, rv[i], vec[i], full=True, k=5)
         out["long", id] = S.chat_prompt(q, best[i], vec[i] + 0.02 * words[i], k=5, budget=6000)
         out["passages", id] = S.chat_prompt(q, best[i], vec[i] + 0.02 * words[i], k=6)
         out["keywords", id] = S.chat_prompt(q, plain[i], words[i], full=True, k=5)
@@ -78,7 +83,7 @@ def answer(run):
     by = {q["id"]: q for q in qs}
     jobs = []
     for (way, id), p in ps.items():
-        if run != "dev" and way not in FINAL:
+        if way not in (["today", "full", "full3", "long", "passages", "keywords"] if run == "dev" else FINAL):
             continue
         # The part that is the same for every question goes into the system prompt, where it is cached.
         cut = p["context"].find("## Full text of the most relevant notes") if way == "today" else 0
@@ -106,6 +111,8 @@ def judge(run):
     by = {q["id"]: q for q in qs}
     groups = {}
     for r in res.values():
+        if run != "dev" and r["way"] not in FINAL:
+            continue
         groups.setdefault(r["q"], {})[r["way"]] = r
     jobs = []
     for id, ans in sorted(groups.items()):
@@ -161,4 +168,4 @@ def table(run="1"):
 
 if __name__ == "__main__":
     run = arg("--run", "1")
-    {"answer": lambda: answer(run), "judge": lambda: judge(run), "table": lambda: table(run)}[sys.ar
+    {"answer": lambda: answer(run), "judge": lambda: judge(run), "table": lambda: table(run)}[sys.argv[1]]()

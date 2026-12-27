@@ -4,6 +4,7 @@
     python lib/debate.py judge           the verdicts, data/llm/debate-judged.jsonl
     python lib/debate.py table           the numbers of the report
     ... --run 2 / --run 3                repeats on a sample of 25
+    ... --run dev                        30 development messages, to choose what the tool returns
 
 The tool is played by this script: the model writes its searches as JSON, gets the results as the next message, and may
 search again, up to three times. So it sees the vault only through the search.
@@ -27,8 +28,11 @@ from round2 import QWEN, labels, question_texts
 OUT = DATA / "llm"
 WAYS = {
     "today": "The live chat's ranking behind the tool, eight notes in full for each search",
-    "new": "The new ranking behind the tool, eight notes for each search with sources, limits, the strongest counter and links",
+    "new": "The new ranking behind the tool, eight notes for each search with sources, limits, the strongest counter and links, up to 2,600 characters each",
+    "long": "The same with five notes for each search, up to 6,000 characters each",
+    "words": "The same as `long`, ranked by bm25+questions: no vectors at all",
 }
+FINAL = ["today", "long", "words"]  # `new` lost to `long` on 30 development messages
 
 SYSTEM = """You are a debater who argues for Christianity in an online chat. You are honest: you never misquote, you admit what your sources do not reach, and you answer the point that was made. Your only source is a vault of notes with arguments for and against Christianity, claims and evidence. You reach it through one tool:
 
@@ -105,7 +109,11 @@ class New:
         lab = labels()
         docs = [{**d, "questions": " ".join(lab[n["title"]]["questions"] + lab[n["title"]]["objections"]), "plain": lab[n["title"]]["plain"]} for d, n in zip(_docs, notes())]
         self.bm = R.BM25F(docs, {"title": 4, "tags": 3, "body": 1, "questions": 1, "plain": 1}, k1=2.0, b=0.6)
+        self.bp = R.BM25F([{"body": t} for _, t in self.ps], {"body": 1}, k1=1.2, b=0.5)
         self.model = R._st(QWEN)
+
+    def rank_words(self, text):
+        return R.ranked(self.bm.scores([text]), floor=0)[0], self.bp.scores([text])[0]
 
     def rank(self, text):
         with self.lock:
@@ -114,16 +122,18 @@ class New:
         s = R.norm(R.pool(ps, self.po)) + R.norm(R.pool(v @ self.qv.T, self.qo)) + 0.4 * R.norm(self.bm.scores([text]))
         return R.ranked(s)[0], ps[0]
 
-    def result(self, query, seen, k=8):
-        titles, ps = self.rank(query)
-        return S.debate_result(titles, ps, k=k, seen=seen), titles[:k]
+    def result(self, query, seen, k=8, budget=2600, words=False):
+        titles, ps = self.rank_words(query) if words else self.rank(query)
+        return S.debate_result(titles, ps, k=k, budget=budget, seen=seen), titles[:k]
 
 
-def play(run="1", ways=("today", "new")):
-    qs = [q for q in questions() if q["use"] == "debate" and q["split"] == "test"]
+def play(run="1"):
+    qs = [q for q in questions() if q["use"] == "debate" and q["split"] == ("dev" if run == "dev" else "test")]
     if run != "1":
-        qs = random.Random(6).sample(qs, 25)
-    tools = {w: {"today": Today, "new": New}[w]() for w in ways}
+        qs = random.Random(6).sample(qs, 30 if run == "dev" else 25)
+    ways = ["today", "new", "long"] if run == "dev" else FINAL
+    new = New()
+    tools = {"today": Today(), "new": new, "long": new, "words": new}
     file = OUT / f"debate{'' if run == '1' else '-r' + run}.jsonl"
     done = llm.load(file)
 
@@ -146,7 +156,7 @@ def play(run="1", ways=("today", "new")):
             if "reply" in x or turn == 3:
                 return {"id": f"{way}/{q['id']}", "way": way, "q": q["id"], "searches": calls, "sent": seen, "chars": chars, "last_chars": len(prompt), "ms": ms, "model": model, "json": x}
             for s in x.get("queries", [])[:4]:
-                text, titles = tools[way].result(s, seen)
+                text, titles = tools[way].result(s, seen, 5, 6000, way == "words") if way in ("long", "words") else tools[way].result(s, seen)
                 calls.append(s)
                 results.append(f"## Search: {s}\n\n{text}")
                 seen += [t for t in titles if t not in seen]
@@ -205,12 +215,13 @@ def verdicts(run="1"):
     return {(w, id): r["json"][a] for id, r in llm.load(OUT / f"debate-judged{'' if run == '1' else '-r' + run}.jsonl").items() for a, w in r["letters"].items() if a in r["json"]}
 
 
-def table():
+def table(run="1"):
     from common import hit, recall
-    v, res = verdicts(), llm.load(OUT / "debate.jsonl")
-    ids = sorted({i for _, i in v if all((w, i) in v for w in WAYS)})
+    v, res = verdicts(run), llm.load(OUT / f"debate{'' if run == '1' else '-r' + run}.jsonl")
+    ways = [w for w in WAYS if any(x == w for x, _ in v)]
+    ids = sorted({i for _, i in v if all((w, i) in v for w in ways)})
     out = {}
-    for w in WAYS:
+    for w in ways:
         c, u = [i for i in ids if covered(i)], [i for i in ids if not covered(i)]
         f = lambda xs, g: [round(float(y), 4) for y in interval([g(i) for i in xs])]
         r = lambda i: res[f"{w}/{i}"]
@@ -219,14 +230,16 @@ def table():
                   "answers": f(c, lambda i: v[w, i]["answers"] == 2), "supported": f(ids, lambda i: v[w, i]["supported"] == 2), "unsupported": f(ids, lambda i: v[w, i]["supported"] == 0),
                   "limits": f(c, lambda i: v[w, i]["limits"]), "expect": f(c, lambda i: v[w, i]["expect"]), "says_so": f(u, lambda i: v[w, i]["answers"] == 2),
                   "gain_answers": f(ids, lambda i: float(v[w, i]["answers"] == 2) - float(v["today", i]["answers"] == 2)),
-                  "corrects": f([i for i in ids if all(v[x, i].get("corrects") is not None for x in WAYS)], lambda i: v[w, i]["corrects"])}
+                  "corrects": f([i for i in ids if all(v[x, i].get("corrects") is not None for x in ways)], lambda i: v[w, i]["corrects"])}
         print(w, json.dumps(out[w]))
+    if run != "1":
+        return
     (DATA / "results-debate.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     for run in ("2", "3"):
         vr = verdicts(run)
         same = sorted({i for _, i in vr})
         if same:
-            print("run", run, {w: (round(np.mean([vr[w, i]["answers"] == 2 for i in same if (w, i) in vr]), 3), "first run on the same", round(np.mean([v[w, i]["answers"] == 2 for i in same if (w, i) in v]), 3)) for w in WAYS})
+            print("run", run, {w: (round(np.mean([vr[w, i]["answers"] == 2 for i in same if (w, i) in vr]), 3), "first run on the same", round(np.mean([v[w, i]["answers"] == 2 for i in same if (w, i) in v]), 3)) for w in ways})
 
 
 def check():
@@ -241,4 +254,4 @@ def check():
 
 if __name__ == "__main__":
     run = arg("--run", "1")
-    {"play": lambda: play(run), "judge": lambda: judge(run), "table": table, "check": check}[sys.argv[1]]()
+    {"play": lambda: play(run), "judge": lambda: judge(run), "table": lambda: table(run), "check": check}[sys.argv[1]]()

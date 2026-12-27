@@ -27,9 +27,19 @@ from methods import METHODS
 split = "test" if "--final" in sys.argv else "dev"
 chosen = {n: m for n, m in METHODS.items() if "--all" in sys.argv or "--found" in sys.argv or "language model" not in m["asks"]}
 runs = {}
+# A ranking is kept until the questions, the labels, the saved model answers or the methods change.
+state = C.digest(*[(C.DATA / f).read_text(encoding="utf-8") for f in ("questions.json", "followups.json", "public.json", "labels.json")],
+                 *[f"{f.name} {f.stat().st_size}" for f in sorted((C.DATA / "llm").glob("search-*.jsonl"))],
+                 *[(C.LAB / "lib" / f).read_text(encoding="utf-8") for f in ("methods.py", "rank.py", "round2.py", "round3.py", "round6.py", "llmsearch.py", "corpus.mjs")])
+(C.CACHE / "runs").mkdir(exist_ok=True)
 for n, m in chosen.items():
+    kept = C.CACHE / "runs" / f"{C.digest(state, n)}.json"
+    if kept.exists():
+        runs[n] = json.loads(kept.read_text(encoding="utf-8"))
+        continue
     try:
         runs[n] = m["run"]()
+        kept.write_text(json.dumps(runs[n], ensure_ascii=False), encoding="utf-8")
     except Exception as e:
         print(f"skipped {n}: {str(e)[:160]}", file=sys.stderr)
 
@@ -41,8 +51,10 @@ if "--found" in sys.argv:
     sys.exit()
 
 out = {}
-for use in ("chat", "debate", "chat-de"):
+for use in ("chat", "debate", "chat-de", "chat-real"):
     base = E.measure(runs["today"], use, split)
+    if not base:
+        continue
     print(f"\n{use}: {len(base)} covered questions, {'held out' if split == 'test' else 'development'}")
     print(f"{'method':34} {'in 3':>5} {'in 5':>5} {'in 8 (95% interval)':>22} {'all notes':>9} {'nDCG@8 (95% interval)':>24} {'nDCG gain on today':>24}")
     for n, r in runs.items():
