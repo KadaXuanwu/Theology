@@ -1,0 +1,54 @@
+{
+ "questions": 108,
+ "rewritten, vectors": {
+  "runs": [
+   {
+    "in5": 0.9722,
+    "ndcg": 0.823
+   },
+   {
+    "in5": 0.9722,
+    "ndcg": 0.815
+   },
+   {
+    "in5": 0.963,
+    "ndcg": 0.8115
+   }
+  ],
+  "same_of_5": 4.33
+ },
+ "rewritten, bm25+questions": {
+  "runs": [
+   {
+    "in5": 0.9352,
+    "ndcg": 0.7819
+   },
+   {
+    "in5": 0.9259,
+    "ndcg": 0.774
+   },
+   {
+    "in5": 0.9259,
+    "ndcg": 0.7773
+   }
+  ],
+  "same_of_5": 4.14
+ },
+ "model picks, then vectors": {
+  "runs": [
+   {
+    "in5": 0.9444,
+    "ndcg": 0.7762
+   },
+   {
+    "in5": 0.963,
+    "ndcg": 0.7962
+   },
+   {
+    "in5": 0.9537,
+    "ndcg": 0.7903
+   }
+  ],
+  "same_of_5": 4.19
+ }
+}

@@ -4,6 +4,7 @@
                                    and terms that any method found; then writes data/judgements.json
     python lib/judge.py --second   a second judge, apart from the first, on a sample; prints how often the two agree
     python lib/judge.py --topup    people and terms that a later method found and nobody has judged yet
+    python lib/judge.py --names    people and terms again, answered by title: see names()
 
 The 97 arguments, claims and evidence notes are read in full for every question, found or not, so a later method cannot be
 punished for finding one that nobody judged. The 681 people and terms are judged when a method finds them.
@@ -150,7 +151,8 @@ def save(jobs, keys, name, pool):
     return res
 
 
-def rebuild():
+def first_grades():
+    """The grades as the first judge gave them, and which people and terms it was asked about."""
     grades, roles, refs = defaultdict(dict), defaultdict(dict), defaultdict(set)
     for f in sorted(OUT.glob("judge-1*.jsonl")):
         keys = {k: {int(i): t for i, t in v.items()} for k, v in json.loads((OUT / f"{f.stem}-keys.json").read_text(encoding="utf-8")).items()}
@@ -163,6 +165,27 @@ def rebuild():
         for x in res.values():
             for q, ts in x.get("asked", {}).items():
                 refs[q] |= set(ts)
+    first_grades.roles = roles
+    return grades, refs
+
+
+def rebuild():
+    grades, refs = first_grades()
+    roles, changed = first_grades.roles, 0
+    for r in llm.load(OUT / "names.jsonl").values():
+        for q, marks in r["json"].items():
+            for t in r["near"].get(q, []):
+                m = re.match(r"\s*([0-3])\s*([aso]*)", str(marks.get(t, "")))
+                if not m:
+                    continue
+                g = int(m[1])
+                changed += (grades[q].get(t, 0) >= 2) != (g >= 2)
+                grades[q].pop(t, None), roles[q].pop(t, None)
+                if g:
+                    grades[q][t] = g
+                if g and m[2]:
+                    roles[q][t] = m[2]
+    print(changed, "grades moved across the line between 1 and 2 by the check by title")
     order = [q["id"] for q in questions()]
     dump = lambda f, d: (DATA / f).write_text("{\n" + ",\n".join(f"{json.dumps(q)}: {json.dumps(d[q], ensure_ascii=False)}" for q in order if q in d) + "\n}\n", encoding="utf-8")
     dump("judgements.json", {q: dict(sorted(grades.get(q, {}).items(), key=lambda x: (-x[1], x[0]))) for q in order})
@@ -180,6 +203,38 @@ def topup():
     print(n, "unjudged pairs in", len(rj), "calls")
     if rj:
         save(rj, rk, "judge-1-topup", pool)
+
+
+def names():
+    """In long lists of people and terms the judge sometimes wrote the number of the next note in the alphabet: Gary A. Rendsburg
+    for a question about Gary R. Habermas. So every person or term with a grade of 2 or 3, and its two neighbours in the list, is
+    judged again, and the answer names the note by its title. These grades replace the first ones."""
+    raw, _ = first_grades()
+    near = defaultdict(set)
+    for f in ("judge-1", "judge-1-topup"):
+        keys = json.loads((OUT / f"{f}-keys.json").read_text(encoding="utf-8"))
+        for id, r in llm.load(OUT / f"{f}.jsonl").items():
+            if "asked" not in r:
+                continue
+            k = {int(i): t for i, t in keys[id].items()}
+            at = {t: i for i, t in k.items()}
+            for q in r["qs"]:
+                for t in [t for t, g in raw.get(q, {}).items() if g >= 2 and t in at]:
+                    near[q] |= {k[i] for i in (at[t] - 1, at[t], at[t] + 1) if i in k}
+    qs = [q for q in questions() if near.get(q["id"])]
+    random.Random(3).shuffle(qs)
+    rules = RULES[:RULES.index("- Under each message")] + """- Under each message some notes are listed to CHECK, by title, in no order. Grade each of them, and no other.
+
+Answer with JSON only: {"<message id>": {"<exact title of the note>": <grade>, ...}, ...} with every message id once and every note listed for it, grade 0 too. For CHAT the grade is a number, for DEBATE a string such as "3a", "2so", "1" or "0"."""
+    jobs = []
+    for b in range(0, len(qs), 6):
+        part = qs[b:b + 6]
+        titles = sorted({t for q in part for t in near[q["id"]]})
+        text = "\n\n".join(f"## {t} ({by_title()[t]['section']})\n\n{by_title()[t]['text']}" for t in titles)
+        asked = "\n\n".join(f"{show(q)}\nCHECK: {'; '.join(sorted(near[q['id']]))}" for q in part)
+        jobs.append({"id": f"names-{llm_id(part)}", "model": "opus", "effort": "medium", "system": rules, "prompt": f"# Notes\n\nThese are short notes on people and terms. A note on a person or a term answers a message that asks about that person or term, or needs the term explained; it seldom answers anything else.\n\n{text}\n\n# Messages\n\n{asked}\n\nJSON:",
+                     "meta": {"near": {q["id"]: sorted(near[q["id"]]) for q in part}}})
+    llm.check(llm.run(jobs, OUT / "names.jsonl", workers=6, parse=True))
 
 
 def second():
@@ -224,6 +279,9 @@ if __name__ == "__main__":
         second()
     elif "--topup" in sys.argv:
         topup()
+        rebuild()
+    elif "--names" in sys.argv:
+        names()
         rebuild()
     elif "--rebuild" in sys.argv:
         rebuild()
