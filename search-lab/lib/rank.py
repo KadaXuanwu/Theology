@@ -142,7 +142,8 @@ def embed(name, texts, query=False, max_len=1024, batch=32):
         return np.load(file)
     kw = {"model_kwargs": {"dtype": DTYPE[name]}} if name in DTYPE else {}
     m = _st(name, **kw)
-    m.max_seq_length = min(max_len, m.max_seq_length or max_len)
+    if not name.startswith("minishlab"):
+        m.max_seq_length = min(max_len, m.max_seq_length or max_len)
     args = {}
     if query and name in QUERY_PROMPT:
         args["prompt"] = QUERY_PROMPT[name]
@@ -235,7 +236,7 @@ def rerank(name, queries, scores, depth=30, text="passages", batch=32):
         from sentence_transformers import CrossEncoder
         _models.clear()
         torch.cuda.empty_cache()
-        m = CrossEncoder(name, device="cuda", cache_folder=str(CACHE / "hf"), max_length=1024, model_kwargs={"dtype": "float16"})
+        m = CrossEncoder(name, device="cuda", cache_folder=str(CACHE / "hf"), max_length=512 if name == "BAAI/bge-reranker-base" else 1024, model_kwargs={"dtype": "float16"})
         s = np.asarray(m.predict(pairs, batch_size=batch, show_progress_bar=False, activation_fn=torch.nn.Identity()), np.float32)
         file.parent.mkdir(exist_ok=True)
         np.save(file, s)
