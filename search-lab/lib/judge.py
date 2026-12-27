@@ -1,0 +1,231 @@
+"""Which notes answer which question. The judges see the question and the notes in full, and not which method found what.
+
+    python lib/judge.py            every question against every argument, claim and evidence note, and against the people
+                                   and terms that any method found; then writes data/judgements.json
+    python lib/judge.py --second   a second judge, apart from the first, on a sample; prints how often the two agree
+    python lib/judge.py --topup    people and terms that a later method found and nobody has judged yet
+
+The 97 arguments, claims and evidence notes are read in full for every question, found or not, so a later method cannot be
+punished for finding one that nobody judged. The 681 people and terms are judged when a method finds them.
+"""
+
+import json
+import random
+import re
+import sys
+from collections import defaultdict
+
+import llm
+from common import CACHE, DATA, by_title, by_url, is_core, notes, questions
+
+SHARDS = 5
+BATCH = 10
+
+RULES = """You judge a search on a website of notes about arguments for and against Christianity. You get notes in full, each with a number, and then messages that readers typed. For each message, decide how well each note answers it.
+
+For a message in the site's chat (CHAT):
+3 = the note answers it. The reader gets the answer, or its main part, from what this note itself says.
+2 = the note gives a real part of the answer: one side of the matter, or evidence or a reply that bears directly on it.
+1 = the note touches the subject in passing. A sentence or two, or a neighbouring subject.
+0 = nothing for this reader.
+
+For a message to a debater who argues for Christianity and may only use these notes (DEBATE):
+3 = the note deals with this very objection or statement: with it the debater can answer on the point.
+2 = the note gives real help with the reply: evidence for it, a limit the debater must admit, or the objection to expect next.
+1 = in passing. 0 = nothing.
+After a DEBATE grade of 2 or 3 put letters for what the note gives: a = a reply or answer to the message, s = evidence or support for a reply, o = the objection itself in its strong form, or the next one to expect.
+
+How to judge:
+- Judge what the note says, not its title and not what you know. If the message asks about something specific and the notes only treat something near it, the grade is 1 or 0, however similar the words.
+- Take a message in its conversation and on its open page where these are given. A short or vague message means what a person in that place would most likely mean.
+- Several subjects in one message: a note that fully deals with one of the main ones gets 3.
+- A message with nothing to look up (a greeting, an insult, a request outside the subject) gets no notes at all.
+- Most messages have between zero and six notes with a grade of 2 or 3. Do not stretch.
+- Under each message some notes are listed to CHECK, because somebody proposed them, in no order. Some are right and many are wrong. Look at each one, and then add any other note above that deserves a grade.
+
+Answer with JSON only: {"<message id>": {"<note number>": <grade>, ...}, ...} with every message id once, leaving out notes with grade 0. For CHAT the grade is a number, for DEBATE a string such as "3a", "2so" or "1"."""
+
+
+def show(q):
+    out = [f"### {q['id']} ({'DEBATE' if q['use'] == 'debate' else 'CHAT'})"]
+    if q.get("page"):
+        out.append(f"(open page: \"{by_url()[q['page']]['title']}\")")
+    if q["history"]:
+        out.append("(before it: " + " / ".join(f"{'READER' if m['role'] == 'user' else 'ANSWER'}: {m['text']}" for m in q["history"]) + ")")
+    out.append("MESSAGE: " + q["q"])
+    return "\n".join(out)
+
+
+def block(n, num):
+    return f"## Note {num}: {n['title']} ({n['section']})\n\n{n['text']}"
+
+
+def core_jobs(qs, pool, tag, seed, model, batch=BATCH):
+    rng = random.Random(seed)
+    core = [n for n in notes() if is_core(n)]
+    rng.shuffle(core)
+    qs = qs[:]
+    rng.shuffle(qs)
+    jobs, keys = [], {}
+    for s in range(SHARDS):
+        shard = core[s::SHARDS]
+        num = {n["title"]: i + 1 for i, n in enumerate(shard)}
+        text = "\n\n---\n\n".join(block(n, num[n["title"]]) for n in shard)
+        for b in range(0, len(qs), batch):
+            part = qs[b:b + batch]
+            asked = "\n\n".join(f"{show(q)}\nCHECK: {', '.join(str(x) for x in sorted(num[t] for t in pool.get(q['id'], []) if t in num)) or 'none proposed'}" for q in part)
+            id = f"{tag}-s{s}-{llm_id(part)}"
+            jobs.append({"id": id, "model": model, "effort": "medium", "system": RULES, "prompt": f"# Notes\n\n{text}\n\n# Messages\n\n{asked}\n\nJSON:", "meta": {"qs": [q["id"] for q in part]}})
+            keys[id] = {i: t for t, i in num.items()}
+    return jobs, keys
+
+
+def llm_id(part):
+    from common import digest
+    return digest(*[q["id"] for q in part])
+
+
+def ref_jobs(qs, pool, tag, seed, model, seen=None, batch=8):
+    """People and terms: only those found, each batch with its own notes."""
+    rng = random.Random(seed)
+    qs = [q for q in qs if any(not is_core(by_title()[t]) and t not in (seen or {}).get(q["id"], ()) for t in pool.get(q["id"], []))]
+    rng.shuffle(qs)
+    jobs, keys = [], {}
+    for b in range(0, len(qs), batch):
+        part = qs[b:b + batch]
+        want = {q["id"]: [t for t in pool[q["id"]] if not is_core(by_title()[t]) and t not in (seen or {}).get(q["id"], ())] for q in part}
+        titles = sorted({t for ts in want.values() for t in ts})
+        num = {t: i + 1 for i, t in enumerate(titles)}
+        text = "\n\n".join(block(by_title()[t], num[t]) for t in titles)
+        asked = "\n\n".join(f"{show(q)}\nCHECK: {', '.join(str(num[t]) for t in sorted(want[q['id']], key=num.get))}" for q in part)
+        id = f"{tag}-r-{llm_id(part)}"
+        jobs.append({"id": id, "model": model, "effort": "medium", "system": RULES, "prompt": f"# Notes\n\nThese are short notes on people and terms. A note on a person or a term answers a message that asks about that person or term, or needs the term explained; it seldom answers anything else.\n\n{text}\n\n# Messages\n\n{asked}\n\nJSON:",
+                     "meta": {"qs": [q["id"] for q in part], "asked": want}})
+        keys[id] = {i: t for t, i in num.items()}
+    return jobs, keys
+
+
+def collect(results, keys):
+    grades, roles = defaultdict(dict), defaultdict(dict)
+    for id, r in results.items():
+        if id not in keys:
+            continue
+        for qid, marks in r["json"].items():
+            qid = qid.strip()
+            if qid not in r["qs"]:
+                continue
+            for num, g in (marks or {}).items():
+                m = re.match(r"\s*([0-3])\s*([aso]*)", str(g))
+                t = keys[id].get(int(re.sub(r"\D", "", str(num)) or 0))
+                if not m or not t or m[1] == "0":
+                    continue
+                grades[qid][t] = int(m[1])
+                if m[2]:
+                    roles[qid][t] = m[2]
+    return grades, roles
+
+
+OUT = DATA / "llm"
+
+
+def first():
+    pool = json.loads((CACHE / "pool.json").read_text(encoding="utf-8"))
+    qs = questions()
+    done = json.loads((DATA / "judged-refs.json").read_text(encoding="utf-8")) if (DATA / "judged-refs.json").exists() else {}
+    cj, ck = core_jobs(qs, pool, "j1", 1, "opus")
+    rj, rk = ref_jobs(qs, pool, "j1", 1, "opus")
+    save(cj + rj, {**ck, **rk}, "judge-1", pool)
+
+
+def save(jobs, keys, name, pool):
+    """Keeps the numbering of the notes beside the raw answers, so judgements.json can be made again from them."""
+    kf = OUT / f"{name}-keys.json"
+    old = json.loads(kf.read_text(encoding="utf-8")) if kf.exists() else {}
+    old.update({k: {str(i): t for i, t in v.items()} for k, v in keys.items()})
+    kf.parent.mkdir(parents=True, exist_ok=True)
+    kf.write_text(json.dumps(old, ensure_ascii=False), encoding="utf-8")
+    res = llm.run(jobs, OUT / f"{name}.jsonl", workers=8, parse=True)
+    llm.check(res)
+    return res
+
+
+def rebuild():
+    grades, roles, refs = defaultdict(dict), defaultdict(dict), defaultdict(set)
+    for f in sorted(OUT.glob("judge-1*.jsonl")):
+        keys = {k: {int(i): t for i, t in v.items()} for k, v in json.loads((OUT / f"{f.stem}-keys.json").read_text(encoding="utf-8")).items()}
+        res = llm.load(f)
+        g, r = collect(res, keys)
+        for q in g:
+            grades[q].update(g[q])
+        for q in r:
+            roles[q].update(r[q])
+        for x in res.values():
+            for q, ts in x.get("asked", {}).items():
+                refs[q] |= set(ts)
+    order = [q["id"] for q in questions()]
+    dump = lambda f, d: (DATA / f).write_text("{\n" + ",\n".join(f"{json.dumps(q)}: {json.dumps(d[q], ensure_ascii=False)}" for q in order if q in d) + "\n}\n", encoding="utf-8")
+    dump("judgements.json", {q: dict(sorted(grades.get(q, {}).items(), key=lambda x: (-x[1], x[0]))) for q in order})
+    dump("roles.json", roles)
+    dump("judged-refs.json", {q: sorted(v) for q, v in refs.items()})
+    n = [sum(g >= 2 for g in grades.get(q, {}).values()) for q in order]
+    print(f"{len(order)} questions, {sum(x > 0 for x in n)} with a note of grade 2 or 3, {sum(n) / max(1, sum(x > 0 for x in n)):.1f} such notes each")
+
+
+def topup():
+    pool = json.loads((CACHE / "found.json").read_text(encoding="utf-8"))
+    seen = {q: set(v) for q, v in json.loads((DATA / "judged-refs.json").read_text(encoding="utf-8")).items()}
+    n = sum(len([t for t in ts if not is_core(by_title()[t]) and t not in seen.get(q, ())]) for q, ts in pool.items())
+    rj, rk = ref_jobs(questions(), pool, f"j1t{n}", n, "opus", seen)
+    print(n, "unjudged pairs in", len(rj), "calls")
+    if rj:
+        save(rj, rk, "judge-1-topup", pool)
+
+
+def second():
+    pool = json.loads((CACHE / "pool.json").read_text(encoding="utf-8"))
+    rng = random.Random(7)
+    qs = rng.sample([q for q in questions() if q["use"] != "chat-de"], 120)
+    cj, ck = core_jobs(qs, pool, "j2", 2, "claude-opus-5-6")  # other shards, other batches, another model
+    rj, rk = ref_jobs(qs, pool, "j2", 2, "claude-opus-5-6")
+    res = save(cj + rj, {**ck, **rk}, "judge-2", pool)
+    keys = {**ck, **rk}
+    g2, _ = collect(res, keys)
+    g1 = json.loads((DATA / "judgements.json").read_text(encoding="utf-8"))
+    (DATA / "judgements-second.json").write_text(json.dumps({q["id"]: g2.get(q["id"], {}) for q in qs}, ensure_ascii=False, indent=0), encoding="utf-8")
+    agree(g1, {q["id"]: g2.get(q["id"], {}) for q in qs}, pool)
+
+
+def agree(g1, g2, pool):
+    import numpy as np
+    core = [n["title"] for n in notes() if is_core(n)]
+    a, b, cov = [], [], []
+    for q in g2:
+        ts = set(core) | set(pool.get(q, []))
+        for t in ts:
+            a.append(g1[q].get(t, 0)), b.append(g2[q].get(t, 0))
+        cov.append((max(g1[q].values(), default=0) >= 2, max(g2[q].values(), default=0) >= 2))
+    a, b = np.array(a), np.array(b)
+
+    def kappa(x, y):
+        po = (x == y).mean()
+        pe = sum((x == v).mean() * (y == v).mean() for v in set(x) | set(y))
+        return (po - pe) / (1 - pe)
+
+    print(f"{len(g2)} questions, {len(a)} pairs")
+    print(f"grade 2 or 3 against less: agree {((a >= 2) == (b >= 2)).mean():.3f}, kappa {kappa(a >= 2, b >= 2):.2f}; of the pairs that either gave 2 or 3, both did {((a >= 2) & (b >= 2)).sum() / ((a >= 2) | (b >= 2)).sum():.2f}")
+    print(f"grade 3 against less: kappa {kappa(a == 3, b == 3):.2f}")
+    x, y = np.array(cov).T
+    print(f"covered or not: agree {(x == y).mean():.3f}, kappa {kappa(x, y):.2f}")
+
+
+if __name__ == "__main__":
+    if "--second" in sys.argv:
+        second()
+    elif "--topup" in sys.argv:
+        topup()
+        rebuild()
+    elif "--rebuild" in sys.argv:
+        rebuild()
+    else:
+        first()
+        rebuild()
