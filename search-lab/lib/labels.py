@@ -1,6 +1,6 @@
 """Labels and questions for every note, written once by a model that sees the note and never a test question.
 
-    python lib/labels.py      writes data/labels-vocabulary.json and data/labels.json
+    python lib/labels.py [--cheap]     writes data/labels-vocabulary.json and data/labels.json
 
 Two different ideas use the file: labels that a query can filter on (the owner's JQL idea), and the questions a note answers,
 which are indexed with it so that a reader's words can meet other readers' words instead of the note's own.
@@ -8,6 +8,7 @@ which are indexed with it so that a reader's words can meet other readers' words
 
 import json
 import re
+import sys
 
 import llm
 from common import DATA, is_core, notes
@@ -63,7 +64,10 @@ def jobs(vocab):
 
 if __name__ == "__main__":
     vocab = vocabulary()
-    res = llm.run(jobs(vocab), RAW / "labels-raw.jsonl", workers=6, parse=True)
+    # --cheap: the small model writes them all, to see whether the gain hangs on a large one
+    cheap = "--cheap" in sys.argv
+    todo = [{**j, "model": "haiku"} if cheap else j for j in jobs(vocab)]
+    res = llm.run(todo, RAW / f"labels-raw{'-cheap' if cheap else ''}.jsonl", workers=6, parse=True)
     llm.check(res)
     ok = {v["label"] for v in vocab}
     out = {}
@@ -76,4 +80,4 @@ if __name__ == "__main__":
                 out[t] = x
     missing = [n["title"] for n in notes() if n["title"] not in out]
     print(len(out), "notes labelled, missing", missing[:5])
-    (DATA / "labels.json").write_text("{\n" + ",\n".join(f"{json.dumps(t, ensure_ascii=False)}: {json.dumps(out[t], ensure_ascii=False)}" for t in sorted(out)) + "\n}\n", encoding="utf-8")
+    (DATA / f"labels{'-cheap' if cheap else ''}.json").write_text("{\n" + ",\n".join(f"{json.dumps(t, ensure_ascii=False)}: {json.dumps(out[t], ensure_ascii=False)}" for t in sorted(out)) + "\n}\n", encoding="utf-8")

@@ -84,7 +84,7 @@ if __name__ == "__main__":
             row(f"walk over the links, {a}", x)
             row(f"  added to the score", D + 0.3 * R.norm(np.log(x + 1e-6)))
     if "rerank" in want:
-        for m in ("BAAI/bge-reranker-base", "hindsight-ai/hs-rerank-1", "Alibaba-NLP/gte-reranker-modernbert-base", "BAAI/bge-reranker-v2-m3", "mixedbread-ai/mxbai-rerank-large-v2", "Qwen/Qwen3-Reranker-0.6B"):
+        for m in [x for x in want if "/" in x] or ("BAAI/bge-reranker-base", "hindsight-ai/hs-rerank-1", "Alibaba-NLP/gte-reranker-modernbert-base", "BAAI/bge-reranker-v2-m3", "mixedbread-ai/mxbai-rerank-large-v2", "Qwen/Qwen3-Reranker-0.6B"):
             try:
                 s = R.rerank(m, Q, D, depth=20)
             except Exception as e:

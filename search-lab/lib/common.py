@@ -35,7 +35,7 @@ def is_core(n):
 @lru_cache
 def questions():
     out = []
-    for f in ("questions.json", "followups.json"):
+    for f in ("questions.json", "followups.json", "public.json"):
         if (DATA / f).exists():
             out += json.loads((DATA / f).read_text(encoding="utf-8"))
     return out
