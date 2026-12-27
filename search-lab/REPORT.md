@@ -51,14 +51,14 @@ At 350 questions a day, which is 10,640 a month. Tokens at 4.24 characters each,
 | The rewrite on Cloudflare instead | none | none | $0, inside the free 10,000 neurons a day | the same |
 | Embedding the messages | none | $0 | none | $0 |
 | Time with Haiku, seconds, average | 6.1 | 5.4 | 2.7 + 6.7 | 2.7 + 6.7 |
-| Search itself on this PC, milliseconds | 16 | 11 | not timed | about 40 |
+| Search in JavaScript on this PC, milliseconds | 16 | 11 | not timed | about 40 |
 | Index to load | 2.4 MB | 8.4 MB more | 1.6 MB more | 8.4 MB more |
-| Time to build the index | none | 45 s on this PC's graphics card | under a second | 45 s |
+| Time to embed the whole index, once | none | 45 s on this PC's graphics card | none | 45 s |
 | Needs | Gemini key | and an embedding service | and a second model call | both |
 | Prompt at 2,000 notes | 117,600 tokens, $375 a month | about the same as now | about the same as now | about the same as now |
 | Index at 2,000 notes | 6 MB | 22 MB, 25 ms a search | 4 MB | 22 MB |
 
-The tokens and the time of the answer itself are the same in every column and are left out of the money. "About 40" is four searches of 11 ms, worked out and not timed. Sizes at 2,000 notes are scaled up from today's, except the vectors (18.2 MB) and the 25 ms, which were measured on a copied index.
+The answer itself costs about the same in every column and is left out of the money. Today's 16 ms include putting the prompt together. "About 40" is four searches of 11 ms, worked out and not timed. Sizes at 2,000 notes are scaled up from today's, except the vectors (18.2 MB) and the 25 ms, which were measured on a copied index.
 
 Where the prices come from, all read on 27 December 2026:
 
@@ -66,6 +66,8 @@ Where the prices come from, all read on 27 December 2026:
 - [Workers AI](https://developers.cloudflare.com/workers-ai/platform/pricing/): 10,000 neurons a day are free. Qwen3-Embedding-0.6B costs 1,075 neurons for a million tokens, so 350 messages need about 100 a day and the whole index about 550 once. A rewrite on `glm-4.7-flash` (5,500 in, 36,400 out for a million tokens) comes to about 18.5 neurons, or 6,500 a day at 350 questions. That model was not tested here.
 - [Workers](https://developers.cloudflare.com/workers/platform/limits/): the free plan allows 10 ms of CPU time and 50 outside calls for a request, and 128 MB of memory. [The paid plan](https://developers.cloudflare.com/workers/platform/pricing/) starts at $5 a month.
 - [Vectorize](https://developers.cloudflare.com/vectorize/platform/pricing/), Cloudflare's vector database: the free plan stores 5 million numbers. This index has 6.7 million, so it needs the paid plan, where 10 million are included.
+
+**Writing the questions for each note** is paid once. For the whole vault it took Haiku 1.8 million tokens in and 0.5 million out, which would be about $2 at the Gemini prices above.
 
 **The free tier has a catch.** If Gemini also does the rewrite, each question uses two of the 500 free requests a day. That is 250 questions a day at most, and about 180 with the retries that the README counts. So the rewrite should run on another model.
 
@@ -367,16 +369,16 @@ One result goes against what is published. [Weller and others](https://arxiv.org
 
 ## 4. What was not tried
 
-**Needs a paid service or a key.** Prices are for a million tokens. The index has about 505,000 tokens and a month of messages about 3 million, so the price of any of these is cents.
+**Needs a paid service or a key.** Prices are for a million tokens. The index has about 505,000 tokens and a month of messages about 3 million, so any of the embedding models would cost cents. All of them need an account and a key. Pages read on 27 December 2026.
 
-| Service | Price | Nearest thing tried |
-| --- | --- | --- |
-| [Voyage 4](https://docs.voyageai.com/docs/pricing) | large $0.12, middle $0.06, lite $0.02. The first 200 million tokens are free | Its small open sister, voyage-4-nano: level with Qwen3 0.6B |
-| [Gemini Embedding 2](https://ai.google.dev/gemini-api/docs/pricing) | $0.20 on the paid tier, free on the free tier | embeddinggemma-2, also from Google |
-| [OpenAI text-embedding-3](https://developers.openai.com/api/docs/models/text-embedding-3-large) | large $0.13, [small $0.02](https://developers.openai.com/api/docs/models/text-embedding-3-small) | Qwen3 4B |
-| [Cohere Embed 5](https://www.eesel.ai/blog/cohere-embed-5-pricing) | Pro $0.12, Fast $0.08. A trial key is free with 1,000 calls a month and not for live use. From a third party: Cohere's own page did not show the price | Qwen3 4B |
-| [Voyage rerank-3](https://docs.voyageai.com/docs/pricing) | $0.05, lite $0.02 | Four open rerankers, no gain |
-| [Cloudflare AI Search](https://developers.cloudflare.com/ai-search/platform/limits-pricing/), a ready made search | 1,000 searches a month included, then $0.75 for 1,000: about $7 a month | LanceDB with mixed search |
+| Service | Price | Limits | Nearest thing tried |
+| --- | --- | --- | --- |
+| [Voyage 4](https://docs.voyageai.com/docs/pricing) | large $0.12, middle $0.06, lite $0.02. The first 200 million tokens are free | [2,000 requests and 3 to 16 million tokens a minute](https://docs.voyageai.com/docs/rate-limits) on the first paid step | Its small open sister, voyage-4-nano: level with Qwen3 0.6B |
+| [Gemini Embedding 2](https://ai.google.dev/gemini-api/docs/pricing) | $0.20 on the paid tier, free on the free tier | Shown only in your own dashboard | embeddinggemma-2, also from Google |
+| [OpenAI text-embedding-3](https://developers.openai.com/api/docs/models/text-embedding-3-large) | large $0.13, [small $0.02](https://developers.openai.com/api/docs/models/text-embedding-3-small) | Free step: 100 requests a minute, 2,000 a day | Qwen3 4B |
+| [Cohere Embed 5](https://www.eesel.ai/blog/cohere-embed-5-pricing) | Pro $0.12, Fast $0.08. From a third party, since Cohere's own page did not show the price | [2,000 texts a minute](https://docs.cohere.com/docs/rate-limits). The free trial key has 1,000 calls a month and is not for live use | Qwen3 4B |
+| [Voyage rerank-3](https://docs.voyageai.com/docs/pricing) | $0.05, lite $0.02. The first 200 million tokens are free | 2,000 requests and 2 to 4 million tokens a minute | Four open rerankers, no gain |
+| [Cloudflare AI Search](https://developers.cloudflare.com/ai-search/platform/limits-pricing/), a ready made search | $0.75 for 1,000 searches: about $7 a month | 1,000 searches a month are included | LanceDB with mixed search |
 
 What is published: in [a test of 25 embedding models by AIMultiple](https://aimultiple.com/embedding-models) (October 2026, 200 questions on other subjects, chosen because keyword search failed on them), Voyage 4 Large scored .85, Cohere Embed 5 Pro .85, Gemini Embedding 2 .83, OpenAI's large model .70 and the open bge-m3 .61. [Voyage's own test](https://blog.voyageai.com/2026/01/15/voyage-4/) puts its large model 4% ahead of Gemini Embedding 001 and 14% ahead of OpenAI's. So the best paid models may well order the notes better than Qwen3 0.6B. After the rewrite there is little left to gain in the first five: the much larger Qwen3 4B added nothing there.
 
