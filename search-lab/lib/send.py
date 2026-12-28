@@ -205,6 +205,9 @@ ARMS = {
 }
 
 
+WINNER = "open20"  # by the rule in winner() of lib/answers.py, on the held-out questions
+
+
 def arm_prompt(arm, q, titles):
     return chat_prompt(q, titles, **ARMS[arm]["send"])
 

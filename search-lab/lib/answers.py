@@ -7,6 +7,7 @@ against the notes. The first comparison, of the searches, is in answers_first.py
     python lib/answers.py answer --run dev  the 199 development questions, with the arms that were tried there first; then dev2 and dev3
     python lib/answers.py judge --run 1     the verdicts by Opus, data/llm/sent-judged-1.jsonl
     python lib/answers.py second            Sonnet reads 40 questions of run 1 again
+    python lib/answers.py older             the control's answers of the first comparison, read again by this judge
     python lib/answers.py grade             grades for the linked people and terms that nobody had judged
     python lib/answers.py table             the numbers of the report from the saved verdicts, and the winner. Calls no model
     python lib/answers.py table --run devs  the arms on the development questions, all rounds together; dev, dev2, dev3 for one
@@ -109,9 +110,10 @@ Judge what was asked, not how long the answer is. The notes are the measure, not
 Answer with JSON only: {"A": {"right": 0, "supported": 0, "neutral": 0, "wrong_note": 0, "why": "<at most fifteen words>"}, ...}"""
 
 
-def judge_jobs(run, model, only=None):
+def judge_jobs(run, model, only=None, texts=None):
     """One call for each question and run, with the answers of all arms. The notes are the same in each run of a question: those
-    that answer it, those that any arm was sent or opened, and those that any answer names."""
+    that answer it, those that any arm was sent or opened, and those that any answer names. `texts`, {question id: {name:
+    answer}}, are judged in place of the answers of the arms."""
     runs = RUNS if run in RUNS else (run,)
     jobs = []
     for id in ids_of(run):
@@ -123,12 +125,13 @@ def judge_jobs(run, model, only=None):
                 x = answers(r)[a, id]
                 need |= {*x["used"], *x["opened"], *(t for t in re.findall(r"\[\[([^\]]+)\]\]", x["text"]) if t in by_title())}
         notes = "\n\n---\n\n".join(f"### {t} ({by_title()[t]['section']})\n\n{by_title()[t]['text']}" for t in sorted(need))
-        arms = arms_of(run)
+        said = texts[id] if texts else {a: answers(run)[a, id]["text"] for a in arms_of(run)}
+        arms = list(said)
         random.Random(digest(id, run, "sent")).shuffle(arms)
         letters = dict(zip("ABCDEFGHIJKL", arms))
         q = BY[id]
         page = f"(The reader has the note \"{by_url()[q['page']]['title']}\" open.)\n" if q["page"] else ""
-        body = "\n\n".join(f"## Answer {k}\n{answers(run)[a, id]['text']}" for k, a in letters.items())
+        body = "\n\n".join(f"## Answer {k}\n{said[a]}" for k, a in letters.items())
         jobs.append({"id": id, "model": model, "effort": "medium", "system": f"{JUDGE}\n\n# Notes\n\n{notes}", "prompt": f"# The message\n\n{page}{talk(q, q['q'])}\n\n# The answers\n\n{body}\n\nJSON:", "meta": {"letters": letters}})
     return jobs
 
@@ -140,6 +143,14 @@ def judge(run):
 def second():
     sample = set(random.Random(8).sample(ids_of("1"), 40))
     llm.check(llm.run(judge_jobs("1", llm.SONNET, sample), OUT / "sent-judged-second.jsonl", workers=8, parse=True))
+
+
+def older():
+    """The answers that the first comparison saved for the control, judged then by Opus 5.5, read again by the judge of this one
+    beside the control's new answers: how much of the distance between the two reports is the judge."""
+    saved = {r["q"]: r["text"] for r in llm.load(OUT / "answers.jsonl").values() if r["way"] == "rewrite-vectors"}
+    texts = {id: {"saved": saved[id], "new": answers("1")["full5", id]["text"]} for id in ids_of("1")}
+    llm.check(llm.run(judge_jobs("1", llm.OPUS, texts=texts), OUT / "sent-judged-older.jsonl", workers=8, parse=True))
 
 
 def verdicts(run):
@@ -242,8 +253,11 @@ def table(run):
     show(de)
     second = agreement()
     print("\nThe second judge:", json.dumps(second))
+    again, c = verdicts("older"), [i for i in ids_of("1") if covered(i)]
+    old = {a: [round(float(y), 4) for y in interval([again[a, i]["right"] == 2 for i in c])] for a in ("saved", "new")}
+    print("The control's answers of the first comparison and of run 1, read side by side by this judge:", json.dumps(old))
     tidy = lambda d: {k: ([round(float(y), 4) for y in x] if isinstance(x, tuple) else round(x, 4) if isinstance(x, float) else x) for k, x in d.items()}
-    (DATA / "results-sent.json").write_text(json.dumps({"arms": {a: tidy(x) for a, x in out.items()}, "german": {a: tidy(x) for a, x in de.items()}, "winner": w, "second_judge": second}, indent=1), encoding="utf-8")
+    (DATA / "results-sent.json").write_text(json.dumps({"arms": {a: tidy(x) for a, x in out.items()}, "german": {a: tidy(x) for a, x in de.items()}, "winner": w, "second_judge": second, "older_answers": old}, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":
@@ -252,4 +266,4 @@ if __name__ == "__main__":
         import judge as J
         J.linked(offered(run))
     else:
-        {"answer": lambda: answer(run), "judge": lambda: judge(run), "second": second, "table": lambda: table(run)}[sys.argv[1]]()
+        {"answer": lambda: answer(run), "judge": lambda: judge(run), "second": second, "older": older, "table": lambda: table(run)}[sys.argv[1]]()
