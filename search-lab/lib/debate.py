@@ -144,7 +144,7 @@ def play(run="1"):
         for turn in range(4):
             for tries in range(3):
                 try:
-                    r = llm.call(prompt, SYSTEM, "opus", "medium")
+                    r = llm.call(prompt, SYSTEM, llm.OPUS, "medium")
                     x = llm.parse_json(r["text"])
                     break
                 except Exception as e:
@@ -163,6 +163,7 @@ def play(run="1"):
             prompt = NEXT % (FIRST % talk, "\n\n".join(results)) + (LAST if turn == 2 else "")
 
     todo = [(w, q) for q in qs for w in ways if f"{w}/{q['id']}" not in done]
+    llm.same_version(file, [{"model": llm.OPUS}] if todo else [], done)
     with ThreadPoolExecutor(6) as pool, file.open("a", encoding="utf-8") as fh:
         for i, r in enumerate(pool.map(lambda a: one(*a), todo)):
             if "failed" in r:
@@ -207,7 +208,7 @@ def judge(run="1"):
         talk = "\n".join(f"{'OTHER' if m['role'] == 'user' else 'DEBATER'}: {m['text']}" for m in q["history"] + [{"role": "user", "text": q["q"]}])
         show = lambda x: f"{x['reply']}\n\nSources named: {'; '.join(map(str, x.get('sources', [])))}\nLimits named: {'; '.join(map(str, x.get('limits', [])))}\nExpects next: {'; '.join(map(str, x.get('expect', [])))}"
         body = "\n\n".join(f"## Reply {a}\n{show(ans[w]['json'])}" for a, w in letters.items())
-        jobs.append({"id": id, "model": "opus", "effort": "medium", "system": JUDGE, "prompt": f"# Notes\n\n{text}\n\n# The conversation\n\n{talk}\n\n# The replies\n\n{body}\n\nJSON:", "meta": {"letters": letters}})
+        jobs.append({"id": id, "model": llm.OPUS, "effort": "medium", "system": JUDGE, "prompt": f"# Notes\n\n{text}\n\n# The conversation\n\n{talk}\n\n# The replies\n\n{body}\n\nJSON:", "meta": {"letters": letters}})
     llm.check(llm.run(jobs, OUT / f"debate-judged{sfx}.jsonl", workers=8, parse=True))
 
 

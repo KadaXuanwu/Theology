@@ -1,67 +1,57 @@
-"""The whole thing: a small model answers the chat's held-out questions from exactly what each search would send, and a judge
-who does not know which search it was reads every answer against the notes.
+"""In which form the found notes give the best chat answers for the least text. The ranking is the same for every arm, "rewritten,
+vectors"; only what is sent differs (ARMS in send.py). Haiku answers, and a judge who does not know the arm reads every answer
+against the notes. The first comparison, of the searches, is in answers_first.py.
 
-    python lib/answers.py answer            the answers, data/llm/answers.jsonl
-    python lib/answers.py judge             the verdicts, data/llm/answers-judged.jsonl
-    python lib/answers.py table             the numbers of the report
-    ... --run 2 / --run 3                   repeats on a sample of 40 questions
-    ... --run dev                           80 development questions, to choose what is sent
+    python lib/answers.py answer --run 1    the answers of the 199 held-out questions, data/llm/sent-1.jsonl; likewise 2 and 3
+    python lib/answers.py answer --run de   the 30 German questions
+    python lib/answers.py answer --run dev  the 199 development questions, with the arms that were only tried there
+    python lib/answers.py judge --run 1     the verdicts by Opus, data/llm/sent-judged-1.jsonl
+    python lib/answers.py second            Sonnet reads 40 questions of run 1 again
+    python lib/answers.py grade             grades for the linked people and terms that nobody had judged
+    python lib/answers.py table             the numbers of the report from the saved verdicts, and the winner. Calls no model
+    python lib/answers.py table --run dev   the same for the development questions
 """
 
 import json
 import random
-import subprocess
+import re
 import sys
+from functools import lru_cache
 
 import numpy as np
 
 import llm
-import rank as R
 import send as S
-from common import CHARS_PER_TOKEN, DATA, LAB, by_title, by_url, covered, digest, interval, judgements, questions
-from llmsearch import arg
-from methods import METHODS, QWEN, Q, mix, qs
+from common import CHARS_PER_TOKEN, DATA, by_title, by_url, covered, digest, interval, judgements, questions
 
 OUT = DATA / "llm"
-WAYS = {
-    "today": "The live chat: eight notes in full and a line for every note",
-    "full": "The new ranking, five notes in full and a list of the next twelve",
-    "full3": "The new ranking, three notes in full and a list of the next twelve",
-    "long": "The new ranking, five notes as description and best passages, up to 6,000 characters each, and the list",
-    "passages": "The new ranking, six notes as description and best passages, up to 2,800 characters each, and the list",
-    "rewrite-words": "Haiku rewrites the message first; bm25+questions on what it wrote, no vectors; five notes in full and the list",
-    "rewrite-vectors": "Haiku rewrites the message first; vectors, questions and keywords on what it wrote; five notes in full and the list",
-    "keywords": "bm25+questions, five notes in full and the list: nothing to call but the answering model",
-}
-FINAL = ["today", "full", "full3", "keywords", "rewrite-words", "rewrite-vectors"]  # chosen on 80 development questions, see REPORT.md
+RUNS = ("1", "2", "3")
+BY = {q["id"]: q for q in questions()}
 
 
-def passage_keywords():
-    return R.BM25F([{"body": t} for _, t in R.passages()], {"body": 1}, k1=1.2, b=0.5).scores(Q)
+def arg(name, default):
+    return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
 
 
-def prompts(ids):
-    """{(way, question id): {system, context, question, used}} for each question asked for."""
-    out = {}
-    at = {q["id"]: i for i, q in enumerate(qs)}
-    vec = R.embed(QWEN, Q, query=True) @ R.embed(QWEN, [t for _, t in R.passages()], max_len=1024).T
-    words = passage_keywords()
-    best = METHODS["qwen-0.6b+questions+bm25"]["run"]()
-    plain = METHODS["bm25+questions"]["run"]()
-    rw, rv = METHODS["rewritten, bm25+questions"]["run"](), METHODS["rewritten, vectors"]["run"]()
-    asked = "\n".join(json.dumps(q, ensure_ascii=False) for q in qs if q["id"] in ids)
-    today = {json.loads(x)["id"]: json.loads(x) for x in subprocess.run(["node", "lib/baseline.mjs", "--prompts"], input=asked, capture_output=True, text=True, encoding="utf-8", cwd=LAB, check=True).stdout.splitlines()}
-    for id in ids:
-        i = at[id]
-        q = qs[i]
-        out["today", id] = {**today[id], "used": [by_url()[u]["title"] for u in today[id]["used"]]}
-        out["full", id] = S.chat_prompt(q, best[i], vec[i], full=True, k=5)
-        out["full3", id] = S.chat_prompt(q, best[i], vec[i], full=True, k=3)
-        out["rewrite-words", id] = S.chat_prompt(q, rw[i], words[i], full=True, k=5)
-        out["rewrite-vectors", id] = S.chat_prompt(q, rv[i], vec[i], full=True, k=5)
-        out["long", id] = S.chat_prompt(q, best[i], vec[i] + 0.02 * words[i], k=5, budget=6000)
-        out["passages", id] = S.chat_prompt(q, best[i], vec[i] + 0.02 * words[i], k=6)
-        out["keywords", id] = S.chat_prompt(q, plain[i], words[i], full=True, k=5)
+def ids_of(run):
+    use, split = ("chat-de", None) if run == "de" else ("chat", "dev" if run == "dev" else "test")
+    return [q["id"] for q in questions() if q["use"] == use and split in (None, q["split"])]
+
+
+def arms_of(run):
+    return [a for a, x in S.ARMS.items() if run == "dev" or not x.get("dev")]
+
+
+@lru_cache
+def rankings():
+    """"rewritten, vectors" for every question. For a held-out one the 17 titles that the first comparison sent stay in front."""
+    import rank as R
+    from methods import qs, rewritten_vectors
+    out = {q["id"]: r for q, r in zip(qs, R.ranked(rewritten_vectors(), depth=len(by_title())))}
+    for r in llm.load(OUT / "answers.jsonl").values():
+        if r["way"] == "rewrite-vectors":
+            kept = r["used"] + r["listed"]
+            out[r["q"]] = kept + [t for t in out[r["q"]] if t not in kept]
     return out
 
 
@@ -72,25 +62,33 @@ def talk(q, asked):
     return "The conversation so far:\n" + "\n".join(f"{'READER' if m['role'] == 'user' else 'YOU'}: {m['text']}" for m in q["history"]) + f"\n\nThe reader now writes:\n{asked}"
 
 
-def chosen(run, use="chat"):
-    ids = [q["id"] for q in questions() if q["use"] == use and q["split"] == ("dev" if run == "dev" else "test")]
-    return ids if run == "1" else sorted(random.Random(5).sample(ids, 80 if run == "dev" else 40))
+def job(arm, id, p):
+    q = BY[id]
+    return {"id": f"{arm}/{id}", "model": llm.HAIKU, "effort": "low", "system": p["system"], "prompt": p["context"] + "\n\n---\n\n" + talk(q, p["question"]),
+            "meta": {"arm": arm, "q": id, "used": p["used"], "listed": p["listed"], **({"opened": p["opened"]} if "opened" in p else {}),
+                     "chars": len(p["system"]) + len(p["context"]) + len(p["question"]) + sum(len(m["text"]) for m in q["history"])}}
 
 
 def answer(run):
-    ids = chosen(run)
-    ps = prompts(ids)
-    by = {q["id"]: q for q in qs}
-    jobs = []
-    for (way, id), p in ps.items():
-        if way not in (["today", "full", "full3", "long", "passages", "keywords"] if run == "dev" else FINAL):
-            continue
-        # The part that is the same for every question goes into the system prompt, where it is cached.
-        cut = p["context"].find("## Full text of the most relevant notes") if way == "today" else 0
-        jobs.append({"id": f"{way}/{id}", "model": "haiku", "effort": "low", "system": p["system"] + "\n\n" + p["context"][:cut], "prompt": p["context"][cut:] + "\n\n---\n\n" + talk(by[id], p["question"]),
-                     "meta": {"way": way, "q": id, "used": p["used"], "listed": p.get("listed", []), "chars": len(p["system"]) + len(p["context"]) + len(p["question"]) + sum(len(m["text"]) for m in by[id]["history"])}})
-    res = llm.run(jobs, OUT / f"answers{'' if run == '1' else '-r' + run}.jsonl", workers=8)
-    llm.check(res)
+    ps = {(a, id): S.arm_prompt(a, BY[id], rankings()[id]) for id in ids_of(run) for a in arms_of(run)}
+    first = llm.run([job(a, id, p) for (a, id), p in ps.items()], OUT / f"sent-{run}.jsonl", workers=8)
+    llm.check(first)
+    again = []
+    for r in first.values():
+        if "links" in S.ARMS[r["arm"]]["send"] and (titles := S.wants(r["text"], r["used"], r["listed"])) is not None:
+            again.append(job(r["arm"], r["q"], S.open_prompt(ps[r["arm"], r["q"]], titles, first=S.ARMS[r["arm"]]["send"].get("first", True))))
+    llm.check(llm.run(again, OUT / f"sent-opened-{run}.jsonl", workers=8))
+
+
+@lru_cache
+def answers(run):
+    """{(arm, question id): the answer that the reader gets, with the text and time of all its calls}"""
+    second, out = llm.load(OUT / f"sent-opened-{run}.jsonl"), {}
+    for id, r in llm.load(OUT / f"sent-{run}.jsonl").items():
+        if x := second.get(id):
+            r = {**x, "calls": 2, "chars": r["chars"] + x["chars"], "ms": r["ms"] + x["ms"], "out": r["out"] + x["out"], "asked": r["text"]}
+        out[r["arm"], r["q"]] = {"calls": 1, "opened": [], **r}
+    return out
 
 
 JUDGE = """You check the answers of a small chat assistant on a website of notes about arguments for and against Christianity. The assistant may only use the notes it was given. You get the message, notes from the website in full, and several answers to the same message, marked with letters. You do not know how they were made.
@@ -105,67 +103,148 @@ Judge what was asked, not how long the answer is. The notes are the measure, not
 Answer with JSON only: {"A": {"right": 0, "supported": 0, "neutral": 0, "wrong_note": 0, "why": "<at most fifteen words>"}, ...}"""
 
 
-def judge(run):
-    import re
-    res = llm.load(OUT / f"answers{'' if run == '1' else '-r' + run}.jsonl")
-    by = {q["id"]: q for q in qs}
-    groups = {}
-    for r in res.values():
-        if run != "dev" and r["way"] not in FINAL:
-            continue
-        groups.setdefault(r["q"], {})[r["way"]] = r
+def judge_jobs(run, model, only=None):
+    """One call for each question and run, with the answers of all arms. The notes are the same in each run of a question: those
+    that answer it, those that any arm was sent or opened, and those that any answer names."""
+    runs = RUNS if run in RUNS else (run,)
     jobs = []
-    for id, ans in sorted(groups.items()):
-        q = by[id]
-        need = [t for t, g in judgements()[id].items() if g >= 2][:7]
-        for r in ans.values():
-            need += r["used"] + [t for t in re.findall(r"\[\[([^\]]+)\]\]", r["text"]) if t in by_title()]
-        need = sorted(set(need))
-        ways = sorted(ans)
-        random.Random(digest(id, run)).shuffle(ways)
-        letters = dict(zip("ABCDEFG", ways))
-        text = "\n\n---\n\n".join(f"### {t} ({by_title()[t]['section']})\n\n{by_title()[t]['text']}" for t in need)
+    for id in ids_of(run):
+        if only and id not in only:
+            continue
+        need = {t for t, g in list(judgements()[id].items())[:7] if g >= 2}
+        for r in runs:
+            for a in arms_of(run):
+                x = answers(r)[a, id]
+                need |= {*x["used"], *x["opened"], *(t for t in re.findall(r"\[\[([^\]]+)\]\]", x["text"]) if t in by_title())}
+        notes = "\n\n---\n\n".join(f"### {t} ({by_title()[t]['section']})\n\n{by_title()[t]['text']}" for t in sorted(need))
+        arms = arms_of(run)
+        random.Random(digest(id, run, "sent")).shuffle(arms)
+        letters = dict(zip("ABCDEFGHIJKL", arms))
+        q = BY[id]
         page = f"(The reader has the note \"{by_url()[q['page']]['title']}\" open.)\n" if q["page"] else ""
-        body = "\n\n".join(f"## Answer {a}\n{ans[w]['text']}" for a, w in letters.items())
-        jobs.append({"id": id, "model": "opus", "effort": "medium", "system": JUDGE, "prompt": f"# Notes\n\n{text}\n\n# The message\n\n{page}{talk(q, q['q'])}\n\n# The answers\n\n{body}\n\nJSON:", "meta": {"letters": letters}})
-    out = llm.run(jobs, OUT / f"answers-judged{'' if run == '1' else '-r' + run}.jsonl", workers=8, parse=True)
-    llm.check(out)
+        body = "\n\n".join(f"## Answer {k}\n{answers(run)[a, id]['text']}" for k, a in letters.items())
+        jobs.append({"id": id, "model": model, "effort": "medium", "system": f"{JUDGE}\n\n# Notes\n\n{notes}", "prompt": f"# The message\n\n{page}{talk(q, q['q'])}\n\n# The answers\n\n{body}\n\nJSON:", "meta": {"letters": letters}})
+    return jobs
 
 
-def verdicts(run="1"):
+def judge(run):
+    llm.check(llm.run(judge_jobs(run, llm.OPUS), OUT / f"sent-judged-{run}.jsonl", workers=8, parse=True))
+
+
+def second():
+    sample = set(random.Random(8).sample(ids_of("1"), 40))
+    llm.check(llm.run(judge_jobs("1", llm.SONNET, sample), OUT / "sent-judged-second.jsonl", workers=8, parse=True))
+
+
+def verdicts(run):
+    return {(a, id): r["json"][k] for id, r in llm.load(OUT / f"sent-judged-{run}.jsonl").items() for k, a in r["letters"].items()}
+
+
+def offered(run):
+    """{question id: linked people and terms that an arm listed or opened and that the first judges never saw}"""
+    judged = {q: set(v) for q, v in json.loads((DATA / "judged-refs.json").read_text(encoding="utf-8")).items()}
     out = {}
-    for id, r in llm.load(OUT / f"answers-judged{'' if run == '1' else '-r' + run}.jsonl").items():
-        for a, w in r["letters"].items():
-            if a in r["json"]:
-                out[w, id] = r["json"][a]
+    for r in RUNS if run in RUNS else (run,):
+        first = llm.load(OUT / f"sent-{r}.jsonl")
+        for (a, id), x in answers(r).items():
+            if "links" in S.ARMS[a]["send"]:
+                ts = {*first[f"{a}/{id}"]["listed"], *x["opened"]}
+                out.setdefault(id, set()).update(t for t in ts if by_title()[t]["kind"] in ("person", "term") and t not in judged.get(id, ()))
     return out
 
 
-def table(run="1"):
-    import re
-    v, res = verdicts(run), llm.load(OUT / f"answers{'' if run == '1' else '-r' + run}.jsonl")
-    ids = sorted({id for _, id in v})
+def fits(id, t):
+    from judge import linked_grades
+    global _linked
+    _linked = globals().get("_linked") or linked_grades()
+    return max(judgements()[id].get(t, 0), _linked.get(id, {}).get(t, 0)) >= 2
+
+
+def rows(run):
+    """Each measure of each arm: {arm: {measure: (mean, low, high)}}. A question counts once, with the mean of its runs, and the
+    intervals are drawn over the questions."""
+    runs = RUNS if run == "all" else (run,)
+    v, x = {r: verdicts(r) for r in runs}, {r: answers(r) for r in runs}
+    ids = ids_of("1" if run == "all" else run)
+    c, u = [i for i in ids if covered(i)], [i for i in ids if not covered(i)]
     out = {}
-    print(f"{'':10} {'tokens':>7} | covered: right, right or partly, supported, names a right note, wrong note | not covered: says so")
-    for w in [w for w in WAYS if (w, ids[0]) in v]:
-        c, u = [i for i in ids if covered(i)], [i for i in ids if not covered(i)]
-        f = lambda xs, g: interval([g(v[w, i]) for i in xs])
-        named = interval([float(any(judgements()[i].get(t, 0) >= 2 for t in re.findall(r"\[\[([^\]]+)\]\]", res[f"{w}/{i}"]["text"]))) for i in c])
-        row = {"tokens": np.mean([res[f"{w}/{i}"]["chars"] for i in ids]) / CHARS_PER_TOKEN, "right": f(c, lambda x: x["right"] == 2), "partly": f(c, lambda x: x["right"] >= 1), "supported": f(ids, lambda x: x["supported"] == 2),
-               "unsupported": f(ids, lambda x: x["supported"] == 0), "named": named, "wrong_note": f(ids, lambda x: x["wrong_note"]), "neutral": f(ids, lambda x: x["neutral"]), "says_so": f(u, lambda x: x["right"] == 2),
-               "gain_right": interval([(v[w, i]["right"] == 2) - (v["today", i]["right"] == 2) * 1.0 for i in ids]), "right_all": f(ids, lambda x: x["right"] == 2), "n": [len(c), len(u)]}
-        out[w] = {k: ([round(float(y), 4) for y in x] if isinstance(x, (tuple, list)) else round(float(x))) for k, x in row.items()}
-        print(w, json.dumps(out[w]))
+    for a in arms_of("1" if run == "all" else run):
+        per = lambda f, arm=a: {i: float(np.mean([f(v[r][arm, i], x[r][arm, i]) for r in runs])) for i in ids}
+        over = lambda some, d: interval([d[i] for i in some])
+        gain = lambda some, f: interval([per(f)[i] - per(f, "full5")[i] for i in some])
+        right, bad, firm = lambda j, _: j["right"] == 2, lambda j, _: j["supported"] == 0, lambda j, _: j["supported"] == 2
+        out[a] = {"n": [len(c), len(u), len(runs)], "right": over(c, per(right)), "gain": gain(c, right), "partly": over(c, per(lambda j, _: j["right"] >= 1)), "supported": over(ids, per(firm)), "unsupported": over(ids, per(bad)),
+                  "unsupported_gain": gain(ids, bad), "says_so": over(u, per(right)), "says_so_gain": gain(u, right), "wrong_note": over(ids, per(lambda j, _: j["wrong_note"])), "neutral": over(ids, per(lambda j, _: j["neutral"])),
+                  "tokens": float(np.mean(list(per(lambda _, y: y["chars"]).values()))) / CHARS_PER_TOKEN, "calls": float(np.mean(list(per(lambda _, y: y["calls"]).values()))), "seconds": float(np.mean(list(per(lambda _, y: y["ms"]).values()))) / 1000,
+                  "each_run": [round(float(np.mean([v[r][a, i]["right"] == 2 for i in c])), 4) for r in runs]}
+        if "links" in S.ARMS[a]["send"]:
+            every = [(i, x[r][a, i]) for r in runs for i in ids]
+            opened = [(i, t) for i, y in every for t in y["opened"]]
+            out[a]["opens"] = {"of": len(every), "asked": sum(y["calls"] == 2 for _, y in every), "asked_covered": round(float(np.mean([y["calls"] == 2 for i, y in every if covered(i)])), 4), "asked_uncovered": round(float(np.mean([y["calls"] == 2 for i, y in every if not covered(i)] or [0])), 4),
+                               "none_valid": sum(y["calls"] == 2 and not y["opened"] for _, y in every), "notes": len(opened), "fit": sum(fits(i, t) for i, t in opened), "fit_covered": [sum(fits(i, t) for i, t in opened if covered(i)), sum(covered(i) for i, _ in opened)]}
+    return out
+
+
+def winner(out, run):
+    """The rule of the ticket: the most right answers wins. Level with it is an arm at most 3 points lower whose difference has 0 in
+    its interval; among level arms the least text wins, then the fewest calls. An arm that got clearly worse than the control at
+    saying that the vault has nothing, or at unsupported statements that matter, cannot win."""
+    runs = RUNS if run == "all" else (run,)
+    v = {r: verdicts(r) for r in runs}
+    c = [i for i in ids_of("1" if run == "all" else run) if covered(i)]
+    share = lambda a, i: np.mean([v[r][a, i]["right"] == 2 for r in runs])
+    may = {a: x for a, x in out.items() if not x["says_so_gain"][2] < 0 and not x["unsupported_gain"][1] > 0}
+    best = max(may, key=lambda a: may[a]["right"][0])
+    level = {}
+    for a in may:
+        d = interval([share(a, i) - share(best, i) for i in c])
+        if a == best or (d[0] >= -0.03 - 1e-9 and d[1] <= 0 <= d[2]):
+            level[a] = d
+    win = min(level, key=lambda a: (round(out[a]["tokens"], -2), out[a]["calls"]))
+    return {"most_right": best, "level": {a: [round(float(y), 4) for y in d] for a, d in level.items()}, "ruled_out": [a for a in out if a not in may], "winner": win}
+
+
+def agreement():
+    """How far the second judge agrees with the first on the same answers."""
+    one, two = verdicts("1"), verdicts("second")
+    out = {"questions": len({i for _, i in two}), "answers": len(two)}
+    for name, f in (("right", lambda j: j["right"] == 2), ("supported", lambda j: j["supported"] == 2), ("unsupported", lambda j: j["supported"] == 0)):
+        a, b = np.array([f(one[k]) for k in two]), np.array([f(two[k]) for k in two])
+        by_chance = a.mean() * b.mean() + (1 - a.mean()) * (1 - b.mean())
+        out[name] = {"agree": round(float((a == b).mean()), 4), "kappa": round(float(((a == b).mean() - by_chance) / (1 - by_chance)), 2), "first": round(float(a.mean()), 4), "second": round(float(b.mean()), 4)}
+    out["right_by_arm"] = {arm: [round(float(np.mean([j[k]["right"] == 2 for k in two if k[0] == arm])), 4) for j in (one, two)] for arm in arms_of("1")}
+    return out
+
+
+def show(out):
+    pc = lambda x: f"{x[0] * 100:.1f}% ({x[1] * 100:.0f} to {x[2] * 100:.0f})"
+    pt = lambda x: f"{x[0] * 100:+.1f} ({x[1] * 100:+.1f} to {x[2] * 100:+.1f})"
+    print(f"{'':12} {'tokens':>7} {'calls':>5} {'secs':>5} {'right':>18} {'against full5':>22} {'all stands':>18} {'bad':>14} {'says so':>20}  each run")
+    for a, x in out.items():
+        print(f"{a:12} {x['tokens']:7.0f} {x['calls']:5.2f} {x['seconds']:5.1f} {pc(x['right']):>18} {pt(x['gain']):>22} {pc(x['supported']):>18} {pc(x['unsupported']):>14} {pc(x['says_so']):>20}  {x['each_run']}", x.get("opens", ""))
+
+
+def table(run):
     if run != "1":
-        return
-    (DATA / "results-answers.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
-    for run in ("2", "3"):
-        vr = verdicts(run)
-        if vr:
-            same = sorted({i for _, i in vr})
-            print("run", run, {w: (round(np.mean([vr[w, i]["right"] == 2 for i in same]), 3), "first run on the same:", round(np.mean([v[w, i]["right"] == 2 for i in same]), 3)) for w in out})
+        out = rows(run)
+        show(out)
+        return print(winner(out, run) if run == "dev" else "")
+    out, de = rows("all"), rows("de")
+    show(out)
+    w = winner(out, "all")
+    print(json.dumps(w))
+    print("\nGerman, one run,", de["full5"]["n"][0], "covered questions")
+    show(de)
+    second = agreement()
+    print("\nThe second judge:", json.dumps(second))
+    tidy = lambda d: {k: ([round(float(y), 4) for y in x] if isinstance(x, tuple) else round(x, 4) if isinstance(x, float) else x) for k, x in d.items()}
+    (DATA / "results-sent.json").write_text(json.dumps({"arms": {a: tidy(x) for a, x in out.items()}, "german": {a: tidy(x) for a, x in de.items()}, "winner": w, "second_judge": second}, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":
     run = arg("--run", "1")
-    {"answer": lambda: answer(run), "judge": lambda: judge(run), "table": lambda: table(run)}[sys.argv[1]]()
+    if sys.argv[1] == "grade":
+        import judge as J
+        J.linked(offered(run))
+    else:
+        {"answer": lambda: answer(run), "judge": lambda: judge(run), "second": second, "table": lambda: table(run)}[sys.argv[1]]()

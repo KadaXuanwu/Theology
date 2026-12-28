@@ -4,7 +4,7 @@
     python lib/llmsearch.py pick-plain  the same list with each note's plain description and the objections it deals with
     python lib/llmsearch.py jql         the model turns the message into a query on labels
     python lib/llmsearch.py rewrite     the model writes search queries and the answer it would expect
-    ... --model opus --run 2            another model, or a repeat, kept in a file of its own
+    ... --model <full name> --run 2            another model, or a repeat, kept in a file of its own
 """
 
 import json
@@ -67,11 +67,11 @@ STEPS = {
 }
 
 
-def file(step, model="haiku", run="1"):
+def file(step, model=llm.HAIKU, run="1"):
     return DATA / "llm" / f"search-{step}-{model}{'' if run == '1' else '-r' + run}.jsonl"
 
 
-def go(step, model="haiku", run="1", ids=None, workers=8):
+def go(step, model=llm.HAIKU, run="1", ids=None, workers=8):
     system = STEPS[step]()
     jobs = [{"id": q["id"], "model": model, "effort": "low", "system": system, "prompt": shown(q)} for q in questions() if ids is None or q["id"] in ids]
     res = llm.run(jobs, file(step, model, run), workers=workers, parse=True)
@@ -79,7 +79,7 @@ def go(step, model="haiku", run="1", ids=None, workers=8):
     return res
 
 
-def results(step, model="haiku", run="1"):
+def results(step, model=llm.HAIKU, run="1"):
     return {k: r["json"] for k, r in llm.load(file(step, model, run)).items()}
 
 
@@ -103,7 +103,7 @@ def resolve_name(name):
     return low[m[0]] if m else None
 
 
-def picked(step="pick", model="haiku", run="1"):
+def picked(step="pick", model=llm.HAIKU, run="1"):
     """Titles for each question id, best first."""
     core = [n["title"] for n in notes() if is_core(n)]
     out = {}
@@ -120,5 +120,5 @@ if __name__ == "__main__":
         import random
         n = int(arg("--sample", "0"))
         ids = {q["id"] for q in random.Random(9).sample(questions(), n)}
-    r = go(sys.argv[1], arg("--model", "haiku"), arg("--run", "1"), ids)
+    r = go(sys.argv[1], arg("--model", llm.HAIKU), arg("--run", "1"), ids)
     print(len(r), "answers; tokens in", sum(x["in"] for x in r.values()) // len(r), "out", sum(x["out"] for x in r.values()) // len(r), "ms", sum(x["ms"] for x in r.values()) // len(r))

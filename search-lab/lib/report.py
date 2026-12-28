@@ -10,7 +10,7 @@ import numpy as np
 
 import evaluate as E
 import llm
-from answers import verdicts
+from answers_first import verdicts
 from common import DATA, LAB, by_url, covered, interval, judgements, questions, share
 from debate import verdicts as debate_verdicts
 from methods import METHODS
@@ -128,7 +128,7 @@ def quote(text):
 
 def examples():
     v, ans = verdicts(), llm.load(DATA / "llm" / "answers.jsonl")
-    rw = llm.load(DATA / "llm" / "search-rewrite-haiku.jsonl")
+    rw = llm.load(DATA / "llm" / f"search-rewrite-{llm.HAIKU}.jsonl")
     by = {q["id"]: q for q in questions()}
     mark = {2: "right", 1: "partly right", 0: "not right"}
     out = []

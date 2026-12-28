@@ -1,10 +1,11 @@
 """What goes to the model once the notes are found: the prompt for the chat bubble, and the search result for the debate chatbot.
 
-Today's chat sends eight notes in full and one line for every note of the vault. Here a note is sent as its description and
-the passages that fit the message best, and the list holds only the next best notes.
+Today's chat sends eight notes in full and one line for every note of the vault. Here only a few notes are sent, in one of
+three forms, and the list holds only the next best notes or the notes that the sent ones link to.
 """
 
 import re
+from difflib import get_close_matches
 
 import numpy as np
 
@@ -23,12 +24,35 @@ Rules, in order of importance:
 
 1. Answer only from the notes given below. If they do not cover something, say so plainly: "The vault does not have a note on that yet." Never fill a gap from your own knowledge, and never guess what a note probably says. A note that mentions the subject only in passing still counts: name it and say how little it says.
 2. Refer to any note by writing its exact title in double square brackets, like [[Jesus Existed]]. Copy the title exactly as it is spelled below. Do not write urls or links of your own; the brackets become links on their own.
-3. You are given %s of the few notes that a search found for this message, and then a list of other notes that came next. The search always returns its nearest notes, so they may have nothing to do with the message: then rule 1 holds. If a note in the list would answer the question, name it in brackets and say plainly that you have not read it here.
+3. %s
 4. Do not take a side. The vault exists to lay out both cases and show what each rests on, not to settle which is right. Describe what a note argues; do not endorse it or rebut it.
 5. Do not soften or tidy an argument into something the note did not say. If you are paraphrasing, stay close. If precision matters, quote a short phrase.
 6. Be short. A few sentences. This is a chat bubble, not an essay.
 7. If asked what you are or what you do, say in a sentence or two that you find and explain notes in this vault, and suggest a question. If asked for something unrelated to the vault, such as a recipe, say that is outside what you can help with here.
 8. Notes marked stub or drafted have not been source checked. Notes marked sourced-stale were checked under an earlier version of the process and may be incomplete or out of date. Say so if you lean on one."""
+
+
+FORMS = {
+    "full": "the full text of the few notes that a search found for this message",
+    "passages": "the description and the best fitting passages of the few notes that a search found for this message",
+    "short": "the text of the few notes that a search found for this message, without the source lists at their foot",
+}
+NEAREST = "The search always returns its nearest notes, so they may have nothing to do with the message: then rule 1 holds."
+UNREAD = " If a note in the list would answer the question, name it in brackets and say plainly that you have not read it here."
+SOURCES = " If the reader asks where something comes from, give the names and years that the notes give, and say that the page of the note lists its sources."
+OPEN = """
+
+Before you answer, look at the list of linked notes. If the notes given leave out the answer or a main part of it, and a title in the list promises just that, you may open one or two notes from the list. Then write only this line and nothing else:
+OPEN: [[exact title]] [[exact title]]
+You then get their text and answer. If the notes given are enough, or nothing in the list promises more, answer right away."""
+OPENED = "\n\nYou have opened notes from the list once, and cannot open more: answer now."
+
+
+def rules(form, listed="next"):
+    """The rules with what this message is given: `listed` is "next" for the notes that came next in the search, "links" for
+    the notes that the sent ones link to or are linked from, and None for no list."""
+    then = {"next": ", and then a list of other notes that came next", "links": ", and then a list of notes that these link to or are linked from", None: ""}[listed]
+    return RULES % (f"You are given {FORMS[form]}{then}. {NEAREST}" + (UNREAD if listed else "") + (SOURCES if form == "short" else ""))
 
 
 def passage_scores(query_vectors, passage_vectors):
@@ -73,19 +97,94 @@ def head(n):
     return f"### {n['title']}\n({n['section']}{status})"
 
 
-def chat_prompt(q, titles, scores, full=False, k=6, more=12, budget=2800):
-    """titles: the ranking. scores: one number for each passage of the vault, for this message."""
+def linked(sent, ranking):
+    """The notes that the sent ones link to or are linked from, in the order of the ranking; those it does not hold come last,
+    the ones with most links to the sent notes first."""
+    count = {}
+    for t in sent:
+        for x in set(by_title()[t]["links"]) | set(by_title()[t]["backlinks"]):
+            if x in by_title() and x not in sent:
+                count[x] = count.get(x, 0) + 1
+    at = {t: i for i, t in enumerate(ranking)}
+    return sorted(count, key=lambda t: (at.get(t, len(at)), -count[t], t))
+
+
+def line(t, first=True):
+    n = by_title()[t]
+    return f"- {t} | {n['section']}" + (f" | {n['excerpt']}" if first else "")
+
+
+def body(t, form, scores=None, budget=None):
+    n = by_title()[t]
+    return f"{head(n)}\n\n{excerpt(IDX[t], scores, budget)[0] if form == 'passages' else n['text'] if form == 'full' else n['short']}"
+
+
+def note_list(titles, links=False, first=True):
+    name = "Notes that these link to or are linked from, by title" if links else "Other notes that came next, by title"
+    return f"\n\n## {name}{' and first line' if first else ''}\n\n" + "\n".join(line(t, first) for t in titles) if titles else ""
+
+
+def chat_prompt(q, titles, scores=None, form="passages", k=6, more=12, budget=2800, links=0, first=True):
+    """titles: the ranking. scores: one number for each passage of the vault, for this message, where form is "passages".
+    k notes are sent and the next `more` listed, or with `links` that many of the notes linked with the sent ones."""
     page = next((n for n in notes() if n["url"] == q.get("page")), None)
     order = ([page["title"]] if page else []) + [t for t in titles if not page or t != page["title"]]
-    chosen, rest = order[:k], order[k:k + more]
-    if full:
-        bodies = [f"{head(by_title()[t])}\n\n{by_title()[t]['text']}" for t in chosen]
-    else:
-        bodies = [f"{head(by_title()[t])}\n\n{excerpt(IDX[t], scores, budget)[0]}" for t in chosen]
-    listed = "\n".join(f"- {t} | {by_title()[t]['section']} | {by_title()[t]['excerpt']}" for t in rest)
-    context = "## The notes found\n\n" + "\n\n---\n\n".join(bodies) + "\n\n## Other notes that came next, by title and first line\n\n" + listed
+    chosen = order[:k]
+    listed = linked(chosen, titles)[:links] if links else order[k:k + more]
+    assert len(set(chosen + listed)) == len(chosen + listed), "a note is sent or listed twice"
     asked = f"The reader is currently on the note \"{page['title']}\".\n\n{q['q']}" if page else q["q"]
-    return {"system": RULES % ("the full text" if full else "the description and the best fitting passages"), "context": context, "question": asked, "used": chosen, "listed": rest}
+    found = "## The notes found\n\n" + "\n\n---\n\n".join(body(t, form, scores, budget) for t in chosen)
+    return {"system": rules(form, "links" if links else "next" if listed else None) + (OPEN if links and listed else ""), "context": found + note_list(listed, bool(links), first),
+            "found": found, "question": asked, "used": chosen, "listed": listed}
+
+
+def wants(text, sent, listed):
+    """What an answer asks to open: None if it is an answer, else the titles that can be opened, at most two. A title that does
+    not exist, or a note that was sent already, is left out."""
+    m = re.search(r"^[\W_]*OPEN:(.*)", text, re.M | re.S)
+    if not m:
+        return None
+    names = re.findall(r"\[\[([^\]]+)\]\]", m[1]) or re.split(r"[\n;]", m[1])
+    out = []
+    for name in names:
+        t = as_title(name, listed)
+        if t and t not in sent and t not in out:
+            out.append(t)
+    return out[:2]
+
+
+def as_title(name, listed):
+    """A title as a model writes it, to the title of a note, or None."""
+    flat = lambda s: re.sub(r"[^\w ]+", "", s.split(" | ")[0]).strip().casefold()
+    if name.strip() in by_title():
+        return name.strip()
+    near = {flat(t): t for t in listed}
+    return {flat(t): t for t in by_title()}.get(flat(name)) or next((near[x] for x in get_close_matches(flat(name), near, 1, 0.9)), None)
+
+
+def open_prompt(p, opened, form="short", first=True):
+    """The second call, after the model asked to open notes: the same prompt with their text, and without them in the list."""
+    listed = [t for t in p["listed"] if t not in opened]
+    text = "\n\n---\n\n".join(body(t, form) for t in opened) or "None: what you named is not a note in the list."
+    return {**p, "system": rules(form, "links") + OPENED, "context": f"{p['found']}\n\n## The notes you opened\n\n{text}{note_list(listed, True, first)}", "listed": listed, "opened": opened}
+
+
+# The arms of lib/answers.py: what is sent of one and the same ranking. `dev`: only tried on the development questions.
+ARMS = {
+    "full5": {"name": "Five notes in full, and the next twelve as a line each", "send": {"form": "full", "k": 5, "more": 12}},
+    "short5": {"name": "Five notes without sources and Related, and the same list", "send": {"form": "short", "k": 5, "more": 12}},
+    "short8": {"name": "Eight notes cut the same way, and the next nine as a line each", "send": {"form": "short", "k": 8, "more": 9}},
+    "links20": {"name": "Five notes cut the same way, and the titles of 20 linked notes, of which the model may open two", "send": {"form": "short", "k": 5, "links": 20, "first": False}},
+    "links20line": {"name": "The same, each title with its first line", "send": {"form": "short", "k": 5, "links": 20}, "dev": True},
+    "links40": {"name": "The same with 40 titles", "send": {"form": "short", "k": 5, "links": 40, "first": False}, "dev": True},
+    "short5only": {"name": "Five notes cut the same way, and no list", "send": {"form": "short", "k": 5, "more": 0}, "dev": True},
+    "short4": {"name": "Four notes cut the same way, and the next thirteen as a line each", "send": {"form": "short", "k": 4, "more": 13}, "dev": True},
+    "short3": {"name": "Three notes cut the same way, and the next fourteen as a line each", "send": {"form": "short", "k": 3, "more": 14}, "dev": True},
+}
+
+
+def arm_prompt(arm, q, titles):
+    return chat_prompt(q, titles, **ARMS[arm]["send"])
 
 
 # The debate chatbot

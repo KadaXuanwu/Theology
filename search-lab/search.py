@@ -100,7 +100,7 @@ if args.use == "chat" and not args.no_rewrite:
     import llm
     from llmsearch import STEPS, shown
     try:
-        a = llm.call(shown(q), STEPS["rewrite"](), "haiku", "low")
+        a = llm.call(shown(q), STEPS["rewrite"](), llm.HAIKU, "low")
         x = llm.parse_json(a["text"])
         wanted += [x["question"], "\n".join(x["queries"]), x["answer"]]
         print(f"rewritten in {a['ms'] / 1000:.1f} s, {a['in']} tokens in, {a['out']} out:\n  " + "\n  ".join([x["question"], *x["queries"], x["answer"]]), file=sys.stderr)

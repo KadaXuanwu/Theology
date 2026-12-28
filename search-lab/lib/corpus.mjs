@@ -72,11 +72,16 @@ function sources(body) {
   return Object.fromEntries([...body.matchAll(/^\[\^([^\]]+)\]:\s*(.*)$/gm)].map((m) => [m[1], m[2].trim()]))
 }
 
+// A note as the chat sends it: without the source list at its foot and without Related, which only names other notes.
+export const withoutSources = (html) =>
+  html.replace(/\s*<section class="footnotes"[\s\S]*?<\/section>/, "").replace(/<h1 id="related">[\s\S]*?(?=<h1[ >]|$)/, "")
+
 export async function buildCorpus({ current = false } = {}) {
   const root = current ? REPO : snapshot()
   const lib = (f) => import(pathToFileURL(join(root, "site", "lib", f)).href)
   const { readVault } = await lib("content.mjs")
   const { linkNotes } = await lib("notes.mjs")
+  const { htmlToText } = await lib("markdown.mjs")
   const { notes } = await readVault(join(root, "Theology"), () => {})
   linkNotes(notes, { rootPrefix: "", warn: () => {} })
   return notes.map((n) => ({
@@ -89,6 +94,7 @@ export async function buildCorpus({ current = false } = {}) {
     tags: n.tags,
     excerpt: n.shortExcerpt,
     text: n.text,
+    short: htmlToText(withoutSources(n.html)),
     aliases: [n.frontmatter.aliases ?? []].flat(),
     links: n.links.map((l) => l.title),
     backlinks: n.backlinks.map((l) => l.title),
