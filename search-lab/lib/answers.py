@@ -9,7 +9,7 @@ against the notes. The first comparison, of the searches, is in answers_first.py
     python lib/answers.py second            Sonnet reads 40 questions of run 1 again
     python lib/answers.py grade             grades for the linked people and terms that nobody had judged
     python lib/answers.py table             the numbers of the report from the saved verdicts, and the winner. Calls no model
-    python lib/answers.py table --run dev   the same for the development questions
+    python lib/answers.py table --run devs  the arms on the development questions, all rounds together; dev, dev2, dev3 for one
 """
 
 import json
@@ -26,7 +26,9 @@ from common import CHARS_PER_TOKEN, DATA, by_title, by_url, covered, digest, int
 
 OUT = DATA / "llm"
 RUNS = ("1", "2", "3")
-FINAL = ["full5", "short5", "short8"]
+# Chosen on the development questions, see REPORT.md, before any held-out question was asked: "open20" for the arm with links,
+# and "next3" as the one arm more.
+FINAL = ["full5", "short5", "short8", "open20", "next3"]
 DEV = {"dev": ["full5", "short5", "short8", "links20", "links20line", "links40", "ask20", "ask20last", "ask20lastline", "short5only", "short4", "short3"],
        "dev2": ["full5", "short5", "short8", "open20", "open20line", "open10line", "open40", "next5", "next3", "open3line"],
        "dev3": ["full5", "short5", "short8", "ask20last", "ask20lastline", "open20", "next5", "asknext5", "next3"]}
@@ -38,12 +40,12 @@ def arg(name, default):
 
 
 def ids_of(run):
-    use, split = ("chat-de", None) if run == "de" else ("chat", "dev" if run in DEV else "test")
+    use, split = ("chat-de", None) if run == "de" else ("chat", "dev" if run in DEV or run == "devs" else "test")
     return [q["id"] for q in questions() if q["use"] == use and split in (None, q["split"])]
 
 
 def arms_of(run):
-    return DEV.get(run, FINAL)
+    return [a for a in S.ARMS if any(a in d for d in DEV.values())] if run == "devs" else DEV.get(run, FINAL)
 
 
 @lru_cache
@@ -166,13 +168,15 @@ def fits(id, t):
 
 def rows(run):
     """Each measure of each arm: {arm: {measure: (mean, low, high)}}. A question counts once, with the mean of its runs, and the
-    intervals are drawn over the questions."""
-    runs = RUNS if run == "all" else (run,)
-    v, x = {r: verdicts(r) for r in runs}, {r: answers(r) for r in runs}
+    intervals are drawn over the questions. "all" is the three held-out runs. "devs" is the rounds on the development questions:
+    an arm is then measured on the rounds it was in, and against the control of the same rounds."""
+    of = {"all": RUNS, "devs": tuple(DEV)}.get(run, (run,))
+    v, x = {r: verdicts(r) for r in of}, {r: answers(r) for r in of}
     ids = ids_of("1" if run == "all" else run)
     c, u = [i for i in ids if covered(i)], [i for i in ids if not covered(i)]
     out = {}
     for a in arms_of("1" if run == "all" else run):
+        runs = [r for r in of if a in arms_of(r)]
         per = lambda f, arm=a: {i: float(np.mean([f(v[r][arm, i], x[r][arm, i]) for r in runs])) for i in ids}
         over = lambda some, d: interval([d[i] for i in some])
         gain = lambda some, f: interval([per(f)[i] - per(f, "full5")[i] for i in some])
@@ -189,14 +193,13 @@ def rows(run):
     return out
 
 
-def winner(out, run):
+def winner(out):
     """The rule of the ticket: the most right answers wins. Level with it is an arm at most 3 points lower whose difference has 0 in
     its interval; among level arms the least text wins, then the fewest calls. An arm that got clearly worse than the control at
     saying that the vault has nothing, or at unsupported statements that matter, cannot win."""
-    runs = RUNS if run == "all" else (run,)
-    v = {r: verdicts(r) for r in runs}
-    c = [i for i in ids_of("1" if run == "all" else run) if covered(i)]
-    share = lambda a, i: np.mean([v[r][a, i]["right"] == 2 for r in runs])
+    v = {r: verdicts(r) for r in RUNS}
+    c = [i for i in ids_of("1") if covered(i)]
+    share = lambda a, i: np.mean([v[r][a, i]["right"] == 2 for r in RUNS])
     may = {a: x for a, x in out.items() if not x["says_so_gain"][2] < 0 and not x["unsupported_gain"][1] > 0}
     best = max(may, key=lambda a: may[a]["right"][0])
     level = {}
@@ -230,12 +233,10 @@ def show(out):
 
 def table(run):
     if run != "1":
-        out = rows(run)
-        show(out)
-        return print(winner(out, run) if run in DEV else "")
+        return show(rows(run))
     out, de = rows("all"), rows("de")
     show(out)
-    w = winner(out, "all")
+    w = winner(out)
     print(json.dumps(w))
     print("\nGerman, one run,", de["full5"]["n"][0], "covered questions")
     show(de)

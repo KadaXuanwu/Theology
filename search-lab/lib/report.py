@@ -141,10 +141,10 @@ def sent_table():
 
 
 def sent_dev():
-    x = sent.rows("dev")
-    head = ["What is sent", "Tokens", "Model calls", "Right and useful answer", "Something that matters does not", "Not covered: says so", "Opened a note", "Opened notes that fit"]
+    x = sent.rows("devs")
+    head = ["What is sent", "Rounds", "Tokens", "Model calls", "Right and useful answer", "Difference to `full5`", "Something that matters does not", "Not covered: says so", "Opened a note", "Opened notes that fit"]
     o = lambda r: (pc(r["opens"]["asked"] / r["opens"]["of"]), f"{r['opens']['fit']} of {r['opens']['notes']}") if "opens" in r else ("", "")
-    return table(head, [[f"`{a}`: {ARMS[a]['name']}", f"{r['tokens']:,.0f}", f"{r['calls']:.2f}", ci(r["right"]), pc(r["unsupported"][0]), pc(r["says_so"][0]), *o(r)] for a, r in x.items()])
+    return table(head, [[f"`{a}`: {ARMS[a]['name']}", r["n"][2], f"{r['tokens']:,.0f}", f"{r['calls']:.2f}", ci(r["right"]), "" if a == "full5" else points(r["gain"]), pc(r["unsupported"][0]), pc(r["says_so"][0]), *o(r)] for a, r in x.items()])
 
 
 def sent_german():
