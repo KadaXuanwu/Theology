@@ -48,7 +48,7 @@ def nothing_twice():
 
 def opening():
     q = ask("how can hell be fair")
-    p = S.arm_prompt("links20", q, core + small)
+    p = S.arm_prompt("open20", q, core + small)
     a, b, c = p["listed"][:3]
     w = lambda text: S.wants(text, p["used"], p["listed"])
     assert w("The vault has [[Hell]] on that.") is None
@@ -59,10 +59,10 @@ def opening():
     assert w(f"OPEN: [[{a}]] [[{a}]] [[{b}]] [[{c}]]") == [a, b]
     assert w("OPEN: [[A Note That Nobody Wrote]]") == []
     assert w(f"OPEN: [[{p['used'][0]}]]") == []
-    second = S.open_prompt(p, [a, b], first=False)
+    second = S.open_prompt(p, [a, b])
     assert a not in second["listed"] and second["context"].count(f"### {a}\n") == 1 and f"- {a} |" not in second["context"]
-    assert S.OPEN_IF_MISSING in p["system"] and S.OPEN_IF_MISSING not in second["system"] and second["system"].endswith(S.OPENED)
-    assert "None: what you named" in S.open_prompt(p, [], first=False)["context"]
+    assert S.OPEN_LIST in p["after"] and not second["after"] and second["system"].endswith(S.OPENED)
+    assert "None: what you named" in S.open_prompt(p, [])["context"]
 
 
 def model_names():

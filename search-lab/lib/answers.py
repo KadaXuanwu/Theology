@@ -4,7 +4,7 @@ against the notes. The first comparison, of the searches, is in answers_first.py
 
     python lib/answers.py answer --run 1    the answers of the 199 held-out questions, data/llm/sent-1.jsonl; likewise 2 and 3
     python lib/answers.py answer --run de   the 30 German questions
-    python lib/answers.py answer --run dev  the 199 development questions, with the arms that were only tried there
+    python lib/answers.py answer --run dev  the 199 development questions, with the arms that were tried there first; then dev2
     python lib/answers.py judge --run 1     the verdicts by Opus, data/llm/sent-judged-1.jsonl
     python lib/answers.py second            Sonnet reads 40 questions of run 1 again
     python lib/answers.py grade             grades for the linked people and terms that nobody had judged
@@ -26,6 +26,9 @@ from common import CHARS_PER_TOKEN, DATA, by_title, by_url, covered, digest, int
 
 OUT = DATA / "llm"
 RUNS = ("1", "2", "3")
+FINAL = ["full5", "short5", "short8"]
+DEV = {"dev": ["full5", "short5", "short8", "links20", "links20line", "links40", "ask20", "ask20last", "ask20lastline", "short5only", "short4", "short3"],
+       "dev2": ["full5", "short5", "short8", "open20", "open20line", "open10line", "open40", "next5", "next3", "open3line"]}
 BY = {q["id"]: q for q in questions()}
 
 
@@ -34,12 +37,12 @@ def arg(name, default):
 
 
 def ids_of(run):
-    use, split = ("chat-de", None) if run == "de" else ("chat", "dev" if run == "dev" else "test")
+    use, split = ("chat-de", None) if run == "de" else ("chat", "dev" if run in DEV else "test")
     return [q["id"] for q in questions() if q["use"] == use and split in (None, q["split"])]
 
 
 def arms_of(run):
-    return [a for a, x in S.ARMS.items() if run == "dev" or not x.get("dev")]
+    return DEV.get(run, FINAL)
 
 
 @lru_cache
@@ -75,8 +78,8 @@ def answer(run):
     llm.check(first)
     again = []
     for r in first.values():
-        if "links" in S.ARMS[r["arm"]]["send"] and (titles := S.wants(r["text"], r["used"], r["listed"])) is not None:
-            again.append(job(r["arm"], r["q"], S.open_prompt(ps[r["arm"], r["q"]], titles, first=S.ARMS[r["arm"]]["send"].get("first", True))))
+        if "offer" in S.ARMS[r["arm"]]["send"] and (titles := S.wants(r["text"], r["used"], r["listed"])) is not None:
+            again.append(job(r["arm"], r["q"], S.open_prompt(ps[r["arm"], r["q"]], titles)))
     llm.check(llm.run(again, OUT / f"sent-opened-{run}.jsonl", workers=8))
 
 
@@ -147,7 +150,7 @@ def offered(run):
     for r in RUNS if run in RUNS else (run,):
         first = llm.load(OUT / f"sent-{r}.jsonl")
         for (a, id), x in answers(r).items():
-            if "links" in S.ARMS[a]["send"]:
+            if "offer" in S.ARMS[a]["send"]:
                 ts = {*first[f"{a}/{id}"]["listed"], *x["opened"]}
                 out.setdefault(id, set()).update(t for t in ts if by_title()[t]["kind"] in ("person", "term") and t not in judged.get(id, ()))
     return out
@@ -177,7 +180,7 @@ def rows(run):
                   "unsupported_gain": gain(ids, bad), "says_so": over(u, per(right)), "says_so_gain": gain(u, right), "wrong_note": over(ids, per(lambda j, _: j["wrong_note"])), "neutral": over(ids, per(lambda j, _: j["neutral"])),
                   "tokens": float(np.mean(list(per(lambda _, y: y["chars"]).values()))) / CHARS_PER_TOKEN, "calls": float(np.mean(list(per(lambda _, y: y["calls"]).values()))), "seconds": float(np.mean(list(per(lambda _, y: y["ms"]).values()))) / 1000,
                   "each_run": [round(float(np.mean([v[r][a, i]["right"] == 2 for i in c])), 4) for r in runs]}
-        if "links" in S.ARMS[a]["send"]:
+        if "offer" in S.ARMS[a]["send"]:
             every = [(i, x[r][a, i]) for r in runs for i in ids]
             opened = [(i, t) for i, y in every for t in y["opened"]]
             out[a]["opens"] = {"of": len(every), "asked": sum(y["calls"] == 2 for _, y in every), "asked_covered": round(float(np.mean([y["calls"] == 2 for i, y in every if covered(i)])), 4), "asked_uncovered": round(float(np.mean([y["calls"] == 2 for i, y in every if not covered(i)] or [0])), 4),
@@ -228,7 +231,7 @@ def table(run):
     if run != "1":
         out = rows(run)
         show(out)
-        return print(winner(out, run) if run == "dev" else "")
+        return print(winner(out, run) if run in DEV else "")
     out, de = rows("all"), rows("de")
     show(out)
     w = winner(out, "all")
