@@ -4,7 +4,7 @@ against the notes. The first comparison, of the searches, is in answers_first.py
 
     python lib/answers.py answer --run 1    the answers of the 199 held-out questions, data/llm/sent-1.jsonl; likewise 2 and 3
     python lib/answers.py answer --run de   the 30 German questions
-    python lib/answers.py answer --run dev  the 199 development questions, with the arms that were tried there first; then dev2
+    python lib/answers.py answer --run dev  the 199 development questions, with the arms that were tried there first; then dev2 and dev3
     python lib/answers.py judge --run 1     the verdicts by Opus, data/llm/sent-judged-1.jsonl
     python lib/answers.py second            Sonnet reads 40 questions of run 1 again
     python lib/answers.py grade             grades for the linked people and terms that nobody had judged
@@ -28,7 +28,8 @@ OUT = DATA / "llm"
 RUNS = ("1", "2", "3")
 FINAL = ["full5", "short5", "short8"]
 DEV = {"dev": ["full5", "short5", "short8", "links20", "links20line", "links40", "ask20", "ask20last", "ask20lastline", "short5only", "short4", "short3"],
-       "dev2": ["full5", "short5", "short8", "open20", "open20line", "open10line", "open40", "next5", "next3", "open3line"]}
+       "dev2": ["full5", "short5", "short8", "open20", "open20line", "open10line", "open40", "next5", "next3", "open3line"],
+       "dev3": ["full5", "short5", "short8", "ask20last", "ask20lastline", "open20", "next5", "asknext5", "next3"]}
 BY = {q["id"]: q for q in questions()}
 
 

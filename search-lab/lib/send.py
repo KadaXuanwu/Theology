@@ -143,6 +143,7 @@ def chat_prompt(q, titles, scores=None, form="passages", k=6, more=12, budget=28
     asked = f"The reader is currently on the note \"{page['title']}\".\n\n{q['q']}" if page else q["q"]
     found = "## The notes found\n\n" + "\n\n---\n\n".join(body(t, form, scores, budget) for t in chosen)
     say, at = OFFERS[offer if listed else None]
+    say = say if links else say.replace("list of linked notes", "list of other notes")
     return {"system": rules(form, "links" if links else "next" if listed else None) + (f"\n\n{say}" if at == "rules" else ""), "after": f"\n\n---\n\n{say}" if at == "end" else "", "context": found + note_list(listed, bool(links), first),
             "found": found, "links": bool(links), "first": first, "question": asked, "used": chosen, "listed": listed}
 
@@ -198,6 +199,7 @@ ARMS = {
     "open10line": {"name": "The same with 10 titles", "send": {"form": "short", "k": 5, "links": 10, "offer": "list"}},
     "open40": {"name": "The same with 40 titles alone", "send": {"form": "short", "k": 5, "links": 40, "first": False, "offer": "list"}},
     "next5": {"name": "Five cut notes and the next twelve as a line each, of which the model may open two", "send": {"form": "short", "k": 5, "more": 12, "offer": "list"}},
+    "asknext5": {"name": "The same, told in the words of ask20last", "send": {"form": "short", "k": 5, "more": 12, "offer": "first, last"}},
     "next3": {"name": "Three cut notes and the next fourteen as a line each, of which the model may open two", "send": {"form": "short", "k": 3, "more": 14, "offer": "list"}},
     "open3line": {"name": "Three cut notes and 20 linked notes as a line each, of which the model may open two", "send": {"form": "short", "k": 3, "links": 20, "offer": "list"}},
 }
