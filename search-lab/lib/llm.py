@@ -13,6 +13,7 @@ import re
 import subprocess
 import threading
 import time
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
@@ -112,10 +113,11 @@ def run(jobs, out, workers=6, parse=False, tries=3, quiet=False):
                 time.sleep(20 * (n + 1))
         raise RuntimeError(f"{job['id']}: {err}")
 
-    # One call for each long system prompt goes ahead and fills the cache for the others.
+    # One call for each long system prompt that several calls share goes ahead and fills the cache for the others.
     first, warm = {}, threading.Event()
+    shared = Counter(j.get("system", "") for j in todo)
     for j in todo:
-        if len(j.get("system", "")) > 20000:
+        if len(j.get("system", "")) > 20000 and shared[j["system"]] > 1:
             first.setdefault(j["system"], j["id"])
     ahead = [j for j in todo if j["id"] in first.values()]
     rest = [j for j in todo if j["id"] not in first.values()]

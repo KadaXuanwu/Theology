@@ -40,11 +40,16 @@ FORMS = {
 NEAREST = "The search always returns its nearest notes, so they may have nothing to do with the message: then rule 1 holds."
 UNREAD = " If a note in the list would answer the question, name it in brackets and say plainly that you have not read it here."
 SOURCES = " If the reader asks where something comes from, give the names and years that the notes give, and say that the page of the note lists its sources."
-OPEN = """
 
-Before you answer, look at the list of linked notes. If the notes given leave out the answer or a main part of it, and a title in the list promises just that, you may open one or two notes from the list. Then write only this line and nothing else:
+# Three ways to offer the linked notes, tried on the development questions: what is said, and whether it stands at the end of the
+# rules or after the message, as the last thing the model reads.
+OPEN_IF_MISSING = """Before you answer, look at the list of linked notes. If the notes given leave out the answer or a main part of it, and a title in the list promises just that, you may open one or two notes from the list. Then write only this line and nothing else:
 OPEN: [[exact title]] [[exact title]]
 You then get their text and answer. If the notes given are enough, or nothing in the list promises more, answer right away."""
+OPEN_FIRST = """You work in two steps. First compare the message with the notes given and with the list of linked notes. If a title in the list seems to deal with the message, or with a part of it that the notes given leave out or treat only in passing, open it: one or two notes, by writing only this line and nothing else:
+OPEN: [[exact title]] [[exact title]]
+You then get their text and answer in the second step. Answer at once only if the notes given cover the whole message, or if no title in the list fits it."""
+OFFERS = {"if missing": (OPEN_IF_MISSING, "rules"), "first": (OPEN_FIRST, "rules"), "first, last": (OPEN_FIRST, "end")}
 OPENED = "\n\nYou have opened notes from the list once, and cannot open more: answer now."
 
 
@@ -124,9 +129,9 @@ def note_list(titles, links=False, first=True):
     return f"\n\n## {name}{' and first line' if first else ''}\n\n" + "\n".join(line(t, first) for t in titles) if titles else ""
 
 
-def chat_prompt(q, titles, scores=None, form="passages", k=6, more=12, budget=2800, links=0, first=True):
+def chat_prompt(q, titles, scores=None, form="passages", k=6, more=12, budget=2800, links=0, first=True, offer="if missing"):
     """titles: the ranking. scores: one number for each passage of the vault, for this message, where form is "passages".
-    k notes are sent and the next `more` listed, or with `links` that many of the notes linked with the sent ones."""
+    k notes are sent and the next `more` listed, or with `links` that many of the notes linked with the sent ones, which the model is offered to open as `offer` says."""
     page = next((n for n in notes() if n["url"] == q.get("page")), None)
     order = ([page["title"]] if page else []) + [t for t in titles if not page or t != page["title"]]
     chosen = order[:k]
@@ -134,7 +139,8 @@ def chat_prompt(q, titles, scores=None, form="passages", k=6, more=12, budget=28
     assert len(set(chosen + listed)) == len(chosen + listed), "a note is sent or listed twice"
     asked = f"The reader is currently on the note \"{page['title']}\".\n\n{q['q']}" if page else q["q"]
     found = "## The notes found\n\n" + "\n\n---\n\n".join(body(t, form, scores, budget) for t in chosen)
-    return {"system": rules(form, "links" if links else "next" if listed else None) + (OPEN if links and listed else ""), "context": found + note_list(listed, bool(links), first),
+    say, at = OFFERS[offer] if links and listed else ("", None)
+    return {"system": rules(form, "links" if links else "next" if listed else None) + (f"\n\n{say}" if at == "rules" else ""), "after": f"\n\n---\n\n{say}" if at == "end" else "", "context": found + note_list(listed, bool(links), first),
             "found": found, "question": asked, "used": chosen, "listed": listed}
 
 
@@ -166,7 +172,7 @@ def open_prompt(p, opened, form="short", first=True):
     """The second call, after the model asked to open notes: the same prompt with their text, and without them in the list."""
     listed = [t for t in p["listed"] if t not in opened]
     text = "\n\n---\n\n".join(body(t, form) for t in opened) or "None: what you named is not a note in the list."
-    return {**p, "system": rules(form, "links") + OPENED, "context": f"{p['found']}\n\n## The notes you opened\n\n{text}{note_list(listed, True, first)}", "listed": listed, "opened": opened}
+    return {**p, "system": rules(form, "links") + OPENED, "after": "", "context": f"{p['found']}\n\n## The notes you opened\n\n{text}{note_list(listed, True, first)}", "listed": listed, "opened": opened}
 
 
 # The arms of lib/answers.py: what is sent of one and the same ranking. `dev`: only tried on the development questions.
@@ -177,6 +183,9 @@ ARMS = {
     "links20": {"name": "Five notes cut the same way, and the titles of 20 linked notes, of which the model may open two", "send": {"form": "short", "k": 5, "links": 20, "first": False}},
     "links20line": {"name": "The same, each title with its first line", "send": {"form": "short", "k": 5, "links": 20}, "dev": True},
     "links40": {"name": "The same with 40 titles", "send": {"form": "short", "k": 5, "links": 40, "first": False}, "dev": True},
+    "ask20": {"name": "20 titles, and told to open first", "send": {"form": "short", "k": 5, "links": 20, "first": False, "offer": "first"}, "dev": True},
+    "ask20last": {"name": "The same, told after the message", "send": {"form": "short", "k": 5, "links": 20, "first": False, "offer": "first, last"}, "dev": True},
+    "ask20lastline": {"name": "The same, each title with its first line", "send": {"form": "short", "k": 5, "links": 20, "offer": "first, last"}, "dev": True},
     "short5only": {"name": "Five notes cut the same way, and no list", "send": {"form": "short", "k": 5, "more": 0}, "dev": True},
     "short4": {"name": "Four notes cut the same way, and the next thirteen as a line each", "send": {"form": "short", "k": 4, "more": 13}, "dev": True},
     "short3": {"name": "Three notes cut the same way, and the next fourteen as a line each", "send": {"form": "short", "k": 3, "more": 14}, "dev": True},

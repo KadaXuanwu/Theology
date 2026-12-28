@@ -1,9 +1,9 @@
 """The whole thing: a small model answers the chat's held-out questions from exactly what each search would send, and a judge
 who does not know which search it was reads every answer against the notes.
 
-    python lib/answers_first.py answer            the answers, data/llm/answers.jsonl
-    python lib/answers_first.py judge             the verdicts, data/llm/answers-judged.jsonl
-    python lib/answers_first.py table             the numbers of the report
+    python lib/answers_first.py answer      the answers, data/llm/answers.jsonl
+    python lib/answers_first.py judge       the verdicts, data/llm/answers-judged.jsonl
+    python lib/answers_first.py table       the numbers of the report
     ... --run 2 / --run 3                   repeats on a sample of 40 questions
     ... --run dev                           80 development questions, to choose what is sent
 """

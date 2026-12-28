@@ -64,9 +64,9 @@ def talk(q, asked):
 
 def job(arm, id, p):
     q = BY[id]
-    return {"id": f"{arm}/{id}", "model": llm.HAIKU, "effort": "low", "system": p["system"], "prompt": p["context"] + "\n\n---\n\n" + talk(q, p["question"]),
+    return {"id": f"{arm}/{id}", "model": llm.HAIKU, "effort": "low", "system": p["system"], "prompt": p["context"] + "\n\n---\n\n" + talk(q, p["question"]) + p["after"],
             "meta": {"arm": arm, "q": id, "used": p["used"], "listed": p["listed"], **({"opened": p["opened"]} if "opened" in p else {}),
-                     "chars": len(p["system"]) + len(p["context"]) + len(p["question"]) + sum(len(m["text"]) for m in q["history"])}}
+                     "chars": len(p["system"]) + len(p["context"]) + len(p["question"]) + len(p["after"]) + sum(len(m["text"]) for m in q["history"])}}
 
 
 def answer(run):

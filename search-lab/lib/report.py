@@ -1,6 +1,6 @@
 """Fills the generated parts of REPORT.md (tables, the ten questions) and draws its charts, from the saved results.
 
-    python lib/report.py        after run.py --final --all, answers.py table and debate.py table
+    python lib/report.py        after run.py --final --all, answers_first.py table, debate.py table and answers.py table
 """
 
 import json
@@ -8,12 +8,14 @@ import re
 
 import numpy as np
 
+import answers as sent
 import evaluate as E
 import llm
 from answers_first import verdicts
 from common import DATA, LAB, by_url, covered, interval, judgements, questions, share
 from debate import verdicts as debate_verdicts
 from methods import METHODS
+from send import ARMS
 
 NAMES = {"today": "Today", "full": "Vectors, no rewrite, five notes", "full3": "Vectors, no rewrite, three notes", "keywords": "Keywords + written questions, five notes",
          "rewrite-words": "Rewrite, no vectors, five notes", "rewrite-vectors": "**Rewrite + vectors, five notes (recommended)**"}
@@ -121,6 +123,36 @@ def repeats():
     return table(["Use", "What is sent", "Covered questions", "Run 1", "Run 2", "Run 3"], rows)
 
 
+def sent_rows():
+    return json.loads((DATA / "results-sent.json").read_text(encoding="utf-8"))
+
+
+def label(a):
+    """The arms of the held-out run by letter, in their order in send.py: A is the control."""
+    return "ABCDE"[sent.arms_of("1").index(a)]
+
+
+def sent_table():
+    x = sent_rows()
+    b = lambda a, s: f"**{s}**" if a == x["winner"]["winner"] else s
+    head = ["What is sent", "Tokens", "Model calls", "Seconds", "Right and useful answer", "Difference to A", "Every statement stands in the notes", "Something that matters does not", "Not covered: says so"]
+    return table(head, [[b(a, f"{label(a)}. {ARMS[a]['name']}"), f"{r['tokens']:,.0f}", f"{r['calls']:.2f}", f"{r['seconds']:.1f}", ci(r["right"]), "" if a == "full5" else points(r["gain"]), ci(r["supported"]), f"{r['unsupported'][0] * 100:.1f}% ({r['unsupported'][1] * 100:.1f} to {r['unsupported'][2] * 100:.1f})", ci(r["says_so"])]
+                        for a, r in x["arms"].items()])
+
+
+def sent_dev():
+    x = sent.rows("dev")
+    head = ["What is sent", "Tokens", "Model calls", "Right and useful answer", "Something that matters does not", "Not covered: says so", "Opened a note", "Opened notes that fit"]
+    o = lambda r: (pc(r["opens"]["asked"] / r["opens"]["of"]), f"{r['opens']['fit']} of {r['opens']['notes']}") if "opens" in r else ("", "")
+    return table(head, [[f"`{a}`: {ARMS[a]['name']}", f"{r['tokens']:,.0f}", f"{r['calls']:.2f}", ci(r["right"]), pc(r["unsupported"][0]), pc(r["says_so"][0]), *o(r)] for a, r in x.items()])
+
+
+def sent_german():
+    x = sent_rows()["german"]
+    n = lambda r, k, i: f"{round(r[k][0] * r['n'][i])} of {r['n'][i]}"
+    return table(["What is sent", "Right and useful answer", "Not covered: says so", "Something that matters does not"], [[f"{label(a)}", n(r, "right", 0), n(r, "says_so", 1), f"{round(r['unsupported'][0] * 30)} of 30"] for a, r in x.items()])
+
+
 def quote(text):
     text = re.sub(r"\n{2,}", "\n\n", re.sub(r"^#+ *", "", text.strip(), flags=re.M))
     return "\n".join("> " + x if x else ">" for x in text.split("\n"))
@@ -206,7 +238,7 @@ def charts():
 if __name__ == "__main__":
     f = LAB / "REPORT.md"
     s = f.read_text(encoding="utf-8")
-    for name, make in (("search", search_table), ("ideas", ideas), ("german", german), ("kinds", kind_table), ("answers", answer_table), ("debate", debate_table), ("repeats", repeats), ("examples", examples)):
+    for name, make in (("search", search_table), ("ideas", ideas), ("german", german), ("kinds", kind_table), ("answers", answer_table), ("debate", debate_table), ("repeats", repeats), ("examples", examples), ("sent", sent_table), ("sent on the development questions", sent_dev), ("sent in German", sent_german)):
         a, b = f"<!-- {name} -->", f"<!-- end of {name} -->"
         assert a in s and b in s, name
         s = s[:s.index(a) + len(a)] + "\n\n" + make() + "\n\n" + s[s.index(b):]
