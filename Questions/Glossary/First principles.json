@@ -1,0 +1,15 @@
+{
+ "text": "f22a5615b03e3200",
+ "questions": [
+  "What are first principles in Aquinas?",
+  "What does self-evident mean in medieval philosophy?",
+  "What does it mean for a truth to be known from its terms alone?",
+  "Where do proofs start if not from other proofs?"
+ ],
+ "objections": [
+  "God's existence can't be proved",
+  "Nothing is self-evident",
+  "You have to prove everything from the ground up"
+ ],
+ "plain": "First principles are basic truths that cannot be proved but are known to be true just by understanding their terms, and every proof in a field starts from them. The note stresses this old meaning, not the modern one of working from basic facts."
+}

@@ -1,0 +1,14 @@
+{
+ "text": "ab4beac2fe6fabc1",
+ "questions": [
+  "What is expected value in decision theory?",
+  "How do you calculate expected utility?",
+  "How does Pascal's wager use expected value?",
+  "How do I pick the best option when the outcomes are uncertain?"
+ ],
+ "objections": [
+  "believing is a safe bet",
+  "it costs nothing to believe just in case"
+ ],
+ "plain": "Expected value is a way of judging a choice by averaging what each possible result is worth, weighted by how likely it is. The best option is the one with the highest average, which is the idea behind arguments like Pascal's wager."
+}

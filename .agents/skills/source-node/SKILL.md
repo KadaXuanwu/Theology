@@ -193,7 +193,9 @@ Then link the first prose mention of each person and each term in the target nod
 
 Set the status. `sourced` when every factual sentence passed or was fixed, the body is at least 500 words, and every heading is filled. On an evidence note the 500 words give way to the Description items the template lists for its kind, each carried with a source. Otherwise the node keeps `drafted`, and the delivery says what stands between it and `sourced`. The rest of the frontmatter is written back as it was, `points` included. On `sourced`, write `sourced-with` as references/templates.md gives it, on the node and on every person and term node the run sourced.
 
-Write the finished node to `Theology/<Folder>/<Exact Title>.md`. Write the run record at the top of `Verification/<Node Title>.md`, with its entries under it. Run `.agents/skills/clear-queue/SKILL.md` on that file, with the node as named and this run's own attempts as the first Tried line of each entry. Run `npm run check`. Then commit and push.
+Write the finished node to `Theology/<Folder>/<Exact Title>.md`. Write the run record at the top of `Verification/<Node Title>.md`, with its entries under it. Run `.agents/skills/clear-queue/SKILL.md` on that file, with the node as named and this run's own attempts as the first Tried line of each entry. Run `npm run check`.
+
+Run `npm run questions "<Exact Title>"` as the last step before the commit, for the node and for every person and term node the run wrote. It writes the questions the chat's search finds a note by, in `Questions/`, and needs the `claude` command. Without that command, run `node site/questions.mjs --prompt "<Exact Title>"`, answer the prompt yourself in `Questions/<Folder>/<Exact Title>.json`, and run `node site/questions.mjs --stamp "<Exact Title>"`. Then commit and push.
 
 Then post to chat:
 

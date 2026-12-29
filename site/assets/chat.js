@@ -17,12 +17,19 @@ const ENDPOINT = "__CHAT_ENDPOINT__"
 // model writes can become markup of its own choosing.
 export function render(text, root = "") {
   const safe = escapeHtml(text)
+    // A star with a backslash in front is meant as a star.
+    .replace(/\\\*/g, "&#42;")
     // Only note-shaped paths become links: lowercase, digits, dashes, slashes.
     // A colon cannot match, so a javascript: or data: url stays plain text
     // rather than becoming something clickable.
     .replace(/\[([^\]]+)\]\(([a-z0-9][a-z0-9\-/]*)\)/gi, (_, label, href) => {
       const clean = href.replace(/\/+$/, "")
       return `<a href="${root}${clean}/">${label}</a>`
+    })
+    // A web address is a source that the Worker copied out of a note. It takes
+    // every address out of what the model writes, so none of those get here.
+    .replace(/\[((?:[^[\]]|\[[^[\]]*\])+)\]\((https?:\/\/[^\s()<>"*]+)\)/g, (_, label, href) => {
+      return `<a href="${href}" target="_blank" rel="noopener noreferrer">${label}</a>`
     })
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
     .replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>")

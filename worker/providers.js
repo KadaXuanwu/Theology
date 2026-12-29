@@ -53,17 +53,22 @@ async function* sseLines(response) {
   const decoder = new TextDecoder()
   let buffer = ""
 
-  while (true) {
-    const { done, value } = await reader.read()
-    if (done) break
-    buffer += decoder.decode(value, { stream: true })
+  try {
+    while (true) {
+      const { done, value } = await reader.read()
+      if (done) break
+      buffer += decoder.decode(value, { stream: true })
 
-    let cut
-    while ((cut = buffer.indexOf("\n")) >= 0) {
-      const line = buffer.slice(0, cut).trim()
-      buffer = buffer.slice(cut + 1)
-      if (line.startsWith("data:")) yield line.slice(5).trim()
+      let cut
+      while ((cut = buffer.indexOf("\n")) >= 0) {
+        const line = buffer.slice(0, cut).trim()
+        buffer = buffer.slice(cut + 1)
+        if (line.startsWith("data:")) yield line.slice(5).trim()
+      }
     }
+  } finally {
+    // Whoever stops reading early, as when the model only asks to open a note, lets the connection go.
+    await reader.cancel().catch(() => {})
   }
 }
 

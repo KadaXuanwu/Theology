@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "Theology/**"
+      - "Questions/**"
       - "site/**"
       - "package.json"
       - "package-lock.json"
@@ -12,7 +13,9 @@ on:
   pull_request:
     paths:
       - "Theology/**"
+      - "Questions/**"
       - "site/**"
+      - "worker/**"
   workflow_dispatch:
 
 permissions:

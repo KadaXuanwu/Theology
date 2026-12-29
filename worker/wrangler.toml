@@ -12,8 +12,8 @@ compatibility_date = "2026-08-25"
 [vars]
 # Where the Worker reads the vault from. This is the published site, so notes
 # update through the normal deploy and this Worker never needs redeploying for
-# a content change.
-CORPUS_URL = "https://kadaxuanwu.github.io/Theology/chat-corpus.json"
+# a content change. The slash at the end matters.
+SITE_URL = "https://kadaxuanwu.github.io/Theology/"
 
 # Only the site may call the endpoint. Not a security boundary, since a header
 # is trivially forged, but it stops the URL being casually reused elsewhere.
@@ -29,7 +29,23 @@ MODEL = "gemini-3.5-flash-lite"
 # which is what to do if a model rejects it.
 THINKING_LEVEL = "low"
 
-# Uncomment to try the models that run on Cloudflare itself. No API key at all,
-# 10,000 Neurons a day free. Set PROVIDER = "workersai" as well.
-# [ai]
-# binding = "AI"
+# The two models of the search, both on Workers AI. The first writes a reader's
+# message as something to search with. The second makes the vectors, of the notes
+# and of the messages alike. Another one there means that all vectors are made
+# again, which takes the timer some hours.
+REWRITE_MODEL = "@cf/google/gemma-4-26b-a4b-it"
+EMBED_MODEL = "@cf/qwen/qwen3-embedding-0.6b"
+
+# Workers AI needs no key: the binding is the permission. 10,000 neurons a day
+# are free.
+[ai]
+binding = "AI"
+
+# Where the vectors are kept. There is no id here on purpose: the first
+# `wrangler deploy` makes the store and writes its id below this line. Commit that.
+[[kv_namespaces]]
+binding = "VECTORS"
+
+# Once a minute the Worker looks whether the site has passages without a vector.
+[triggers]
+crons = ["* * * * *"]

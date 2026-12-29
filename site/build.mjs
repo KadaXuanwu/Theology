@@ -12,11 +12,13 @@ import { fileURLToPath } from "node:url"
 
 import { readFlags } from "./lib/args.mjs"
 import { buildAssets } from "./lib/assets.mjs"
+import { chatIndex } from "./lib/chat-index.mjs"
 import { readVault } from "./lib/content.mjs"
 import { chatCorpus, graphData, searchData } from "./lib/data.mjs"
 import { gitDates } from "./lib/dates.mjs"
 import { linkNotes } from "./lib/notes.mjs"
 import { renderPages } from "./lib/pages.mjs"
+import { readQuestions } from "./lib/questions.mjs"
 
 const here = dirname(fileURLToPath(import.meta.url))
 const repoRoot = resolve(here, "..")
@@ -70,6 +72,10 @@ async function build() {
   })
   for (const file of assetFiles) await write(file.name, file.contents)
   await write("chat-corpus.json", chatCorpus(notes))
+  const chat = chatIndex(notes, await readQuestions(join(repoRoot, "Questions"), notes))
+  await write("chat-index.bin", chat.index)
+  await write("chat-passages.bin", chat.passages)
+  await write("chat-version.json", chat.version)
 
   for (const page of renderPages({ notes, sections, assets })) {
     await write(page.path, page.html)

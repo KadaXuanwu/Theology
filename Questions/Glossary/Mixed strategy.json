@@ -1,0 +1,14 @@
+{
+ "text": "9dad96908351fbea",
+ "questions": [
+  "What is a mixed strategy in game theory?",
+  "How does a coin flip answer Pascal's wager?",
+  "What is the difference between a pure and mixed strategy?",
+  "Can you decide whether to believe in God by chance?"
+ ],
+ "objections": [
+  "Pascal's wager can be answered by flipping a coin",
+  "You can't just bet on God"
+ ],
+ "plain": "This note explains a way of choosing by chance, such as flipping a coin to decide between options. It is used in an objection to Pascal's wager and is not the same as acting out of fear."
+}

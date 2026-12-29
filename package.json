@@ -10,7 +10,8 @@
     "test": "node site/test.mjs",
     "linkcheck": "node site/linkcheck.mjs",
     "queue": "node site/queue.mjs",
-    "check": "node site/build.mjs && node site/test.mjs && node site/linkcheck.mjs && node site/lint.mjs && node site/queue.mjs --check"
+    "questions": "node site/questions.mjs",
+    "check": "node site/build.mjs && node site/test.mjs && node site/linkcheck.mjs && node site/lint.mjs && node site/queue.mjs --check && node site/questions.mjs --check"
   },
   "dependencies": {
     "marked": "^18.0.10"
