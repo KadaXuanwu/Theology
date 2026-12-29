@@ -56,7 +56,9 @@ const joined = (key, row) => key[2 * row] * 0x200000 + (key[2 * row + 1] >>> 11)
 function match(wanted, stored) {
   const at = new Map()
   if (stored) for (let row = 0; row < stored.length / 2; row++) at.set(joined(stored, row), row)
-  return Int32Array.from({ length: wanted.length / 2 }, (_, row) => at.get(joined(wanted, row)) ?? -1)
+  const rows = new Int32Array(wanted.length / 2)
+  for (let row = 0; row < rows.length; row++) rows[row] = at.get(joined(wanted, row)) ?? -1
+  return rows
 }
 
 // The stored vectors as the search wants them: which stored vector belongs to which row of the index. Null if there are none
@@ -94,17 +96,13 @@ export async function updateVectors(env, site) {
   if (stored?.header.model !== env.EMBED_MODEL || stored?.header.dims !== DIMS) stored = null
 
   const rows = match(list.key, stored?.key)
-  const have = []
   const missing = []
-  const seen = new Set()
+  const used = new Uint8Array(stored ? stored.key.length / 2 : 0)
   for (let row = 0; row < rows.length; row++) {
-    // Two notes can hold the same sentence, which then has one vector.
-    const key = joined(list.key, row)
-    if (seen.has(key)) continue
-    seen.add(key)
-    if (rows[row] >= 0) have.push(row)
+    if (rows[row] >= 0) used[rows[row]] = 1
     else missing.push(row)
   }
+  const have = rows.length - missing.length
 
   // Begin anywhere, so that a text the service refuses cannot hold up the others for good.
   const start = Math.floor(Math.random() * missing.length)
@@ -125,18 +123,24 @@ export async function updateVectors(env, site) {
     }
   }
 
-  // Vectors of passages that are gone are left out, so the store does not grow with every edit.
-  const count = have.length + made.length
+  // Vectors of passages that are gone are left out, so the store does not grow with every edit. The others are copied in
+  // stretches as long as they come: one by one takes a fifth of the CPU time that a run has.
+  const count = have + made.length
   const key = new Uint32Array(2 * count)
   const vector = new Int8Array(DIMS * count)
-  const put = (at, row, values) => {
-    key.set(list.key.subarray(2 * row, 2 * row + 2), 2 * at)
-    vector.set(values, DIMS * at)
+  let at = 0
+  for (let from = 0, to; from < used.length; from = to + 1) {
+    for (to = from; used[to]; ) to++
+    key.set(stored.key.subarray(2 * from, 2 * to), 2 * at)
+    vector.set(stored.vector.subarray(DIMS * from, DIMS * to), DIMS * at)
+    at += to - from
   }
-  have.forEach((row, at) => put(at, row, stored.vector.subarray(DIMS * rows[row], DIMS * (rows[row] + 1))))
-  made.forEach(([row, values], i) => put(have.length + i, row, values))
+  for (const [row, values] of made) {
+    key.set(list.key.subarray(2 * row, 2 * row + 2), 2 * at)
+    vector.set(values, DIMS * at++)
+  }
 
-  const metadata = { passages: version, model: env.EMBED_MODEL, have: count, want: have.length + missing.length }
+  const metadata = { passages: version, model: env.EMBED_MODEL, have: count, want: rows.length }
   if (made.length || !failed) {
     await env.VECTORS.put(KEY, pack({ model: env.EMBED_MODEL, dims: DIMS }, { key, vector }), { metadata })
   }

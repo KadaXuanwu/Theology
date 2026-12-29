@@ -177,11 +177,14 @@ export function chatIndex(notes, written = new Map()) {
   const id = (...parts) => hash(...parts).toString("hex").slice(0, 16)
   const indexId = id(JSON.stringify(header), ...Object.values(arrays).map((a) => id(Buffer.from(a.buffer, a.byteOffset, a.byteLength).toString("latin1"))))
 
-  const [passageText, passageStart] = bytes(rows.map(([, t]) => t))
-  const passagesId = id(Buffer.from(rowKey.buffer).toString("latin1"))
+  // What the Worker makes vectors of. Two notes can hold the same sentence, which then stands here once.
+  const texts = [...new Set(rows.map(([, t]) => t))]
+  const key = Uint32Array.from(texts.flatMap((t) => [hash(t).readUInt32LE(0), hash(t).readUInt32LE(4)]))
+  const [passageText, passageStart] = bytes(texts)
+  const passagesId = id(Buffer.from(key.buffer).toString("latin1"))
   return {
     index: pack({ form: FORM, id: indexId, ...header }, arrays),
-    passages: pack({ id: passagesId }, { key: rowKey, text: passageText, textStart: passageStart }),
+    passages: pack({ id: passagesId }, { key, text: passageText, textStart: passageStart }),
     version: JSON.stringify({ index: indexId, passages: passagesId }),
   }
 }

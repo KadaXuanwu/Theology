@@ -155,7 +155,7 @@ tuned together on a few hundred questions, so run `node worker.mjs` in `search-l
 | `SENT`, `LISTED`, `OPENED` | `context.js` | 5, 20, 2 | Notes sent in full, titles listed, notes the model may open. The main cost dial. |
 | The weights of the score | `search.js` | 1, 1, 0.1 | Nearest passage, nearest written question, words. Without a rewrite the words count 0.4. |
 | `DIMS` | `vectors.js` | 256 | How many numbers of a vector are kept. 512 found no more, 128 found less. |
-| `PER_RUN` | `vectors.js` | 32 | Vectors made in a minute. More could pass the 10 ms of CPU time. |
+| `PER_RUN` | `vectors.js` | 32 | Vectors made in a minute. A run takes 4 to 7 ms of CPU time on a desktop PC, of the 10 ms allowed. Lower it if `wrangler tail` shows runs that end in `exceededCpu`. |
 | `REWRITE_MS`, `EMBED_MS`, `VECTORS_MS` | `index.js` | 6 s, 3 s, 3 s | How long each step of the search may take before it is left out. |
 | `TTL_MS` | `index.js` | 5 min | How long the index and the vectors are reused before the Worker looks for newer ones. |
 | `FORM` | `search.js` | 1 | The form of the index. Raise it when the build and the Worker have to change together. A Worker that meets another form serves the last copy it could read, so deploy it soon after the site. |
