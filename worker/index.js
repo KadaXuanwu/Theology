@@ -16,7 +16,7 @@ import { noAnswer, pickProvider } from "./providers.js"
 import { createRateLimiter } from "./rate-limit.js"
 import { messageText, rewrite } from "./rewrite.js"
 import { rank } from "./search.js"
-import { asksForSources, sourcesReply, withoutSourceReplies } from "./sources.js"
+import { asksForSources, languageOf, sourcesReply, withoutSourceReplies } from "./sources.js"
 import { answerStream, watchForOpen } from "./stream.js"
 import { copyIndex, createIndexReader, publishedSite } from "./vault.js"
 import { embedQuery, readVectors, updateVectors, vectorState, vectorsFor } from "./vectors.js"
@@ -155,9 +155,10 @@ async function loadVectors(env, index, log) {
   return vectors
 }
 
-// The notes for a message, best first. Every step here may fail, and what is
-// left still ranks: without the rewrite by the message alone, without vectors by
-// the words of the notes and of their written questions.
+// The notes for a message, best first, and whether it only asks for the sources
+// of the answer before. Every step here may fail, and what is left still ranks:
+// without the rewrite by the message alone, without vectors by the words of the
+// notes and of their written questions.
 export async function search(env, index, asked, log = {}) {
   const pageTitle = index.notes.find((n) => n.url === asked.pageUrl)?.title ?? null
   const about = { question: asked.question, history: asked.history, pageTitle }
@@ -165,10 +166,11 @@ export async function search(env, index, asked, log = {}) {
     within(REWRITE_MS, "rewrite", () => rewrite(env, about), log),
     loadVectors(env, index, log),
   ])
-  const texts = [messageText(about), ...(rewritten ?? [])]
+  if (rewritten?.sources) return { ranking: [], wantsSources: true }
+  const texts = [messageText(about), ...(rewritten?.texts ?? [])]
   const query = vectors ? await within(EMBED_MS, "embedding", () => embedQuery(env, texts), log) : null
   log.search = `${rewritten ? "rewritten" : "as written"}, ${query ? "vectors" : "words"}`
-  return rank(index, { texts, query, vectors })
+  return { ranking: rank(index, { texts, query, vectors }), wantsSources: false }
 }
 
 // The answer as it comes in, over one call of the model or two. The second is
@@ -232,11 +234,15 @@ export default {
       return fail(502, `Could not read the vault: ${error.message}`, echo)
     }
 
+    // The plain requests, "sources?" and the like, are known without a model.
     const language = asksForSources(asked.question)
     if (language) return reply(sourcesReply(index, { ...asked, language }), echo)
 
     const log = {}
-    const prompt = buildPrompt(index, { ...asked, ranking: await search(env, index, asked, log) })
+    const { ranking, wantsSources } = await search(env, index, asked, log)
+    if (wantsSources) return reply(sourcesReply(index, { ...asked, language: languageOf(asked.question) }), echo)
+
+    const prompt = buildPrompt(index, { ...asked, ranking })
     const stats = {}
     const chunks = answer(pickProvider(env), env, index, prompt, asked.history, stats)
 

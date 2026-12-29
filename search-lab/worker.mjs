@@ -118,7 +118,7 @@ function localModels(rewrites) {
       now: null,
       run: async (model, input) => {
         if (model === settings.REWRITE_MODEL) {
-          const texts = saved.get(env.AI.now)
+          const texts = saved.get(env.AI.now)?.texts
           if (!texts) throw new Error("no saved rewrite")
           return { response: JSON.stringify({ question: texts[0], queries: texts[1].split("\n"), answer: texts[2] }) }
         }
@@ -152,7 +152,7 @@ async function rankAll(env, before = () => {}) {
   for (const q of Object.values(sets).flat()) {
     before(q)
     const log = {}
-    ranked.set(q.id, await search(env, index, asked(q), log))
+    ranked.set(q.id, (await search(env, index, asked(q), log)).ranking)
     logs.push(log)
   }
   const kinds = Object.entries(Object.groupBy(logs, (l) => l.search)).map(([k, l]) => `${k} ${l.length}`)
@@ -261,7 +261,7 @@ async function geminiLive() {
       const stats = {}
       const log = {}
       const about = asked(q)
-      const prompt = buildPrompt(index, { ...about, ranking: await search(env, index, about, log) })
+      const prompt = buildPrompt(index, { ...about, ranking: (await search(env, index, about, log)).ranking })
       let text = ""
       try {
         for await (const chunk of answer(pickProvider(env), env, index, prompt, about.history, stats)) text += chunk

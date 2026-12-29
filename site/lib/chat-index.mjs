@@ -73,7 +73,9 @@ export function sourceForChat(html) {
   const href = (url) => url.replace(/&amp;/g, "&").replace(/[()*<>"\s[\]]/g, (c) => `%${c.charCodeAt(0).toString(16).toUpperCase()}`)
   return htmlToText(
     html
-      .replace(/<a href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g, (_, url, label) => `[${label}](${href(url)})`)
+      // A star that belongs to the text, as in the page numbers *69 to *109 of some journals.
+      .replace(/\*/g, "\\*")
+      .replace(/<a href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g, (_, url, label) => `[${label}](${href(url.replace(/\\\*/g, "*"))})`)
       // The marks are only marks when they touch the words.
       .replace(/<(em|i)>([\s\S]*?)<\/\1>/g, "*$2*")
       .replace(/<(strong|b)>([\s\S]*?)<\/\1>/g, "**$2**")

@@ -4,9 +4,10 @@
 // expect. All of it is only searched with and thrown away: the answering model gets the reader's own words. If this step
 // fails, the search goes on with the message alone.
 
-// The words that the lab tested. Its saved rewrites were made with them, so a change needs that test again.
+// The words that the lab tested, and after them one thing more: whether the reader only wants the sources of the answer
+// before, which can be said in too many ways for a list of words. A change needs the test of search-lab/worker.mjs again.
 const REWRITE = `A reader's message goes to a search over notes on arguments for and against Christianity. Write what the search should look for.
-Answer with JSON only: {"question": "<the message as one clear question that stands on its own, with what it refers to filled in>", "queries": ["<two to four short searches in the words a scholarly note would use, one for each subject in the message>"], "answer": "<three sentences such as a note that answers it might contain>"}`
+Answer with JSON only: {"question": "<the message as one clear question that stands on its own, with what it refers to filled in>", "queries": ["<two to four short searches in the words a scholarly note would use, one for each subject in the message>"], "answer": "<three sentences such as a note that answers it might contain>", "sources": <true if the message asks for nothing but the sources, references or links behind the answer before it, else false>}`
 
 const TURNS = 4
 const TURN_CHARS = 900
@@ -35,7 +36,8 @@ export function messageText({ question, history = [], pageTitle = null }) {
   return [question, last("user"), last("assistant")?.slice(0, ANSWER_CHARS), pageTitle].filter(Boolean).join("\n")
 }
 
-// The three texts to search with, or null if the answer holds none. Small models put a code fence or a word around the JSON.
+// The three texts to search with and whether only sources are asked for, or null if the answer holds no such thing. Small
+// models put a code fence or a word around the JSON.
 export function readRewrite(answer) {
   let parsed
   try {
@@ -46,7 +48,8 @@ export function readRewrite(answer) {
   const line = (value, most) => (typeof value === "string" ? value.trim().slice(0, most) : "")
   const queries = Array.isArray(parsed?.queries) ? parsed.queries.map((q) => line(q, 200)).filter(Boolean).slice(0, 4) : []
   const texts = [line(parsed?.question, 500), queries.join("\n"), line(parsed?.answer, 1200)]
-  return texts.every(Boolean) ? texts : null
+  const sources = parsed?.sources === true
+  return texts.every(Boolean) || sources ? { texts, sources } : null
 }
 
 // Workers AI answers in one of two shapes, by model.
@@ -61,7 +64,7 @@ export async function rewrite(env, asked) {
     chat_template_kwargs: { enable_thinking: false },
   })
   const answer = textOf(reply)
-  const texts = typeof answer === "object" ? readRewrite(JSON.stringify(answer)) : readRewrite(answer)
-  if (!texts) throw new Error("the rewrite was no JSON of the asked form")
-  return texts
+  const rewritten = readRewrite(typeof answer === "object" ? JSON.stringify(answer) : answer)
+  if (!rewritten) throw new Error("the rewrite was no JSON of the asked form")
+  return rewritten
 }
