@@ -1,177 +1,151 @@
-// Picking what the model gets to read.
+// What the model gets to read, and what its answer may turn into.
 //
-// Two things go to the model. The catalogue is one line per note and is sent
-// every time: it is what answers "which node covers this?" for a reader who
-// only half remembers something, and it is the safety net for everything the
-// keyword scoring below gets wrong. Full note bodies are sent for a handful of
-// notes only.
-//
-// The split matters because the two costs scale differently. The catalogue
-// grows with the vault but is identical on every request, so it sits at the
-// front of the prompt where an implicit cache can reuse it. The bodies change
-// with every question, which makes them the part worth being stingy with.
+// The form is the one that won in part 8 of search-lab/REPORT.md: the five best notes without their source lists and their
+// Related, and the titles of 20 notes linked to them, of which the model may open two. Nothing else of the vault is sent, so
+// a question costs the same however many notes there are. The words are those that were tested. Change them only with a test.
 
-// A ceiling on characters, for the rare note that is enormous.
-export const BODY_BUDGET = 90_000
+const SENT = 5
+const LISTED = 20
+const OPENED = 2
 
-// The real limit. Keyword ranking is good for the first few notes and noise
-// after that, so sending thirty of them buys nothing and costs everything.
-// Eight rather than five because a question phrased entirely in synonyms can
-// push the right note down the list: a description of "Humans Are Primed to
-// See Agents and Purpose" using none of its own words ranked it seventh.
-export const MAX_NOTES = 8
+// The notes that the search ranks this high count as ordered when the linked titles are put in line. Beyond it a rank says
+// little, and the number of links to the sent notes decides.
+const RANKED = 50
 
-// How much of the previous answer is used to rank notes for a follow-up.
-const HISTORY_CONTEXT = 600
+const GIVEN =
+  "You are given the text of the few notes that a search found for this message, without the source lists at their foot, and then a list of notes that these link to or are linked from. " +
+  "The search always returns its nearest notes, so they may have nothing to do with the message: then rule 1 holds. " +
+  "If a note in the list would answer the question, name it in brackets and say plainly that you have not read it here. " +
+  // The one sentence that differs from the tested words, which sent the reader to the page of the note.
+  'If the reader asks where something comes from, give the names and years that the notes give, and say that asking for "the sources" lists them in full.'
 
-const STOPWORDS = new Set(
-  ("a an the and or but if then than that this these those is are was were be been being do does did " +
-    "have has had i you he she it we they what which who whom whose when where why how of in on at to " +
-    "for with about against between into through during before after above below from up down out off " +
-    "over under again further once here there all any both each few more most other some such no nor " +
-    "not only own same so too very can will just should now would could does me my your " +
-    // How people ask after a note, not what the note is about. "Which node talks
-    // about satan" scored every body with "node" in it above the one note that
-    // names Satan, and the model, never shown it, said the vault had nothing.
-    "node nodes note notes vault page pages talk talks mention mentions mentioned say says discuss discusses").split(" "),
-)
-
-const words = (text) =>
-  text
-    .toLowerCase()
-    .split(/[^a-z0-9]+/)
-    .filter((w) => w.length > 2 && !STOPWORDS.has(w))
-
-// How well a note answers this question. Title and tag hits count for much more
-// than body hits, because a word in a title is what the note is about while a
-// word in the body may be one passing mention.
-function score(note, terms) {
-  if (terms.length === 0) return 0
-
-  const title = note.title.toLowerCase()
-  const tags = note.tags.join(" ").toLowerCase()
-  const body = note.text.toLowerCase()
-
-  let total = 0
-  for (const term of terms) {
-    if (title.includes(term)) total += 10
-    if (tags.includes(term)) total += 5
-    // Capped, so one note repeating a word does not outrank a note that is
-    // actually about it.
-    const hits = body.split(term).length - 1
-    if (hits > 0) total += Math.min(hits, 5)
-  }
-  return total
-}
-
-// One line per note, cheap enough to send all of them.
-//
-// No url. It is the title and the section run through the same slug rules the
-// site uses, so sending it was the same information twice, and at 300 notes
-// that duplication cost about 3,800 tokens on every question. The model writes
-// [[Title]] instead and the Worker resolves it, which also means a broken link
-// can no longer come from the model mistyping a slug.
-export function catalogue(notes) {
-  return notes
-    .map((n) => {
-      const tags = n.tags.length ? ` [${n.tags.join(", ")}]` : ""
-      const status = n.status && n.status !== "sourced" ? ` (${n.status})` : ""
-      return `- ${n.title} | ${n.section}${status}${tags} | ${n.excerpt}`
-    })
-    .join("\n")
-}
-
-// The text a follow-up should be ranked against. "Tell me more about that"
-// carries no keywords of its own, so on its own it scores nothing and the very
-// notes under discussion get dropped. The previous answer names them.
-export function rankingText(question, history = []) {
-  const lastAnswer = [...history].reverse().find((m) => m.role === "assistant")
-  return lastAnswer ? `${question} ${lastAnswer.text.slice(0, HISTORY_CONTEXT)}` : question
-}
-
-// Which note bodies to include, best first. The note the reader is currently
-// looking at always goes first: "what does this page say" is the most common
-// question a chat bubble on a page gets asked.
-export function selectNotes(notes, question, pageUrl, budget = BODY_BUDGET, maxNotes = MAX_NOTES) {
-  const terms = words(question)
-
-  const ranked = notes
-    .map((note) => ({ note, score: note.url === pageUrl ? Infinity : score(note, terms) }))
-    .filter((entry) => entry.score > 0)
-    .sort((a, b) => b.score - a.score || a.note.title.localeCompare(b.note.title, "en"))
-
-  // Nothing matched. This used to fall back to reading order, which under a cap
-  // of eight means eight arbitrary notes: tokens spent on text with nothing to
-  // do with the question, and a model invited to answer from it. Sending none
-  // is cheaper and more honest, and the catalogue still lists every note, so it
-  // can name the right one and admit it has not read it.
-  if (ranked.length === 0) return []
-
-  const chosen = []
-  let used = 0
-  for (const { note } of ranked) {
-    if (chosen.length >= maxNotes) break
-    const cost = note.text.length + note.title.length + 20
-    if (used + cost > budget && chosen.length > 0) break
-    chosen.push(note)
-    used += cost
-  }
-  return chosen
-}
-
-export function buildPrompt(corpus, { question, pageUrl = null, history = [] }) {
-  const notes = corpus.notes ?? []
-  const page = notes.find((n) => n.url === pageUrl) ?? null
-  const chosen = selectNotes(notes, rankingText(question, history), pageUrl)
-
-  const bodies = chosen.length
-    ? chosen.map((n) => `### ${n.title}\n\n${n.text}`).join("\n\n---\n\n")
-    : "(None. Nothing in the question matched a note closely enough to quote in full. Work from the catalogue above.)"
-
-  const system = `You are a reading assistant for a research vault about arguments for and against Christianity. The vault maps arguments, claims and evidence as linked notes, so that any statement can be traced back to what it rests on.
+const RULES = `You are a reading assistant for a research vault about arguments for and against Christianity. The vault maps arguments, claims and evidence as linked notes, so that any statement can be traced back to what it rests on.
 
 Rules, in order of importance:
 
 1. Answer only from the notes given below. If they do not cover something, say so plainly: "The vault does not have a note on that yet." Never fill a gap from your own knowledge, and never guess what a note probably says. A note that mentions the subject only in passing still counts: name it and say how little it says.
-2. Refer to any note by writing its exact title in double square brackets, like [[Jesus Existed]]. Copy the title exactly as the catalogue spells it. Do not write urls or links of your own; the brackets become links on their own.
-3. You are given the full text of only a few notes. The catalogue lists every note that exists. If the catalogue shows a note that would answer the question but its full text is not below, name it in brackets and say plainly that you have not read it, for example: "That sounds like [[Some Note]], though I have not read it here. Ask about it directly and I can."
+2. Refer to any note by writing its exact title in double square brackets, like [[Jesus Existed]]. Copy the title exactly as it is spelled below. Do not write urls or links of your own; the brackets become links on their own.
+3. ${GIVEN}
 4. Do not take a side. The vault exists to lay out both cases and show what each rests on, not to settle which is right. Describe what a note argues; do not endorse it or rebut it.
 5. Do not soften or tidy an argument into something the note did not say. If you are paraphrasing, stay close. If precision matters, quote a short phrase.
 6. Be short. A few sentences. This is a chat bubble, not an essay.
 7. If asked what you are or what you do, say in a sentence or two that you find and explain notes in this vault, and suggest a question. If asked for something unrelated to the vault, such as a recipe, say that is outside what you can help with here.
-8. Notes marked stub or drafted have not been source checked. Notes marked sourced-stale were checked under an earlier version of the process and may be incomplete or out of date. Say so if you lean on one.
+8. Notes marked stub or drafted have not been source checked. Notes marked sourced-stale were checked under an earlier version of the process and may be incomplete or out of date. Say so if you lean on one.`
 
-Every note in the vault is in the catalogue. The full text section below covers only the notes most relevant to this question.`
+// Said after the message, as the last thing the model reads. Among the rules it was all but ignored.
+const OFFER = `You work in two steps. First compare the message with the notes given and with the titles in the list at the end. The notes given are open already. If a title in the list seems to deal with the message, or with a part of it that the notes given leave out or treat only in passing, open it: one or two notes from the list, by writing only this line and nothing else:
+OPEN: [[exact title]] [[exact title]]
+You then get their text and answer in the second step. Answer at once if the notes given cover the whole message, or if no title in the list fits it.`
 
-  const context = `## Catalogue of every note
+const NO_MORE = "\n\nYou have opened notes from the list once, and cannot open more: answer now."
 
-${catalogue(notes)}
-
-## Full text of the most relevant notes
-
-${bodies}`
-
-  const asked = page ? `The reader is currently on the note "${page.title}".\n\n${question}` : question
-
-  return { system, context, question: asked, used: chosen.map((n) => n.url) }
+const text = (index, i) => {
+  const note = index.notes[i]
+  const status = note.status && note.status !== "sourced" ? `, ${note.status}` : ""
+  return `### ${note.title}\n(${note.section}${status})\n\n${index.textOf(i)}`
 }
 
-// Turns [[Title]] into a markdown link the page can render. The model is only
-// ever given titles, so this is the single place a title becomes a url, and it
-// is resolved against the corpus rather than against anything the model wrote.
+const texts = (index, list) => list.map((i) => text(index, i)).join("\n\n---\n\n")
+
+const titles = (index, list) =>
+  list.length
+    ? `\n\n## Notes that these link to or are linked from, by title\n\n${list.map((i) => `- ${index.notes[i].title} | ${index.notes[i].section}`).join("\n")}`
+    : ""
+
+// The notes with a link to or from the sent ones, in the order of the search. Those it ranked low come last, the ones with
+// most links to the sent notes first.
+function linked(index, sent, ranking) {
+  const links = new Map()
+  for (const i of sent) for (const j of index.linksOf(i)) if (!sent.includes(j)) links.set(j, (links.get(j) ?? 0) + 1)
+  const rank = new Map(ranking.slice(0, RANKED).map((i, at) => [i, at]))
+  const place = (i) => rank.get(i) ?? RANKED
+  const byTitle = (a, b) => (index.notes[a].title < index.notes[b].title ? -1 : 1)
+  return [...links.keys()].sort((a, b) => place(a) - place(b) || links.get(b) - links.get(a) || byTitle(a, b)).slice(0, LISTED)
+}
+
+// The first call. `ranking` holds positions in index.notes, best first. The note the reader has open goes in front, since
+// "what does this page say" is what a bubble on a page is asked most.
+export function buildPrompt(index, { question, pageUrl = null, ranking }) {
+  const page = index.notes.findIndex((n) => n.url === pageUrl)
+  const order = page < 0 ? ranking : [page, ...ranking.filter((i) => i !== page)]
+  const sent = order.slice(0, SENT)
+  const listed = linked(index, sent, ranking)
+  const found = `## The notes found\n\n${sent.length ? texts(index, sent) : "None. Nothing in the vault shares a word with this message."}`
+  return {
+    system: RULES,
+    context: found + titles(index, listed),
+    question: page < 0 ? question : `The reader is currently on the note "${index.notes[page].title}".\n\n${question}`,
+    after: listed.length ? `\n\n---\n\n${OFFER}` : "",
+    found,
+    sent,
+    listed,
+  }
+}
+
+// The second call, once the model has asked for notes: the same prompt with their text, and without them in the list.
+export function openPrompt(index, prompt, opened) {
+  const listed = prompt.listed.filter((i) => !opened.includes(i))
+  const more = opened.length ? texts(index, opened) : "None: what you named is not a note in the list."
+  return {
+    ...prompt,
+    system: RULES + NO_MORE,
+    context: `${prompt.found}\n\n## The notes you opened\n\n${more}${titles(index, listed)}`,
+    after: "",
+    listed,
+    opened,
+  }
+}
+
+// How many letters to add, drop or change to turn one word into another, or `most + 1` if it takes more than `most`.
+export function distance(a, b, most) {
+  if (Math.abs(a.length - b.length) > most) return most + 1
+  let row = Array.from({ length: b.length + 1 }, (_, i) => i)
+  let before = row
+  for (let i = 1; i <= a.length; i++) {
+    const next = [i]
+    for (let j = 1; j <= b.length; j++) {
+      next[j] = Math.min(row[j] + 1, next[j - 1] + 1, row[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1))
+      // Two letters in the wrong order are one slip.
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) next[j] = Math.min(next[j], before[j - 2] + 1)
+    }
+    before = row
+    row = next
+  }
+  return Math.min(row[b.length], most + 1)
+}
+
+const flat = (title) => title.split(" | ")[0].toLowerCase().replace(/[^\p{L}\p{N}_ ]+/gu, "").trim()
+
+// The notes that an "OPEN:" line names, at most two. A title that does not exist or that was sent already is left out, and a
+// slip in a listed title is forgiven.
+export function wanted(index, prompt, line) {
+  const names = [...line.matchAll(/\[\[([^\]]+)\]\]/g)].map((m) => m[1])
+  const out = []
+  for (const name of names.length ? names : line.split(/[\n;]/)) {
+    const key = flat(name)
+    if (!key) continue
+    let i = index.notes.findIndex((n) => flat(n.title) === key)
+    if (i < 0) i = prompt.listed.find((j) => distance(flat(index.notes[j].title), key, Math.floor(key.length / 8)) <= key.length / 8) ?? -1
+    if (i >= 0 && !prompt.sent.includes(i) && !out.includes(i)) out.push(i)
+  }
+  return out.slice(0, OPENED)
+}
+
+const byTitle = new WeakMap()
+
+// Turns [[Title]] into a markdown link the page can render. The model is only ever given titles, so this is the single place
+// a title becomes a url, and it is resolved against the vault rather than against anything the model wrote.
 //
-// The order matters. Any markdown link in the text is flattened to plain words
-// first, because the model was never given a url and so could only have guessed
-// one, and a guessed slug that happens to look right is a broken link the page
-// would render without complaint. Only after that do bracketed titles become
-// links. A title matching no note stays plain text rather than pointing
-// somewhere that does not exist.
-export function resolveLinks(text, notes) {
-  const byTitle = new Map(notes.map((n) => [n.title.toLowerCase(), n]))
-  return text
+// The order matters. Any markdown link in the text is flattened to plain words first, because the model was never given a url
+// and so could only have guessed one, and a guessed slug that happens to look right is a broken link the page would render
+// without complaint. Only after that do bracketed titles become links. A title matching no note stays plain text rather than
+// pointing somewhere that does not exist.
+export function resolveLinks(answer, notes) {
+  if (!byTitle.has(notes)) byTitle.set(notes, new Map(notes.map((n) => [n.title.toLowerCase(), n])))
+  return answer
     .replace(/\[([^\][]+)\]\([^)]*\)/g, "$1")
     .replace(/\[\[([^\][]+)\]\]/g, (whole, title) => {
-      const note = byTitle.get(title.trim().toLowerCase())
+      const note = byTitle.get(notes).get(title.trim().toLowerCase())
       return note ? `[${note.title}](${note.url})` : title.trim()
     })
 }

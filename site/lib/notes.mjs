@@ -40,6 +40,7 @@ export function linkNotes(notes, { rootPrefix, warn } = {}) {
     const renderer = createRenderer({ resolve, rootPrefix })
     note.html = renderer.render(note.body)
     note.headings = renderer.state.headings
+    note.footnotes = renderer.state.footnotes
     note.linkTitles = [...renderer.state.links].filter((t) => t !== note.title)
 
     for (const target of renderer.state.broken) {

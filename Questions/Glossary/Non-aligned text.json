@@ -1,0 +1,15 @@
+{
+ "text": "e2d62ebb02d66a6c",
+ "questions": [
+  "What is a non-aligned text?",
+  "Did the Dead Sea Scrolls all match the Masoretic Text?",
+  "How many versions of the Hebrew Bible existed at Qumran?",
+  "Has the Bible been changed since ancient times?"
+ ],
+ "objections": [
+  "the Bible has been changed over time",
+  "there was one original text that was copied exactly",
+  "the Dead Sea Scrolls prove the text never changed"
+ ],
+ "plain": "This note describes Dead Sea Scroll copies of biblical books that do not follow any one known version of the text. They sometimes agree with one version, sometimes with another, and sometimes have readings found nowhere else."
+}

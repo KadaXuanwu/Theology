@@ -1,0 +1,15 @@
+{
+ "text": "fbd480073b13bf3c",
+ "questions": [
+  "How does radiocarbon dating work?",
+  "Why is carbon dating given as a range of years?",
+  "How accurate is carbon dating?",
+  "How can we tell how old ancient manuscripts are?"
+ ],
+ "objections": [
+  "Carbon dating is unreliable",
+  "Radiocarbon dating gives wrong ages",
+  "Scientists just guess the age"
+ ],
+ "plain": "This note explains how radiocarbon dating measures the leftover radioactive carbon in old material to work out its age. Because the raw figure is not a calendar date, it is corrected against tree rings and given as a range of years."
+}

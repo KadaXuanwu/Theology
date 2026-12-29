@@ -1,0 +1,14 @@
+{
+ "text": "aa97f45da83ba789",
+ "questions": [
+  "What is modus tollens?",
+  "How is modus tollens different from denying the antecedent?",
+  "Is modus tollens a valid argument?",
+  "How do I show that an if-then claim is false by its result?"
+ ],
+ "objections": [
+  "That argument is a logical fallacy",
+  "Denying the antecedent proves nothing"
+ ],
+ "plain": "This note explains a valid form of reasoning: if one thing leads to another and the second is false, the first must be false too. It also warns against a look-alike mistake called denying the antecedent."
+}

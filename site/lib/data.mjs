@@ -50,9 +50,9 @@ export const searchData = (notes) =>
     })),
   )
 
-// What the chat Worker reads. Deliberately not content hashed by the caller:
-// the Worker fetches it by a fixed URL and re-reads it every ten minutes, which
-// is what lets notes change daily while the Worker itself sits untouched.
+// What the chat Worker read before it had an index of its own, see
+// chat-index.mjs. Kept with every field, since a Worker is deployed by hand: the
+// one that runs may be the old one, and going back to it has to work.
 export const chatCorpus = (notes) =>
   JSON.stringify({
     notes: notes.map((n) => ({

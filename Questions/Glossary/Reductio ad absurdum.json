@@ -1,0 +1,14 @@
+{
+ "text": "9358ecbed3b7fbf8",
+ "questions": [
+  "What is reductio ad absurdum?",
+  "How does proving something by showing its opposite is absurd work?",
+  "Is an implausible result enough to refute an argument?",
+  "What does it mean to argue by deriving an absurdity from the denial?"
+ ],
+ "objections": [
+  "that argument proves nothing",
+  "you can't prove a claim by attacking its opposite"
+ ],
+ "plain": "This note explains a way of arguing in which you show that the opposite of a claim leads to something absurd or impossible, so the claim must be true. It also says the 'absurd' result can be a flat contradiction or just something very hard to believe."
+}
