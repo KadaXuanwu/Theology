@@ -48,7 +48,7 @@ The first run downloads up to 35 GB of models and embeds the vault with each of 
 
 ```bash
 node worker.mjs                         # with the saved rewrites. Reaches no service
-node worker.mjs --rewrites search-rewrite-gemma-4-26b-a4b-it.jsonl   # with those of another model
+node worker.mjs --rewrites search-rewrite-gemma-4-26b-a4b-it.jsonl   # with those of the live model, as it ran on a PC
 node worker.mjs rewrite                 # with the live models on Cloudflare, through your `wrangler login`
 GEMINI_API_KEY=... node worker.mjs gemini   # the whole answers. Stops at the daily limit and goes on the next day
 ```

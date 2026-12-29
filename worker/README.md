@@ -92,7 +92,16 @@ All in `wrangler.toml`, then `wrangler deploy`:
 - `REWRITE_MODEL` rewrites the message. Test one with `node worker.mjs rewrite --model <id>` first.
 - `EMBED_MODEL` makes the vectors. Another one means that all vectors are made again, and words alone until they are.
 
-@@CHOICE@@
+The three small models that Cloudflare serves on the free plan were run on a PC in December 2026, as compressed copies, on the
+428 chat questions of the lab:
+
+| | Best note in the first five, held out | German | Unusable | Questions with words like "source" taken for a request |
+| --- | --- | --- | --- | --- |
+| `@cf/google/gemma-4-26b-a4b-it`, April 2026 | 153 of 159 | 9 of 9 | 0 of 428 | 0 of 79 |
+| `@cf/zai-org/glm-4.7-flash`, February 2026 | 153 of 159 | 9 of 9 | 1 | 7 |
+| `@cf/daily-co/phonellm-mini-alpha-2`, October 2026 | 150 of 159 | 9 of 9 | 9 | 4 |
+
+Gemma is the newest that finds the best note in the first five for 96% of them.
 
 ## Free tier limits, and why the model is a Flash Lite
 
@@ -123,7 +132,7 @@ Do not switch to a full Flash for reliability without re-reading the RPD column.
 | --- | --- |
 | Gemini, tokens in | about 11,900, a second request included |
 | Gemini, requests | 1.25 on average: one answer in four opens a note |
-| Workers AI | @@NEURONS@@ of the 10,000 free neurons a day |
+| Workers AI | about 7 of the 10,000 free neurons a day, so some 1,350 messages |
 | CPU time of a search | about 5 ms on a desktop PC, of the 10 ms the free plan allows |
 
 At 500 Gemini requests a day that is 400 questions, or about 290 when the retries of stalled requests are counted. Gemini runs
