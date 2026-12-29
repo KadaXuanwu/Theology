@@ -21,7 +21,7 @@ const AROUND = {
   en: new Set(
     ("a about above all also an and answer answers any are article articles as at back based be behind bit book books but can cite cited claim claims come could did do does each exact for " +
       "from full get gimme give given got had have hello here hey hi hm how i id if in is it its just last let like list listed ll look me mind more my need note notes now of ok okay on one " +
-      "ones only or our page papers part please pls plz point points post previous provide quick reply response said same say saying see send share should show so some statement " +
+      "ones only or our page papers part please pls plz point points post previous provide quick reply response said same say saying says see send share should show so some statement " +
       "statements teh tell thank thanks that thats the their them then there these this those thx to too under up use used using wait well want wanna was were what whats where wheres which with would " +
       "write you your youre yours u ur").split(" "),
   ),
@@ -52,6 +52,8 @@ const wordsOf = (message) =>
 
 const slips = (word) => (word.length < 5 ? 0 : word.length < 9 ? 1 : 2)
 
+const around = (w) => Object.values(AROUND).some((set) => set.has(w) || (w.length > 4 && [...set].some((x) => distance(x, w, 1) < 2)))
+
 // The language of a noun that a word is meant to be, or null.
 function nounLanguage(word) {
   const near = (noun) => noun === word || (!NO_SLIP.has(word) && distance(noun, word, slips(word)) <= slips(word))
@@ -72,9 +74,17 @@ export function asksForSources(message) {
   if (plain) return plain
   const nouns = list.map(nounLanguage)
   if (!nouns.some(Boolean)) return null
-  const around = (w) => Object.values(AROUND).some((set) => set.has(w) || (w.length > 4 && [...set].some((x) => distance(x, w, 1) < 2)))
   if (!list.every((w, i) => nouns[i] || around(w))) return null
   return nouns.includes("de") ? "de" : languageOf(message)
+}
+
+// Whether the small model may be believed when it takes a message for such a request. There has to be an answer before it, and
+// the message may not name anything out of that answer or its question: "who dated the scroll" and "where does that bit from
+// De Veritate come from" ask about one thing in it, and the model now and then takes them for the other.
+export function meansSources(message, history) {
+  if (!history.some((m) => m.role === "assistant")) return false
+  const before = new Set(history.slice(-2).flatMap((m) => wordsOf(m.text)))
+  return !wordsOf(message).some((w) => w.length > 3 && before.has(w) && !around(w) && !nounLanguage(w))
 }
 
 const SAY = {

@@ -16,7 +16,7 @@ import { noAnswer, pickProvider } from "./providers.js"
 import { createRateLimiter } from "./rate-limit.js"
 import { messageText, rewrite } from "./rewrite.js"
 import { rank } from "./search.js"
-import { asksForSources, languageOf, sourcesReply, withoutSourceReplies } from "./sources.js"
+import { asksForSources, languageOf, meansSources, sourcesReply, withoutSourceReplies } from "./sources.js"
 import { answerStream, watchForOpen } from "./stream.js"
 import { copyIndex, createIndexReader, publishedSite } from "./vault.js"
 import { embedQuery, readVectors, updateVectors, vectorState, vectorsFor } from "./vectors.js"
@@ -166,8 +166,8 @@ export async function search(env, index, asked, log = {}) {
     within(REWRITE_MS, "rewrite", () => rewrite(env, about), log),
     loadVectors(env, index, log),
   ])
-  if (rewritten?.sources) return { ranking: [], wantsSources: true }
-  const texts = [messageText(about), ...(rewritten?.texts ?? [])]
+  if (rewritten?.sources && meansSources(asked.question, asked.history)) return { ranking: [], wantsSources: true }
+  const texts = [messageText(about), ...(rewritten?.texts ?? [])].filter(Boolean)
   const query = vectors ? await within(EMBED_MS, "embedding", () => embedQuery(env, texts), log) : null
   log.search = `${rewritten ? "rewritten" : "as written"}, ${query ? "vectors" : "words"}`
   return { ranking: rank(index, { texts, query, vectors }), wantsSources: false }

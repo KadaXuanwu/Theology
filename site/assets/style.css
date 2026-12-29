@@ -2260,6 +2260,8 @@ sup.fn.is-broken {
   max-width: 90%;
   padding: 0.5rem 0.7rem;
   border-radius: 0.6rem;
+  /* A source list can hold a bare web address, wider than a phone. */
+  overflow-wrap: anywhere;
 }
 .chat-message p {
   margin: 0;

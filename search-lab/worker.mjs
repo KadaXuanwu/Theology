@@ -118,9 +118,10 @@ function localModels(rewrites) {
       now: null,
       run: async (model, input) => {
         if (model === settings.REWRITE_MODEL) {
-          const texts = saved.get(env.AI.now)?.texts
-          if (!texts) throw new Error("no saved rewrite")
-          return { response: JSON.stringify({ question: texts[0], queries: texts[1].split("\n"), answer: texts[2] }) }
+          const made = saved.get(env.AI.now)
+          if (!made) throw new Error("no saved rewrite")
+          const [question, queries, answer] = made.texts
+          return { response: JSON.stringify({ question, queries: queries.split("\n"), answer, sources: made.sources }) }
         }
         if (recording) input.text.forEach((t) => texts.add(t))
         return { data: input.text.map((t) => (recording ? new Array(1024).fill(0.03) : vectors.subarray(1024 * order.get(t), 1024 * order.get(t) + 1024))) }
@@ -152,7 +153,10 @@ async function rankAll(env, before = () => {}) {
   for (const q of Object.values(sets).flat()) {
     before(q)
     const log = {}
-    ranked.set(q.id, (await search(env, index, asked(q), log)).ranking)
+    const { ranking, wantsSources } = await search(env, index, asked(q), log)
+    ranked.set(q.id, ranking)
+    // None of the questions asks for nothing but sources, so to take one for that is a miss.
+    if (wantsSources) log.search = "taken for a request for sources"
     logs.push(log)
   }
   const kinds = Object.entries(Object.groupBy(logs, (l) => l.search)).map(([k, l]) => `${k} ${l.length}`)

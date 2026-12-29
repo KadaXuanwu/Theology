@@ -2951,6 +2951,12 @@ console.log("a reader who asks for the sources gets them from the notes, not fro
   // The ways that the words do not cover are told by the small model.
   const small = await chatWorld({ rewrite: { "says who?": { question: "", queries: [], answer: "", sources: true }, "wo kann ich das nachlesen": { question: "", queries: [], answer: "", sources: true } } })
   check("the small model tells the rest", /^Sources of \[Hell Is Fair\]/.test((await small.ask("says who?", answered)).text) && small.asked.length === 0)
+  const first = await chatWorld({ rewrite: { "who was Tacitus": { question: "Who was Tacitus?", queries: [], answer: "", sources: true } } })
+  await first.ask("who was Tacitus")
+  check("but not of a first message, which it can only have mistaken", first.asked.length === 1 && first.sent()[0] === "Tacitus", first.sent().join())
+  const about = await chatWorld({ rewrite: { "who wrote about Tacitus there": { question: "Who wrote about Tacitus?", queries: ["Tacitus"], answer: "Someone.", sources: true } } })
+  await about.ask("who wrote about Tacitus there", after("See [Jesus Existed](claims/jesus-existed), which names Tacitus."))
+  check("nor of one that names something out of the answer", about.asked.length === 1, about.sent().join())
   check("and in German", /^Quellen von/.test((await small.ask("wo kann ich das nachlesen", answered)).text))
 
   const { plain, others } = JSON.parse(await readFile(resolve(repoRoot, "search-lab", "data", "source-requests.json"), "utf8"))
