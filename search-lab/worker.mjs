@@ -254,7 +254,7 @@ async function geminiLive() {
   env.GEMINI_API_KEY = process.env.GEMINI_API_KEY
   const file = join(LIVE, `answers-${settings.MODEL}.jsonl`)
   const done = new Set(lines(file).map((l) => l.id))
-  const all = Object.values(sets).flat()
+  const all = [...sets["held out"], ...sets["German, held out"]]
   // A free account allows some 15 requests a minute, and a question takes one or two.
   const pause = () => new Promise((r) => setTimeout(r, 9000))
   let stopped = null

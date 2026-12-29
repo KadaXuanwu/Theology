@@ -2964,13 +2964,13 @@ console.log("a reader who asks for the sources gets them from the notes, not fro
   check(`${plain.length} plain requests are known by their words`, plain.length >= 20 && missed.length === 0, missed.join(" / "))
   const taken = others.filter((m) => asksForSources(m))
   check(`${others.length} questions with such words are not`, others.length >= 20 && taken.length === 0, taken.join(" / "))
-  for (const m of plain.slice(0, 20)) {
+  for (const m of plain) {
     const got = (await w.ask(m, answered)).text
     if (!got.includes("1. First, *A Book* (1999).\n2. Second,") || !got.includes("\\*69–\\*70.")) check(`"${m}" lists the right sources`, false, got)
   }
   const before = w.asked.length
-  for (const m of others.slice(0, 20)) await w.ask(m, answered)
-  check("each of 20 requests gave the right lists, and each of 20 other messages went to the model", w.asked.length === before + 20 && w.asked.length === 21, `${w.asked.length}`)
+  for (const m of others) await w.ask(m, answered)
+  check("each of the requests gave the right lists, and each of the others went to the model", w.asked.length === before + others.length && before === 1, `${w.asked.length}`)
 }
 
 console.log("every source of the vault reads in the chat as on its page")
