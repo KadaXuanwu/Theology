@@ -13,6 +13,7 @@ import re
 import subprocess
 import threading
 import time
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
@@ -21,8 +22,17 @@ WORK = LAB / ".cache" / "llm"  # an empty folder, so no project file is picked u
 WORK.mkdir(parents=True, exist_ok=True)
 _lock = threading.Lock()
 
+# The one place that names models: always a version in full, since a short name such as "opus" may point to an older one. The
+# newest on 28 December 2026. What the first run of the lab saved is from 5.5; each saved line names its model.
+OPUS = "claude-opus-5-6"
+SONNET = "claude-sonnet-5-6"
+HAIKU = "claude-haiku-5-5"
+FULL_NAME = re.compile(r"claude-([a-z]+)-\d+(-\d+)*")
 
-def call(prompt, system="You are a careful assistant.", model="opus", effort=None, timeout=900):
+
+def call(prompt, system="You are a careful assistant.", model=OPUS, effort=None, timeout=900):
+    if not FULL_NAME.fullmatch(model):
+        raise ValueError(f"name the model with its version, not {model!r}")
     # A system prompt is cached between calls and the message is not, so what many calls share belongs in it. It goes
     # through a file because a command line on Windows holds 32,000 characters.
     f = WORK / f"system-{hashlib.sha1(system.encode()).hexdigest()[:16]}.txt"
@@ -39,10 +49,13 @@ def call(prompt, system="You are a careful assistant.", model="opus", effort=Non
         raise RuntimeError(f"no JSON from claude: {r.stdout[:200]} {r.stderr[:200]}")
     if d.get("is_error"):
         raise RuntimeError(f"error: {str(d.get('result'))[:300]}")
+    answered = ",".join(d.get("modelUsage", {}))
+    if answered != model:
+        raise RuntimeError(f"asked for {model}, answered by {answered or 'nobody knows'}")
     u = d["usage"]
     return {
         "text": d["result"],
-        "model": ",".join(d.get("modelUsage", {})),
+        "model": answered,
         "in": u["input_tokens"] + u["cache_creation_input_tokens"] + u["cache_read_input_tokens"],
         "cached": u["cache_read_input_tokens"],
         "out": u["output_tokens"],
@@ -68,19 +81,29 @@ def load(path):
     return {(r := json.loads(line))["id"]: r for line in path.read_text(encoding="utf-8").splitlines() if line.strip()}
 
 
+def same_version(out, todo, done):
+    """One file does not mix versions of a model: new answers beside saved ones of an older version need a file of their own."""
+    kept = {m[1]: m[0] for r in done.values() if (m := FULL_NAME.fullmatch(r.get("model", "")))}
+    for name in {j.get("model", OPUS) for j in todo}:
+        m = FULL_NAME.fullmatch(name)
+        if m and kept.get(m[1], name) != name:
+            raise RuntimeError(f"{out.name} holds answers of {kept[m[1]]}; give those of {name} a file of their own")
+
+
 def run(jobs, out, workers=6, parse=False, tries=3, quiet=False):
     """jobs: dicts with id, prompt and optionally system, model, effort, meta. Returns every result by id."""
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
     done = load(out)
     todo = [j for j in jobs if j["id"] not in done]
+    same_version(out, todo, done)
     t0, failed = time.time(), []
 
     def one(job):
         err = None
         for n in range(tries):
             try:
-                r = call(job["prompt"], job.get("system", "You are a careful assistant."), job.get("model", "opus"), job.get("effort"))
+                r = call(job["prompt"], job.get("system", "You are a careful assistant."), job.get("model", OPUS), job.get("effort"))
                 if parse:
                     r["json"] = parse_json(r["text"])
                     del r["text"]
@@ -90,10 +113,11 @@ def run(jobs, out, workers=6, parse=False, tries=3, quiet=False):
                 time.sleep(20 * (n + 1))
         raise RuntimeError(f"{job['id']}: {err}")
 
-    # One call for each long system prompt goes ahead and fills the cache for the others.
+    # One call for each long system prompt that several calls share goes ahead and fills the cache for the others.
     first, warm = {}, threading.Event()
+    shared = Counter(j.get("system", "") for j in todo)
     for j in todo:
-        if len(j.get("system", "")) > 20000:
+        if len(j.get("system", "")) > 20000 and shared[j["system"]] > 1:
             first.setdefault(j["system"], j["id"])
     ahead = [j for j in todo if j["id"] in first.values()]
     rest = [j for j in todo if j["id"] not in first.values()]

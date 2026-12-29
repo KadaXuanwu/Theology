@@ -13,6 +13,7 @@ import evaluate as E
 import llmsearch as L
 import rank as R
 from common import CACHE, is_core, notes, questions
+from llm import HAIKU
 from round2 import QWEN, Q, Qp, bm25, dense_questions, labels, qs, question_texts
 from round3 import T, dense, late
 from round6 import jql, listed
@@ -161,7 +162,7 @@ def _():
 
 
 @lru_cache
-def rewritten(model="haiku"):
+def rewritten(model=HAIKU):
     """What a small model made of the message: one clear question, two to four searches, and the answer it would expect."""
     r = L.results("rewrite", model)
     g = lambda f: [f(r[q["id"]]) if q["id"] in r else q["q"] for q in qs]
@@ -174,7 +175,7 @@ def rewritten_words():
 
 
 @lru_cache
-def rewritten_vectors(model=QWEN, by="haiku"):
+def rewritten_vectors(model=QWEN, by=HAIKU):
     t = rewritten(by)
     return mix(model) + sum(dense(model, q=x) for x in t) + 0.4 * R.norm(bm25(True, q=[" ".join(x) for x in zip(*t)]))
 

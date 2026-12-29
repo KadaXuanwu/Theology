@@ -25,7 +25,7 @@ def vocabulary():
 Design a closed list of topic labels to put on every note, so that a search can ask for "topic = hell AND field = philosophy". Forty to fifty-five labels. Each is one subject a reader could ask about, in a short lowercase-hyphen form, with a line that says what falls under it and the everyday words people use for it. Cover the notes and the obvious neighbours the site will reach later. No two labels for one thing.
 
 Answer with JSON only: [{{"label": "...", "covers": "..."}}]"""
-    r = llm.run([{"id": "vocabulary", "prompt": prompt, "model": "opus", "effort": "medium"}], RAW / "labels-vocabulary.jsonl", parse=True)
+    r = llm.run([{"id": "vocabulary", "prompt": prompt, "model": llm.OPUS, "effort": "medium"}], RAW / "labels-vocabulary.jsonl", parse=True)
     v = r["vocabulary"]["json"]
     (DATA / "labels-vocabulary.json").write_text(json.dumps(v, ensure_ascii=False, indent=1), encoding="utf-8")
     return v
@@ -52,13 +52,13 @@ def jobs(vocab):
         if not is_core(n):
             continue
         shape = SHAPE % (", ".join(FIELDS), "fifteen different questions this note answers, as real people would type them: plain, blunt, badly put, without the terms, from doubters, believers, students and scoffers; about the whole note and about single points in it")
-        out.append({"id": n["title"], "model": "opus", "effort": "low", "prompt": f"{head}The note:\n\n# {n['title']} ({n['section']})\n\n{n['text']}\n\nAnswer with JSON only, in this shape:\n{shape}"})
+        out.append({"id": n["title"], "model": llm.OPUS, "effort": "low", "prompt": f"{head}The note:\n\n# {n['title']} ({n['section']})\n\n{n['text']}\n\nAnswer with JSON only, in this shape:\n{shape}"})
     ref = [n for n in notes() if not is_core(n)]
     for b in range(0, len(ref), 10):
         part = ref[b:b + 10]
         shape = SHAPE % (", ".join(FIELDS), "four questions this note answers, as real people would type them, one of them without the name or the term")
         text = "\n\n".join(f"## {i + 1}. {n['title']} ({n['section']})\n{n['text']}" for i, n in enumerate(part))
-        out.append({"id": f"ref-{b}", "model": "sonnet", "effort": "low", "prompt": f"{head}Ten short notes on people and terms:\n\n{text}\n\nAnswer with JSON only: an object with the numbers of the notes as keys, each value in this shape:\n{shape}", "meta": {"titles": [n["title"] for n in part]}})
+        out.append({"id": f"ref-{b}", "model": llm.SONNET, "effort": "low", "prompt": f"{head}Ten short notes on people and terms:\n\n{text}\n\nAnswer with JSON only: an object with the numbers of the notes as keys, each value in this shape:\n{shape}", "meta": {"titles": [n["title"] for n in part]}})
     return out
 
 
@@ -66,7 +66,7 @@ if __name__ == "__main__":
     vocab = vocabulary()
     # --cheap: the small model writes them all, to see whether the gain hangs on a large one
     cheap = "--cheap" in sys.argv
-    todo = [{**j, "model": "haiku"} if cheap else j for j in jobs(vocab)]
+    todo = [{**j, "model": llm.HAIKU} if cheap else j for j in jobs(vocab)]
     res = llm.run(todo, RAW / f"labels-raw{'-cheap' if cheap else ''}.jsonl", workers=6, parse=True)
     llm.check(res)
     ok = {v["label"] for v in vocab}

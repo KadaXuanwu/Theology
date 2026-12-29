@@ -8,8 +8,9 @@
     ... --current                   the notes as they are in this checkout, not at the pinned commit
     ... --brief                     the titles and the size only
 
-chat: the prompt for the answering model. A small model rewrites the message first (Haiku, through the `claude` command; without
-it the search goes on with the message alone). debate: the result of the search tool, for one search of the debate chatbot.
+chat: the prompt for the answering model, in the form that won in part 8 of the report (WINNER in lib/send.py). If the model
+asks to open notes, open_prompt there makes the second call. A small model rewrites the message first (Haiku, through the
+`claude` command; without it the search goes on with the message alone). debate: the result of the search tool, for one search of the debate chatbot.
 The score of a note is its best passage + its best written question + 0.4 of its keyword score, each on its own scale, added up
 over the message and what the small model wrote.
 """
@@ -100,7 +101,7 @@ if args.use == "chat" and not args.no_rewrite:
     import llm
     from llmsearch import STEPS, shown
     try:
-        a = llm.call(shown(q), STEPS["rewrite"](), "haiku", "low")
+        a = llm.call(shown(q), STEPS["rewrite"](), llm.HAIKU, "low")
         x = llm.parse_json(a["text"])
         wanted += [x["question"], "\n".join(x["queries"]), x["answer"]]
         print(f"rewritten in {a['ms'] / 1000:.1f} s, {a['in']} tokens in, {a['out']} out:\n  " + "\n  ".join([x["question"], *x["queries"], x["answer"]]), file=sys.stderr)
@@ -120,8 +121,8 @@ titles = R.ranked(score)[0]
 print(f"searched in {(time.time() - t1) * 1000:.0f} ms", file=sys.stderr)
 
 if args.use == "chat":
-    r = S.chat_prompt(q, titles, p[0], full=True, k=5)
-    out = f"{r['system']}\n\n{r['context']}\n\n---\n\n{r['question']}"
+    r = S.arm_prompt(S.WINNER, q, titles)
+    out = f"{r['system']}\n\n{r['context']}\n\n---\n\n{r['question']}{r['after']}"
     names = r["used"]
 else:
     names = titles[:5]

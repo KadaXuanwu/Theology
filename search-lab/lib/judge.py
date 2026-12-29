@@ -135,8 +135,8 @@ def first():
     late = lambda q: next((x for x in ("debate-extra-2", "debate-extra-3", "debate-extra-4") if q["job"].startswith(x)), None)
     for tag, start in (("j1", "cgd"), ("j1f", "f"), ("j1p", "p"), ("j1x", "debate-extra-2"), ("j1y", "debate-extra-3"), ("j1z", "debate-extra-4")):
         group = [q for q in questions() if (late(q) == start if late(q) else q["id"][0] in start and len(start) < 4)]
-        cj, ck = core_jobs(group, pool, tag, 1, "opus")
-        rj, rk = ref_jobs(group, pool, tag, 1, "opus")
+        cj, ck = core_jobs(group, pool, tag, 1, llm.OPUS)
+        rj, rk = ref_jobs(group, pool, tag, 1, llm.OPUS)
         save(cj + rj, {**ck, **rk}, "judge-1", pool)
 
 
@@ -200,10 +200,10 @@ def topup():
     pool = json.loads((CACHE / "found.json").read_text(encoding="utf-8"))
     seen = {q: set(v) for q, v in json.loads((DATA / "judged-refs.json").read_text(encoding="utf-8")).items()}
     n = sum(len([t for t in ts if not is_core(by_title()[t]) and t not in seen.get(q, ())]) for q, ts in pool.items())
-    rj, rk = ref_jobs(questions(), pool, f"j1t{n}", n, "opus", seen)
+    rj, rk = ref_jobs(questions(), pool, f"j1t{n}", n, llm.OPUS, seen)
     print(n, "unjudged pairs in", len(rj), "calls")
     if rj:
-        save(rj, rk, "judge-1-topup", pool)
+        save(rj, rk, f"judge-1-topup-{llm.OPUS}", pool)
 
 
 def names():
@@ -212,7 +212,7 @@ def names():
     judged again, and the answer names the note by its title. These grades replace the first ones."""
     raw, _ = first_grades()
     near = defaultdict(set)
-    for f in ("judge-1", "judge-1-topup"):
+    for f in sorted(f.stem for f in OUT.glob("judge-1*.jsonl")):
         keys = json.loads((OUT / f"{f}-keys.json").read_text(encoding="utf-8"))
         for id, r in llm.load(OUT / f"{f}.jsonl").items():
             if "asked" not in r:
@@ -222,6 +222,11 @@ def names():
             for q in r["qs"]:
                 for t in [t for t, g in raw.get(q, {}).items() if g >= 2 and t in at]:
                     near[q] |= {k[i] for i in (at[t] - 1, at[t], at[t] + 1) if i in k}
+    llm.check(llm.run(title_jobs(near, "names"), OUT / "names.jsonl", workers=6, parse=True))
+
+
+def title_jobs(near, tag):
+    """near: {question id: titles}. People and terms, six messages at a time; the judge names each note by its title."""
     qs = [q for q in questions() if near.get(q["id"])]
     random.Random(3).shuffle(qs)
     rules = RULES[:RULES.index("- Under each message")] + """- Under each message some notes are listed to CHECK, by title, in no order. Grade each of them, and no other.
@@ -233,17 +238,39 @@ Answer with JSON only: {"<message id>": {"<exact title of the note>": <grade>, .
         titles = sorted({t for q in part for t in near[q["id"]]})
         text = "\n\n".join(f"## {t} ({by_title()[t]['section']})\n\n{by_title()[t]['text']}" for t in titles)
         asked = "\n\n".join(f"{show(q)}\nCHECK: {'; '.join(sorted(near[q['id']]))}" for q in part)
-        jobs.append({"id": f"names-{llm_id(part)}", "model": "opus", "effort": "medium", "system": rules, "prompt": f"# Notes\n\nThese are short notes on people and terms. A note on a person or a term answers a message that asks about that person or term, or needs the term explained; it seldom answers anything else.\n\n{text}\n\n# Messages\n\n{asked}\n\nJSON:",
+        jobs.append({"id": f"{tag}-{llm_id(part)}", "model": llm.OPUS, "effort": "medium", "system": rules, "prompt": f"# Notes\n\nThese are short notes on people and terms. A note on a person or a term answers a message that asks about that person or term, or needs the term explained; it seldom answers anything else.\n\n{text}\n\n# Messages\n\n{asked}\n\nJSON:",
                      "meta": {"near": {q["id"]: sorted(near[q["id"]]) for q in part}}})
-    llm.check(llm.run(jobs, OUT / "names.jsonl", workers=6, parse=True))
+    return jobs
+
+
+def linked(near):
+    """People and terms that only the links of a sent note brought up, for the arm of lib/answers.py that offers them. Their
+    grades stay in a file of their own, so the numbers of the search table do not move. Returns {question id: {title: grade}}."""
+    file = OUT / f"judge-linked-{llm.OPUS}.jsonl"
+    seen = linked_grades()
+    todo = {q: sorted(set(ts) - set(seen.get(q, ()))) for q, ts in near.items()}
+    jobs = title_jobs({q: ts for q, ts in todo.items() if ts}, "linked")
+    print(sum(map(len, todo.values())), "linked people and terms without a grade, in", len(jobs), "calls")
+    llm.check(llm.run(jobs, file, workers=8, parse=True))
+    return linked_grades()
+
+
+def linked_grades():
+    out = defaultdict(dict)
+    for r in llm.load(OUT / f"judge-linked-{llm.OPUS}.jsonl").values():
+        for q, marks in r["json"].items():
+            for t in r["near"].get(q, []):
+                if m := re.match(r"\s*([0-3])", str(marks.get(t, ""))):
+                    out[q][t] = int(m[1])
+    return out
 
 
 def second():
     pool = json.loads((CACHE / "pool.json").read_text(encoding="utf-8"))
     rng = random.Random(7)
     qs = rng.sample([q for q in questions() if q["use"] != "chat-de"], 120)
-    cj, ck = core_jobs(qs, pool, "j2", 2, "claude-opus-5-6")  # other shards, other batches, another model
-    rj, rk = ref_jobs(qs, pool, "j2", 2, "claude-opus-5-6")
+    cj, ck = core_jobs(qs, pool, "j2", 2, llm.OPUS)  # other shards, other batches, another model
+    rj, rk = ref_jobs(qs, pool, "j2", 2, llm.OPUS)
     res = save(cj + rj, {**ck, **rk}, "judge-2", pool)
     keys = {**ck, **rk}
     g2, _ = collect(res, keys)

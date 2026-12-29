@@ -60,7 +60,7 @@ def jobs():
     ref = [n for n in notes if n["kind"] in ("person", "term")]
 
     def add(id, prompt, n, use, kind, seen, persona="", **extra):
-        out.append({"id": id, "model": "opus", "effort": "medium", "prompt": prompt.strip() + f"\n\nWrite {n}. " + JSON,
+        out.append({"id": id, "model": llm.OPUS, "effort": "medium", "prompt": prompt.strip() + f"\n\nWrite {n}. " + JSON,
                     "system": "You write realistic messages that real people would type. Real messages are uneven: short and long, sharp and vague, some off the point.",
                     "meta": {"use": use, "kind": kind, "seen": seen, "persona": persona, **extra}})
 
@@ -123,7 +123,7 @@ def jobs():
     for i, p in enumerate(["atheist", "history buff", "teenager"]):
         add(f"debate-loaded-{i}", f"{foes[p]}\n{DEB}\nEach message is loaded or wrong: a misquoted verse, a made up or garbled statistic, a scholar credited with what he never said, a false premise inside a question, a trap with two bad answers, a caricature of what Christians hold. State them with confidence; do not mark the mistake. Subjects among others:\n{themed(8)}", 12, "debate", "loaded or misquoted", "theme", p)
     for i, p in enumerate(["philosopher", "ex-christian", "history buff", "other faith"]):
-        out.append({"id": f"debate-turns-{i}", "model": "opus", "effort": "medium",
+        out.append({"id": f"debate-turns-{i}", "model": llm.OPUS, "effort": "medium",
                     "system": "You write realistic online debates.",
                     "prompt": f"Write 8 separate conversations between a challenger and a Christian debater. The challenger: {foes[p]} Each has three to five messages, begins with the challenger and ends with the challenger. The last message leans on what was said before: it presses a point, changes it, says 'that does not answer it' or 'and what about the other thing', and often does not name its subject. The Christian's messages are two to four sentences and may be weak. Subjects, one each:\n{themed(8)}\n\n" + 'Answer with JSON only: a list of {"turns": [{"role": "user"|"assistant", "text": "..."}], "theme": "..."}. The challenger is "user".',
                     "meta": {"use": "debate", "kind": "several turns", "seen": "theme", "persona": p}})

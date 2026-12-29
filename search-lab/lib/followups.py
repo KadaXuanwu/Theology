@@ -24,7 +24,7 @@ jobs = []
 for q in parents:
     best = [t for t, g in judgements()[q["id"]].items() if g >= 2][:3]
     text = "\n\n---\n\n".join(f"### {t}\n\n{by_title()[t]['text']}" for t in best)
-    jobs.append({"id": q["id"], "model": "haiku", "effort": "low", "system": SYSTEM, "prompt": f"{text}\n\nThe reader asks: {q['q']}"})
+    jobs.append({"id": q["id"], "model": llm.HAIKU, "effort": "low", "system": SYSTEM, "prompt": f"{text}\n\nThe reader asks: {q['q']}"})
 answers = llm.run(jobs, DATA / "llm" / "followups-answers.jsonl")
 llm.check(answers)
 
@@ -35,7 +35,7 @@ jobs = []
 for b in range(0, len(parents), 8):
     part = parents[b:b + 8]
     body = "\n\n".join(f"{i + 1}. READER: {q['q']}\nCHAT: {answers[q['id']]['text']}\nThe reader now {STYLES[i]}." for i, q in enumerate(part))
-    jobs.append({"id": f"followups-{b}", "model": "opus", "effort": "medium", "system": "You write realistic messages that real people would type into a small chat bubble.",
+    jobs.append({"id": f"followups-{b}", "model": llm.OPUS, "effort": "medium", "system": "You write realistic messages that real people would type into a small chat bubble.",
                  "prompt": f"Below are exchanges on a website of arguments for and against Christianity. For each, write the reader's next message, as that reader would type it. It leans on what was said, as people do, and seldom repeats the subject by name.\n\n{body}\n\nAnswer with JSON only: a list of {len(part)} strings, in order."})
 msgs = llm.run(jobs, DATA / "llm" / "followups-raw.jsonl", parse=True)
 out = []
@@ -47,7 +47,7 @@ for b in range(0, len(parents), 8):
 
 # The first judging found the debate set short of messages that the vault does not cover, so twelve more were written, by a
 # writer who was shown nothing.
-extra = llm.run([{"id": "debate-extra", "model": "opus", "effort": "medium", "system": "You write realistic messages that real people would type.",
+extra = llm.run([{"id": "debate-extra", "model": llm.OPUS, "effort": "medium", "system": "You write realistic messages that real people would type.",
                   "prompt": "You argue with a Christian in an online chat about whether Christianity is true. Write 12 messages of one to three sentences. Each presses one narrow point that a general website of arguments for and against Christianity would hardly have an article on: one odd verse, one rite, one doctrine that only some churches hold, one modern movement, one saint's story, one later legend, one other religion's rival claim. No two on one subject. "
                             'Answer with JSON only: a list of {"q": "...", "theme": "..."}.'}], DATA / "llm" / "followups-raw.jsonl", parse=True)["debate-extra"]["json"]
 for i, x in enumerate(extra):

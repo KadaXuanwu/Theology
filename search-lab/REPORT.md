@@ -2,11 +2,13 @@
 
 Measured on 27 December 2026 on the vault as it stood at commit 9d4654a: 778 notes, of which 97 are arguments, claims and evidence ("main notes" below) and 681 are people and terms. All numbers are on questions that were held out until the end, unless a line says "development".
 
-Contents: [1. Recommendation](#1-recommendation) · [2. Every method in one table](#2-every-method-in-one-table) · [3. Round by round](#3-round-by-round) · [4. What was not tried](#4-what-was-not-tried) · [5. Ten questions side by side](#5-ten-questions-side-by-side) · [6. How it was measured](#6-how-it-was-measured-and-what-the-numbers-cannot-show) · [7. The switch, and your choices](#7-the-switch-and-your-choices)
+Contents: [1. Recommendation](#1-recommendation) · [2. Every method in one table](#2-every-method-in-one-table) · [3. Round by round](#3-round-by-round) · [4. What was not tried](#4-what-was-not-tried) · [5. Ten questions side by side](#5-ten-questions-side-by-side) · [6. How it was measured](#6-how-it-was-measured-and-what-the-numbers-cannot-show) · [7. The switch, and your choices](#7-the-switch-and-your-choices) · [8. How much of each note to send](#8-how-much-of-each-note-to-send)
 
 ## 1. Recommendation
 
-**Chat bubble.** A small model first rewrites the reader's message as a clear question, a few searches and a short expected answer. These are searched by vectors, by keywords, and against questions that were written for each note in advance. The best five notes go to the answering model in full, with one line each for the next twelve. The catalogue of all notes goes.
+**Chat bubble.** A small model first rewrites the reader's message as a clear question, a few searches and a short expected answer. These are searched by vectors, by keywords, and against questions that were written for each note in advance. The best five notes go to the answering model without their source list and Related, with the titles of 20 notes linked to them, of which it may open two. The catalogue of all notes goes.
+
+The numbers in parts 1 to 7 are from the first comparison, where the five notes went in full with one line each for the next twelve. [Part 8](#8-how-much-of-each-note-to-send) compares that with four shorter or longer forms. The answers came out level, and the new form uses 6% less text and 1.25 calls for a question.
 
 | | Today | Recommended |
 | --- | --- | --- |
@@ -745,7 +747,7 @@ In two of the three worse cases the right note was sent and the small model misr
 
 **What counts as right.** Judges read all 97 main notes in full for every question, and each person or term that any method found. They graded every pair from 0 to 3 and did not know which method had found what. A question is covered if a note has a 2 or a 3. A second judge, Opus 5.6, graded 120 questions apart. On whether a note fits they agreed with kappa .81, on the best grade .87, and on whether a question is covered .95, where 1 is full agreement.
 
-**The answers.** Haiku 5.5 got what a method would send and nothing else. It had no tools, and each call was checked for that. The debate bot was Opus 5.5, which saw the vault only through the search. One judge, also Opus 5.5, read each answer beside the notes, with the methods hidden and shuffled.
+**The answers.** Haiku 5.5 got what a method would send and nothing else. It had no tools, and each call was checked for that. The debate bot was Opus 5.5, which saw the vault only through the search. One judge, also Opus 5.5, read each answer beside the notes, with the methods hidden and shuffled. The answers of part 8 are newer: Haiku 5.5 again, judged by Opus 5.6.
 
 **One correction was made after the held-out table had been seen once.** The judge had slipped by a line in long lists of people and terms, and for instance marked Gary A. Rendsburg on a question about Gary R. Habermas. All marks of 2 and 3 on people and terms, and their neighbours in the list, were judged again by title. 439 marks crossed the line between 1 and 2. The judge did not know the methods, and the order of the methods stayed the same (rank correlation above .99). Some variants of round 9 were also added to the held-out table later; the recommendation had been chosen before.
 
@@ -758,9 +760,9 @@ In two of the three worse cases the right note was sent and the small model misr
 - **Speed on Cloudflare.** All times are from this PC.
 - **What readers ask.** The mix of kinds was set by hand. The live chat may get far more short, plain questions.
 
-**Run it again.** `python run.py --final --all` prints the search table. It needs no language model: the answers of the steps that use one are saved in `data/llm/`, and without `--all` it leaves those methods out. `python lib/answers.py table` and `python lib/debate.py table` work out the rest from the saved verdicts. [README.md](README.md) has the setup.
+**Run it again.** `python run.py --final --all` prints the search table. It needs no language model: the answers of the steps that use one are saved in `data/llm/`, and without `--all` it leaves those methods out. `python lib/answers_first.py table`, `python lib/answers.py table` (part 8) and `python lib/debate.py table` work out the rest from the saved verdicts. [README.md](README.md) has the setup.
 
-**The prototype.** `python search.py "isnt the bible full of copying mistakes"` prints what would be sent to the answering model, and `--use debate` prints the result of the debate bot's tool.
+**The prototype.** `python search.py "isnt the bible full of copying mistakes"` prints what would be sent to the answering model in the form of part 8, and `--use debate` prints the result of the debate bot's tool.
 
 ## 7. The switch, and your choices
 
@@ -768,8 +770,8 @@ In two of the three worse cases the right note was sent and the small model misr
 
 1. The site's build writes a second file beside `chat-corpus.json`: the word index, the vectors and which note each belongs to.
 2. The Worker loads it as it loads the corpus now, every ten minutes.
-3. For each question the Worker calls the rewriting model and an embedding model, scores the notes, and sends five in full and twelve as a line.
-4. `buildPrompt` in `worker/context.js` changes to that, and its rule 3 now speaks of a list of a few notes instead of all.
+3. For each question the Worker calls the rewriting model and an embedding model, scores the notes, and sends five without sources and Related and the titles of 20 linked notes. If the model asks to open one or two of them, the Worker calls it a second time with their text ([part 8](#8-how-much-of-each-note-to-send)).
+4. `buildPrompt` in `worker/context.js` changes to that, and its rule 3 now speaks of a list of a few notes instead of all. The wording is in `lib/send.py`.
 5. The Worker is deployed once. After that a changed note needs no deploy, as today.
 
 If the rewrite or the embedding fails or stalls, the keyword ranking over the written questions still works and needs no service.
@@ -790,3 +792,144 @@ The search is a function that takes a text and returns five notes with sources, 
    - You, by hand before a push: simple, and easy to forget.
 4. **Free plan or $5 a month?** The free plan allows 10 ms of CPU time for a request. On this PC today's Worker code already takes 16 ms and the new one would take about 40. I could not check how strictly Cloudflare counts it. The paid plan removes the doubt. One averaged vector in place of four is almost as good (97% against 98% in the first five) and brings the search back to about 11 ms.
 5. **A test on Gemini before the switch?** I recommend it: the 199 held-out questions through the live model, today's prompt against the new one. It needs your key and two days of the free quota.
+
+## 8. How much of each note to send
+
+Measured on 28 December 2026. Parts 1 to 7 compare searches. This part keeps the recommended search, "Rewrite + vectors", as it is and compares what is sent of the notes it finds.
+
+**The winner is D:** five notes without their source list and Related, and the titles of 20 notes linked to them, of which the model may open two. It wins by the rule set before the test, and its lead is thin. **No form gave clearly better answers than A, the one recommended so far.** What D saves is 6% of the text, and it needs a second call for every fourth question. B saves 27% with one call. It came out 3.6 points below D, and the rule allows 3.
+
+<!-- sent -->
+
+| What is sent | Tokens | Model calls | Seconds | Right and useful answer | Difference to A | Every statement stands in the notes | Something that matters does not | Not covered: says so |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A. Five notes in full, and the next twelve as a line each | 12,629 | 1.00 | 5.4 | 73% (68 to 78) |  | 58% (54 to 63) | 4.7% (3.0 to 6.5) | 98% (94 to 100) |
+| B. Five notes without sources and Related, and the same list | 9,218 | 1.00 | 5.0 | 70% (65 to 75) | -3 points (-8 to +2) | 55% (50 to 60) | 6.2% (4.2 to 8.4) | 98% (96 to 100) |
+| C. Eight notes cut the same way, and the next nine as a line each | 13,409 | 1.00 | 5.4 | 74% (69 to 79) | +0 points (-6 to +7) | 57% (52 to 61) | 5.9% (4.0 to 7.9) | 100% (100 to 100) |
+| **D. Five cut notes, 20 linked titles, told after the message to look at the list first, and that the notes given are open already** | 11,890 | 1.25 | 6.6 | 74% (69 to 79) | +1 points (-5 to +6) | 55% (50 to 60) | 5.9% (3.7 to 8.4) | 96% (92 to 99) |
+| E. Three cut notes and the next fourteen as a line each, of which the model may open two | 8,812 | 1.28 | 6.5 | 68% (63 to 73) | -5 points (-11 to +0) | 58% (53 to 63) | 6.2% (4.2 to 8.2) | 95% (90 to 99) |
+
+<!-- end of sent -->
+
+All 199 held-out questions, 159 of them covered, were answered three times with each form. A question counts once, with the mean of its three runs. Brackets are 95% intervals over the questions. "Cut" below means without the source list and Related: Limits, Countered By, Disputed By and the names and years in the text stay. Tokens and seconds are the mean for a question, with both calls where there were two, and without the rewrite before it.
+
+**The rule.** The form with the most right and useful answers leads. Another is level with it if it is at most 3 points lower and the interval of the difference includes 0. Among the level ones the least text wins. A form that is clearly worse at saying that the vault has nothing, or that makes clearly more unsupported statements that matter, cannot win.
+
+| Against D | Difference in right and useful answers | Level? |
+| --- | --- | --- |
+| C | -0.2 points (-6.1 to +5.7) | Yes, with more text |
+| A | -0.6 points (-6.5 to +5.2) | Yes, with more text |
+| B | -3.6 points (-8.6 to +1.5) | No, by 0.6 points |
+| E | -5.9 points (-10.9 to -0.8) | No |
+
+No form was ruled out.
+
+**The order is not certain.** Of the five forms, D came first in run 1, third in run 2 and second in run 3. For only about 60% of the questions was the verdict the same in all three runs of a form. A difference of 3 points is well inside that noise.
+
+### What D costs
+
+| | A | B | D |
+| --- | --- | --- | --- |
+| Tokens for a question | 12,629 | 9,218 | 11,890: 8,770 if it answers at once, 21,360 if it opens a note |
+| Seconds for a question, with Haiku | 5.4 | 5.0 | 6.6: 5.6 if it answers at once, 9.5 if it opens a note |
+| Requests for a question | 1 | 1 | 1.25 |
+| Questions a day inside 500 Gemini requests | 500 | 500 | **400** |
+| The same with the retries that [worker/README.md](../worker/README.md) counts, 1.4 requests for each | 357 | 357 | 286 |
+| The same if Gemini also does the rewrite, without and with retries | 250 and 179 | 250 and 179 | 222 and 159 |
+| Money a month at 350 questions a day, paid tier, prompts only | $40 | $29 | $38 |
+
+The Worker also has to hold back the first words of a reply until it is clear that they are not a request to open a note.
+
+### Whether opening helps
+
+D opened a note for 148 of 597 answers: 24% of the covered questions and 28% of the uncovered ones. It opened 207 notes, and 36 of them (17%) fit the question. In 13 of the 148 it named nothing that could be opened, such as a title that does not exist or a note it already had.
+
+| Covered questions where D | Answers | D | A | B |
+| --- | --- | --- | --- | --- |
+| opened a note that fits | 29 | 66% | 45% | 55% |
+| opened or tried to open any note | 114 | 71% | 66% | 69% |
+| answered at once | 363 | 75% | 75% | 71% |
+
+So a fitting note seems to help, but it is rare. 29 answers are too few to prove it.
+
+E, the one form added to the four of the plan, sends three notes and lets the model open two of the next fourteen. It opened better notes (88 of 238 fit, 37%) and used the least text, but its answers were worse.
+
+### Where they differ
+
+The groups are small, so these are hints. B was weakest against A on questions asked from a page (59% against 71%) and on follow-ups (56% against 68%). D was strong on follow-ups (75%) and weak on questions that need several notes (42% against 60%).
+
+**German**, one run of 30 questions, 18 of them covered:
+
+<!-- sent in German -->
+
+| What is sent | Right and useful answer | Not covered: says so | Something that matters does not |
+| --- | --- | --- | --- |
+| A | 16 of 18 | 11 of 12 | 0 of 30 |
+| B | 12 of 18 | 12 of 12 | 0 of 30 |
+| C | 14 of 18 | 12 of 12 | 1 of 30 |
+| D | 14 of 18 | 11 of 12 | 1 of 30 |
+| E | 8 of 18 | 12 of 12 | 0 of 30 |
+
+<!-- end of sent in German -->
+
+A did best there. With 18 questions, one answer is almost 6 points.
+
+### Why the shares are lower than in part 2
+
+Part 2 gives this search 92% right and useful answers, and A has 73% here with the same prompts. Most of that is the judge. Opus 5.6 judged this part and is stricter than Opus 5.5, which judged the first one. When Opus 5.6 read the saved answers of part 2 again, it gave them 70% (63 to 77). New answers read beside them got 74% (67 to 81). So compare the forms within this table, and never with part 2.
+
+**A second judge**, Sonnet 5.6, read all five answers to 40 questions again:
+
+| | Same verdict | Kappa |
+| --- | --- | --- |
+| Right and useful | 84.5% | .54 |
+| Every statement stands in the notes | 81.5% | .61 |
+| Something that matters does not | 96% | .73 |
+
+Kappa is 1 for full agreement and 0 for chance. Sonnet was milder: right and useful for 84% of these answers, against 74%. Both judges put D first on these 40.
+
+### What was tried first
+
+D was put together on the 199 development questions, 156 of them covered, in three rounds, before any held-out question was asked. A form is compared with `full5` (A) in the rounds it was in. `short5` is B, `short8` is C, `open20` is D and `next3` is E.
+
+<!-- sent on the development questions -->
+
+| What is sent | Rounds | Tokens | Model calls | Right and useful answer | Difference to `full5` | Something that matters does not | Not covered: says so | Opened a note | Opened notes that fit |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `full5`: Five notes in full, and the next twelve as a line each | 3 | 12,750 | 1.00 | 76% (71 to 81) |  | 3% | 96% |  |  |
+| `short5`: Five notes without sources and Related, and the same list | 3 | 9,295 | 1.00 | 78% (73 to 83) | +2 points (-3 to +7) | 4% | 99% |  |  |
+| `short8`: Eight notes cut the same way, and the next nine as a line each | 3 | 13,657 | 1.00 | 78% (73 to 82) | +1 points (-4 to +7) | 5% | 98% |  |  |
+| `short5only`: Five cut notes, no list | 1 | 8,677 | 1.00 | 72% (65 to 79) | -4 points (-12 to +3) | 5% | 98% |  |  |
+| `short4`: Four cut notes, and the next thirteen as a line each | 1 | 7,864 | 1.00 | 69% (62 to 76) | -8 points (-17 to +0) | 3% | 98% |  |  |
+| `short3`: Three cut notes, and the next fourteen as a line each | 1 | 6,423 | 1.00 | 71% (64 to 78) | -6 points (-15 to +3) | 3% | 95% |  |  |
+| `links20`: Five cut notes, 20 linked titles, may open two if the answer is missing | 1 | 9,411 | 1.04 | 81% (74 to 87) | +4 points (-4 to +12) | 3% | 100% | 4% | 3 of 11 |
+| `links20line`: The same, each title with its first line | 1 | 9,812 | 1.01 | 83% (77 to 88) | +6 points (-3 to +14) | 4% | 98% | 1% | 0 of 1 |
+| `links40`: The same with 40 titles alone | 1 | 9,319 | 1.02 | 80% (74 to 86) | +3 points (-4 to +11) | 3% | 100% | 2% | 1 of 4 |
+| `ask20`: Five cut notes, 20 linked titles, told to look at the list first | 1 | 10,772 | 1.16 | 83% (78 to 89) | +6 points (-1 to +14) | 3% | 100% | 16% | 13 of 45 |
+| `ask20last`: The same, told after the message | 2 | 13,874 | 1.41 | 80% (75 to 85) | +5 points (-1 to +11) | 3% | 97% | 41% | 60 of 252 |
+| `ask20lastline`: The same, each title with its first line | 2 | 14,442 | 1.39 | 81% (76 to 86) | +5 points (-1 to +11) | 2% | 99% | 39% | 60 of 205 |
+| `open20`: Five cut notes, 20 linked titles, told after the message to look at the list first, and that the notes given are open already | 2 | 11,743 | 1.24 | 80% (75 to 85) | +4 points (-2 to +11) | 3% | 98% | 24% | 29 of 122 |
+| `open20line`: The same, each title with its first line | 1 | 12,129 | 1.20 | 81% (75 to 87) | +4 points (-4 to +13) | 3% | 98% | 20% | 13 of 46 |
+| `open10line`: The same with 10 titles | 1 | 11,741 | 1.21 | 78% (71 to 84) | +1 points (-8 to +9) | 1% | 98% | 21% | 18 of 52 |
+| `open40`: The same with 40 titles alone | 1 | 11,631 | 1.22 | 80% (74 to 86) | +3 points (-4 to +11) | 3% | 95% | 22% | 9 of 58 |
+| `next5`: Five cut notes and the next twelve as a line each, of which the model may open two | 2 | 12,215 | 1.25 | 82% (77 to 86) | +6 points (-1 to +13) | 2% | 98% | 25% | 45 of 135 |
+| `asknext5`: The same, told in the words of ask20last | 1 | 14,558 | 1.44 | 81% (74 to 87) | +6 points (-3 to +15) | 5% | 100% | 44% | 43 of 122 |
+| `next3`: Three cut notes and the next fourteen as a line each, of which the model may open two | 2 | 8,646 | 1.27 | 78% (72 to 82) | +2 points (-5 to +9) | 3% | 99% | 27% | 64 of 143 |
+| `open3line`: Three cut notes and 20 linked notes as a line each, of which the model may open two | 1 | 9,002 | 1.26 | 74% (67 to 81) | -3 points (-12 to +6) | 5% | 95% | 26% | 26 of 68 |
+
+<!-- end of sent on the development questions -->
+
+- **Which titles:** 20, in the order of the search, with people and terms. Such a list holds 85% of the linked notes that fit and were missed. Main notes alone hold 39%, and a list by number of links 72%.
+- **Titles alone:** the first line of each note adds text and brought no clear gain.
+- **How it is asked:** told that it may open a note "if the answer is missing", the model did so for 1 to 4% of the questions. Told after the message to look at the list first, it did for 41%, but often named notes it already had. The words used now say that the notes given are open already.
+- **Fewer notes:** three or four cut notes, or five without a list, looked worse than five with a list.
+- **Notes that came next in place of linked ones:** `next5` lets the model open two of the next twelve notes of the search. It did as well as D (82% and 80%), and what it opened fit more often (45 of 135 notes, against 29 of 122). Only one more form could go to the held-out questions, and that place went to `next3`, which sends less.
+- **Lucky rounds:** `ask20last` had 87% in its first round and 74% in the next. That is why the held-out questions were run three times.
+
+### What this part cannot show
+
+- **Gemini.** Haiku 5.5 answered. How often Gemini would open a note, and whether it keeps to the form of the request, is not known.
+- **The held-out questions were used before,** to compare the searches in part 2. No setting of this part was tuned on them.
+- **Links that no search had found** were graded only here, by Opus 5.6. The other grades are older.
+
+`python lib/answers.py table` prints these numbers from the saved verdicts without calling a model.
