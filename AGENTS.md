@@ -35,7 +35,9 @@ A node's `status` is a promise. `stub` is my own notes, written by hand. `drafte
 
 Three skills build the nodes and live in `.agents/skills/`. `draft-node` takes a stub to drafted, `source-node` takes a draft to sourced, and `refresh-node` takes a sourced-stale node back to sourced. A fourth, `clear-queue`, works the gaps in `Verification/`: it tries every free route to each source a node could not confirm and lists what is left in `Verification/_Gaps.md`. If your agent scans that folder they trigger on their own. If it does not, open the matching `SKILL.md` and follow it when I ask to draft, source or refresh a node, or to clear the queue. Notes on both are in AI/Skills/README.md.
 
-Commit and push when a piece of work is finished, not after every edit. Pushes to main that touch Theology/ or site/ redeploy the site.
+Commit and push when a piece of work is finished, not after every edit. Pushes to main that touch Theology/, Questions/ or site/ redeploy the site. A change in worker/ goes live only when I deploy the Worker.
+
+`Questions/` holds one small file per note with the questions it answers, for the search of the chat. No reader and no model of the chat ever sees them. `npm run questions` writes the ones that are missing or old, and `npm run check` lists them without failing.
 
 Anything you should remember across sessions goes in AI/Memory, not in your local memory folder, since I work on more than one PC. One file per fact, plus a one line pointer in AI/Memory/MEMORY.md. Read that folder at the start of a session.
 

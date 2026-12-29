@@ -1,31 +1,98 @@
 # Chat Worker
 
-The small server behind the chat bubble. It holds the API key, reads the vault
-from the published site, picks which notes the model may read, and streams the
-answer back. The browser only ever sends a question.
+The small server behind the chat bubble. It holds the API key, finds the notes that fit a question, and streams the model's
+answer back. The browser only ever sends the question and the conversation.
+
+## What happens to a question
+
+1. **Sources?** If the message asks for nothing but the sources, the Worker copies the source lists of the notes that the last
+   answer named, word for word. No model is asked and nothing is searched. (`sources.js`)
+2. **Rewrite.** A small model on Workers AI writes the message as a clear question, a few searches and the answer it would
+   expect. It also says whether the message only asks for sources, in words that step 1 does not know. (`rewrite.js`)
+3. **Vectors.** Workers AI turns the message and the three texts into one vector. (`vectors.js`)
+4. **Search.** Every note gets a score from its nearest passage, its nearest written question and its words. (`search.js`)
+5. **Answer.** Gemini gets the reader's own words, the five best notes without their source lists, and the titles of up to 20
+   notes linked to them. It may ask for the text of two of those, which is a second request that the reader does not see.
+   (`context.js`, `stream.js`, `providers.js`)
+
+The written questions and what step 2 wrote are only searched with. The answering model never gets them.
+
+Which search and which prompt won, against what, is in [search-lab/REPORT.md](../search-lab/REPORT.md).
 
 ## Deploying
 
-Four commands, once:
+The first time on a PC, from this folder:
 
 ```bash
 npm install -g wrangler
 wrangler login
-wrangler secret put GEMINI_API_KEY
+wrangler secret put GEMINI_API_KEY   # only if the Worker has none yet
+```
+
+Then, for the first deploy and every one after it:
+
+```bash
+git pull
+cd worker
 wrangler deploy
 ```
 
-Run them from this folder. `wrangler deploy` prints the Worker's URL. Put that
-URL into `CHAT_ENDPOINT` in `site/build.mjs`, rebuild, and the bubble appears.
+The first deploy of this version makes the store for the vectors in Workers KV and writes its id into `wrangler.toml`. Commit
+that line. Without it a deploy from another PC would not know the store.
 
-The key is stored by Cloudflare. It is never in this repo and never reaches the
-browser.
+The site has to be deployed first, since the Worker reads `chat-index.bin` from it.
 
-## Changing the model
+If the Worker is new, put the URL that `wrangler deploy` prints into `CHAT_ENDPOINT` in `site/build.mjs`.
 
-`PROVIDER` and `MODEL` in `wrangler.toml`, then `wrangler deploy` again. The
-providers live in `providers.js`; adding a third one means adding an async
-generator that yields text.
+**The vectors make themselves.** Once a minute the Worker makes 32 of them. The whole vault needs about 12,900, so the first
+time takes some 7 hours. Until 9 in 10 are there the chat searches by words alone, which works, only less well. After that a
+changed or new note has its vectors a few minutes after the site is live, and is found by its words before that.
+
+## Seeing that it works
+
+- `https://theology-chat.kadaxuanwu.workers.dev/status` shows how many vectors are made: `have` of `want`.
+- `wrangler tail` shows a line for each answer. `search` should read `rewritten, vectors`. `as written` means that the rewrite
+  failed, `words` that there were no vectors, and the reason stands beside it. `sent` and `opened` name the notes, `requests`
+  is how many of the day's Gemini requests the answer took, and `usage` is what Google counted.
+
+## Going back
+
+```bash
+wrangler rollback
+```
+
+It puts the version before back in place within seconds. The site still publishes `chat-corpus.json`, the one file that the
+Worker before this one reads, for exactly this. `wrangler deploy` goes forward again.
+
+A rollback may leave the timer on. The old version has nothing for it to run, so it fails once a minute in the log and does no
+harm.
+
+## Testing with the real services
+
+From `search-lab/`, set up as its README says:
+
+```bash
+node worker.mjs                       # the search on the lab's questions. Reaches no service
+node worker.mjs rewrite               # with the live rewriting and embedding models
+node worker.mjs rewrite --model <id>  # with another rewriting model
+GEMINI_API_KEY=... node worker.mjs gemini   # the held-out questions through Gemini, as the chat answers them
+```
+
+The last one stops when the day's Gemini requests are used up and goes on where it was when it is run again. It uses the same
+500 requests as the site, so the chat is out of answers for the rest of that day.
+
+`wrangler dev` runs the Worker on this PC. It needs a `.dev.vars` file next to this one with `GEMINI_API_KEY=...`, which is
+gitignored. `site/test.mjs` runs the whole Worker with stand-ins for all services, in CI too.
+
+## Changing a model
+
+All in `wrangler.toml`, then `wrangler deploy`:
+
+- `PROVIDER` and `MODEL` answer. The providers live in `providers.js`, one async generator each.
+- `REWRITE_MODEL` rewrites the message. Test one with `node worker.mjs rewrite --model <id>` first.
+- `EMBED_MODEL` makes the vectors. Another one means that all vectors are made again, and words alone until they are.
+
+@@CHOICE@@
 
 ## Free tier limits, and why the model is a Flash Lite
 
@@ -43,8 +110,7 @@ with none of the twenty second stalls Flash Lite has, and it is still the wrong
 model here: twenty questions a day is the whole site's allowance, across every
 visitor. Flash Lite gives 500.
 
-At roughly 1.4 requests per question once retries are counted, 500 a day is
-about 350 questions. Note that `RATE_LIMIT` allows one address 6 a minute, so a
+Note that `RATE_LIMIT` allows one address 6 a minute, so a
 single determined visitor could spend the day's allowance in under two hours.
 If that ever happens, a daily counter in Workers KV is the answer; the free KV
 allowance of 1,000 writes a day is enough for one counter per day.
@@ -53,98 +119,73 @@ Do not switch to a full Flash for reliability without re-reading the RPD column.
 
 ## What a question costs
 
-Measured 2026-08-26 at 28 notes, read off `wrangler tail`.
+| | |
+| --- | --- |
+| Gemini, tokens in | about 11,900, a second request included |
+| Gemini, requests | 1.25 on average: one answer in four opens a note |
+| Workers AI | @@NEURONS@@ of the 10,000 free neurons a day |
+| CPU time of a search | about 5 ms on a desktop PC, of the 10 ms the free plan allows |
 
-| | now | projected at 300 notes |
-| --- | --- | --- |
-| Catalogue, every note, one line each | 2,000 tok | 20,500 tok |
-| Note bodies, 8 of them | 5,000 tok | 4,600 tok |
-| A question, all in | 7,000 to 8,200 tok | ~25,000 tok |
+At 500 Gemini requests a day that is 400 questions, or about 290 when the retries of stalled requests are counted. Gemini runs
+out before Workers AI does. A request for sources that is known by its words costs nothing at all.
 
-The catalogue grows with the vault and the bodies do not, which is the whole
-shape of this thing: the part that scales is the part that is identical on
-every request, and therefore the part a cache can serve.
+The size of the prompt does not depend on the number of notes: a test doubles the vault and checks it. The index and the vectors
+do grow with it, by about 4 KB each for a note.
 
-About 4.24 characters per token in practice, not the 3.7 usually assumed. Use
-the real figure when estimating.
+If the free neurons run out, Workers AI refuses and the chat searches by words until midnight UTC.
+
+## When something fails
+
+| What fails | What happens |
+| --- | --- |
+| The rewrite, or it takes over 6 seconds | The message is searched as it is, with the answer before it |
+| The vector of the message, or the store, or either takes over 3 seconds | Search by words, over the notes and their written questions |
+| Vectors for under 9 in 10 notes | The same |
+| A note without vectors or written questions | It is found by what there is of it |
+| The site | The index that is held serves on, then the copy in the store |
+| Gemini, before the first word | A second try, then a plain sentence for the reader |
 
 ## Dials you can turn
 
-Anything under `worker/` needs `wrangler deploy` before it is live. CI will go
-green without it. The excerpt length is the exception: it lives in the build
-and needs a site rebuild instead.
+Anything under `worker/` needs `wrangler deploy` before it is live. CI goes green without it. The search and the prompt were
+tuned together on a few hundred questions, so run `node worker.mjs` in `search-lab/` after a change to either.
 
 | Setting | Where | Now | What it does |
 | --- | --- | --- | --- |
-| `MAX_NOTES` | `context.js` | 8 | How many note bodies get sent. The main cost dial. |
-| `BODY_BUDGET` | `context.js` | 90,000 chars | Second ceiling, for a freakishly long note. `MAX_NOTES` is what normally bites. |
-| `HISTORY_CONTEXT` | `context.js` | 600 chars | How much of the last answer is used to rank notes for a follow-up. |
-| Score weights | `context.js` | title 10, tags 5, body 1 (max 5) | How notes are ranked. A word in a title says what a note is about; a word in the body may be one passing mention. |
-| `STOPWORDS` | `context.js` | ~90 words | Words too common to say anything about relevance. |
-| Excerpt length | `site/lib/notes.mjs`, `EXCERPT` | 155 chars | The description in each catalogue line. **Rebuild the site, not the Worker.** |
-| `maxOutputTokens` | `providers.js` | 3000 | **Not the length of an answer.** Thinking is spent out of the same budget. At 800 the model was measured spending 767 thinking and answering in the 29 left, truncating mid sentence. Answers run 30 to 80 tokens; the rest is headroom for thinking. |
-| `FIRST_TOKEN_MS`, `ATTEMPTS` | `providers.js` | 12s, 2 | How long a stalled request waits before being abandoned and retried. Measured on the live endpoint, about a quarter of free tier requests take over twenty seconds while the rest answer in two or three, and spacing them out does not change it. Only a stall before any text retries; once a word has been sent, restarting would rewrite what the reader is watching. |
-| `temperature` | `providers.js` | 0.2 | Low, because the job is reading supplied text accurately, not writing something new. |
-| `MODEL`, `PROVIDER` | `wrangler.toml` | `gemini-3.5-flash-lite`, `gemini` | The model. `providers.js` holds one async generator per provider. |
-| `THINKING_LEVEL` | `wrangler.toml` | `low` | Gemini 3.x thinks by default and this task does not need it. Set to `""` to stop sending the field, for a model that rejects it. It nests as `generationConfig.thinkingConfig.thinkingLevel`; put directly in `generationConfig` the API says "Cannot find field", which reads like the feature is missing rather than misplaced. Gemini 2.5 models want `thinkingBudget` here instead. |
-| `RATE_LIMIT`, `RATE_WINDOW_MS` | `index.js`, counted in `rate-limit.js` | 6 per minute | Per address. In memory, so a speed bump rather than a guarantee. Gemini's quota is per project, not per address, so this cannot fully protect it: three readers asking two questions each never touch this limit and can still exhaust Google's. |
-| `MAX_QUESTION` | `index.js` | 1,000 chars | Longest question accepted. |
-| `MAX_HISTORY`, `MAX_HISTORY_CHARS` | `index.js` | 8 messages, 6,000 chars | How much conversation is sent back. |
-| `CORPUS_TTL_MS` | `index.js`, cached in `corpus.js` | 10 min | How long a fetched vault is reused. Lower means notes appear sooner and more refetches. |
-| `HOLD_LIMIT` | `stream.js` | 500 chars | How long an unclosed bracket is held before giving up and flushing. |
+| `SENT`, `LISTED`, `OPENED` | `context.js` | 5, 20, 2 | Notes sent in full, titles listed, notes the model may open. The main cost dial. |
+| The weights of the score | `search.js` | 1, 1, 0.1 | Nearest passage, nearest written question, words. Without a rewrite the words count 0.4. |
+| `DIMS` | `vectors.js` | 256 | How many numbers of a vector are kept. 512 found no more, 128 found less. |
+| `PER_RUN` | `vectors.js` | 32 | Vectors made in a minute. More could pass the 10 ms of CPU time. |
+| `REWRITE_MS`, `EMBED_MS`, `VECTORS_MS` | `index.js` | 6 s, 3 s, 3 s | How long each step of the search may take before it is left out. |
+| `TTL_MS` | `index.js` | 5 min | How long the index and the vectors are reused before the Worker looks for newer ones. |
+| `FORM` | `search.js` | 1 | The form of the index. Raise it when the build and the Worker have to change together. A Worker that meets another form serves the last copy it could read, so deploy it soon after the site. |
+| `maxOutputTokens` | `providers.js` | 3000 | **Not the length of an answer.** Thinking is spent out of the same budget, see below. |
+| `FIRST_TOKEN_MS`, `ATTEMPTS` | `providers.js` | 12 s, 2 | How long a stalled request waits before it is given up and tried again. Measured on the live endpoint, about a quarter of free tier requests take over twenty seconds while the rest answer in two or three, and spacing them out does not change it. Only a stall before any text is tried again. |
+| `temperature` | `providers.js` | 0.2 | Low, because the job is reading supplied text accurately. |
+| `THINKING_LEVEL` | `wrangler.toml` | `low` | Gemini 3.x thinks by default and this task does not need it. Set to `""` to stop sending the field, for a model that rejects it. It nests as `generationConfig.thinkingConfig.thinkingLevel`; put directly in `generationConfig` the API says "Cannot find field". Gemini 2.5 models want `thinkingBudget` here instead. |
+| `RATE_LIMIT`, `RATE_WINDOW_MS` | `index.js`, counted in `rate-limit.js` | 6 per minute | Per address. In memory, so a speed bump rather than a guarantee. |
+| `MAX_QUESTION` | `index.js` | 1,000 characters | Longest question accepted. |
+| `MAX_HISTORY`, `MAX_HISTORY_CHARS` | `index.js` | 8 messages, 6,000 characters | How much conversation is sent back, the newest first. |
+| `HOLD_LIMIT` | `stream.js` | 500 characters | How long an unclosed bracket is held before it is sent as it is. |
 
 ## Why it is set up this way
 
-Undoing one of these without knowing the reason is easy, so:
+**The model never sees a url.** It writes `[[Title]]` and `resolveLinks` turns that into a link from the index, so it cannot
+invent one. A link it writes anyway is flattened to plain words. The only web addresses in an answer are those of the source
+lists, which no model touches.
 
-**Eight notes, not thirty.** It used to fill 90,000 characters of bodies, about
-30 notes, when an answer uses three or four. Keyword ranking is good for the
-first few and noise after that. Cutting to 8 roughly halved the cost of a
-question. Not fewer than 8, because a question phrased entirely in synonyms
-pushed the right note to rank 7.
+**The vectors are made in the Worker, not in the site's build.** The build would need a key for Cloudflare in GitHub. The site
+publishes the list of passages with a hash of each, and the Worker makes the ones it has no vector for. Passages that did not
+change are never made again.
 
-**Excerpts stay at 155 characters.** Trimming to 90 would save about 5,000
-tokens at 300 notes, and it is still the wrong trade. The second sentence of an
-excerpt is usually a separate idea, and that is exactly what someone
-half remembering a note searches on.
+**One vector for the message, not four.** Four found one point more in the lab and take four times the CPU time.
 
-**The catalogue holds no urls.** A url is the title and section under the
-site's slug rules, so sending both was the same information twice, about 3,800
-tokens per question at 300 notes. The model writes `[[Title]]` and
-`resolveLinks` turns it into a url from the corpus. The side effect is the
-better half: the model never sees a url, so it cannot invent one, and any
-markdown link it writes anyway is flattened to plain words before titles are
-resolved. A link can only point at a note that exists.
+**The written questions are in the repo.** They live in `Questions/`, one file for each note, with a hash of the text they were
+written for. `npm run questions` writes the missing and old ones. `npm run check` lists them and does not fail, since a note
+without them is still found by its text.
 
-**Nothing matched means nothing is sent.** A question matching no note used to
-fall back to reading order, which under a cap means arbitrary notes: tokens
-spent on unrelated text and a model invited to answer from it. The catalogue
-still lists everything, so it can name the right note and say it has not read
-it.
-
-**Follow-ups rank against the previous answer.** "Tell me more about that"
-carries no keywords, so on its own it scored nothing and dropped the very notes
-under discussion.
-
-**No embeddings, and the reason is not that keyword scoring is good.** It is
-not, particularly: a question phrased entirely in synonyms ranked the right note
-seventh. Embeddings would likely have ranked it first, since paraphrase is
-exactly what they are for.
-
-The reason is that the catalogue makes a bad ranking survivable. Every note's
-title, tags and description are in the prompt whatever the scorer picked, so a
-miss costs the note's full text, not the note. In that synonym test the answer
-still found it. Embeddings would improve which bodies get sent, not whether the
-right note can be named, and they cost a second copy of the vault that has to be
-regenerated on every edit and goes quietly stale when it is not.
-
-Revisit on either of two triggers, neither of which has fired. **Around 1,000
-notes**, where the catalogue reaches roughly 57,000 tokens and no longer fits in
-a prompt, so the catalogue itself needs searching. Or **if answers start naming
-confidently wrong notes**, which is retrieval failing in a way the catalogue
-cannot absorb. It would be one build step writing vectors to a file, and one
-extra API call per question to embed it; at this size the Worker can hold the
-vectors in memory and no vector database is involved.
+**The files are binary.** The index holds the words of every note already cut and counted, so the Worker opens its 3.4 MB in
+less than a millisecond. Reading that much JSON would take most of the CPU time of a request.
 
 **Thinking is paid for out of `maxOutputTokens`.** This is the one that cost the
 most time to find, because it does not look like a bug in anything we wrote. The
@@ -170,44 +211,3 @@ Worth knowing when something breaks: a wrong model id or a misplaced field used
 to announce itself in the chat, which is how the `thinking_level` mistake was
 caught. It is still just as visible, only in the log now rather than on the
 public site. Run `wrangler tail` before assuming a deploy went cleanly.
-
-## Caching
-
-Google charges about a tenth for a prefix you send repeatedly, and applies it
-automatically. The system prompt and catalogue are identical on every request
-and sit at the front of the prompt for exactly this reason.
-
-It is not firing yet. Gemini 3.x wants a shared prefix of at least 4,096 tokens
-and the system prompt plus catalogue is 2,000. At 57 tokens per catalogue line
-that threshold is crossed at **65 notes**, with no code change. Check then with
-`wrangler tail` and look for `cachedContentTokenCount` in the logged usage
-block.
-
-Do not pad the prompt to reach it sooner. The discount is on money, this runs
-on the free tier, and the scarce resources here are tokens per minute and
-requests per day, both of which padding makes worse. Even paying, a cache miss
-costs more than a hit saves, so over half the questions would have to arrive
-within minutes of another one just to break even.
-
-If the catalogue is well past 4,096 and there is still no such field, that is
-Flash Lite: it is the one family Google's caching docs omit and there are open
-reports of implicit caching never firing on it. Live with it rather than moving
-to a full Flash, which caps the site at twenty questions a day.
-
-## Testing locally
-
-```bash
-wrangler dev
-```
-
-Needs a `.dev.vars` file next to this one holding `GEMINI_API_KEY=...`. That
-file is gitignored.
-
-The parts that decide what the model reads are in `context.js`, and the one
-that decides what reaches the page is `splitAtOpenLink` in `stream.js`. Neither
-has a Cloudflare dependency, so both are covered by `site/test.mjs` and run in
-CI without any of the above.
-
-The rest of the folder splits by what it is responsible for: `index.js` is the
-request itself, `rate-limit.js` counts, `corpus.js` fetches and caches the
-vault, `stream.js` assembles the reply, `providers.js` talks to a model.

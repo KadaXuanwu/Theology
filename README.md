@@ -78,7 +78,9 @@ Note dates come from git history rather than file timestamps. `_Template.md` fil
 
 ## Chat
 
-The bubble on the site answers questions from the notes. It runs on a Cloudflare Worker in `worker/`, which holds the API key, reads the published vault, picks which notes the model may read, and streams the answer back. The browser only ever sends the question.
+The bubble on the site answers questions from the notes. It runs on a Cloudflare Worker in `worker/`, which holds the API key, searches the published vault for the notes that fit, gives the model the best five, and streams the answer back. The browser only ever sends the question. Asked for the sources, it copies them out of the notes the answer named, and no model writes any of that.
+
+The search looks through the notes and through the questions each note answers, which are in `Questions/`, one small file for each note. `npm run questions` writes those that are missing or whose note has changed.
 
 The Worker is deployed by hand rather than by CI, so no Cloudflare token is stored in this repo, and a change under `worker/` is not live until someone runs `wrangler deploy`. Building with `CHAT_ENDPOINT=""` leaves the bubble out of the site entirely, which is what a fork gets. See [worker/README.md](worker/README.md).
 
@@ -86,6 +88,7 @@ The Worker is deployed by hand rather than by CI, so no Cloudflare token is stor
 
 ```
 Theology/                      the vault
+Questions/                     the questions each note answers, for the search of the chat, never published as pages
 Verification/                  open source checks waiting on a human, never published
 site/                          the static site generator and its assets
 worker/                        the Cloudflare Worker behind the chat bubble

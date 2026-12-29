@@ -11,29 +11,36 @@ import { distance } from "./context.js"
 
 // The words that ask for sources. A slip of one letter is forgiven, and of two in a long word.
 const NOUNS = {
-  en: "source sources reference references ref refs citation citations bibliography footnote footnotes link links".split(" "),
+  en: "source sources reference references ref refs citation citations bibliography footnote footnotes link links literature".split(" "),
   de: ("quelle quellen quellenangabe quellenangaben quellenverzeichnis beleg belege nachweis nachweise einzelnachweise literaturangabe " +
-    "literaturangaben literaturverzeichnis literaturliste referenz referenzen fussnote fussnoten").split(" "),
+    "literaturangaben literatur literaturverzeichnis literaturliste referenz referenzen fussnote fussnoten").split(" "),
 }
 // Every other word of a plain request is one of these. "What is the Q source" and "what is the source of morality" hold a
 // word more, so they are questions like any other.
 const AROUND = {
   en: new Set(
-    ("a about above all also an and answer answers any are article articles as at back based be behind but can cite cited claim claims come could did do does each exact for " +
-      "from full get gimme give given got had have hello here hey hi how i id if in is it its just last let like list listed ll look me mind more my need note notes now of ok okay on one " +
-      "ones only or our page part please pls plz point points post previous provide quick reply response said same say saying see send share should show so some statement " +
-      "statements tell thank thanks that thats the their them then there these this those thx to too under up use used using want wanna was were what whats where wheres which with would " +
+    ("a about above all also an and answer answers any are article articles as at back based be behind bit book books but can cite cited claim claims come could did do does each exact for " +
+      "from full get gimme give given got had have hello here hey hi hm how i id if in is it its just last let like list listed ll look me mind more my need note notes now of ok okay on one " +
+      "ones only or our page papers part please pls plz point points post previous provide quick reply response said same say saying see send share should show so some statement " +
+      "statements teh tell thank thanks that thats the their them then there these this those thx to too under up use used using wait well want wanna was were what whats where wheres which with would " +
       "write you your youre yours u ur").split(" "),
   ),
   de: new Set(
-    ("aber alle allen alles als am an antwort antworten auch auf aus aussage bitte danke dann das dazu dafür dafuer davon deine deinen deiner dem den denn der die dies diese diesen " +
-      "dieser doch du ein eine einen es für fuer gern gerne gib gibst gibt gibts gäbe haben hallo hast hätte habe ich ihr im in ist ja jetzt kann kannst können könnte könnten könntest " +
-      "letzte letzten liste mal man mir mit möchte nenn nenne nennen nochmal noch notiz nun nur oben ob obige obigen oder sag schick schicken seite sie sind so und von vorherige vorherigen was " +
-      "welche welchen welcher wie will wo woher zeig zeige zeigen zu zum zur").split(" "),
+    ("aber alle allen alles als am an antwort antworten auch auf aus aussage benutzt bitte danke dann das dazu dafür dafuer davon deine deinen deiner dem den denn der die dies diese diesen " +
+      "dieser doch du ein eine einen es für fuer geben genau genutzt gern gerne gib gibst gibt gibts gäbe hab habe haben habt hallo hast hätte ich ihr ihre ihrer ihren im in ist ja jetzt kann kannst können könnte könnten könntest " +
+      "letzte letzten liste mal man mir mit möchte nenn nenne nennen nochmal noch notiz nun nur oben ob obige obigen oder sag schick schicken seite sie sich sind so stützt und verwendet von vorherige vorherigen was " +
+      "welche welchen welcher wie will wo woher worauf zeig zeige zeigen zu zum zur").split(" "),
   ),
 }
 // Near one of the nouns by a letter or two, and something else.
 const NO_SLIP = new Set("force forces course courses resource resources outsource sauce preference preferences difference differences inference reverence belegt belegen line lines like think life welle wellen ref".split(" "))
+
+// Requests that hold none of the nouns and can mean nothing else. "Where does that come from" is not one of them: it may ask
+// for the origin of an idea.
+const PLAIN = {
+  en: /^(?:(?:and|but|ok|okay|so|wait) )?(?:where did you (?:get|find|read) (?:all )?(?:it|that|this)(?: from)?|(?:please |pls )?cite (?:it|that|this)|says who)$/,
+  de: /^(?:(?:aber|ok|okay|und) )?(?:woher (?:hast|weisst|haben|wissen) (?:du|sie) (?:das|es)(?: alles)?|wo hast du das (?:her|gelesen|gefunden))$/,
+}
 
 const wordsOf = (message) =>
   message
@@ -61,9 +68,11 @@ export function languageOf(message) {
 export function asksForSources(message) {
   const list = wordsOf(message)
   if (!list.length || list.length > 25) return null
+  const plain = Object.keys(PLAIN).find((language) => PLAIN[language].test(list.join(" ")))
+  if (plain) return plain
   const nouns = list.map(nounLanguage)
   if (!nouns.some(Boolean)) return null
-  const around = (w) => AROUND.en.has(w) || AROUND.de.has(w)
+  const around = (w) => Object.values(AROUND).some((set) => set.has(w) || (w.length > 4 && [...set].some((x) => distance(x, w, 1) < 2)))
   if (!list.every((w, i) => nouns[i] || around(w))) return null
   return nouns.includes("de") ? "de" : languageOf(message)
 }

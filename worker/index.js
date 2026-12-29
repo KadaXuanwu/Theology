@@ -199,7 +199,7 @@ export default {
     for (const [name, step] of Object.entries(steps)) {
       try {
         const done = await step()
-        if (done && done.made !== 0) console.log(JSON.stringify({ [name]: done }))
+        if (done && (done.made !== 0 || done.failed)) console.log(JSON.stringify({ [name]: done }))
       } catch (error) {
         console.log(JSON.stringify({ [name]: { failed: error.message } }))
       }

@@ -8,16 +8,14 @@ import { readFile } from "node:fs/promises"
 import { dirname, resolve } from "node:path"
 import { fileURLToPath } from "node:url"
 
-import {
-  BODY_BUDGET,
-  MAX_NOTES,
-  buildPrompt,
-  catalogue,
-  rankingText,
-  resolveLinks,
-  selectNotes,
-} from "../worker/context.js"
-import { splitAtOpenLink } from "../worker/stream.js"
+import { buildPrompt, resolveLinks } from "../worker/context.js"
+import { readRequest } from "../worker/index.js"
+import { pack, unpack } from "../worker/pack.js"
+import { rank, wordKey, words } from "../worker/search.js"
+import { asksForSources } from "../worker/sources.js"
+import { stem } from "../worker/stem.js"
+import { splitAtOpenLink, watchForOpen } from "../worker/stream.js"
+import { openIndex } from "../worker/vault.js"
 import { BROKEN, DECLINED, NO_ANSWER, TOO_BUSY, TOO_SLOW, noAnswer } from "../worker/providers.js"
 import { loadHistory, render, saveHistory } from "./assets/chat.js"
 import { keepScroll, showCurrent } from "./assets/tree.js"
@@ -1828,13 +1826,13 @@ console.log("cached assets carry a content hash")
   const rootFiles = await readdir(dist)
 
   const hashed = /\.[a-f0-9]{10}\.(js|css|json)$/
-  // chat-corpus.json is the one deliberate exception: the chat Worker fetches
-  // it by a fixed URL and re-reads it on a timer, which is what lets the notes
-  // change daily while the Worker itself is never redeployed. A hashed name
-  // would mean redeploying the Worker for every edit to a note.
+  // The files of the chat are the one deliberate exception: the Worker fetches
+  // them by a fixed URL and re-reads them on a timer, which is what lets the
+  // notes change daily while the Worker itself is never redeployed. A hashed
+  // name would mean redeploying the Worker for every edit to a note.
   const cacheable = [
     ...assetFiles.filter((f) => /\.(js|css)$/.test(f)).map((f) => `assets/${f}`),
-    ...rootFiles.filter((f) => /\.json$/.test(f) && f !== "chat-corpus.json"),
+    ...rootFiles.filter((f) => /\.json$/.test(f) && !f.startsWith("chat-")),
   ]
 
   check("found the cacheable assets", cacheable.length >= 4, cacheable.join(", "))
@@ -2561,101 +2559,517 @@ console.log("both graph controls take the end of the row above their graph")
   }
 }
 
-console.log("the chat only ever shows the model notes from the vault")
-{
-  const corpus = JSON.parse(await readFile(resolve(repoRoot, "dist", "chat-corpus.json"), "utf8"))
-  const notes = corpus.notes
-
-  check("the corpus carries every note", notes.length > 0 && notes.every((n) => n.text && n.url))
-
-  // Every answer has to be able to name the node it came from, so a note
-  // missing from the catalogue is a note the model can neither find nor cite.
-  const listed = catalogue(notes)
-  check("the catalogue names every note", notes.every((n) => listed.includes(n.title)))
-
-  // A url is the title and section under the site's own slug rules, so sending
-  // it was the same thing twice: about 3,800 tokens per question at 300 notes.
-  check("and carries no urls, because the title already is one", notes.every((n) => !listed.includes(n.url)))
-
-  // The question a bubble on a page gets asked most is about that page.
-  const somewhere = notes[notes.length - 1]
-  const picked = selectNotes(notes, "what does this argue", somewhere.url)
-  check("the note you are reading is always included", picked[0]?.url === somewhere.url)
-
-  // A word in a title outranks the same word buried in someone else's body.
-  const target = notes.find((n) => n.title.split(" ").length > 2) ?? notes[0]
-  const byTitle = selectNotes(notes, target.title, null)
-  check(`asking by title puts "${target.title}" first`, byTitle[0]?.url === target.url, byTitle[0]?.title)
-
-  // The budget is what keeps this working at 300 notes without a rewrite, so
-  // it has to actually bite when the vault outgrows it.
-  const padded = notes.map((n) => ({ ...n, text: n.text.padEnd(20_000, " x") }))
-  const capped = selectNotes(padded, "god", null, 50_000)
-  const spent = capped.reduce((total, n) => total + n.text.length, 0)
-  check("the body budget caps what gets sent", spent <= 50_000 && capped.length < padded.length, `${spent} chars`)
-  check("the budget is set below any current context window", BODY_BUDGET <= 120_000)
-
-  // The rules that stop it inventing an answer or picking a side are the whole
-  // reason this is safe to put on a research vault.
-  const { system, context, used } = buildPrompt(corpus, { question: "who wrote hebrews", pageUrl: null })
-  check("the prompt refuses to answer beyond the notes", /does not have a note on that yet/.test(system))
-  check("the prompt requires bracketed titles, not urls", /double square brackets/.test(system))
-  check("the prompt tells it to own up to notes it has not read", /have not read it here/.test(system))
-  check("the prompt forbids taking a side", /Do not take a side/.test(system))
-  check("the prompt flags unverified notes", /stub or drafted/.test(system))
-  // A question narrows which bodies are sent, so what has to be true is that
-  // every note it did pick actually arrives in full, and that the catalogue
-  // still names the ones it left out.
-  check("a question picks the notes it needs", used.length > 0 && used.length <= notes.length, used.join(", "))
-  check(
-    "and every picked note reaches the model in full",
-    used.every((url) => context.includes(notes.find((n) => n.url === url).text.slice(0, 60))),
-  )
-  check(
-    "notes left out are still in the catalogue, so it can point at them",
-    notes.filter((n) => !used.includes(n.url)).every((n) => context.includes(n.title)),
-  )
+// A small vault and everything the chat Worker reaches from it, with no service behind any of it: the site, Workers AI, the
+// store and Gemini are stand-ins that keep what they were asked. The stand-in for the embedding model counts words, and
+// knows some words as one, so that near texts get near vectors as from a real one.
+const SAME = { gott: "god", hölle: "hell", inferno: "hell", ewige: "eternal", strafe: "punishment", endless: "eternal", torment: "punishment" }
+const embedding = (text) => {
+  const v = new Array(1024).fill(0.001)
+  for (const word of text.replace(/^Instruct:[\s\S]*?\nQuery:/, "").toLowerCase().split(/[^\p{L}\p{N}]+/u)) {
+    if (word.length > 3) v[wordKey(SAME[word] ?? word) % 256] += 1
+  }
+  return v
 }
 
-console.log("the chat sends a handful of notes, not everything that matched")
+const NOTES = {
+  "Hell Is Fair": ["Arguments For", "Eternal punishment fits a crime against an infinite God. See [[Anselm]].[^a]\n\n# Limits\n- It needs guilt without end.\n\n[^a]: Anselm, [\"Why God Became Man\"](https://example.org/cur_(deus)), *Opera* 2, *69–*70."],
+  "Hell Is Unjust": ["Arguments Against", "Finite sins do not earn eternal punishment. See [[Hell Is Fair]].[^a][^b]\n\n[^b]: Second, <https://example.org/second>.\n[^a]: First, *A Book* (1999)."],
+  "Tel Dan Stele": ["Evidence", "An Aramaic inscription that names the house of David.[^a]\n\n[^a]: Biran and Naveh, *IEJ* 43 (1993)."],
+  "Jesus Existed": ["Claims", "Josephus and Tacitus mention him. See [[Tacitus]].[^a]\n\n[^a]: Tacitus, *Annals* 15.44."],
+  Tacitus: ["People", "A Roman historian who wrote the Annals.[^a]\n\n[^a]: *Britannica*, \"Tacitus\"."],
+  Anselm: ["People", "A monk of Bec and archbishop of Canterbury.[^a]\n\n[^a]: Southern, *Saint Anselm*."],
+  "Quiet Note": ["Glossary", "A term about liturgical silence that names no source."],
+  "Moral Law": ["Arguments For", "Duties need a lawgiver.[^a]\n\n[^a]: Lewis, *Mere Christianity*."],
+}
+// "marker" words that stand in no note, so that they show up if a written question ever reaches a prompt.
+const WRITTEN = {
+  "Hell Is Fair": { questions: ["how can the inferno be zzqfair"], objections: ["zzobjection burning forever is cruel"], plain: "zzplain why endless torment may be right" },
+  "Tel Dan Stele": { questions: ["was king david real zzqdavid"], objections: ["david is a legend"], plain: "zzplain a stone with a name" },
+}
+
+async function smallVault(change = {}, written = WRITTEN) {
+  const { linkNotes } = await import("./lib/notes.mjs")
+  const { chatIndex } = await import("./lib/chat-index.mjs")
+  const notes = Object.entries({ ...NOTES, ...change })
+    .filter(([, entry]) => entry)
+    .map(([title, [dir, body]]) => ({
+      title,
+      url: `${slugify(dir)}/${slugify(title)}`,
+      section: SECTIONS.find((s) => s.dir === dir),
+      body: `# Description\n${body}`,
+      frontmatter: {},
+      status: title === "Moral Law" ? "drafted" : "sourced",
+      tags: [],
+    }))
+  linkNotes(notes, { rootPrefix: "", warn: () => {} })
+  return { notes, files: chatIndex(notes, new Map(Object.entries(written))) }
+}
+
+const memoryStore = () => {
+  const kept = new Map()
+  return {
+    kept,
+    puts: 0,
+    async get(key) {
+      return kept.get(key)?.value ?? null
+    },
+    async getWithMetadata(key) {
+      return { value: null, metadata: kept.get(key)?.metadata ?? null }
+    },
+    async put(key, value, { metadata } = {}) {
+      this.puts++
+      kept.set(key, { value: value.buffer ?? value, metadata })
+    },
+  }
+}
+
+let worlds = 0
+// One Worker with its surroundings. `answers` is what Gemini says, one entry for each call. `rewrite` maps the reader's
+// message to what the small model makes of it.
+async function chatWorld({ files, answers = ["The vault says so in [[Hell Is Fair]]."], rewrite = {}, ready = true } = {}) {
+  const site = { ...(files ?? (await smallVault()).files) }
+  const { default: worker } = await import(`../worker/index.js?world=${++worlds}`)
+  const world = { site, asked: [], embedded: [], rewritten: [], answers: [...answers], rewrite, down: {}, chunk: 7, logs: [] }
+  world.env = {
+    SITE_URL: "https://site.test/Theology/",
+    ALLOWED_ORIGIN: "https://site.test",
+    PROVIDER: "gemini",
+    MODEL: "test",
+    THINKING_LEVEL: "low",
+    GEMINI_API_KEY: "none",
+    REWRITE_MODEL: "small",
+    EMBED_MODEL: "vectors",
+    VECTORS: memoryStore(),
+    AI: {
+      async run(model, input) {
+        if (world.down[model]) return world.down[model](input)
+        if (model === "vectors") {
+          world.embedded.push(...input.text)
+          return { data: input.text.map(embedding) }
+        }
+        world.rewritten.push(input)
+        const message = input.messages.at(-1).content.split("Message: ").at(-1)
+        const made = world.rewrite[message] ?? { question: `${message} zzrewritten`, queries: [message], answer: `${message} zzexpected`, sources: false }
+        return { response: typeof made === "string" ? made : JSON.stringify(made) }
+      },
+    },
+  }
+  world.fetch = async (url, init) => {
+    const { host, pathname } = new URL(url)
+    if (host === "site.test") {
+      if (world.down.site) return new Response("gone", { status: 404 })
+      const file = { "/Theology/chat-index.bin": "index", "/Theology/chat-passages.bin": "passages", "/Theology/chat-version.json": "version" }[pathname]
+      return new Response(world.site[file])
+    }
+    if (host !== "generativelanguage.googleapis.com") throw new Error(`a test reached for ${url}`)
+    const body = JSON.parse(init.body)
+    world.asked.push({ system: body.systemInstruction.parts[0].text, turns: body.contents.map((c) => c.parts[0].text) })
+    const said = world.answers.length > 1 ? world.answers.shift() : world.answers[0]
+    if (typeof said === "number") return new Response("no", { status: said })
+    const parts = said.match(new RegExp(`[\\s\\S]{1,${world.chunk}}`, "g")) ?? []
+    return new Response(parts.map((text) => `data: ${JSON.stringify({ candidates: [{ content: { parts: [{ text }] } }] })}\n\n`).join(""))
+  }
+  const inside = async (f) => {
+    const [fetch, log] = [globalThis.fetch, console.log]
+    globalThis.fetch = world.fetch
+    console.log = (line) => world.logs.push((world.log = line))
+    try {
+      return await f()
+    } finally {
+      globalThis.fetch = fetch
+      console.log = log
+    }
+  }
+  world.tick = () => inside(() => worker.scheduled({}, world.env))
+  world.ask = (question, more = {}) =>
+    inside(async () => {
+      const headers = { origin: "https://site.test", "cf-connecting-ip": `test-${Math.random()}` }
+      const response = await worker.fetch(new Request("https://chat.test/", { method: "POST", headers, body: JSON.stringify({ question, ...more }) }), world.env)
+      return { status: response.status, text: await response.text() }
+    })
+  world.status = () => inside(async () => (await worker.fetch(new Request("https://chat.test/status"), world.env)).json())
+  world.prompt = () => `${world.asked.at(-1)?.system}\n${world.asked.at(-1)?.turns.join("\n")}`
+  world.sent = () => [...world.asked.at(-1).system.matchAll(/^### (.+)$/gm)].map((m) => m[1])
+  if (ready) for (let i = 0; i < 4; i++) await world.tick()
+  world.embedded.length = 0
+  return world
+}
+const unpackCount = (passages) => {
+  const { key } = unpack(passages.buffer)
+  return { want: new Set(Array.from({ length: key.length / 2 }, (_, row) => `${key[2 * row]} ${key[2 * row + 1]}`)).size }
+}
+const after = (text) => ({ history: [{ role: "user", text: "is hell fair" }, { role: "assistant", text }] })
+// Timers a hundred times as fast, for the steps that give up on a service that stalls.
+const hurried = async (f) => {
+  const real = globalThis.setTimeout
+  globalThis.setTimeout = (g, ms, ...rest) => real(g, ms / 100, ...rest)
+  try {
+    return await f()
+  } finally {
+    globalThis.setTimeout = real
+  }
+}
+const stall = () => new Promise(() => {})
+const broken = () => {
+  throw new Error("service down")
+}
+
+console.log("the chat finds the notes that fit and sends those alone")
 {
-  const corpus = JSON.parse(await readFile(resolve(repoRoot, "dist", "chat-corpus.json"), "utf8"))
-  const notes = corpus.notes
+  const w = await chatWorld({ rewrite: { "is eternal punishment fair": { question: "Is hell fair?", queries: ["eternal punishment infinite God"], answer: "zzexpected An infinite God." } } })
+  const reply = await w.ask("is eternal punishment fair")
+  check("a first message is answered", reply.status === 200 && reply.text === "The vault says so in [Hell Is Fair](arguments-for/hell-is-fair).", reply.text)
+  check("from the notes on it", w.sent().slice(0, 2).sort().join() === "Hell Is Fair,Hell Is Unjust", w.sent().join(", "))
+  check("five notes, not the vault", w.sent().length === 5)
+  check("the reader's own words reach the model", w.asked[0].turns.at(-1).startsWith("is eternal punishment fair"))
+  check("what the small model wrote does not", !/zz|Is hell fair\?/.test(w.prompt()))
+  check("the source lists stay out", !/69|A Book|example\.org/.test(w.prompt()), w.prompt().match(/.*(?:69|A Book|example\.org).*/)?.[0])
+  check("a linked note is offered by its title", /^- (?:Anselm|Tacitus) \| People$/m.test(w.prompt()) || w.sent().includes("Anselm"))
+  check("no note stands there twice", new Set(w.sent()).size === 5 && w.sent().every((t) => !w.prompt().includes(`\n- ${t} |`)))
+  check("one request, and the log says so", w.asked.length === 1 && JSON.parse(w.log).requests === 1 && JSON.parse(w.log).search === "rewritten, vectors", w.log)
 
-  // Keyword ranking is useful for the first few notes and noise after that.
-  // Before the cap a single question pulled in thirty-odd full note bodies,
-  // roughly half the token cost of a question at 300 notes, for nothing.
-  const wide = selectNotes(notes, "god evidence claim argument bible jesus", null)
-  check(`never more than ${MAX_NOTES} bodies`, wide.length <= MAX_NOTES, `${wide.length} notes`)
-  check("the cap is what bites, not the character budget", MAX_NOTES * 3000 < BODY_BUDGET)
+  const german = await chatWorld({ rewrite: { "ist die ewige strafe gerecht": { question: "Is eternal punishment just?", queries: ["eternal punishment"], answer: "Eternal punishment." } } })
+  await german.ask("ist die ewige strafe gerecht")
+  check("a German question finds the English note", german.sent()[0].startsWith("Hell Is"), german.sent().join(", "))
+  german.down.small = broken
+  await german.ask("ist die ewige strafe gerecht")
+  check("and by its vector alone when the rewrite is down", german.sent()[0].startsWith("Hell Is"), german.sent().join(", "))
 
-  // A description in nobody's vocabulary matches nothing. Reading order used to
-  // fill the gap, which under a cap means arbitrary notes: tokens spent on text
-  // unrelated to the question, and a model invited to answer from it.
-  const nothing = selectNotes(notes, "zzzqqq wobble frobnicate", null)
-  check("a question matching nothing sends no bodies at all", nothing.length === 0)
+  const typos = await chatWorld({ rewrite: { "tel dna steele inscripton": { question: "What is the Tel Dan Stele?", queries: ["Tel Dan Stele"], answer: "An Aramaic inscription." } } })
+  await typos.ask("tel dna steele inscripton")
+  check("typos are mended by the rewrite", typos.sent()[0] === "Tel Dan Stele", typos.sent().join(", "))
 
-  // "Which node talks about satan" ranked every body containing "node" above the
-  // one note naming Satan, so the model was never shown it.
-  check("asking after a note is not itself a keyword", selectNotes(notes, "which node talks about, what does the note say", null).length === 0)
+  const written = await chatWorld()
+  written.down.vectors = written.down.small = broken
+  await written.ask("was king david real")
+  check("a written question finds its note", written.sent()[0] === "Tel Dan Stele", written.sent().join(", "))
 
-  const { context: noneCtx } = buildPrompt(corpus, { question: "zzzqqq wobble frobnicate" })
-  check("and says so, rather than leaving the model to guess why", /Work from the catalogue above/.test(noneCtx))
-  check("while still listing every note", notes.every((n) => noneCtx.includes(n.title)))
+  const more = await chatWorld()
+  const thread = after("See [Tel Dan Stele](evidence/tel-dan-stele), an inscription that names the house of David.")
+  await more.ask("tell me more", thread)
+  check("a follow-up is searched with the answer before it", more.sent()[0] === "Tel Dan Stele", more.sent().join(", "))
+  check("the small model sees that answer too", /ANSWER: See \[Tel Dan Stele\]/.test(more.rewritten[0].messages[1].content))
+  more.down.small = more.down.vectors = broken
+  await more.ask("tell me more", thread)
+  check("and it works by words alone", more.sent()[0] === "Tel Dan Stele", more.sent().join(", "))
 
-  // "Tell me more" has no keywords of its own. Without the previous answer it
-  // scores nothing and drops the very notes under discussion.
-  const thread = [
-    { role: "user", text: "what evidence is there for the resurrection" },
-    { role: "assistant", text: "See Jesus Resurrected, which sets out the case." },
-  ]
-  check("a follow-up is ranked against the last answer too", rankingText("tell me more", thread).includes("Jesus Resurrected"))
-  const followUp = buildPrompt(corpus, { question: "tell me more about that", history: thread })
+  const page = await chatWorld()
+  await page.ask("what does this argue", { pageUrl: "arguments-for/moral-law" })
+  check("the note you are reading comes first", page.sent()[0] === "Moral Law" && page.sent().filter((t) => t === "Moral Law").length === 1, page.sent().join(", "))
+  check("the model is told which it is", /currently on the note "Moral Law"/.test(page.asked[0].turns.at(-1)))
+  check("and that it is a draft", /### Moral Law\n\(Arguments For, drafted\)/.test(page.prompt()))
+  await page.ask("what does this argue", { pageUrl: "no/such-note" })
+  check("an unknown page is no obstacle", page.asked.length === 2 && !/currently on/.test(page.prompt()))
+
+  const talk = await chatWorld({ answers: ["I find and explain notes in this vault."] })
+  check("small talk gets an answer", (await talk.ask("hi there")).text === "I find and explain notes in this vault.")
+  talk.down.small = talk.down.vectors = broken
+  check("also when nothing in it can be searched", (await talk.ask("hi :)")).status === 200 && talk.sent().length === 0)
+  check("a message that fits no note sends none by words alone", (await talk.ask("zzzqqq wobble frobnicate")).status === 200 && /None\. Nothing in the vault shares a word/.test(talk.prompt()))
+}
+
+console.log("a step that fails is left behind, and the chat still answers")
+{
+  const cases = {
+    "the rewrite fails": [{ small: broken }, "as written, vectors"],
+    "the rewrite stalls": [{ small: stall }, "as written, vectors"],
+    "the rewrite is no JSON": [{ small: () => ({ response: "Sure! Here you go" }) }, "as written, vectors"],
+    "the rewrite lacks a part": [{ small: () => ({ response: '{"question": "x"}' }) }, "as written, vectors"],
+    "the rewrite is empty": [{ small: () => null }, "as written, vectors"],
+    "the vector of the message fails": [{ vectors: broken }, "rewritten, words"],
+    "the vector of the message stalls": [{ vectors: stall }, "rewritten, words"],
+    "a vector is missing in the reply": [{ vectors: () => ({ data: [] }) }, "rewritten, words"],
+    "both fail": [{ vectors: broken, small: broken }, "as written, words"],
+  }
+  for (const [name, [down, how]] of Object.entries(cases)) {
+    const w = await chatWorld()
+    Object.assign(w.down, down)
+    const reply = await hurried(() => w.ask("is hell unjust, a finite sin and eternal punishment"))
+    check(`${name}: ${how}`, reply.status === 200 && w.sent()[0].startsWith("Hell Is") && JSON.parse(w.log).search === how, `${reply.status} ${w.log}`)
+  }
+  const stores = {
+    "the store is empty": async () => null,
+    "the store fails": broken,
+    "the store stalls": stall,
+    "the store holds rubbish": async () => new Uint8Array([1, 2, 3, 4, 5, 6, 7, 8]).buffer,
+  }
+  for (const [name, get] of Object.entries(stores)) {
+    const w = await chatWorld()
+    w.env.VECTORS.get = get
+    const reply = await hurried(() => w.ask("is hell unjust, a finite sin and eternal punishment"))
+    check(`${name}: rewritten, words`, reply.status === 200 && w.sent()[0].startsWith("Hell Is") && JSON.parse(w.log).search === "rewritten, words", w.log)
+  }
+  const other = await chatWorld()
+  other.env.EMBED_MODEL = "another"
+  other.down.another = ({ text }) => ({ data: text.map(embedding) })
+  await other.ask("eternal punishment")
+  check("vectors of another model are not compared", JSON.parse(other.log).search === "rewritten, words", other.log)
+
+  const busy = await chatWorld({ answers: [429] })
+  check("a refusal of the model is a status and a sentence", JSON.stringify(await busy.ask("hell")) === JSON.stringify({ status: 502, text: JSON.stringify({ error: TOO_BUSY }) }))
+  const silent = await chatWorld({ answers: [""] })
+  check("an empty answer is one too", (await silent.ask("hell")).text === JSON.stringify({ error: NO_ANSWER }))
+}
+
+console.log("the vault can be newer than the vectors, and the site can be away")
+{
+  const w = await chatWorld({ ready: false })
+  await w.ask("eternal punishment")
+  check("before the first vectors the words rank", w.sent()[0].startsWith("Hell Is") && JSON.parse(w.log).search === "rewritten, words", w.log)
+  check("the status says that there are none", JSON.stringify(await w.status()) === '{"have":0,"want":null}')
+  await w.tick()
+  const { want } = unpackCount(w.site.passages)
+  check("one run of the timer makes them", want <= 32 && w.embedded.length === want, `${w.embedded.length} of ${want}`)
+  for (let i = 0; i < 4; i++) await w.tick()
+  const state = await w.status()
+  check("and the status that all are made", state.have === want && state.want === want, JSON.stringify(state))
+  check("each text once, without the task of a message", new Set(w.embedded.filter((t) => !t.startsWith("Instruct:"))).size === want)
+
+  w.embedded.length = 0
+  const puts = w.env.VECTORS.puts
+  await w.tick()
+  check("a run with nothing to do asks and writes nothing", w.embedded.length === 0 && w.env.VECTORS.puts === puts)
+
+  // A note changed, a note new, a note renamed, a note gone.
+  const next = await smallVault({
+    "Tel Dan Stele": ["Evidence", "An Aramaic inscription that names the house of David. It was found in 1993.[^a]\n\n[^a]: Biran."],
+    "Mesha Stele": ["Evidence", "A Moabite stone of king Mesha."],
+    "Moral Law": null,
+    "The Moral Law": NOTES["Moral Law"],
+    "Quiet Note": null,
+  })
+  const newer = await chatWorld({ files: next.files, ready: false })
+  newer.env.VECTORS = w.env.VECTORS
+  await newer.ask("tell me about the Moabite stone of Mesha")
+  check("a new note is found by its words before it has a vector", newer.sent()[0] === "Mesha Stele" && JSON.parse(newer.log).search.endsWith("words") === false, `${newer.sent()} ${newer.log}`)
+  newer.embedded.length = 0
+  await newer.tick()
+  check("then only what changed is made", newer.embedded.length === 3 && newer.embedded.every((t) => /^(Tel Dan Stele|Mesha Stele|The Moral Law)\. /.test(t)), newer.embedded.join(" / "))
+  const all = await newer.status()
+  check("and what is gone is dropped", all.have === all.want && all.want === unpackCount(next.files.passages).want, JSON.stringify(all))
+
+  // The service refuses in the middle.
+  const half = await chatWorld({ ready: false })
+  half.down.vectors = broken
+  await half.tick()
+  check("a run that fails writes nothing", !half.env.VECTORS.kept.has("vectors") && /service down/.test(half.logs.join()), half.logs.join())
+  half.down = {}
+  await half.tick()
+  check("and the next goes on", (await half.status()).have > 0)
+
+  // A cache on the way hands out the old list beside the new version.
+  const skew = await chatWorld()
+  skew.site.version = next.files.version
+  await skew.tick()
+  check("an old list under a new version is left alone", skew.embedded.length === 0)
+
+  const away = await chatWorld()
+  away.down.site = true
+  check("without the site, the copy in the store serves", (await away.ask("eternal punishment")).status === 200 && away.sent()[0].startsWith("Hell Is"))
+  const lost = await chatWorld({ ready: false })
+  lost.down.site = true
+  const reply = await lost.ask("eternal punishment")
+  check("without either, the reader gets a sentence", reply.status === 502 && /Could not read the vault/.test(reply.text), reply.text)
+
+  const form = await chatWorld()
+  form.site.index = pack({ ...unpack(form.site.index.buffer).header, form: 999, arrays: undefined }, {})
+  check("an index of a form it cannot read is passed over for the copy", (await form.ask("eternal punishment")).status === 200)
+}
+
+console.log("the model may open two notes, and the reader never sees it ask")
+{
+  for (const chunk of [1, 2, 3, 5, 9, 200]) {
+    const w = await chatWorld({ answers: ["OPEN: [[Anselm]] [[Tacitus]]", "Anselm says so, see [[Anselm]]."] })
+    w.chunk = chunk
+    // With this few notes all but three are sent, so the two are asked for whatever the list holds.
+    const reply = await w.ask("david inscription")
+    check(`in pieces of ${chunk}: the answer comes from the second call`, reply.text === "Anselm says so, see [Anselm](people/anselm).", reply.text)
+    check("which holds the opened notes", w.asked.length === 2 && ["Anselm", "Tacitus"].every((t) => w.sent().filter((s) => s === t).length === 1), w.sent().join(", "))
+    check("and says that there is no more", /cannot open more: answer now/.test(w.prompt()) && !/You work in two steps/.test(w.prompt()))
+  }
+  const count = await chatWorld({ answers: ["**OPEN:** [[tacitus]]", "Yes."] })
+  await count.ask("david inscription")
+  check("two requests are counted", JSON.parse(count.log).requests === 2, count.log)
+
+  const invented = await chatWorld({ answers: ["OPEN: [[A Note That Nobody Wrote]]", "The vault does not have a note on that yet."] })
+  check("a title that is no note opens none", /does not have/.test((await invented.ask("hell")).text) && /None: what you named is not a note/.test(invented.prompt()))
+
+  const late = await chatWorld({ answers: ["Let me look.\n\nOPEN: [[Tacitus]]", "Tacitus wrote the Annals."] })
+  check("a request after some words is caught too", (await late.ask("hell")).text === "Let me look.\n\nTacitus wrote the Annals.")
+
+  const again = await chatWorld({ answers: ["OPEN: [[Tacitus]]", "OPEN: [[Anselm]]"] })
+  const reply = await again.ask("hell")
+  check("a second request is not granted", again.asked.length === 2 && reply.text === JSON.stringify({ error: NO_ANSWER }), reply.text)
+
+  const plain = "An open question: is it so?\n- Open to all\nOpen: never mind"
+  const pieces = async function* (size) {
+    for (let i = 0; i < plain.length; i += size) yield plain.slice(i, i + size)
+  }
+  const through = []
+  for (const size of [1, 4, 100]) {
+    let out = ""
+    const it = watchForOpen(pieces(size))
+    let step
+    while (!(step = await it.next()).done) out += step.value
+    through.push(`${out}|${step.value}`)
+  }
+  check("words that only look like it pass", new Set(through).size === 1 && through[0] === "An open question: is it so?\n- Open to all\n| never mind", through[0])
+}
+
+console.log("a reader who asks for the sources gets them from the notes, not from a model")
+{
+  const w = await chatWorld()
+  const answered = after("Anselm defends it in [Hell Is Fair](arguments-for/hell-is-fair), and [Hell Is Unjust](arguments-against/hell-is-unjust) denies it.")
+  const reply = await w.ask("Sources?", answered)
   check(
-    "so a bare follow-up still reaches the right note",
-    followUp.used.some((url) => url.includes("jesus-resurrected")),
-    followUp.used.join(", "),
+    "the lists of the notes the answer named, in its order and word for word",
+    reply.text ===
+      "Sources of [Hell Is Fair](arguments-for/hell-is-fair):\n\n" +
+        '1. Anselm, ["Why God Became Man"](https://example.org/cur_%28deus%29), *Opera* 2, \\*69–\\*70.\n\n' +
+        "Sources of [Hell Is Unjust](arguments-against/hell-is-unjust):\n\n" +
+        "1. First, *A Book* (1999).\n2. Second, [https://example.org/second](https://example.org/second).",
+    reply.text,
   )
+  check("no model was asked and nothing was searched", w.asked.length + w.rewritten.length + w.embedded.length === 0)
+  const html = render(reply.text, "../")
+  check("the page links each source", html.includes('<a href="https://example.org/cur_%28deus%29" target="_blank" rel="noopener noreferrer">&quot;Why God Became Man&quot;</a>'), html)
+  check("and shows a star as a star", html.includes("&#42;69–&#42;70"), html)
+
+  const thread = [...answered.history, { role: "user", text: "Sources?" }, { role: "assistant", text: reply.text }]
+  check("asked twice, it gives the same", (await w.ask("the sources please", { history: thread })).text === reply.text)
+  await w.ask("and who was Anselm", { history: thread })
+  check("the lists are not sent to the model afterwards", w.asked.at(-1).turns.length === 3 && !/Why God Became Man/.test(w.prompt()) && !/Sources\?/.test(w.asked.at(-1).turns.join()))
+
+  check("as a first message it says what to do", /no answer yet/.test((await w.ask("sources?")).text))
+  check("on a page it gives those of the page", (await w.ask("sources?", { pageUrl: "people/anselm" })).text === "Sources of [Anselm](people/anselm):\n\n1. Southern, *Saint Anselm*.")
+  check("and so it does for \"this page\" after an answer", /^Sources of \[Anselm\]/.test((await w.ask("sources of this page", { ...answered, pageUrl: "people/anselm" })).text))
+  check("after an answer that named no note it says so", /named no note/.test((await w.ask("sources?", after("The vault does not have a note on that yet."))).text))
+  check("a note without sources says so", (await w.ask("sources?", after("See [Quiet Note](glossary/quiet-note)."))).text === "[Quiet Note](glossary/quiet-note) lists no sources.")
+  check("in German for a German request", /^Quellen von \[Hell Is Fair\]/.test((await w.ask("Kannst du mir die Quellen nennen?", answered)).text))
+  check("a link that is no note is passed over", /named no note/.test((await w.ask("sources?", after("See [x](claims/no-such-note)."))).text))
+
+  // The ways that the words do not cover are told by the small model.
+  const small = await chatWorld({ rewrite: { "says who?": { question: "", queries: [], answer: "", sources: true }, "wo kann ich das nachlesen": { question: "", queries: [], answer: "", sources: true } } })
+  check("the small model tells the rest", /^Sources of \[Hell Is Fair\]/.test((await small.ask("says who?", answered)).text) && small.asked.length === 0)
+  check("and in German", /^Quellen von/.test((await small.ask("wo kann ich das nachlesen", answered)).text))
+
+  const { plain, others } = JSON.parse(await readFile(resolve(repoRoot, "search-lab", "data", "source-requests.json"), "utf8"))
+  const missed = plain.filter((m) => !asksForSources(m))
+  check(`${plain.length} plain requests are known by their words`, plain.length >= 20 && missed.length === 0, missed.join(" / "))
+  const taken = others.filter((m) => asksForSources(m))
+  check(`${others.length} questions with such words are not`, others.length >= 20 && taken.length === 0, taken.join(" / "))
+  for (const m of plain.slice(0, 20)) {
+    const got = (await w.ask(m, answered)).text
+    if (!got.includes("1. First, *A Book* (1999).\n2. Second,") || !got.includes("\\*69–\\*70.")) check(`"${m}" lists the right sources`, false, got)
+  }
+  const before = w.asked.length
+  for (const m of others.slice(0, 20)) await w.ask(m, answered)
+  check("each of 20 requests gave the right lists, and each of 20 other messages went to the model", w.asked.length === before + 20 && w.asked.length === 21, `${w.asked.length}`)
+}
+
+console.log("every source of the vault reads in the chat as on its page")
+{
+  const { readVault } = await import("./lib/content.mjs")
+  const { linkNotes } = await import("./lib/notes.mjs")
+  const { sourceForChat } = await import("./lib/chat-index.mjs")
+  const { notes } = await readVault(resolve(repoRoot, "Theology"), () => {})
+  linkNotes(notes, { rootPrefix: "", warn: () => {} })
+  const words = (html) => htmlToText(html.replace(/&#42;/g, "*")).replace(/\s+/g, "")
+  const plainUrl = (url) => decodeURI(url.replace(/&amp;/g, "&")).replace(/%28/g, "(").replace(/%29/g, ")")
+  const links = (html) => [...html.matchAll(/<a href="([^"]*)"/g)].map((m) => plainUrl(m[1])).join(" ")
+  const all = notes.flatMap((n) => n.footnotes.map((f) => ({ title: n.title, html: f.html, chat: render(sourceForChat(f.html)) })))
+  const wrong = all.filter((s) => words(s.html) !== words(s.chat))
+  check(`${all.length} sources, word for word`, all.length > 0 && wrong.length === 0, wrong.slice(0, 3).map((s) => `${s.title}: ${s.chat}`).join("\n"))
+  const unlinked = all.filter((s) => links(s.html) !== links(s.chat))
+  check("with the same links", unlinked.length === 0, unlinked.slice(0, 3).map((s) => `${s.title}: ${links(s.html)} / ${links(s.chat)}`).join("\n"))
+}
+
+console.log("what is sent does not grow with the vault")
+{
+  const { chatIndex } = await import("./lib/chat-index.mjs")
+  const { readVault } = await import("./lib/content.mjs")
+  const { linkNotes } = await import("./lib/notes.mjs")
+  const { readQuestions } = await import("./lib/questions.mjs")
+  const { notes } = await readVault(resolve(repoRoot, "Theology"), () => {})
+  linkNotes(notes, { rootPrefix: "", warn: () => {} })
+  const written = await readQuestions(resolve(repoRoot, "Questions"), notes)
+  // The same vault twice, the second time under other names, with a question to every fifth note.
+  const twice = [...notes, ...notes.map((n) => ({ ...n, title: `${n.title} II`, url: `${n.url}-ii` }))]
+  const asked = [...written.values()].filter((_, i) => i % 5 === 0).map((w) => w.questions[0])
+  const size = (index) => {
+    const lengths = asked.map((question) => {
+      const p = buildPrompt(index, { question, ranking: rank(index, { texts: [question] }) })
+      return p.system.length + p.context.length + p.question.length + p.after.length
+    })
+    return lengths.reduce((a, b) => a + b) / lengths.length
+  }
+  const one = openIndex(chatIndex(notes, written).index.buffer)
+  const [now, doubled] = [size(one), size(openIndex(chatIndex(twice, written).index.buffer))]
+  check("the prompt at twice the notes is no longer", doubled <= now, `${Math.round(now)} against ${Math.round(doubled)} characters`)
+  check("the published index is this one", (await readFile(resolve(repoRoot, "dist", "chat-version.json"), "utf8")) === chatIndex(notes, written).version)
+
+  // The questions are for finding alone. One of them quotes a sentence of its note, and there it may stand.
+  const leaked = asked.flatMap((question) => {
+    const p = buildPrompt(one, { question, ranking: rank(one, { texts: [question] }) })
+    const sent = p.sent.map((i) => written.get(one.notes[i].title)).filter(Boolean)
+    return sent.flatMap((w) => [...w.questions, ...w.objections, w.plain]).filter((q) => q.length > 25 && `${p.system}${p.context}${p.after}`.includes(q) && !p.sent.some((i) => one.textOf(i).includes(q)))
+  })
+  check("no written question is in a prompt", leaked.length === 0, leaked[0])
+}
+
+console.log("the rules that keep the chat honest are in the prompt")
+{
+  const index = openIndex((await smallVault()).files.index.buffer)
+  const { system, after: last, context } = buildPrompt(index, { question: "who wrote hebrews", ranking: [0, 1, 2, 3, 4] })
+  check("it may not answer beyond the notes", /does not have a note on that yet/.test(system))
+  check("it writes bracketed titles, not urls", /double square brackets/.test(system) && !/arguments-for\//.test(context))
+  check("it owns up to notes it has not read", /have not read it here/.test(system))
+  check("it takes no side", /Do not take a side/.test(system))
+  check("it flags unverified notes", /stub or drafted/.test(system))
+  check("it knows what stale means", /marked sourced-stale were checked under an earlier version/.test(system))
+  check("the offer to open a note is the last thing it reads", /OPEN: \[\[exact title\]\]/.test(last) && !/OPEN:/.test(system))
+}
+
+console.log("the browser cannot feed the Worker more than it should")
+{
+  const long = "x".repeat(1900)
+  const history = [1, 2, 3, 4, 5].map((n) => ({ role: n % 2 ? "user" : "assistant", text: `${n}${long}` }))
+  const { history: kept } = readRequest({ question: "and", history })
+  check("a long conversation loses its oldest turns, not its newest", kept.length === 3 && kept.at(-1).text.startsWith("5"), kept.map((m) => m.text[0]).join())
+  const [turn] = readRequest({ question: "and", history: [{ role: "assistant", text: `${"y".repeat(2500)} [A](claims/a)` }] }).history
+  check("a note named late in a long answer still counts", turn.links.join() === "claims/a" && turn.text.length === 2000)
+}
+
+console.log("words meet in the same form in the notes and in a message")
+{
+  const pairs = { miracles: "miracl", generously: "generous", dying: "die", skis: "ski", hopping: "hop", agreed: "agre", happily: "happili", possibly: "possibl", internationally: "internat", "2nd": "2nd" }
+  const wrong = Object.entries(pairs).filter(([word, cut]) => stem(word) !== cut)
+  check("endings are cut as in the lab", wrong.length === 0, wrong.map(([w]) => `${w}: ${stem(w)}`).join(", "))
+  check("umlauts and apostrophes hold a word together", words("Jesus' Hölle isn't God’s").join() === "jesus,hölle,god", words("Jesus' Hölle isn't God’s").join())
+  const file = pack({ a: 1 }, { x: Uint16Array.of(1, 2, 3), y: Float32Array.of(0.5), z: new Uint8Array(0) })
+  const back = unpack(file.buffer)
+  check("a file reads back as it was written", back.header.a === 1 && [...back.x].join() === "1,2,3" && back.y[0] === 0.5 && back.z.length === 0)
+}
+
+console.log("written questions are kept in step with the notes")
+{
+  const { compare, faultOf, fileOf } = await import("./lib/questions.mjs")
+  const { textHash } = await import("./lib/chat-index.mjs")
+  const { notes } = await smallVault()
+  const entry = (n, more = {}) => ({ entry: { text: textHash(n), questions: ["q"], objections: [], plain: "p", ...more }, fault: null })
+  const [a, b, c, d] = notes
+  const files = new Map([
+    [fileOf(a), entry(a)],
+    [fileOf(b), entry(b, { text: "old" })],
+    [fileOf(c), { entry: null, fault: faultOf(null) }],
+    [fileOf({ ...d, title: "Gone" }), entry(d)],
+  ])
+  const state = compare(notes, files)
+  check("an old one, a broken one and one without a note are told apart", state.old.join() === [b].join() && state.broken[0] === c && state.left.length === 1 && state.missing.length === notes.length - 3)
+  const same = (await smallVault({ [a.title]: [a.section.dir, `${NOTES[a.title][1]} And a second edition.`] })).notes.find((n) => n.title === a.title)
+  check("a change in a source does not make them old", textHash(same) === textHash(a))
+  const changed = (await smallVault({ [a.title]: [a.section.dir, `More. ${NOTES[a.title][1]}`] })).notes.find((n) => n.title === a.title)
+  check("a change in the text does", textHash(changed) !== textHash(a))
 }
 
 console.log("a bracketed title becomes a link, and only a real one")
@@ -2729,7 +3143,10 @@ console.log("the chat never turns model output into markup of its own")
     !render("[click](data:text/html,<script>)").includes("<a"),
   )
   check("raw html is escaped", render("<img src=x onerror=alert(1)>").includes("&lt;img"))
-  check("an absolute url is not linked", !render("[out](https://example.com)").includes("<a"))
+  // The source lists that the Worker copies out of the notes hold such links. The model's own never get here: the Worker
+  // turns them into words, see "a url the model invented is stripped" above.
+  check("a web address becomes a link that opens beside the page", render("[out](https://example.com)") === '<p><a href="https://example.com" target="_blank" rel="noopener noreferrer">out</a></p>', render("[out](https://example.com)"))
+  check("and cannot break out of its attribute", !/onclick="/.test(render('[out](https://example.com"onclick="x)')), render('[out](https://example.com"onclick="x)'))
 }
 
 console.log("the conversation survives following a link out of the page")
@@ -3068,11 +3485,6 @@ console.log("a stale note was verified once and says so everywhere the status sh
   const sentence = /\d+ are marked sourced-stale: sourced under an earlier version of the process and due a fresh check\./
   check("the home summary counts stale on its own", staleCount ? sentence.test(home) : !sentence.test(home), `${staleCount} stale notes`)
   check("and never folds it into the unverified count", !/marked stub or drafted[^.]*stale/.test(home))
-
-  // The chat model sees the same word in the catalogue and is told what it means.
-  check("the catalogue marks a stale note", /\(sourced-stale\)/.test(catalogue([{ title: "S", section: "Claims", status: "sourced-stale", tags: [], excerpt: "e" }])))
-  const { system } = buildPrompt(corpus, { question: "anything", pageUrl: null })
-  check("the prompt tells the model what stale means", /marked sourced-stale were checked under an earlier version/.test(system))
 }
 
 console.log("the lint reads the rules the templates promise")

@@ -18,6 +18,7 @@ const bare = (line) => line.replace(/^[^\p{L}\p{N}]+/u, "")
 export async function* watchForOpen(chunks) {
   let held = "" // the start of a line that may still turn out to be a request
   let holding = true
+  let said = false
   for await (const chunk of chunks) {
     let rest = chunk
     let ready = ""
@@ -33,7 +34,9 @@ export async function* watchForOpen(chunks) {
       rest = ""
       const start = bare(held).toLowerCase()
       if (start.startsWith(ASK)) {
-        if (ready.trim()) yield ready
+        // The blank line between a sentence before the request and the answer after it stays.
+        const text = ready + held.slice(0, held.length - held.trimStart().length)
+        if (said || text.trim()) yield text
         let ask = bare(held).slice(ASK.length)
         while (ask.length < ASK_LIMIT) {
           const more = await chunks.next()
@@ -48,6 +51,7 @@ export async function* watchForOpen(chunks) {
       holding = false
     }
     if (ready) yield ready
+    said ||= ready.trim() !== ""
   }
   if (held) yield held
   return null

@@ -42,6 +42,19 @@ python lib/check.py             # checks what is sent on the odd cases. Calls no
 
 The first run downloads up to 35 GB of models and embeds the vault with each of them.
 
+## Check the live chat's own code
+
+`worker.mjs` runs the search and the prompt of `../worker` itself on the lab's questions, so a change there can be checked before it is deployed.
+
+```bash
+node worker.mjs                         # with the saved rewrites. Reaches no service
+node worker.mjs --rewrites search-rewrite-gemma-4-26b-a4b-it.jsonl   # with those of another model
+node worker.mjs rewrite                 # with the live models on Cloudflare, through your `wrangler login`
+GEMINI_API_KEY=... node worker.mjs gemini   # the whole answers. Stops at the daily limit and goes on the next day
+```
+
+`lib/rewritelocal.mjs` writes the rewrites of a model that runs on this PC. Cloudflare serves open models, so a small one can be tried here before it goes live.
+
 ## Which models
 
 Every call to a language model names its version in full, from one place, `lib/llm.py`. A short name such as "opus" is refused, since it may point to an older version, and a call fails if another model answered. On 28 December 2026 these were the newest:
@@ -72,6 +85,9 @@ Add a function to `lib/methods.py` that gives a list of titles for each question
 | `data/rounds.txt` | What the scripts of the rounds print, on the development questions |
 | `data/llm/` | Every answer of a language model, as it came |
 | `data/llm/sent-*.jsonl` | The answers and verdicts on the form of the notes: `1` to `3` held out, `de` German, `dev` to `dev3` development |
+| `data/llm/search-rewrite-*.jsonl` | The rewrites of each small model that was tried for the live chat |
+| `data/source-requests.json` | Messages that ask for sources, and messages with such words that do not |
+| `worker.mjs`, `lib/workervectors.py`, `lib/rewritelocal.mjs` | The live chat's own code on these questions, see above |
 | `lib/send.py` | What goes to the model: the forms of a note, the lists, and the arms that were compared |
 | `lib/corpus.mjs` | Reads the vault at the pinned commit, with links, headings and sources |
 | `lib/baseline.mjs` | The live chat's ranking, run from its own code at that commit |
