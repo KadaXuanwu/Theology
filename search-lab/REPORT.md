@@ -926,6 +926,37 @@ D was put together on the 199 development questions, 156 of them covered, in thr
 - **Notes that came next in place of linked ones:** `next5` lets the model open two of the next twelve notes of the search. It did as well as D (82% and 80%), and what it opened fit more often (45 of 135 notes, against 29 of 122). Only one more form could go to the held-out questions, and that place went to `next3`, which sends less.
 - **Lucky rounds:** `ask20last` had 87% in its first round and 74% in the next. That is why the held-out questions were run three times.
 
+### A short, filtered list of links
+
+Added on 1 January 2027. D lists 20 linked titles, and on the covered questions only 13% of them fit. This test asks whether a shorter list with better titles gives better answers. It ran on the 199 development questions, 156 of them covered, in two rounds.
+
+**The filtered list does not beat `open20` (D): with titles alone it came out 6.1 points lower, and with first lines 3.5 points lower.** **`next5` does not look worth a held-out test: it is level with `open20` and sends 4% more text, and at a tie the rule picks the form with less text.**
+
+**The filter:** of the next 8 notes of the search, the list keeps those that are linked to the five sent notes and that score 2.5 or more in the search. `near` lists their titles alone, `nearline` adds the first line of each. The list then holds 4.3 notes on average, and 29% of them fit. For 40 of the 199 questions nothing passes. The model then gets the five cut notes, no list and no offer to open.
+
+| What is sent | Tokens | Model calls | Right and useful answer | Each round | Something that matters does not stand in the notes | Not covered: says so | Opened a note | Opened notes that fit |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `full5` (A) | 12,750 | 1.00 | 73.4% (68 to 79) | 74%, 72% | 4.8% | 97.7% |  |  |
+| `short5` (B) | 9,295 | 1.00 | 71.5% (66 to 77) | 71%, 72% | 4.5% | 100.0% |  |  |
+| `open20` (D) | 11,743 | 1.24 | 78.8% (74 to 84) | 78%, 80% | 3.3% | 96.5% | 24% | 29 of 122 (24%) |
+| `next5` | 12,215 | 1.25 | 79.5% (74 to 85) | 82%, 77% | 3.8% | 98.8% | 25% | 45 of 135 (33%) |
+| `near`: the filtered list, titles alone | 10,838 | 1.18 | 72.8% (67 to 78) | 69%, 76% | 3.8% | 97.7% | 18% | 22 of 85 (26%) |
+| `nearline`: the same, each title with its first line | 10,422 | 1.13 | 75.3% (70 to 80) | 74%, 76% | 3.3% | 96.5% | 13% | 18 of 51 (35%) |
+
+| Difference in right and useful answers | Against `open20` | Against `short5` | Against `next5` |
+| --- | --- | --- | --- |
+| `near` | -6.1 points (-11.9 to -0.3) | +1.3 points (-5.1 to +7.4) | -6.7 points (-13.5 to +0.0) |
+| `nearline` | -3.5 points (-9.0 to +1.9) | +3.8 points (-2.2 to +9.9) | -4.2 points (-10.3 to +1.9) |
+| `next5` | +0.6 points (-4.2 to +5.4) | +8.0 points (+1.6 to +14.4) |  |
+
+- **What the filter saves:** 8% of the text of `open20` with titles alone, and 11% with first lines, mostly because the model opens notes less often. `short5` saves 21% with one call, and neither filtered form was clearly better than it.
+- **What the model opened:** the filter more than doubled the share of fitting notes in the list, from 13% to 29%. Among the opened notes it rose far less with titles alone, from 24% to 26%. With first lines it was 35%, but the model opened only 51 notes in 398 answers.
+- **How the filter was chosen:** from the grades of the listed notes on these same questions. Without a least score, 25% of the linked notes among the next 8 fit. At 2.5 it is 29%, and the list keeps 48% of all linked notes that fit. At 3 it is 37%, but the list keeps only 25% of them and is empty for 98 questions.
+
+**What this test cannot show:** the cut-off of 2.5 was chosen on the questions it was tested on, which can only favour the filter. The answers of the four older forms are the saved ones of the second and third round above, judged again beside the new ones. So they are no new evidence for `open20` and `next5`, and since both forms were kept because of these answers, their shares may be a little too high. For the same reason this table stays apart from the one above. No held-out question was asked.
+
+`python near.py table` prints the numbers of this section, and `python near.py cut` those of the other cut-offs.
+
 ### What this part cannot show
 
 - **Gemini.** Haiku 5.5 answered. How often Gemini would open a note, and whether it keeps to the form of the request, is not known.

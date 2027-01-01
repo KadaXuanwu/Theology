@@ -34,6 +34,7 @@ python run.py --final --all     # the table of the report. Calls no language mod
 python run.py --final           # only the methods that need no language model
 python run.py                   # the development questions
 python lib/answers.py table     # in which form the notes are sent to the chat's model, from the saved verdicts
+python near.py table            # the short, filtered list of links, from the saved verdicts
 python lib/answers_first.py table   # the whole answers of the chat with each search, likewise
 python lib/debate.py table      # the debates, likewise
 python lib/report.py            # puts all of it into REPORT.md and draws the charts
@@ -84,11 +85,12 @@ Add a function to `lib/methods.py` that gives a list of titles for each question
 | `data/results-*.json` | The numbers of the report |
 | `data/rounds.txt` | What the scripts of the rounds print, on the development questions |
 | `data/llm/` | Every answer of a language model, as it came |
-| `data/llm/sent-*.jsonl` | The answers and verdicts on the form of the notes: `1` to `3` held out, `de` German, `dev` to `dev3` development |
+| `data/llm/sent-*.jsonl` | The answers and verdicts on the form of the notes: `1` to `3` held out, `de` German, `dev` to `dev3` development, `dev4` and `dev5` the short list of `near.py` |
 | `data/llm/search-rewrite-*.jsonl` | The rewrites of each small model that was tried for the live chat |
 | `data/source-requests.json` | Messages that ask for sources, and messages with such words that do not |
 | `worker.mjs`, `lib/workervectors.py`, `lib/rewritelocal.mjs` | The live chat's own code on these questions, see above |
 | `lib/send.py` | What goes to the model: the forms of a note, the lists, and the arms that were compared |
+| `near.py` | The test of a short, filtered list of links, in part 8 of the report. Its two rounds stay out of `DEV` in `lib/answers.py` |
 | `lib/corpus.mjs` | Reads the vault at the pinned commit, with links, headings and sources |
 | `lib/baseline.mjs` | The live chat's ranking, run from its own code at that commit |
 | `lib/round1.py` to `round9.py` | The rounds, as told in part 3 of the report. Rounds 3 to 5 share a file |
