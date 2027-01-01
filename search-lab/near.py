@@ -3,6 +3,7 @@
     python near.py left          how many verdicts are missing. Calls no model
     python near.py judge dev4    the missing verdicts by Opus; likewise dev5. What is saved is not asked again
     python near.py table         all rounds together, then each round. Calls no model
+    python near.py cut           how many of the linked notes fit at other cut-offs. Calls no model, but needs the vectors in .cache/
     python near.py answer dev4   the answers, which are saved already
 
 dev4 and dev5 reuse the saved answers of dev2 and dev3 for the four older forms; near and nearline were answered anew. All
@@ -73,6 +74,30 @@ def against(*controls):
         print(f"{a:10}", *(f"against {b} {m * 100:+.1f} ({lo * 100:+.1f} to {hi * 100:+.1f})" for b in controls if b != a for m, lo, hi in [interval([right(a, i) - right(b, i) for i in c])]))
 
 
+def lists():
+    """How long the list of each form is, and how many of its notes fit the question. The list is the same in both rounds."""
+    sent, ids = llm.load(A.OUT / "sent-dev4.jsonl"), A.ids_of("dev4")
+    for a in SAVED + NEW:
+        listed = {i: sent[f"{a}/{i}"]["listed"] for i in ids}
+        fit = [A.fits(i, t) for i in ids if covered(i) for t in listed[i]]
+        print(f"{a:10} lists {np.mean([len(x) for x in listed.values()]):.1f} notes, none for {sum(not x for x in listed.values())} of {len(ids)} questions; on covered questions {sum(fit)} of {len(fit)} fit ({np.mean(fit) * 100:.0f}%)")
+
+
+def cut():
+    """The linked notes that other cut-offs would keep, on the covered questions. The choice was made on these numbers' questions."""
+    (w, row, col), sent, ids = scores(), llm.load(A.OUT / "sent-dev4.jsonl"), A.ids_of("dev4")
+    for least in (0, 2, MIN, 3, 3.5):
+        kept, fit, all_fit, empty = 0, 0, 0, 0
+        for i in ids:
+            used, ranking = sent[f"open20/{i}"]["used"], A.rankings()[i]
+            of = linked(used, ranking)
+            keep = [t for t in [t for t in ranking if t not in used][:WITHIN] if t in of and w[row[i], col[t]] >= least]
+            empty += not keep
+            if covered(i):
+                kept, fit, all_fit = kept + len(keep), fit + sum(A.fits(i, t) for t in keep), all_fit + sum(A.fits(i, t) for t in of)
+        print(f"score {least} or more: {fit} of {kept} listed notes fit ({fit / kept * 100:.0f}%), {fit / all_fit * 100:.0f}% of the {all_fit} linked notes that fit are kept, no list for {empty} of {len(ids)} questions")
+
+
 if __name__ == "__main__":
     what, run = sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None
     if what == "answer":
@@ -88,3 +113,7 @@ if __name__ == "__main__":
             A.show(A.rows(r))
         print()
         against("open20", "short5", "next5")
+        print()
+        lists()
+    elif what == "cut":
+        cut()
